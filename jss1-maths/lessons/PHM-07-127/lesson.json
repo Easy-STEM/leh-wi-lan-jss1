@@ -1,0 +1,1274 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-127",
+  "code": "PHM-07-127",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 127,
+  "title": "Lists and Tables",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-127.png",
+    "alt": "A table with columns Age, Tally and No.: ages 12, 13, 14 and 15 have 3, 5, 4 and 3 tally marks and pupils."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to organise and display collected data in a list and a table."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Data in a table",
+        "source": [
+          "b825",
+          "b826"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how to organise and display collected data in a table."
+          },
+          {
+            "kind": "text",
+            "text": "In your table of data, you will have 1 column for tally marks. This is to keep count while you are collecting data."
+          },
+          {
+            "kind": "text",
+            "text": "The next column is for the number that you counted in with tally marks."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Drawing and filling the table",
+        "source": [
+          "b827",
+          "b828",
+          "b829",
+          "b830",
+          "b831"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, say you want to take a survey of your classmates to understand what subjects are their favourite. You will draw a table with a row for each subject:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "SUBJECT",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "Mathematics",
+                "",
+                ""
+              ],
+              [
+                "English Language",
+                "",
+                ""
+              ],
+              [
+                "Social Studies",
+                "",
+                ""
+              ],
+              [
+                "Integrated Studies",
+                "",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "As you survey your classmates, you will keep count of their answers in the “tally marks” column. After you complete the survey, you will write the number of pupils who prefer each subject in the “number of pupils” column."
+          },
+          {
+            "kind": "text",
+            "text": "You can find the total number of pupils surveyed, and write the numbers in the last row, for “Total”."
+          },
+          {
+            "kind": "text",
+            "text": "Here is an example of a completed table, for a classroom with 40 pupils:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "SUBJECT",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "Mathematics",
+                "[img:pupil-t3/image33.png]",
+                "6"
+              ],
+              [
+                "English Language",
+                "[img:pupil-t3/image34.png]",
+                "10"
+              ],
+              [
+                "Social Studies",
+                "[img:pupil-t3/image35.png]",
+                "15"
+              ],
+              [
+                "Integrated Studies",
+                "[img:pupil-t3/image36.png]",
+                "9"
+              ],
+              [
+                "Total",
+                "40",
+                "40"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image33.png",
+            "alt": "Tally marks for 6",
+            "caption": "Mathematics"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image34.png",
+            "alt": "Tally marks for 10",
+            "caption": "English Language"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image35.png",
+            "alt": "Tally marks for 15",
+            "caption": "Social Studies"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image36.png",
+            "alt": "Tally marks for 9",
+            "caption": "Integrated Studies"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b833",
+          "b834",
+          "b835",
+          "b836",
+          "b837",
+          "b838",
+          "b839"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The ages of 15 pupils in a class were recorded as follows: 12, 14, 15, 13, 13, 12, 14, 14, 13, 15, 13, 13, 14, 12, 15."
+          },
+          {
+            "kind": "text",
+            "text": "Use this data to complete the table below:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "AGES",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "12",
+                "",
+                ""
+              ],
+              [
+                "13",
+                "",
+                ""
+              ],
+              [
+                "14",
+                "",
+                ""
+              ],
+              [
+                "15",
+                "",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "For each number in the list, make 1 tally mark in the table.",
+              "It can help to cross off the ages in the list as you record them.",
+              "12, 14, 15, 13, 13, 12, 14, 14, 13, 15, 13, 13, 14, 12, 15",
+              "After you record all of the pupils with tally marks, write the total number of pupils of each age in the “number of pupils” column."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "AGES",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "12",
+                "[img:pupil-t3/image37.png]",
+                "3"
+              ],
+              [
+                "13",
+                "[img:pupil-t3/image38.png]",
+                "5"
+              ],
+              [
+                "14",
+                "[img:pupil-t3/image39.png]",
+                "4"
+              ],
+              [
+                "15",
+                "[img:pupil-t3/image40.png]",
+                "3"
+              ],
+              [
+                "Total",
+                "15",
+                "15"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image37.png",
+            "alt": "Tally marks for 3",
+            "caption": "12"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image38.png",
+            "alt": "Tally marks for 5",
+            "caption": "13"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image39.png",
+            "alt": "Tally marks for 4",
+            "caption": "14"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image40.png",
+            "alt": "Tally marks for 3",
+            "caption": "15"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2: the table",
+        "source": [
+          "b840",
+          "b841",
+          "b846",
+          "b847",
+          "b848"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Below is a list of the marks obtained by pupils in a mathematics quiz worth 10 possible points. Organise the data in a table, then answer the questions."
+          },
+          {
+            "kind": "text",
+            "text": "Marks: 9, 10, 10, 7, 8, 6, 6, 7, 5, 9, 10, 9, 9, 7, 7, 7, 6, 8, 10, 5, 6, 4, 7, 8, 9, 6, 8, 8."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "First, draw the table.",
+              "You will have columns for “quiz marks”, “tally marks”, and “number of pupils”.",
+              "Record the marks in the list in your table:"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "QUIZ MARKS",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "4",
+                "[img:pupil-t3/image41.png]",
+                "1"
+              ],
+              [
+                "5",
+                "[img:pupil-t3/image42.png]",
+                "2"
+              ],
+              [
+                "6",
+                "[img:pupil-t3/image38.png]",
+                "5"
+              ],
+              [
+                "7",
+                "[img:pupil-t3/image43.png]",
+                "6"
+              ],
+              [
+                "8",
+                "[img:pupil-t3/image38.png]",
+                "5"
+              ],
+              [
+                "9",
+                "[img:pupil-t3/image38.png]",
+                "5"
+              ],
+              [
+                "10",
+                "[img:pupil-t3/image39.png]",
+                "4"
+              ],
+              [
+                "Total",
+                "28",
+                "28"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image41.png",
+            "alt": "Tally marks for 1",
+            "caption": "4 marks"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image42.png",
+            "alt": "Tally marks for 2",
+            "caption": "5 marks"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image38.png",
+            "alt": "Tally marks for 5",
+            "caption": "6, 8 and 9 marks"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image43.png",
+            "alt": "Tally marks for 6",
+            "caption": "7 marks"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image39.png",
+            "alt": "Tally marks for 4",
+            "caption": "10 marks"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2: the questions",
+        "source": [
+          "b842",
+          "b843",
+          "b844",
+          "b845",
+          "b849",
+          "b850",
+          "b851",
+          "b852",
+          "b853"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. How many pupils took the maths quiz?",
+              "b. How many pupils obtained 10 marks?",
+              "c. What is the lowest mark obtained by a pupil?",
+              "d. What mark did the greatest number of pupils achieve?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Use the information in the table to answer the questions:",
+            "lines": [
+              "a. Twenty-eight pupils took the maths quiz.",
+              "b. Four pupils obtained 10 marks.",
+              "c. The lowest mark obtained is 4.",
+              "d. The mark with the greatest number of pupils is 7 marks."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1: babies' weights",
+        "source": [
+          "b855",
+          "b856",
+          "b857",
+          "b858",
+          "b859",
+          "b860"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu is a nurse in a hospital. This morning, she recorded the weights of the babies in the hospital. Help her organise this data in a table, then answer the questions below."
+          },
+          {
+            "kind": "text",
+            "text": "Weights of babies (kg): 3, 4, 4, 5, 3, 4, 6, 5, 7, 4, 3, 5, 5, 6, 6, 7, 5, 5, 3"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Help Fatu organise this data in a table.",
+            "mode": "self-check",
+            "answerKey": "WEIGHT (KG) | TALLY MARKS | NUMBER OF BABIES\n3 | [img:answers-t3/image20.png] | 4\n4 | [img:answers-t3/image20.png] | 4\n5 | [img:answers-t3/image21.png] | 6\n6 | [img:answers-t3/image22.png] | 3\n7 | [img:answers-t3/image23.png] | 2\nTotal | 19 | 19",
+            "answerPictures": [
+              "answers-t3/image20.png",
+              "answers-t3/image21.png",
+              "answers-t3/image22.png",
+              "answers-t3/image23.png"
+            ],
+            "hint": "Write each weight once in the first column, from smallest to largest. Then go through the list, make one tally for each number and cross it off.",
+            "solution": [
+              "A table puts data in rows and columns. Use three columns: Weight (kg), Tally marks, Number of babies.",
+              "The weights in the list are 3, 4, 5, 6 and 7 kg. Give each weight its own row.",
+              "Go along the list. For each weight, draw 1 tally mark in its row, then cross the number off the list.",
+              "Count the tallies in each row: 3 kg has 4, 4 kg has 4, 5 kg has 6, 6 kg has 3 and 7 kg has 2.",
+              "Write these numbers in the last column.",
+              "Add a Total row: $4+4+6+3+2=19$. There are 19 numbers in the list, so this checks.",
+              "Compare your drawing with the answer picture."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "How many babies did Fatu weigh?",
+            "mode": "choice",
+            "answerKey": "19 babies",
+            "choices": [
+              {
+                "text": "19 babies",
+                "correct": true,
+                "feedback": "Yes. Add the numbers in the table: the total number of babies is 19."
+              },
+              {
+                "text": "5 babies",
+                "correct": false,
+                "feedback": "Good try. 5 is the number of different weights in the table. Add the number of babies for every weight."
+              },
+              {
+                "text": "18 babies",
+                "correct": false,
+                "feedback": "Good try. Check your tally marks again; it is easy to miss one weight in a long list."
+              }
+            ],
+            "hint": "Every number in the list is one baby. Add up the last column of your table, or count the numbers in the list.",
+            "solution": [
+              "Each weight in the list belongs to one baby.",
+              "So the number of babies is the total of the Number of babies column.",
+              "The column has 4, 4, 6, 3 and 2.",
+              "Add them: $4+4+6+3+2=19$.",
+              "Fatu weighed 19 babies. (5 is wrong: that is only how many different weights there are.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "What is the weight of the heaviest baby?",
+            "mode": "choice",
+            "answerKey": "7 kg",
+            "choices": [
+              {
+                "text": "7 kg",
+                "correct": true,
+                "feedback": "Yes. 7 kg is the greatest weight in the list."
+              },
+              {
+                "text": "3 kg",
+                "correct": false,
+                "feedback": "Good try. 3 kg is the lightest weight. The heaviest baby has the greatest weight."
+              },
+              {
+                "text": "5 kg",
+                "correct": false,
+                "feedback": "Good try. 5 kg is the most common weight, not the heaviest. Look for the greatest weight."
+              }
+            ],
+            "hint": "Heaviest means the greatest weight. Look down the weight column of your table for the biggest number.",
+            "solution": [
+              "Heaviest means the one that weighs the most.",
+              "The weights in the table are 3, 4, 5, 6 and 7 kg.",
+              "The greatest of these numbers is 7.",
+              "The heaviest baby weighs 7 kg. (5 kg is the most common weight, not the heaviest.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "How many babies weigh 4 kg?",
+            "mode": "choice",
+            "answerKey": "4 babies",
+            "choices": [
+              {
+                "text": "4 babies",
+                "correct": true,
+                "feedback": "Yes. There are 4 tally marks in the 4 kg row."
+              },
+              {
+                "text": "6 babies",
+                "correct": false,
+                "feedback": "Good try. 6 babies weigh 5 kg. Look at the 4 kg row of your table."
+              },
+              {
+                "text": "3 babies",
+                "correct": false,
+                "feedback": "Good try. Count the 4s in the list again and check your tally marks."
+              }
+            ],
+            "hint": "Find the 4 kg row of your table and count its tally marks. You can check by counting the 4s in the list.",
+            "solution": [
+              "Look at the row for 4 kg in your table.",
+              "Each tally mark in that row is one baby who weighs 4 kg.",
+              "Check with the list: 3, 4, 4, 5, 3, 4, 6, 5, 7, 4, ... The 4s are the 2nd, 3rd, 6th and 10th numbers. There are no more 4s.",
+              "So there are 4 tally marks in the row.",
+              "4 babies weigh 4 kg."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "What is the most common weight of the babies?",
+            "mode": "choice",
+            "answerKey": "5 kg",
+            "choices": [
+              {
+                "text": "5 kg",
+                "correct": true,
+                "feedback": "Yes. The 5 kg row has the greatest number of babies, 6."
+              },
+              {
+                "text": "6 kg",
+                "correct": false,
+                "feedback": "Good try. 6 is the number of babies with the most common weight. The question asks for the weight itself."
+              },
+              {
+                "text": "7 kg",
+                "correct": false,
+                "feedback": "Good try. 7 kg is the heaviest weight. The most common weight is the one with the most babies."
+              }
+            ],
+            "hint": "Most common means the weight that appears the most times. Find the row with the biggest number of babies, then give its weight, not the count.",
+            "solution": [
+              "Most common means the value that appears the greatest number of times.",
+              "The number of babies for each weight is: 3 kg: 4, 4 kg: 4, 5 kg: 6, 6 kg: 3, 7 kg: 2.",
+              "The biggest number of babies is 6, in the 5 kg row.",
+              "The question asks for the weight, not the number of babies.",
+              "The most common weight is 5 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2: pupils' heights",
+        "source": [
+          "b861",
+          "b862",
+          "b863",
+          "b864",
+          "b865"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Some pupils in a JSS1 class measured their height to the nearest 5 cm. Their heights are recorded below. Organise this data in a table, then answer the questions below."
+          },
+          {
+            "kind": "text",
+            "text": "Height of pupils (cm): 160, 155, 155, 170, 165, 165, 155, 150, 160, 155, 165, 170."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Organise this data in a table.",
+            "mode": "self-check",
+            "answerKey": "HEIGHT (CM) | TALLY MARKS | NUMBER OF PUPILS\n150 | [img:answers-t3/image24.png] | 1\n155 | [img:answers-t3/image20.png] | 4\n160 | [img:answers-t3/image23.png] | 2\n165 | [img:answers-t3/image22.png] | 3\n170 | [img:answers-t3/image23.png] | 2\nTotal | 12 | 12",
+            "answerPictures": [
+              "answers-t3/image24.png",
+              "answers-t3/image20.png",
+              "answers-t3/image23.png",
+              "answers-t3/image22.png"
+            ],
+            "hint": "List the heights 150, 155, 160, 165 and 170 in the first column. Then make one tally for each height in the list, crossing each one off as you go.",
+            "solution": [
+              "Draw a table with three columns: Height (cm), Tally marks, Number of pupils.",
+              "The heights in the list go up in 5s: 150, 155, 160, 165 and 170 cm. Give each one a row.",
+              "Go along the list. For each height, draw 1 tally mark in its row and cross the number off.",
+              "Count the tallies: 150 has 1, 155 has 4, 160 has 2, 165 has 3 and 170 has 2.",
+              "Write these numbers in the last column.",
+              "Add a Total row: $1+4+2+3+2=12$. There are 12 numbers in the list, so this checks.",
+              "Compare your drawing with the answer picture."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "How many pupils measured their heights?",
+            "mode": "choice",
+            "answerKey": "12 pupils",
+            "choices": [
+              {
+                "text": "12 pupils",
+                "correct": true,
+                "feedback": "Yes. The total in the table is 12 pupils."
+              },
+              {
+                "text": "5 pupils",
+                "correct": false,
+                "feedback": "Good try. 5 is the number of different heights. Add the number of pupils for every height."
+              },
+              {
+                "text": "11 pupils",
+                "correct": false,
+                "feedback": "Good try. Check your tally marks again; it is easy to miss one height in the list."
+              }
+            ],
+            "hint": "Each height in the list belongs to one pupil. Add the last column of your table, or count the numbers in the list.",
+            "solution": [
+              "Each height in the list belongs to one pupil.",
+              "So the number of pupils is the total of the Number of pupils column.",
+              "The column has 1, 4, 2, 3 and 2.",
+              "Add them: $1+4+2+3+2=12$.",
+              "12 pupils measured their heights. (5 is wrong: that is only how many different heights there are.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "What is the height of the tallest pupil?",
+            "mode": "choice",
+            "answerKey": "170 cm",
+            "choices": [
+              {
+                "text": "170 cm",
+                "correct": true,
+                "feedback": "Yes. 170 cm is the greatest height in the list."
+              },
+              {
+                "text": "150 cm",
+                "correct": false,
+                "feedback": "Good try. 150 cm is the shortest height. The tallest pupil has the greatest height."
+              },
+              {
+                "text": "155 cm",
+                "correct": false,
+                "feedback": "Good try. 155 cm is the most common height, not the tallest. Look for the greatest height."
+              }
+            ],
+            "hint": "Tallest means the greatest height. Look down the height column of your table for the biggest number.",
+            "solution": [
+              "Tallest means the one with the greatest height.",
+              "The heights in the table are 150, 155, 160, 165 and 170 cm.",
+              "The greatest of these numbers is 170.",
+              "The tallest pupil is 170 cm tall. (155 cm is the most common height, not the tallest.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "How many pupils are 160 cm tall?",
+            "mode": "choice",
+            "answerKey": "2 pupils",
+            "choices": [
+              {
+                "text": "2 pupils",
+                "correct": true,
+                "feedback": "Yes. There are 2 tally marks in the 160 cm row."
+              },
+              {
+                "text": "4 pupils",
+                "correct": false,
+                "feedback": "Good try. 4 pupils are 155 cm tall. Look at the 160 cm row of your table."
+              },
+              {
+                "text": "3 pupils",
+                "correct": false,
+                "feedback": "Good try. 3 pupils are 165 cm tall. Count the 160s in the list again."
+              }
+            ],
+            "hint": "Find the 160 cm row of your table and count its tally marks. Check by counting the 160s in the list.",
+            "solution": [
+              "Look at the row for 160 cm in your table.",
+              "Each tally mark in that row is one pupil who is 160 cm tall.",
+              "Check with the list: 160 is the 1st number and the 9th number. There are no other 160s.",
+              "So there are 2 tally marks in the row.",
+              "2 pupils are 160 cm tall."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-127: the handbook's tables have the tally pictures inside their cells, kept as [img:...] in the table cells exactly as in the source. The app must draw pictures inside table cells. Each tally picture is also shown as a picture block below its table because the check needs a picture block for each picture.",
+      "PHM-07-127 Practice 1 and 2 (organise the data in a table): the answer key table is copied as answerKey with cells separated by \" | \" and rows on new lines, with the tally pictures as [img:answers-t3/...]. The app must show these pictures when the answer is revealed.",
+      "PHM-07-127 Overview: the handbook says to write the totals \"in the last column, for 'Total'\"; it should be \"the last row\" (Total is the bottom row of the table). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-127",
+    "title": "Tables of Data",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to organise and display collected data in a table."
+    ],
+    "teachingAids": "Tally table",
+    "preparation": "1. Draw the Subject table, in the Introduction to the New Material, on the board.\n2. Write the questions, in Guided Practice and Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many male teachers are in our school? (Example: 20)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many female teachers are in our school? (Example: 19)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many pupils are in our school? (Example: 200)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many classrooms are in our school? (Example: 10)",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to come out with figures.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have all this information about our school, which means we know much about our school.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to organise and display collected data in a table.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1150",
+          "b1151",
+          "b1152",
+          "b1153",
+          "b1154",
+          "b1155",
+          "b1156",
+          "b1157",
+          "b1158"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: All those who think mathematics is their best subject, raise your hands up.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Those who prefer English Language to be their best subject, can you raise your hands.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the same for Social Studies and Integrated Science.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will count how many people like each subject and write the numbers in a table on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "SUBJECT",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "Mathematics",
+                "",
+                ""
+              ],
+              [
+                "English Language",
+                "",
+                ""
+              ],
+              [
+                "Social Studies",
+                "",
+                ""
+              ],
+              [
+                "Integrated Studies",
+                "",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Look at the empty table on the board →",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: First we will make a tally mark for each pupil to show their best subject.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a tally mark in the table for each pupil in your classroom. In a small class, ask pupils to come to the board and put their own tally mark in the table. In a large class, ask them to raise their hands again and count them before you draw the correct number of tally marks.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make sure pupils understand tally marks. They should be able to draw and count them.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to count the number of tally marks for each subject. Ask one pupil to come to the board and write the number of tally marks for each subject (in the ‘number of pupils’ column). Example table:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "SUBJECT",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "Mathematics",
+                "////  /",
+                "6"
+              ],
+              [
+                "English Language",
+                "////  ////",
+                "10"
+              ],
+              [
+                "Social Studies",
+                "////  ////   ////",
+                "15"
+              ],
+              [
+                "Integrated Studies",
+                "////  ////",
+                "9"
+              ],
+              [
+                "Total",
+                "40",
+                "40"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils how the numbers in each column sum to the total number of pupils in the class.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The last row of a table is often used to give the total number.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1159",
+          "b1160",
+          "b1161",
+          "b1162",
+          "b1163",
+          "b1164",
+          "b1165",
+          "b1166",
+          "b1167",
+          "b1168",
+          "b1169",
+          "b1170",
+          "b1171",
+          "b1172"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board: The ages of 20 pupils were recorded as follows: 13, 9, 15, 17, 13, 9, 11, 9, 11, 15, 17, 15, 11, 9, 9, 11, 15, 11, 11, 11.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw an empty table on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "AGES",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "9",
+                "",
+                ""
+              ],
+              [
+                "11",
+                "",
+                ""
+              ],
+              [
+                "13",
+                "",
+                ""
+              ],
+              [
+                "15",
+                "",
+                ""
+              ],
+              [
+                "17",
+                "",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Organise the data on the board into the table.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the room to check as they work. Assist them as needed.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from one group to fill the ‘tally marks’ column, and a pupil from another group to fill the ‘number of pupils’ column.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the table on the board.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "AGES",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "9",
+                "////",
+                "5"
+              ],
+              [
+                "11",
+                "////  //",
+                "7"
+              ],
+              [
+                "13",
+                "//",
+                "2"
+              ],
+              [
+                "15",
+                "////",
+                "4"
+              ],
+              [
+                "17",
+                "//",
+                "2"
+              ],
+              [
+                "TOTAL",
+                "20",
+                "20"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1173",
+          "b1174",
+          "b1175",
+          "b1176",
+          "b1177",
+          "b1178",
+          "b1179",
+          "b1180",
+          "b1181",
+          "b1182",
+          "b1183"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "This is a list of the scores obtained by pupils in a mathematics test worth 30 possible points. Organise the data in a table: 12, 25, 30, 20, 15, 12, 25, 12, 20, 12, 25, 12, 15, 12, 15, 12, 15, 20, 30, 25, 15, 30, 20, 15, 25, 30, 12, 12, 15, 12, 30, 20, 15.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem independently.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the classroom to make sure pupils understand the task and are working.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Who can come to the board and present his/her answer?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow one pupil to draw the table on the board, while the other pupils check it.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do correction where necessary.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "SCORES",
+                "TALLY MARKS",
+                "NUMBER OF PUPILS"
+              ],
+              [
+                "12",
+                "////  ////",
+                "10"
+              ],
+              [
+                "15",
+                "////  ///",
+                "8"
+              ],
+              [
+                "20",
+                "////",
+                "5"
+              ],
+              [
+                "25",
+                "////",
+                "5"
+              ],
+              [
+                "30",
+                "////",
+                "5"
+              ],
+              [
+                "TOTAL",
+                "33",
+                "33"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1184",
+          "b1185",
+          "b1186",
+          "b1187",
+          "b1188",
+          "b1189",
+          "b1190",
+          "b1191",
+          "b1192",
+          "b1193"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is the statistical term for a chart using symbols or pictures used to represent a certain number of items? (Answer: Pictogram).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What word can we use for any list of information or facts gathered for statistical purposes? (Answer: Data).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say:  In the next lesson you will learn how to make a bar chart from the data in a table.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1194",
+          "b1195",
+          "b1196",
+          "b1197"
+        ]
+      }
+    ]
+  }
+}

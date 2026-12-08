@@ -1,0 +1,1016 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-038",
+  "code": "PHM-07-038",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 38,
+  "title": "Fractions and Decimals as Percentages",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-038.png",
+    "alt": "The digits of 0.25 in boxes with the decimal point hopping two places right, times 100, giving 25%."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express fractions and decimals as percentages."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Fractions to percentages",
+        "source": [
+          "b1514"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that percentage is out of 100."
+          },
+          {
+            "kind": "text",
+            "text": "Therefore, to express fractions as percentages, we multiply the fraction by 100, and simplify the result."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example, consider $\\frac{3}{10}$.",
+            "lines": [
+              "Multiply: $\\frac{3}{10}×\\frac{100}{1}=\\frac{300}{10}=30\\%$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Decimals to percentages",
+        "source": [
+          "b1515",
+          "b1516",
+          "b1517"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To express decimal as percentage, simply multiply the decimal by 100."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember the rule for multiplying a decimal by 100 - move the decimal point two places to the right. Remember to write the percentage symbol (%) with the answer."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider $0.25$. The decimal place moves 2 digits to the right:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image51.png",
+            "alt": "0.25 equals 0.25 times 100% equals 25%, with arrows showing the decimal point moving 2 places to the right."
+          },
+          {
+            "kind": "text",
+            "text": "Remember that it is not necessary to write a decimal point after a whole number. The answer is 25%."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1519",
+          "b1520",
+          "b1521",
+          "b1522",
+          "b1523",
+          "b1524",
+          "b1525",
+          "b1526"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the following fractions to percentages: a. $\\frac{4}{10}$, b. $\\frac{1}{5}$, c. $\\frac{7}{100}$, d. $\\frac{3}{8}$, e. $\\frac{17}{20}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $\\frac{4}{10}×\\frac{100}{1}=\\frac{400}{10}=40\\%$",
+              "b. $\\frac{1}{5}×\\frac{100}{1}=\\frac{100}{5}=20\\%$",
+              "c. $\\frac{7}{100}×\\frac{100}{1}=\\frac{7}{1}=7\\%$",
+              "d. $\\frac{3}{8}×\\frac{100}{1}=\\frac{300}{8}=\\frac{75}{2}=37\\frac{1}{2}\\%$",
+              "e. $\\frac{17}{20}×\\frac{100}{1}=\\frac{1700}{20}=85\\%$",
+              "or, cancel before multiplying: $\\frac{17}{20}×\\frac{100}{1}=\\frac{17}{1}×\\frac{5}{1}=\\frac{85}{1}=85\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1527",
+          "b1528",
+          "b1529",
+          "b1530",
+          "b1531",
+          "b1532",
+          "b1533",
+          "b1534"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the following decimals to percentages: a. 0.5, b. 0.06, c. 0.13, d. 0.99, e. 0.1"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $0.5=0.5×100\\% =50\\%$",
+              "b. $0.06=$ $0.06×100\\%=6\\%$",
+              "c. $0.13=$ $0.13×100\\%=13\\%$",
+              "d. $0.99=0.99×100\\%=99\\%$",
+              "e. $0.1= 0.1×100\\%=10\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1535",
+          "b1536",
+          "b1537",
+          "b1538",
+          "b1539",
+          "b1540",
+          "b1541"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "John scored $\\frac{19}{20}$ on a maths exam. What was his percentage mark?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Method 1. To find John’s percentage mark, convert $\\frac{19}{20}$ to a percentage:",
+              "$\\frac{19}{20}×\\frac{100}{1}=\\frac{19}{1}×\\frac{5}{1}=95\\%$",
+              "John’s mark on the maths exam was 95%.",
+              "Method 2. Note that it is easiest to solve $\\frac{19}{20}×\\frac{100}{1}$ by cancelling diagonally before multiplying.",
+              "We can also solve without cancelling, but we will need to divide $\\frac{1,900}{20}$:",
+              "$\\frac{19}{20}×\\frac{100}{1}=\\frac{1,900}{20}=95\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1543"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the fractions to percentages:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Convert the fraction to a percentage: $\\frac{1}{4}$",
+            "mode": "choice",
+            "answerKey": "25%",
+            "choices": [
+              {
+                "text": "25%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result."
+              },
+              {
+                "text": "4%",
+                "correct": false,
+                "feedback": "Good try. Multiply the fraction by 100: $\\frac{1}{4}×\\frac{100}{1}=\\frac{100}{4}$, then simplify."
+              },
+              {
+                "text": "0.25%",
+                "correct": false,
+                "feedback": "Good try. 0.25 is the decimal. To get the percentage, multiply by 100 as well."
+              }
+            ],
+            "hint": "To change a fraction to a percentage, multiply it by 100. Think of it as sharing 100 into the number of equal parts shown by the bottom number.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $1\\times100=100$. The fraction becomes $\\frac{100}{4}$.",
+              "Divide: $100÷4=25$.",
+              "So $\\frac{1}{4}$ is 25%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Convert the fraction to a percentage: $\\frac{4}{5}$",
+            "mode": "choice",
+            "answerKey": "80%",
+            "choices": [
+              {
+                "text": "80%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result."
+              },
+              {
+                "text": "45%",
+                "correct": false,
+                "feedback": "Good try. You cannot just put the numbers side by side. Multiply the fraction by 100: $\\frac{4}{5}×\\frac{100}{1}=\\frac{400}{5}$."
+              },
+              {
+                "text": "8%",
+                "correct": false,
+                "feedback": "Good try. Check your division: $\\frac{400}{5}$ is 80, not 8."
+              }
+            ],
+            "hint": "Multiply the fraction by 100, then divide. A quick way: first find how much one fifth of 100 is.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $4\\times100=400$. The fraction becomes $\\frac{400}{5}$.",
+              "Divide: $400÷5=80$.",
+              "So $\\frac{4}{5}$ is 80%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Convert the fraction to a percentage: $\\frac{7}{10}$",
+            "mode": "choice",
+            "answerKey": "70%",
+            "choices": [
+              {
+                "text": "70%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result."
+              },
+              {
+                "text": "7%",
+                "correct": false,
+                "feedback": "Good try. The denominator is 10, not 100. Multiply the fraction by 100: $\\frac{7}{10}×\\frac{100}{1}=\\frac{700}{10}$."
+              },
+              {
+                "text": "0.7%",
+                "correct": false,
+                "feedback": "Good try. 0.7 is the decimal. To get the percentage, multiply by 100 as well."
+              }
+            ],
+            "hint": "Multiply the fraction by 100. Or make the bottom number 100 by multiplying the top and the bottom by 10. Then the top number is the percentage.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $7\\times100=700$. The fraction becomes $\\frac{700}{10}$.",
+              "Divide: $700÷10=70$.",
+              "So $\\frac{7}{10}$ is 70%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Convert the fraction to a percentage: $\\frac{11}{20}$",
+            "mode": "choice",
+            "answerKey": "55%",
+            "choices": [
+              {
+                "text": "55%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result."
+              },
+              {
+                "text": "11%",
+                "correct": false,
+                "feedback": "Good try. The denominator is 20, not 100. Multiply the fraction by 100 and simplify."
+              },
+              {
+                "text": "5.5%",
+                "correct": false,
+                "feedback": "Good try. Check your division: $\\frac{1100}{20}$ is 55, not 5.5."
+              }
+            ],
+            "hint": "Multiply the fraction by 100. Or make the bottom number 100: multiply the top and the bottom by 5. Then the top number is the percentage.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $11\\times100=1100$. The fraction becomes $\\frac{1100}{20}$.",
+              "Divide: $1100÷20=55$.",
+              "Check another way: $20\\times5=100$ and $11\\times5=55$, so the fraction is 55 out of 100.",
+              "So $\\frac{11}{20}$ is 55%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "Convert the fraction to a percentage: $\\frac{1}{3}$",
+            "mode": "choice",
+            "answerKey": "33$\\frac{1}{3}$%",
+            "choices": [
+              {
+                "text": "33$\\frac{1}{3}$%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result as a mixed number."
+              },
+              {
+                "text": "3%",
+                "correct": false,
+                "feedback": "Good try. Multiply the fraction by 100: $\\frac{1}{3}×\\frac{100}{1}=\\frac{100}{3}$, then simplify."
+              },
+              {
+                "text": "30%",
+                "correct": false,
+                "feedback": "Good try. $\\frac{100}{3}$ is not exactly 30. Divide 100 by 3 and write the remainder as a fraction."
+              }
+            ],
+            "hint": "Multiply by 100 and divide. The division will not come out exactly. Write the remainder as a fraction over the number you divided by.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $1\\times100=100$. The fraction becomes $\\frac{100}{3}$.",
+              "Divide 100 by 3. 3 goes into 100 thirty-three times: $3\\times33=99$.",
+              "Find the remainder: $100-99=1$.",
+              "Write the remainder over 3. So $\\frac{100}{3}$ is 33 and $\\frac{1}{3}$.",
+              "So $\\frac{1}{3}$ is 33$\\frac{1}{3}$%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1544"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the decimals to percentages:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Convert the decimal to a percentage: $0.9$",
+            "mode": "choice",
+            "answerKey": "90%",
+            "choices": [
+              {
+                "text": "90%",
+                "correct": true,
+                "feedback": "Yes. Multiply by 100: move the decimal point two places to the right."
+              },
+              {
+                "text": "9%",
+                "correct": false,
+                "feedback": "Good try. Move the decimal point two places to the right, not one. Write a 0 to fill the second place."
+              },
+              {
+                "text": "0.9%",
+                "correct": false,
+                "feedback": "Good try. You need to multiply the decimal by 100 to get the percentage."
+              }
+            ],
+            "hint": "Multiply the decimal by 100. This moves the decimal point 2 places to the right. If you run out of digits, fill the space with a 0.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a decimal to a percentage, multiply it by 100.",
+              "Multiplying by 100 moves the decimal point 2 places to the right.",
+              "One place to the right gives 9. For the second place there are no more digits, so write a 0: 90.",
+              "$0.9\\times100=90$",
+              "So 0.9 is 90%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Convert the decimal to a percentage: $0.15$",
+            "mode": "choice",
+            "answerKey": "15%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "Yes. Multiply by 100: move the decimal point two places to the right."
+              },
+              {
+                "text": "1.5%",
+                "correct": false,
+                "feedback": "Good try. Move the decimal point two places to the right, not one."
+              },
+              {
+                "text": "150%",
+                "correct": false,
+                "feedback": "Good try. Move the decimal point only two places to the right, not three."
+              }
+            ],
+            "hint": "Multiply the decimal by 100. This moves the decimal point 2 places to the right. Count the 2 places carefully.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a decimal to a percentage, multiply it by 100.",
+              "Multiplying by 100 moves the decimal point 2 places to the right.",
+              "Move the point past the 1 and then past the 5. This gives 15.",
+              "$0.15\\times100=15$",
+              "So 0.15 is 15%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Convert the decimal to a percentage: $0.88$",
+            "mode": "choice",
+            "answerKey": "88%",
+            "choices": [
+              {
+                "text": "88%",
+                "correct": true,
+                "feedback": "Yes. Multiply by 100: move the decimal point two places to the right."
+              },
+              {
+                "text": "8.8%",
+                "correct": false,
+                "feedback": "Good try. Move the decimal point two places to the right, not one."
+              },
+              {
+                "text": "0.88%",
+                "correct": false,
+                "feedback": "Good try. You need to multiply the decimal by 100 to get the percentage."
+              }
+            ],
+            "hint": "Multiply the decimal by 100. This moves the decimal point 2 places to the right. Count the 2 places carefully.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a decimal to a percentage, multiply it by 100.",
+              "Multiplying by 100 moves the decimal point 2 places to the right.",
+              "Move the point past the first 8 and then past the second 8. This gives 88.",
+              "$0.88\\times100=88$",
+              "So 0.88 is 88%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Convert the decimal to a percentage: $0.01$",
+            "mode": "choice",
+            "answerKey": "1%",
+            "choices": [
+              {
+                "text": "1%",
+                "correct": true,
+                "feedback": "Yes. Multiply by 100: move the decimal point two places to the right. It is not necessary to write a decimal point after a whole number."
+              },
+              {
+                "text": "10%",
+                "correct": false,
+                "feedback": "Good try. Moving the decimal point two places to the right gives 1, not 10."
+              },
+              {
+                "text": "0.1%",
+                "correct": false,
+                "feedback": "Good try. Move the decimal point two places to the right, not one."
+              }
+            ],
+            "hint": "Multiply the decimal by 100. This moves the decimal point 2 places to the right. Zeros in front of a whole number can be left out.",
+            "solution": [
+              "A percentage is an amount out of 100. To change a decimal to a percentage, multiply it by 100.",
+              "Multiplying by 100 moves the decimal point 2 places to the right.",
+              "Move the point past the 0 and then past the 1. This gives 01, which is just 1.",
+              "$0.01\\times100=1$",
+              "So 0.01 is 1%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1545",
+          "b1546",
+          "b1547"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "George scored $\\frac{6}{10}$ on his maths assignment."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Write his score as a percentage.",
+            "mode": "choice",
+            "answerKey": "60%",
+            "choices": [
+              {
+                "text": "60%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result."
+              },
+              {
+                "text": "6%",
+                "correct": false,
+                "feedback": "Good try. The denominator is 10, not 100. Multiply the fraction by 100 and simplify."
+              }
+            ],
+            "hint": "Multiply his score fraction by 100. Or make the bottom number 100 by multiplying the top and the bottom by 10. Then the top number is the percentage.",
+            "solution": [
+              "George scored $\\frac{6}{10}$.",
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $6\\times100=600$. The fraction becomes $\\frac{600}{10}$.",
+              "Divide: $600÷10=60$.",
+              "So his score is 60%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Write his score as a decimal.",
+            "mode": "choice",
+            "answerKey": "0.6",
+            "choices": [
+              {
+                "text": "0.6",
+                "correct": true,
+                "feedback": "Yes. Six tenths is written 0.6."
+              },
+              {
+                "text": "0.06",
+                "correct": false,
+                "feedback": "Good try. That is six hundredths. The score is six tenths."
+              },
+              {
+                "text": "6.0",
+                "correct": false,
+                "feedback": "Good try. The score is less than 1, so the decimal must be less than 1."
+              }
+            ],
+            "hint": "The bottom number is 10, so the fraction is a number of tenths. The tenths place is the first place after the decimal point.",
+            "solution": [
+              "George scored $\\frac{6}{10}$, which means 6 tenths.",
+              "To change a fraction to a decimal, divide the top by the bottom: $6÷10=0.6$.",
+              "The first place after the decimal point is the tenths place, so 6 tenths is 0.6.",
+              "So his score as a decimal is 0.6."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1548",
+          "b1549",
+          "b1550"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa worked 4 maths problems for her assignment. She got 3 of them correct."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "Write the part she got correct as a fraction.",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{4}$",
+            "choices": [
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": true,
+                "feedback": "Yes. She got 3 correct out of 4 problems."
+              },
+              {
+                "text": "$\\frac{4}{3}$",
+                "correct": false,
+                "feedback": "Good try. The number correct goes on top and the total number of problems goes on the bottom."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. That is the part she got wrong. She got 3 of them correct."
+              }
+            ],
+            "hint": "A fraction is part over whole. The number she got correct goes on top. The number of problems she worked goes on the bottom.",
+            "solution": [
+              "A fraction shows a part of a whole: the part goes on top and the whole goes on the bottom.",
+              "The whole is all the problems she worked: 4 problems.",
+              "The part is the problems she got correct: 3 problems.",
+              "So the part she got correct is $\\frac{3}{4}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "Convert the fraction to a percentage.",
+            "mode": "choice",
+            "answerKey": "75%",
+            "choices": [
+              {
+                "text": "75%",
+                "correct": true,
+                "feedback": "Yes. Multiply the fraction by 100 and simplify the result."
+              },
+              {
+                "text": "34%",
+                "correct": false,
+                "feedback": "Good try. You cannot just put the numbers side by side. Multiply the fraction by 100 and simplify."
+              },
+              {
+                "text": "25%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage she got wrong. Convert $\\frac{3}{4}$, the part she got correct."
+              }
+            ],
+            "hint": "Multiply the fraction by 100. A quick way: find one quarter of 100, then take that many 3 times.",
+            "solution": [
+              "She got $\\frac{3}{4}$ correct.",
+              "A percentage is an amount out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "Multiply the top number by 100: $3\\times100=300$. The fraction becomes $\\frac{300}{4}$.",
+              "Divide: $300÷4=75$.",
+              "So she got 75% correct. (25% is the part she got wrong.)"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-038 Example 1d: the handbook's solution works $\\frac{1}{8}×\\frac{100}{1}=12\\frac{1}{2}\\%$, but the question asks for $\\frac{3}{8}$; it should be $\\frac{3}{8}×\\frac{100}{1}=\\frac{300}{8}=\\frac{75}{2}=37\\frac{1}{2}\\%$. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-038",
+    "title": "Fractions and Decimals to Percentages",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to express fractions and decimals as percentages."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write this question on the board: Express 70% as a fraction and decimal.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the question on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to work on it for 1 minute, and then ask a pupil to come to the board and write the answer. (Answer: $70\\%=\\frac{70}{100}=\\frac{7}{10}=0.7$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the previous lesson, we learned how to convert percentages to fractions and decimals. Today, we will do the opposite. We will express fractions and decimals as percentages.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1787",
+          "b1788",
+          "b1789",
+          "b1790"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Express$\\frac{3}{10}$ as a percentage.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Recall that percentage means per 100, or out of 100. Therefore, to express fractions as percentages, we multiply the fraction by 100.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{3}{10}×\\frac{100}{1}$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the multiplication and explain each step to the pupils:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Multiply the numerators ($3×100 =300$ )",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Multiply the denominators ($10 ×1 =10$)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Therefore, $\\frac{3}{10}×\\frac{100}{1}=\\frac{300}{10}$",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Divide numerator by denominator ($300 ÷10$) to get the final answer in percent: 30",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the percentage sign (%) after the answer.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the full solution on the board: $\\frac{3}{10}×\\frac{100}{1}=\\frac{300}{10}=30\\%$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Express $\\frac{9}{20}$ as a percentage.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board and make sure pupils understand each step:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{9}{20}=\\frac{9}{20}×\\frac{100}{1}=\\frac{900}{20}=\\frac{90}{2}=45\\%$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will convert decimals to percentages.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board. Express 0.34 as a percentage.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say:  To express decimal as percentage, simply multiply the decimal by 100. Remember the rule for multiplying a decimal by 100 - move the decimal point two places to the right. Then add on the percentage symbol (%) to the figure.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $0.34×100$.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board to write the answer and explain. (Answer: 34%; Explanation: If we move the decimal two places to the right, we get the whole number 34 (0.34→3.4→34.). Then we add a percentage sign.)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $0.34=34\\%$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Express 0.9 as a percentage.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write the multiplication problem we need to solve. (Answer: $0.9×100$)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to write the answer and explain. (Answer: 90%; Explanation: If we move the decimal places two places to the right, we must add a zero to hold the place (0.9→9. →90.). Then we add the percentage sign.)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $0.9=90\\%$",
+            "label": "17.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1791",
+          "b1792",
+          "b1793",
+          "b1794",
+          "b1795",
+          "b1796",
+          "b1797",
+          "b1798",
+          "b1799",
+          "b1800",
+          "b1801",
+          "b1802",
+          "b1803",
+          "b1804",
+          "b1805",
+          "b1806",
+          "b1807",
+          "b1808",
+          "b1809",
+          "b1810",
+          "b1811",
+          "b1812",
+          "b1813",
+          "b1814"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or with seatmates.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express 0.55 as a percentage.",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sia scored $\\frac{18}{20}$ on a math assignment. What was her percentage mark?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check their work for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss with them and assist where necessary.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call 2 pupils from different groups to come one at a time to the board and do the work.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow other members from different groups to contribute where difficulties occur. (Answer:$i. 0.55=0.55×100\\%=55\\%$    ii. $\\frac{18}{20}=\\frac{18}{20}×\\frac{100}{1}=\\frac{1800}{20}=\\frac{180}{2}=90\\%$).",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1815",
+          "b1816",
+          "b1817",
+          "b1818",
+          "b1819",
+          "b1820",
+          "b1821",
+          "b1822",
+          "b1823",
+          "b1824"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write some problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express the following as a percentage:"
+          },
+          {
+            "kind": "do",
+            "text": "0.65          ii.        $\\frac{4}{5}$  iii.   0.2",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to solve the problems independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round the class to see that pupils are working individually in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check and assist where difficulties occur.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange their work with seatmates to check their work for correct answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to share their answers with the class. (Answers: i. $0.65=0.65×100\\%=65\\%$ ii)$\\frac{4}{5}=\\frac{4×100}{5}=\\frac{400}{5}=80\\%$ iii $0.2=0.2×100\\%=20\\%$)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1825",
+          "b1826",
+          "b1827",
+          "b1828",
+          "b1829",
+          "b1830",
+          "b1831",
+          "b1832",
+          "b1833"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Express $\\frac{3}{10}$ as both a decimal and percentage.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the answers in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1-2 pupils to share their answers and have all the pupils check their own work before leaving the class. Make sure they understand the topic for the day. (Answer: $\\frac{3}{10}=0.3=30\\%$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1834",
+          "b1835",
+          "b1836",
+          "b1837"
+        ]
+      }
+    ]
+  }
+}

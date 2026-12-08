@@ -1,0 +1,1038 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-081",
+  "code": "PHM-07-081",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 81,
+  "title": "Circles",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-081.png",
+    "alt": "A circle with its centre marked, a radius r drawn upward and a diameter d drawn across, beside the rule d = 2r."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify and label parts of a circle.",
+      "2. Identify that the diameter is twice the radius."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The parts of a circle",
+        "source": [
+          "b1571"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is a review lesson on identifying the parts of a circle. The parts of a circle are shown in the diagram."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image83.png",
+            "alt": "A circle with its centre, circumference, radius and diameter labelled"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Centre and circumference",
+        "source": [
+          "b1572",
+          "b1573"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The centre of the circle is the point exactly in the middle of the circle."
+          },
+          {
+            "kind": "text",
+            "text": "The circumference is the distance around the circle."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Radius and diameter",
+        "source": [
+          "b1574",
+          "b1575"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The radius of the circle is the distance from the centre of the circle to any point on the circumference. The plural of radius is radii."
+          },
+          {
+            "kind": "text",
+            "text": "The diameter is the distance across the circle, passing through the centre."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Diameter is twice radius",
+        "source": [
+          "b1576"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The radius and diameter have an important relationship."
+          },
+          {
+            "kind": "tip",
+            "text": "The radius is half of the diameter, and the diameter is twice the radius."
+          },
+          {
+            "kind": "text",
+            "text": "This is shown in the second diagram."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image84.png",
+            "alt": "A circle with a diameter drawn across it, made of two radii end to end"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two equations",
+        "source": [
+          "b1577",
+          "b1578"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "From this information, we can write 2 equations for diameter and radius:"
+          },
+          {
+            "kind": "tip",
+            "text": "$d=2r$ and $r= \\frac{d}{2}$ where $d$ is diameter and $r$ is radius."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1580",
+          "b1581",
+          "b1582",
+          "b1583",
+          "b1584",
+          "b1585"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The radius of a circle is 7 cm. What is the length of its diameter?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. You may first draw a picture to help solve the problem:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image85.png",
+            "alt": "A circle with a radius of 7 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the formula to find the diameter, $d=2r$.",
+            "lines": [
+              "$d$ $=$ $2r$",
+              "$=$ $2(7)$",
+              "$=$ $14$ cm"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Note that the radius and diameter should always be given in the same units. Remember to write the units with your answer."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1586",
+          "b1587",
+          "b1588",
+          "b1589"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the radius of a circle with diameter 18 metres."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. You may first draw a picture to help solve the problem:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image86.png",
+            "alt": "A circle with a diameter of 18 m"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the formula to find the radius, $r= \\frac{d}{2}$.",
+            "lines": [
+              "$r$ $=$ $\\frac{d}{2}$",
+              "$=$ $\\frac{18}{2}$",
+              "$=$ $9$ m"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1590",
+          "b1591",
+          "b1592",
+          "b1593",
+          "b1594",
+          "b1595"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the radius of the circle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image87.png",
+            "alt": "A circle with a diameter of 60 m"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. In the diagram, the diameter of the circle is 60 m."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the formula to find the radius, $r= \\frac{d}{2}$.",
+            "lines": [
+              "$r$ $=$ $\\frac{d}{2}$",
+              "$=$ $\\frac{60}{2}$",
+              "$=$ $30$ m"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1596",
+          "b1597",
+          "b1598",
+          "b1599",
+          "b1600",
+          "b1601"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the diameter of the circle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image88.png",
+            "alt": "A circle with a radius of 13 cm"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. In the diagram, the radius of the circle is 13 cm."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the formula to find the diameter, $d=2r$.",
+            "lines": [
+              "$d$ $=$ $2r$",
+              "$=$ $2(13)$",
+              "$=$ $26$ cm"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1603"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sketch the circle in your exercise book, then answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Sketch a circle with radius 19 m. What is the diameter?",
+            "mode": "choice",
+            "answerKey": "$d=38$ m",
+            "choices": [
+              {
+                "text": "$d=38$ m",
+                "correct": true,
+                "feedback": "Yes. The diameter is twice the radius: $d=2r$."
+              },
+              {
+                "text": "$d=9.5$ m",
+                "correct": false,
+                "feedback": "Good try. You halved the radius. The diameter is twice the radius, so use $d=2r$."
+              },
+              {
+                "text": "$d=19$ m",
+                "correct": false,
+                "feedback": "Good try. 19 m is the radius. The diameter goes all the way across, so it is twice the radius."
+              }
+            ],
+            "answerPictures": [
+              "answers-t2/image12.png"
+            ],
+            "hint": "The diameter goes right across the circle through the centre. It is made of two radii end to end, so double the radius.",
+            "solution": [
+              "The radius is the distance from the centre of a circle to its edge.",
+              "The diameter is the distance right across the circle, through the centre. It is made of 2 radii, so $d=2r$.",
+              "Sketch a circle, mark the centre, and draw a line from the centre to the edge. Label it 19 m.",
+              "Here $r=19$ m, so $d=2\\times19=38$.",
+              "The diameter is $d=38$ m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1604"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sketch the circle in your exercise book, then answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Sketch a circle with diameter 3 m. What is the radius?",
+            "mode": "choice",
+            "answerKey": "$r=1.5$ m",
+            "choices": [
+              {
+                "text": "$r=1.5$ m",
+                "correct": true,
+                "feedback": "Yes. The radius is half of the diameter: $r= \\frac{d}{2}$."
+              },
+              {
+                "text": "$r=6$ m",
+                "correct": false,
+                "feedback": "Good try. You doubled the diameter. The radius is half of the diameter."
+              },
+              {
+                "text": "$r=3$ m",
+                "correct": false,
+                "feedback": "Good try. 3 m is the diameter. The radius is half of it."
+              }
+            ],
+            "answerPictures": [
+              "answers-t2/image13.png"
+            ],
+            "hint": "The radius goes only half of the way across the circle, so halve the diameter. Check: two radii together must give back the diameter.",
+            "solution": [
+              "The diameter is the distance right across the circle, through the centre.",
+              "The radius goes from the centre to the edge. It is half of the diameter, so $r=\\frac{d}{2}$.",
+              "Sketch a circle and draw a line right across it through the centre. Label it 3 m.",
+              "Here $d=3$ m, so $r=\\frac{3}{2}=1.5$.",
+              "Check: $1.5+1.5=3$, which is the diameter.",
+              "The radius is $r=1.5$ m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1605",
+          "b1606"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the diameter of each circle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image89.png",
+            "alt": "Circle a with a radius of 9 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Find the diameter of circle a.",
+            "mode": "choice",
+            "answerKey": "18 cm",
+            "choices": [
+              {
+                "text": "18 cm",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the radius, so use $d=2r$."
+              },
+              {
+                "text": "4.5 cm",
+                "correct": false,
+                "feedback": "Good try. You halved the radius. The diameter is twice the radius."
+              },
+              {
+                "text": "9 cm",
+                "correct": false,
+                "feedback": "Good try. 9 cm is the radius shown in the diagram. The diameter is twice the radius."
+              }
+            ],
+            "hint": "First decide what the line in the diagram is. A line from the centre to the edge is a radius. The diameter is two radii end to end, so double it.",
+            "solution": [
+              "The line in the diagram goes from the centre to the edge, so it is the radius: $r=9$ cm.",
+              "The diameter is the distance right across the circle, through the centre. It is made of 2 radii, so $d=2r$.",
+              "Substitute: $d=2\\times9=18$.",
+              "Do not give 9 cm: that is the radius, not the diameter.",
+              "The diameter is 18 cm."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image90.png",
+            "alt": "Circle b with a radius of 104 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Find the diameter of circle b.",
+            "mode": "choice",
+            "answerKey": "208 cm",
+            "choices": [
+              {
+                "text": "208 cm",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the radius, so use $d=2r$."
+              },
+              {
+                "text": "52 cm",
+                "correct": false,
+                "feedback": "Good try. You halved the radius. The diameter is twice the radius."
+              },
+              {
+                "text": "104 cm",
+                "correct": false,
+                "feedback": "Good try. 104 cm is the radius shown in the diagram. The diameter is twice the radius."
+              }
+            ],
+            "hint": "First decide what the line in the diagram is. A line from the centre to the edge is a radius. The diameter is two radii end to end, so double it. To double a big number, double the hundreds and the rest separately, then add.",
+            "solution": [
+              "The line in the diagram goes from the centre to the edge, so it is the radius: $r=104$ cm.",
+              "The diameter is the distance right across the circle, through the centre. It is made of 2 radii, so $d=2r$.",
+              "Substitute: $d=2\\times104=208$.",
+              "Do not give 104 cm: that is the radius, not the diameter.",
+              "The diameter is 208 cm."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image91.png",
+            "alt": "Circle c with a radius of 27 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Find the diameter of circle c.",
+            "mode": "choice",
+            "answerKey": "54 m",
+            "choices": [
+              {
+                "text": "54 m",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the radius, so use $d=2r$."
+              },
+              {
+                "text": "13.5 m",
+                "correct": false,
+                "feedback": "Good try. You halved the radius. The diameter is twice the radius."
+              },
+              {
+                "text": "27 m",
+                "correct": false,
+                "feedback": "Good try. 27 m is the radius shown in the diagram. The diameter is twice the radius."
+              }
+            ],
+            "hint": "First decide what the line in the diagram is. A line from the centre to the edge is a radius. The diameter is two radii end to end, so double it.",
+            "solution": [
+              "The line in the diagram goes from the centre to the edge, so it is the radius: $r=27$ m.",
+              "The diameter is the distance right across the circle, through the centre. It is made of 2 radii, so $d=2r$.",
+              "Substitute: $d=2\\times27=54$.",
+              "Do not give 27 m: that is the radius, not the diameter.",
+              "The diameter is 54 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1607",
+          "b1608"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the radius of each circle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image92.png",
+            "alt": "Circle a with a diameter of 82 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "Find the radius of circle a.",
+            "mode": "choice",
+            "answerKey": "41 m",
+            "choices": [
+              {
+                "text": "41 m",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the diameter, so use $r= \\frac{d}{2}$."
+              },
+              {
+                "text": "164 m",
+                "correct": false,
+                "feedback": "Good try. You doubled the diameter. The radius is half of the diameter."
+              },
+              {
+                "text": "82 m",
+                "correct": false,
+                "feedback": "Good try. 82 m is the diameter shown in the diagram. The radius is half of it."
+              }
+            ],
+            "hint": "First decide what the line in the diagram is. A line right across through the centre is a diameter. The radius is half of it. Check by adding the radius to itself.",
+            "solution": [
+              "The line in the diagram goes right across the circle through the centre, so it is the diameter: $d=82$ m.",
+              "The radius goes from the centre to the edge. It is half of the diameter, so $r=\\frac{d}{2}$.",
+              "Substitute: $r=\\frac{82}{2}=41$.",
+              "Check: $41+41=82$, which is the diameter.",
+              "The radius is 41 m."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image93.png",
+            "alt": "Circle b with a diameter of 70 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "Find the radius of circle b.",
+            "mode": "choice",
+            "answerKey": "35 m",
+            "choices": [
+              {
+                "text": "35 m",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the diameter, so use $r= \\frac{d}{2}$."
+              },
+              {
+                "text": "140 m",
+                "correct": false,
+                "feedback": "Good try. You doubled the diameter. The radius is half of the diameter."
+              },
+              {
+                "text": "70 m",
+                "correct": false,
+                "feedback": "Good try. 70 m is the diameter shown in the diagram. The radius is half of it."
+              }
+            ],
+            "hint": "First decide what the line in the diagram is. A line right across through the centre is a diameter. The radius is half of it. Check by adding the radius to itself.",
+            "solution": [
+              "The line in the diagram goes right across the circle through the centre, so it is the diameter: $d=70$ m.",
+              "The radius goes from the centre to the edge. It is half of the diameter, so $r=\\frac{d}{2}$.",
+              "Substitute: $r=\\frac{70}{2}=35$.",
+              "Check: $35+35=70$, which is the diameter.",
+              "The radius is 35 m."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image94.png",
+            "alt": "Circle c with a diameter of 15 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4c",
+            "prompt": "Find the radius of circle c.",
+            "mode": "choice",
+            "answerKey": "7.5 cm",
+            "choices": [
+              {
+                "text": "7.5 cm",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the diameter, so use $r= \\frac{d}{2}$."
+              },
+              {
+                "text": "30 cm",
+                "correct": false,
+                "feedback": "Good try. You doubled the diameter. The radius is half of the diameter."
+              },
+              {
+                "text": "15 cm",
+                "correct": false,
+                "feedback": "Good try. 15 cm is the diameter shown in the diagram. The radius is half of it."
+              }
+            ],
+            "hint": "First decide what the line in the diagram is. A line right across through the centre is a diameter. The radius is half of it. Check by adding the radius to itself. An odd number halves to a number ending in .5.",
+            "solution": [
+              "The line in the diagram goes right across the circle through the centre, so it is the diameter: $d=15$ cm.",
+              "The radius goes from the centre to the edge. It is half of the diameter, so $r=\\frac{d}{2}$.",
+              "Substitute: $r=\\frac{15}{2}=7.5$.",
+              "Check: $7.5+7.5=15$, which is the diameter.",
+              "The radius is 7.5 cm."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-081 Practice 1 and 2: the answer key also gives sketches (answers-t2/image12.png: a circle with radius 19; answers-t2/image13.png: a circle with diameter 3m). The question block cannot show them in the answer view; they should be added there.",
+      "PHM-07-081 Practice 1: the answer-key sketch (answers-t2/image12.png) labels the radius 19 cm, but the question says 19 m. The sketch label should be 19 m."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-081",
+    "title": "Circles",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify and label parts of a circle.",
+      "2. Identify that the diameter is twice the radius."
+    ],
+    "teachingAids": "1. Circle diagram\n2. Radius and Diameter table",
+    "preparation": "1. Draw the circle, in the Introduction to the New Material, on the board.\n2. Draw the Radius and Diameter table, in the Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name some round objects they know of (e.g. wheels, clock face, surface of milk cup, drum, ball, cylinder mouth).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: All round objects are called circular objects.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and draw a circle. Example:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A circle is a round plane shape.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you will learn how to identify and label the different parts of a circle.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image24.png]"
+          },
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image25.png]"
+          }
+        ],
+        "source": [
+          "b1870",
+          "b1871",
+          "b1872",
+          "b1873",
+          "b1874",
+          "b1875"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the circle diagram on the board →",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call out the names of the parts and ask pupils to repeat them several times.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain each part to the pupils:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Centre is the point in the middle of the circle.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Circumference is the distance around the circle.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Radius is the distance from the centre to the circumference.",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Diameter is the distance across the circle, passing through the centre.",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the attention of pupils to the radius and the diameter.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The plural of radius is radii.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a circle and label the diameter and two radii, as in the diagram.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What relationship can you observe between the radius and diameter of a circle?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas (e.g. diameter is longer than radius; radius touches the circumference at one point only, but diameter touches the circumference at two points; diameter and radius are both straight lines).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discus with pupils that the radius is half of the diameter, and the diameter is twice the radius.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this relationship on the board: $d=2r$ and $r= \\frac{d}{2}$ where d is diameter and r is radius.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sketch a circle on the board and label the radius 5 cm. →",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the diameter of this circle?",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas before writing the answer on the board. (Answer: $d=2r=2×5 cm=10 cm$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sketch a circle on the board and label the diameter 24 in.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the radius of this circle?",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas before writing the answer on the board. (Answer:$r= \\frac{d}{2}=\\frac{24 in.}{2}=12 in$)",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1876",
+          "b1877",
+          "b1878",
+          "b1879",
+          "b1880",
+          "b1881",
+          "b1882",
+          "b1883",
+          "b1884",
+          "b1885",
+          "b1886",
+          "b1887",
+          "b1888",
+          "b1889",
+          "b1890",
+          "b1891",
+          "b1892",
+          "b1893",
+          "b1894",
+          "b1895",
+          "b1896"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sketch a circle with radius 7 m. What is the diameter?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Sketch a circle with diameter 42 m. What is the radius?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or with seatmates to solve the following problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and correct misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two groups or pairs to each present one of the answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: a. 14 m., b. 21 m see diagrams below)"
+          }
+        ],
+        "source": [
+          "b1897",
+          "b1898",
+          "b1899",
+          "b1900",
+          "b1901",
+          "b1902",
+          "b1903",
+          "b1904"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "RADIUS",
+                "DIAMETER"
+              ],
+              [
+                "7m",
+                ""
+              ],
+              [
+                "",
+                "8.4 m"
+              ],
+              [
+                "14 cm",
+                ""
+              ],
+              [
+                "",
+                "56 cm"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Look at this table on the board and ask pupils to fill in the blank spaces. →",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Calculate the diameter for any given radius. Calculate the radius for any given diameter.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and correct misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two boys and two girls, one at a time, to fill the blanks on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their own answers and correct them in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "RADIUS",
+                "DIAMETER"
+              ],
+              [
+                "7 m",
+                "14 m"
+              ],
+              [
+                "4.2 m",
+                "8.4 m"
+              ],
+              [
+                "14 cm",
+                "28 cm"
+              ],
+              [
+                "28 cm",
+                "56 cm"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          }
+        ],
+        "source": [
+          "b1905",
+          "b1906",
+          "b1907",
+          "b1908",
+          "b1909",
+          "b1910",
+          "b1911",
+          "b1912",
+          "b1913"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain in their own words some parts of a circle. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Diameter – the distance across a circle, passing through the centre",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circumference – the distance around a circle",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share their ideas.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the next lesson, you will learn how to calculate the circumference of circles.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1914",
+          "b1915",
+          "b1916",
+          "b1917",
+          "b1918",
+          "b1919"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,912 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-012",
+  "code": "PHL-07-012",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 12,
+  "title": "Nouns: Abstract Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-012.png",
+    "alt": "A book, a concrete noun you can touch, beside a heart for trust, an abstract noun you cannot see or touch."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Explain the meaning of abstract nouns.",
+      "2. Identify abstract nouns in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Types of nouns",
+        "source": [
+          "b3",
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are many different types of nouns."
+          },
+          {
+            "kind": "text",
+            "text": "**Concrete nouns** are things that we can see, touch or count. If you cannot see, hear, taste, touch or smell something, it is not a concrete noun."
+          },
+          {
+            "kind": "text",
+            "text": "Examples: books, trees, birds, bananas"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Abstract nouns",
+        "source": [
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Abstract nouns** are nouns that we cannot see, touch or count. They are the opposite of concrete nouns. They refer to emotions and ideas."
+          },
+          {
+            "kind": "tip",
+            "text": "Many abstract nouns are never plural. They are always used with a singular verb."
+          },
+          {
+            "kind": "text",
+            "text": "Examples: sleep, anger, fear, marriage"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (first row)",
+        "source": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "milk",
+                "trust",
+                "happiness",
+                "trousers"
+              ],
+              [
+                "laughter",
+                "warmth",
+                "paper",
+                "traffic light"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Concrete Nouns",
+                "Abstract Nouns"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (milk)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: milk",
+            "mode": "choice",
+            "answerKey": "Concrete Nouns",
+            "choices": [
+              {
+                "text": "Concrete Nouns",
+                "correct": true,
+                "feedback": "Yes. You can see and touch milk: you can pour it into a cup."
+              },
+              {
+                "text": "Abstract Nouns",
+                "correct": false,
+                "feedback": "Good try. You can see and touch it, so it is not an emotion or idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "You can see and touch milk: you can pour it into a cup.",
+              "So ‘milk’ goes under Concrete Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (trust)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: trust",
+            "mode": "choice",
+            "answerKey": "Abstract Nouns",
+            "choices": [
+              {
+                "text": "Abstract Nouns",
+                "correct": true,
+                "feedback": "Yes. Trust is an idea and a feeling about people. You cannot see or touch it."
+              },
+              {
+                "text": "Concrete Nouns",
+                "correct": false,
+                "feedback": "Good try. You cannot see, touch or count it: it is a feeling or an idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "Trust is an idea and a feeling about people. You cannot see or touch it.",
+              "So ‘trust’ goes under Abstract Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (happiness)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: happiness",
+            "mode": "choice",
+            "answerKey": "Abstract Nouns",
+            "choices": [
+              {
+                "text": "Abstract Nouns",
+                "correct": true,
+                "feedback": "Yes. Happiness is an emotion. You cannot see, touch or count it."
+              },
+              {
+                "text": "Concrete Nouns",
+                "correct": false,
+                "feedback": "Good try. You cannot see, touch or count it: it is a feeling or an idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "Happiness is an emotion. You cannot see, touch or count it.",
+              "So ‘happiness’ goes under Abstract Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (trousers)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: trousers",
+            "mode": "choice",
+            "answerKey": "Concrete Nouns",
+            "choices": [
+              {
+                "text": "Concrete Nouns",
+                "correct": true,
+                "feedback": "Yes. You can see, touch and count trousers."
+              },
+              {
+                "text": "Abstract Nouns",
+                "correct": false,
+                "feedback": "Good try. You can see and touch it, so it is not an emotion or idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "You can see, touch and count trousers.",
+              "So ‘trousers’ goes under Concrete Nouns."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (second row)",
+        "source": [
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 (laughter)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: laughter",
+            "mode": "choice",
+            "answerKey": "Abstract Nouns",
+            "choices": [
+              {
+                "text": "Abstract Nouns",
+                "correct": true,
+                "feedback": "Yes. You can hear laughter, but you cannot hold it, point at it or count it. It shows a feeling, joy, so the answer key puts it with the abstract nouns."
+              },
+              {
+                "text": "Concrete Nouns",
+                "correct": false,
+                "feedback": "Good try. You can hear laughter, but you cannot hold it or count it. It shows a feeling, so the answer key puts it with the abstract nouns."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "You can hear laughter, but you cannot hold it, point at it or count it. It shows a feeling, joy, so the answer key puts it with the abstract nouns.",
+              "So ‘laughter’ goes under Abstract Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (warmth)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: warmth",
+            "mode": "choice",
+            "answerKey": "Abstract Nouns",
+            "choices": [
+              {
+                "text": "Abstract Nouns",
+                "correct": true,
+                "feedback": "Yes. You can feel warmth, but you cannot see it, hold it or count it. It is an idea and a feeling."
+              },
+              {
+                "text": "Concrete Nouns",
+                "correct": false,
+                "feedback": "Good try. You can feel warmth, but you cannot see, hold or count it: it is a feeling or an idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "You can feel warmth, but you cannot see it, hold it or count it. It is an idea and a feeling.",
+              "So ‘warmth’ goes under Abstract Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (paper)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: paper",
+            "mode": "choice",
+            "answerKey": "Concrete Nouns",
+            "choices": [
+              {
+                "text": "Concrete Nouns",
+                "correct": true,
+                "feedback": "Yes. You can see and touch paper."
+              },
+              {
+                "text": "Abstract Nouns",
+                "correct": false,
+                "feedback": "Good try. You can see and touch it, so it is not an emotion or idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "You can see and touch paper.",
+              "So ‘paper’ goes under Concrete Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (traffic light)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, concrete nouns or abstract nouns: traffic light",
+            "mode": "choice",
+            "answerKey": "Concrete Nouns",
+            "choices": [
+              {
+                "text": "Concrete Nouns",
+                "correct": true,
+                "feedback": "Yes. You can see a traffic light and count traffic lights."
+              },
+              {
+                "text": "Abstract Nouns",
+                "correct": false,
+                "feedback": "Good try. You can see and touch it, so it is not an emotion or idea."
+              }
+            ],
+            "hint": "Ask: can I see it, touch it or count it? Could you put it in your hand or point at it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "You can see a traffic light and count traffic lights.",
+              "So ‘traffic light’ goes under Concrete Nouns."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the noun in each of the following sentences. Then identify whether it is an abstract or concrete noun."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Identify the noun in each of the following sentences. Then identify whether it is an abstract or concrete noun: She found fear in the room.",
+            "mode": "choice",
+            "answerKey": "fear – abstract",
+            "choices": [
+              {
+                "text": "fear – abstract",
+                "correct": true,
+                "feedback": "Yes. ‘Fear’ is the noun. Fear is an emotion. You cannot see, touch or count it."
+              },
+              {
+                "text": "found – abstract",
+                "correct": false,
+                "feedback": "Good try. ‘Found’ is an action, a verb, not a noun. Look for what she found."
+              },
+              {
+                "text": "fear – concrete",
+                "correct": false,
+                "feedback": "Good try. ‘Fear’ is the right noun, but can you touch fear? It is an emotion."
+              }
+            ],
+            "hint": "Two words in this sentence name something. Which one did she find? Can you touch it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "‘Room’ is also a noun (a concrete one), but it is only where she was. The noun the question looks for is what she found: ‘fear’.",
+              "Fear is an emotion. You cannot see, touch or count it.",
+              "So: fear – abstract."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Identify the noun in each of the following sentences. Then identify whether it is an abstract or concrete noun: I bought the red shoes.",
+            "mode": "choice",
+            "answerKey": "shoes – concrete",
+            "choices": [
+              {
+                "text": "shoes – concrete",
+                "correct": true,
+                "feedback": "Yes. ‘Shoes’ is the noun. You can see, touch and count shoes."
+              },
+              {
+                "text": "shoes – abstract",
+                "correct": false,
+                "feedback": "Good try. ‘Shoes’ is the right noun, but you can see and touch shoes."
+              },
+              {
+                "text": "red – concrete",
+                "correct": false,
+                "feedback": "Good try. ‘Red’ describes the shoes: it is an adjective. Look for what I bought."
+              }
+            ],
+            "hint": "What did I buy? Could you hold it in your hands?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "The noun in this sentence is ‘shoes’.",
+              "You can see, touch and count shoes.",
+              "So: shoes – concrete."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Identify the noun in each of the following sentences. Then identify whether it is an abstract or concrete noun: A butterfly landed on me.",
+            "mode": "choice",
+            "answerKey": "butterfly – concrete",
+            "choices": [
+              {
+                "text": "butterfly – concrete",
+                "correct": true,
+                "feedback": "Yes. ‘Butterfly’ is the noun. You can see a butterfly and count butterflies."
+              },
+              {
+                "text": "butterfly – abstract",
+                "correct": false,
+                "feedback": "Good try. ‘Butterfly’ is the right noun, but you can see a butterfly, so it is not an idea."
+              },
+              {
+                "text": "me – concrete",
+                "correct": false,
+                "feedback": "Good try. ‘Me’ replaces a noun: it is a pronoun. Look for what landed."
+              }
+            ],
+            "hint": "What landed on me? Can you see it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "The noun in this sentence is ‘butterfly’.",
+              "You can see a butterfly and count butterflies.",
+              "So: butterfly – concrete."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Identify the noun in each of the following sentences. Then identify whether it is an abstract or concrete noun: We need to discover the truth.",
+            "mode": "choice",
+            "answerKey": "truth – abstract",
+            "choices": [
+              {
+                "text": "truth – abstract",
+                "correct": true,
+                "feedback": "Yes. ‘Truth’ is the noun. Truth is an idea. You cannot see, touch or count it."
+              },
+              {
+                "text": "truth – concrete",
+                "correct": false,
+                "feedback": "Good try. ‘Truth’ is the right noun, but you cannot touch the truth. It is an idea."
+              },
+              {
+                "text": "discover – abstract",
+                "correct": false,
+                "feedback": "Good try. ‘Discover’ is an action, a verb. Look for what we need to discover."
+              }
+            ],
+            "hint": "What do we need to discover? Could you hold it in your hand?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "The noun in this sentence is ‘truth’.",
+              "Truth is an idea. You cannot see, touch or count it.",
+              "So: truth – abstract."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Identify the noun in each of the following sentences. Then identify whether it is an abstract or concrete noun: Our friendship is strong.",
+            "mode": "choice",
+            "answerKey": "friendship – abstract",
+            "choices": [
+              {
+                "text": "friendship – abstract",
+                "correct": true,
+                "feedback": "Yes. ‘Friendship’ is the noun. Friendship is an idea and a feeling between people. You cannot see, touch or count it."
+              },
+              {
+                "text": "friendship – concrete",
+                "correct": false,
+                "feedback": "Good try. ‘Friendship’ is the right noun, but you cannot touch a friendship. It is an idea."
+              },
+              {
+                "text": "strong – abstract",
+                "correct": false,
+                "feedback": "Good try. ‘Strong’ describes the friendship: it is an adjective. Look for the thing that is strong."
+              }
+            ],
+            "hint": "What is strong in this sentence? Can you see or touch it?",
+            "solution": [
+              "Concrete nouns are things that we can see, touch or count. Abstract nouns are nouns that we cannot see, touch or count: they refer to emotions and ideas.",
+              "The noun in this sentence is ‘friendship’.",
+              "Friendship is an idea and a feeling between people. You cannot see, touch or count it.",
+              "So: friendship – abstract."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a sentence for each of the abstract nouns below."
+          },
+          {
+            "kind": "text",
+            "text": "Example: Her parents saw the **beauty** in her."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write a sentence for each of the abstract nouns below: beauty",
+            "mode": "self-check",
+            "answerKey": "I love the **beauty** of the ocean.",
+            "hint": "Think of something you find lovely to look at or listen to. Say what has beauty.",
+            "solution": [
+              "Abstract nouns are nouns that we cannot see, touch or count. They refer to emotions and ideas.",
+              "First know what the word means: beauty is how lovely something is to look at or hear.",
+              "Here ‘beauty’ names one feeling or idea, so use a singular verb with it, for example ‘beauty is’.",
+              "Write a sentence that uses ‘beauty’ as a noun, with a capital letter at the start and a full stop at the end.",
+              "Your sentence will be different. The handbook’s example: I love the beauty of the ocean."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write a sentence for each of the abstract nouns below: anger",
+            "mode": "self-check",
+            "answerKey": "I felt **anger** that I was not picked for the team.",
+            "hint": "Think of a time you or someone else felt very cross. What made them feel that way?",
+            "solution": [
+              "Abstract nouns are nouns that we cannot see, touch or count. They refer to emotions and ideas.",
+              "First know what the word means: anger is the strong feeling we have when we are very cross.",
+              "Here ‘anger’ names one feeling or idea, so use a singular verb with it, for example ‘anger is’.",
+              "Write a sentence that uses ‘anger’ as a noun, with a capital letter at the start and a full stop at the end.",
+              "Your sentence will be different. The handbook’s example: I felt anger that I was not picked for the team."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write a sentence for each of the abstract nouns below: faith",
+            "mode": "self-check",
+            "answerKey": "Many people share the same **faith**.",
+            "hint": "Think of what people believe in, for example at church or mosque.",
+            "solution": [
+              "Abstract nouns are nouns that we cannot see, touch or count. They refer to emotions and ideas.",
+              "First know what the word means: faith is a strong belief, for example in God.",
+              "Here ‘faith’ names one feeling or idea, so use a singular verb with it, for example ‘faith is’.",
+              "Write a sentence that uses ‘faith’ as a noun, with a capital letter at the start and a full stop at the end.",
+              "Your sentence will be different. The handbook’s example: Many people share the same faith."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-012 Activity 2: ‘Indentify the noun’ is wrong; it should be ‘Identify the noun’. Corrected in the instruction and the five prompts.",
+      "PHL-07-012 Activity 1 answer key: laughter and warmth are keyed as abstract nouns. A checker said they should be concrete, since laughter can be heard and warmth felt. Kept as in the key: the lesson only says that what you cannot see, hear, taste, touch or smell is not concrete, and neither word names a thing you can hold or count. Our feedback now gives this reason; a teacher may want to look at it.",
+      "PHL-07-012 Activity 2 Q1: ‘She found fear in the room’ has two nouns (fear, room), so ‘Identify the noun’ should be ‘Identify the abstract noun’ or accept both. Prompt and key (‘fear – abstract’) kept; the wrong choice ‘room – concrete’ is replaced by ‘found – abstract’, and the solution says room is also a (concrete) noun.",
+      "PHL-07-012 Abstract nouns tip: the handbook says ‘Abstract nouns are never plural’; this is wrong (fears, ideas and friendships are plural). It should be ‘Many abstract nouns are never plural’. Corrected. The definition ‘nouns that we cannot see, touch or count’ is kept as the lesson’s definition, though some abstract nouns (ideas, friendships) can be counted."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-012",
+    "title": "Nouns: Abstract Nouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Explain the meaning of abstract nouns.",
+      "2. Identify abstract nouns in sentences."
+    ],
+    "teachingAids": "1. Abstract nouns\n2. Sentences",
+    "preparation": "1. Write the Abstract nouns heading and definitions from the end of the lesson plan on the board.\n2. Write the sentences in the Guided Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I couldn’t sleep last night. I started to make a list of all the things I like and all the things I do not like.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two headings on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Things I like      Things I do not like"
+          },
+          {
+            "kind": "say",
+            "text": "Say: I’m going to tell you some of the things on my list.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Under the heading ‘Things I like’ write: honesty, bananas, sleep, work, my sister, fun. Under the heading ‘Things I do not like write’: violence, beans.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at your list on the board. Ask: Who can tell me what part of speech these words are? (Answer: nouns)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Yes, they are nouns. Today we are going to study nouns. We will study abstract nouns.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b490",
+          "b491",
+          "b492",
+          "b493",
+          "b494",
+          "b495",
+          "b496",
+          "b497"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Circle the word ‘bananas’. Ask: Can you see bananas? (Answer: yes) Can you touch bananas? (Answer: yes) Can you count bananas? (Answer: yes) Say: Bananas are concrete nouns. Concrete nouns are things that we can see, touch or count. Ask: Can you find more concrete nouns in my list? (Answer: my sister, beans)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline ‘honesty’. Ask: Can you see honesty? (Answer: no) Can you touch honesty? (Answer: no) Can you count honesty? (Answer: no) Say: Honesty is an abstract noun. Abstract nouns are nouns that we cannot see, touch or count.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you find more abstract nouns in my list? (Answer: sleep, work, fun, violence)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the heading ‘Abstract Nouns’ on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the 3 sentences on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abstract nouns are the names of things we cannot see, touch or count.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "They never have a plural form.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "They are always used with a singular verb.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the heading ‘Abstract Nouns’ and the 3 sentences in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room and make sure pupils are writing the information correctly.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b498",
+          "b499",
+          "b500",
+          "b501",
+          "b502",
+          "b503",
+          "b504",
+          "b505",
+          "b506",
+          "b507",
+          "b508"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the 5 sentences (a-e) on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Electricity is very expensive now.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I need your help to move the table.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The questions in the test were difficult.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A woman’s work is never done.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Love makes me happy.",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the 5 sentences in their exercise books. When they finish, tell them to underline the nouns in the sentences.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to share and compare their answers. (Answer: electricity, help, table, questions, test, work, love)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these 2 headings on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abstract Nouns    Concrete Nouns"
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to look at the first sentence.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is electricity an abstract noun or a concrete noun? (Answer: abstract noun) Write electricity under ‘abstract nouns’.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell them to look at the other nouns from the sentences and write them under the correct heading, ‘Abstract Nouns’ or ‘Concrete Nouns’. Move around the room and make sure pupils understand and are doing the task.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to give you the answers. (Answer: Abstract nouns - electricity, help, work, love, Concrete nouns - table, questions, test)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b509",
+          "b510",
+          "b511",
+          "b512",
+          "b513",
+          "b514",
+          "b515",
+          "b516",
+          "b517",
+          "b518",
+          "b519",
+          "b520",
+          "b521",
+          "b522",
+          "b523"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to write 2 sentences of their own using an abstract noun in each sentence. Remind them that there are examples of abstract nouns on the board they can use.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 3 minutes, tell the pupils to stop writing. Invite different pupils to read one of their sentences.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 1-2 good pupil sentences on the board.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b524",
+          "b525",
+          "b526",
+          "b527"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is an abstract noun? (Answer: a noun which we cannot count, see or touch)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is an abstract noun singular or plural? (Answer: singular)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to make a list in their exercise books of all the abstract nouns they discover in speech or reading materials. For example, in newspapers, Bibles and prayer books or the Koran.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Abstract Nouns"
+          },
+          {
+            "kind": "do",
+            "text": "Abstract nouns are the names of things we cannot see, touch or count.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "They never have a plural form.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "They are always used with a singular verb.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b528",
+          "b529",
+          "b530",
+          "b531",
+          "b532",
+          "b533",
+          "b534",
+          "b535",
+          "b536"
+        ]
+      }
+    ]
+  }
+}

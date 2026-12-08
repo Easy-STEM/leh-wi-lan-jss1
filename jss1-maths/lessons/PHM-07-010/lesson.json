@@ -1,0 +1,984 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-010",
+  "code": "PHM-07-010",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 10,
+  "title": "Higher Powers of Whole Numbers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-010.png",
+    "alt": "Five 2s multiplied: 2 doubles to 4, 8, 16 and 32, showing 2 to the power 5 equals 32."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to find higher powers (greater than 3) of whole numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a power tells you",
+        "source": [
+          "b410",
+          "b411"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The power on a number tells you how many times to multiply that number by itself. A power can be any number."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$2^{5}=2×2×2×2×2$."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "$2^{5}$ can be read as “2 to the power of 5”."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Index and indices",
+        "source": [
+          "b412"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The power is also called the index. For example, in $2^{5}$ the index is 5."
+          },
+          {
+            "kind": "text",
+            "text": "The plural form of index (more than 1) is indices. For example, in $2^{5}$ and $3^{2}$ the indices are 5 and 2."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Helpful rules about indices",
+        "source": [
+          "b413",
+          "b414"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Note the following helpful rules about indices:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Rule",
+                "Example"
+              ],
+              [
+                "1 raised to any power is 1",
+                "$1^{4}=1×1×1×1=1$"
+              ],
+              [
+                "0 raised to any positive power is 0",
+                "$0^{5}=0×0×0×0×0=0$"
+              ],
+              [
+                "A number to the power 1 = itself",
+                "$2^{1}=2$"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b416",
+          "b417",
+          "b418"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Expand: $8^{5}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Write $8^{5}$ in its expanded form: $8^{5}=8×8×8×8×8$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b419",
+          "b420",
+          "b421"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify and leave your answer in index form: $7×7×7×7×7×7$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$7$ is multiplied by itself 6 times, so 6 is the power of 7:",
+              "$7^{6}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b422",
+          "b423",
+          "b424"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $0^{6}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "0 raised to any positive power is 0:",
+              "$0^{6}=0×0×0×0×0×0=0$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b425",
+          "b426",
+          "b427",
+          "b428",
+          "b429",
+          "b430",
+          "b431",
+          "b432",
+          "b433"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $3^{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Multiply 3 by itself 4 times: $3×3×3×3$. The multiplication can be done in 3 steps:",
+            "lines": [
+              "Step 1. $3×3=9$",
+              "Step 2. $9×3=27$",
+              "Step 3. $27×3=81$",
+              "Answer: $3^{4}=81$"
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "We can also find $3^{4}$ by multiplying 2 of the sets of 3 ($3×3=9$ and $3×3=9$), then multiplying the results, $9×9=81$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image10.png",
+            "alt": "Diagram grouping 3×3×3×3 into two pairs, 9 × 9, giving 81"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b434",
+          "b435",
+          "b436",
+          "b437",
+          "b438"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $2^{6}$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Multiply 2 by itself 6 times: $2×2×2×2×2×2$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image11.png",
+            "alt": "Diagram grouping 2×2×2×2×2×2 into pairs: 4 × 4 × 4, then 16 × 4, giving 64"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: $2^{6}=64$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b440",
+          "b441",
+          "b442",
+          "b443"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Expand the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Expand $3^{8}$.",
+            "mode": "choice",
+            "answerKey": "$3×3×3×3×3×3×3×3$",
+            "choices": [
+              {
+                "text": "$3×3×3×3×3×3×3×3$",
+                "correct": true,
+                "feedback": "Yes. The power 8 tells you to multiply 3 by itself 8 times."
+              },
+              {
+                "text": "$3×8$",
+                "correct": false,
+                "feedback": "Good try. The power does not mean multiply 3 by 8. It tells you how many times to multiply 3 by itself."
+              },
+              {
+                "text": "$8×8×8$",
+                "correct": false,
+                "feedback": "Good try. 3 is the base and 8 is the power. Write the base 3, as many times as the power says."
+              }
+            ],
+            "hint": "Find the base and the power. Write the base as many times as the power says, with a times sign between each one.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "Here the base is 3 and the power is 8.",
+              "So write 3 eight times, with times signs between them.",
+              "It is not $3×8$. The power does not mean multiply by 8.",
+              "So $3^{8}=3×3×3×3×3×3×3×3$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Expand $8^{4}$.",
+            "mode": "choice",
+            "answerKey": "$8×8×8×8$",
+            "choices": [
+              {
+                "text": "$8×8×8×8$",
+                "correct": true,
+                "feedback": "Yes. The power 4 tells you to multiply 8 by itself 4 times."
+              },
+              {
+                "text": "$8×4$",
+                "correct": false,
+                "feedback": "Good try. The power does not mean multiply 8 by 4. It tells you how many times to multiply 8 by itself."
+              },
+              {
+                "text": "$4×4×4×4×4×4×4×4$",
+                "correct": false,
+                "feedback": "Good try. 8 is the base and 4 is the power. Write the base 8, as many times as the power says."
+              }
+            ],
+            "hint": "The big number is the one you write down. The small number tells you how many times to write it.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "Here the base is 8 and the power is 4.",
+              "So write 8 four times, with times signs between them.",
+              "Do not swap them: the 4s are not written.",
+              "So $8^{4}=8×8×8×8$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Expand $9^{7}$.",
+            "mode": "choice",
+            "answerKey": "$9×9×9×9×9×9×9$",
+            "choices": [
+              {
+                "text": "$9×9×9×9×9×9×9$",
+                "correct": true,
+                "feedback": "Yes. The power 7 tells you to multiply 9 by itself 7 times."
+              },
+              {
+                "text": "$9×7$",
+                "correct": false,
+                "feedback": "Good try. The power does not mean multiply 9 by 7. It tells you how many times to multiply 9 by itself."
+              },
+              {
+                "text": "$9×9×9×9×9×9$",
+                "correct": false,
+                "feedback": "Good try. Count again: the power 7 means the 9 is written 7 times."
+              }
+            ],
+            "hint": "Write the base, then count carefully as you write it again. Tick off each one so you write it the right number of times.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "Here the base is 9 and the power is 7.",
+              "So write 9 seven times, with times signs between them.",
+              "Count them to check: there must be seven 9s.",
+              "So $9^{7}=9×9×9×9×9×9×9$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b444",
+          "b445",
+          "b446",
+          "b447"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following in index form:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Write in index form: $7×7×7×7$",
+            "mode": "choice",
+            "answerKey": "$7^{4}$",
+            "choices": [
+              {
+                "text": "$7^{4}$",
+                "correct": true,
+                "feedback": "Yes. 7 is multiplied by itself 4 times, so 4 is the power of 7."
+              },
+              {
+                "text": "$4^{7}$",
+                "correct": false,
+                "feedback": "Good try. The number being multiplied is the base. Here the base is 7 and the power is 4."
+              },
+              {
+                "text": "$7^{3}$",
+                "correct": false,
+                "feedback": "Good try. Count how many times 7 is written. That number is the power."
+              }
+            ],
+            "hint": "The number that is repeated is the base. Count how many times it is written; that count is the small number at the top.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "The number being multiplied is 7, so the base is 7.",
+              "Count the 7s: there are four of them, so the power is 4.",
+              "Write the base with the power at the top right.",
+              "So $7×7×7×7=7^{4}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Write in index form: $4×4×4×4×4×4×4$",
+            "mode": "choice",
+            "answerKey": "$4^{7}$",
+            "choices": [
+              {
+                "text": "$4^{7}$",
+                "correct": true,
+                "feedback": "Yes. 4 is multiplied by itself 7 times, so 7 is the power of 4."
+              },
+              {
+                "text": "$7^{4}$",
+                "correct": false,
+                "feedback": "Good try. The number being multiplied is the base. Here the base is 4 and the power is 7."
+              },
+              {
+                "text": "$4^{6}$",
+                "correct": false,
+                "feedback": "Good try. Count how many times 4 is written. That number is the power."
+              }
+            ],
+            "hint": "The number that is repeated is the base. Count how many times it is written, and write that count small at the top right.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "The number being multiplied is 4, so the base is 4.",
+              "Count the 4s: there are seven of them, so the power is 7.",
+              "Do not swap them: the base is the number that is written many times.",
+              "So $4×4×4×4×4×4×4=4^{7}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Write in index form: $3×3×3×3×3$",
+            "mode": "choice",
+            "answerKey": "$3^{5}$",
+            "choices": [
+              {
+                "text": "$3^{5}$",
+                "correct": true,
+                "feedback": "Yes. 3 is multiplied by itself 5 times, so 5 is the power of 3."
+              },
+              {
+                "text": "$5^{3}$",
+                "correct": false,
+                "feedback": "Good try. The number being multiplied is the base. Here the base is 3 and the power is 5."
+              },
+              {
+                "text": "$3^{4}$",
+                "correct": false,
+                "feedback": "Good try. Count how many times 3 is written. That number is the power."
+              }
+            ],
+            "hint": "Point to each number as you count. The repeated number is the base and your count is the power.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "The number being multiplied is 3, so the base is 3.",
+              "Count the 3s: there are five of them, so the power is 5.",
+              "So $3×3×3×3×3=3^{5}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b448"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Evaluate: $5^{4}$",
+            "mode": "choice",
+            "answerKey": "625",
+            "choices": [
+              {
+                "text": "625",
+                "correct": true,
+                "feedback": "Yes. Multiply 5 by itself 4 times: $5×5×5×5=625$."
+              },
+              {
+                "text": "20",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 5 times 4. The power tells you to multiply 5 by itself 4 times."
+              },
+              {
+                "text": "125",
+                "correct": false,
+                "feedback": "Good try. 125 is 5 to the power 3. Multiply by 5 one more time."
+              }
+            ],
+            "hint": "Expand it first, then multiply two numbers at a time, keeping a running answer.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "Here the base is 5 and the power is 4, so write $5×5×5×5$.",
+              "Step 1: $5×5=25$.",
+              "Step 2: $25×5=125$.",
+              "Step 3: $125×5=625$.",
+              "So $5^{4}=625$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b449"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Evaluate: $2^{5}$",
+            "mode": "choice",
+            "answerKey": "32",
+            "choices": [
+              {
+                "text": "32",
+                "correct": true,
+                "feedback": "Yes. Multiply 2 by itself 5 times: $2×2×2×2×2=32$."
+              },
+              {
+                "text": "10",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 2 times 5. The power tells you to multiply 2 by itself 5 times."
+              },
+              {
+                "text": "64",
+                "correct": false,
+                "feedback": "Good try. 64 is 2 to the power 6. Count the 2s again: there should be 5."
+              }
+            ],
+            "hint": "Expand it first. Then keep doubling, counting how many 2s you have used.",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "Here the base is 2 and the power is 5, so write $2×2×2×2×2$.",
+              "Step 1: $2×2=4$.",
+              "Step 2: $4×2=8$.",
+              "Step 3: $8×2=16$.",
+              "Step 4: $16×2=32$.",
+              "So $2^{5}=32$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b450"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Evaluate: $1^{9}$",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. 1 raised to any power is 1."
+              },
+              {
+                "text": "9",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 1 times 9. Remember the rule: 1 raised to any power is 1."
+              },
+              {
+                "text": "0",
+                "correct": false,
+                "feedback": "Good try. 0 raised to any positive power is 0, but here the base is 1. 1 raised to any power is 1."
+              }
+            ],
+            "hint": "Think about what happens each time you multiply by one. Does the number ever change?",
+            "solution": [
+              "In $a^{n}$, the big number $a$ is the base and the small number $n$ is the power (index). The power tells you how many times to write the base and multiply.",
+              "Here the base is 1 and the power is 9, so write 1 nine times: $1×1×1×1×1×1×1×1×1$.",
+              "Each time you multiply by 1, the number stays the same: $1×1=1$.",
+              "So 1 to any power is always 1. It is not $1×9=9$.",
+              "So $1^{9}=1$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-010 Learn: the handbook says \"A number and its power are called an index. For example, $2^{5}$ is an index\"; this is wrong: the index is the power. It should be \"The power is also called the index. For example, in $2^{5}$ the index is 5.\" Corrected in Sensebod.",
+      "PHM-07-010 Learn: the handbook says \"$2^{5}$ and $3^{2}$ are indices\"; it should be \"in $2^{5}$ and $3^{2}$ the indices are 5 and 2\". Corrected in Sensebod.",
+      "PHM-07-010 Learn and the worked example for $0^{6}$: the handbook says \"0 raised to any power is 0\"; it should be \"any positive power\" (it is not true for the power 0). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-010",
+    "title": "Higher Powers of Whole Numbers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to find higher powers (greater than 3) of whole numbers."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express in index form:"
+          },
+          {
+            "kind": "do",
+            "text": "$2×2=$"
+          },
+          {
+            "kind": "do",
+            "text": "$2×2×2=$"
+          },
+          {
+            "kind": "do",
+            "text": "$2×2×2×2=$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about the problems on the board for a moment.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for a pupil to volunteer the answer for the first one. (Answer: $2×2=2^{2}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to answer the second one. (Answer: $2×2×2=2^{3}$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we will write the third one?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas, and ask them to write the answer in their exercise books. (Answer: $2×2×2×2=2^{4}$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The power is 4 because we multiply the 2 four times.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you will learn how to find higher powers (greater than 3) of whole numbers.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b453",
+          "b454",
+          "b455",
+          "b456",
+          "b457",
+          "b458",
+          "b459",
+          "b460",
+          "b461",
+          "b462",
+          "b463",
+          "b464",
+          "b465"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at $2^{4}$.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we read this?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to share their ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say and ask them to repeat: ‘two to the fourth power’ and ‘two to the power four’.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Any whole number can be a power. For powers greater than 2 or 3, we do not have any special name like ‘squared’ or ‘cubed’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify $7×7×7×7×7$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is in expanded form. How can we rewrite it?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas, and ask one pupil to come to the board and write the answer:$7^{5}$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we read this?",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to share their ideas and correct them. (Answer: ‘seven to the fifth power’ or ‘seven to the power five’)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify $3×3×3×3×3×3$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and rewrite this. (Answer: $3^{6}$).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to read the answer out loud. (Answer: ‘three to the sixth power’ or ‘three to the power six’)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Any number with a power is an index. The plural of index is indices. $7^{5}$ and $3^{6}$ are indices.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Expand $4^{4}$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This example is in index form. What is the expanded form?",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers. Remind them that expanded form means written out as a multiplication problem.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $4^{4}=4×4×4×4$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Expand $5^{6}$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board to expand $5^{6}$. (Answer:$5^{6}=5×5×5×5×5×5$).",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that zero and one (0 and 1) are whole numbers, but whatever powers they are raised, the results are always the same. (e.g. (i) $0×0×0×0=0^{4}=0$  (ii) $1×1×1×1=1^{4}=1$).",
+            "label": "21.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b466",
+          "b467",
+          "b468",
+          "b469",
+          "b470",
+          "b471",
+          "b472",
+          "b473",
+          "b474",
+          "b475",
+          "b476",
+          "b477",
+          "b478",
+          "b479",
+          "b480",
+          "b481",
+          "b482",
+          "b483",
+          "b484",
+          "b485",
+          "b486",
+          "b487"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two problems on the board. Simplify and leave your answers in index form:  (i) $5×5×5×5$   (ii)  $2×2×2×2×2×2$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for pupils understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for volunteers to give their answers to the two problems on the board.  (Answer: (i) $5×5×5×5=5^{4}$ and  (ii) $2×2×2×2×2×2=2^{6}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b488",
+          "b489",
+          "b490",
+          "b491",
+          "b492"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Simplify the following:  (a) $6×6×6×6×6$     (b) $7×7×7×7$     (c) $3×3×3×3×3$"
+          },
+          {
+            "kind": "do",
+            "text": "Expand the following: (d) $2^{5}$     (e) $8^{4}$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve the problems independently in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 5 different pupils to come to the board to write the 5 answers. (Answers: (a) $6^{5}$  (b) $7^{4}$  (c) $3^{5}$  (d) $2×2×2×2×2$   (e) $8×8×8×8$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Check the answers on the board with those in your exercise books. Make corrections where necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b493",
+          "b494",
+          "b495",
+          "b496",
+          "b497",
+          "b498",
+          "b499",
+          "b500"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify $2×2×2+3×3×3×3$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about the problem alone before working with a partner to find the answer.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pair to come to the board and share their answer. (Answer: $2^{3}+3^{4}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can’t add two indices with different bases. We cannot simplify the expression any further.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check their answers and do correction where necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b501",
+          "b502",
+          "b503",
+          "b504",
+          "b505",
+          "b506"
+        ]
+      }
+    ]
+  }
+}

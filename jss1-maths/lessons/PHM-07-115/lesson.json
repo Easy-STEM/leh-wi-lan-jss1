@@ -1,0 +1,909 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-115",
+  "code": "PHM-07-115",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 115,
+  "title": "Simplifying Algebraic Expressions",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-115.png",
+    "alt": "The terms 8x, −2y, −4x and +5y with lines joining the x terms to 4x and the y terms to 3y, giving 4x + 3y."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to simplify simple algebraic expressions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Collect like terms first",
+        "source": [
+          "b386"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will simplify algebraic expressions by combining like terms."
+          },
+          {
+            "kind": "text",
+            "text": "When you are given an algebraic expression, collect the like terms together first."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Order and signs",
+        "source": [
+          "b386"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that the order of addition does not matter, so the position of the terms can be changed."
+          },
+          {
+            "kind": "text",
+            "text": "However, be careful with signs. If you change the order of the terms, keep the original sign on each term."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Then combine like terms",
+        "source": [
+          "b387"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "After collecting like terms, combine all of the like terms."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b389",
+          "b390",
+          "b391"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $8x-2y-4x+5y$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$8x-2y-4x+5y$ $=$ $8x-4x+5y-2y$ (Collect like terms)",
+              "$=$ $(8-4)x+(5-2)y$ (Subtract coefficients)",
+              "$=$ $4x+3y$ (Combine like terms)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b392",
+          "b393",
+          "b394"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $7p-3q+3p+2q$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$7p-3q+3p+2q$ $=$ $7p+3p+2q-3q$ (Collect like terms)",
+              "$=$ $(7+3)p+(2-3)q$ (Add/subtract coefficients)",
+              "$=$ $10p-q$ (Combine like terms)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b395",
+          "b396",
+          "b397"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $4x+9-3x+4$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$4x+9-3x+4$ $=$ $4x-3x+9+4$ (Collect like terms)",
+              "$=$ $(4-3)x+(9+4)$ (Add/subtract coefficients)",
+              "$=$ $x+13$ (Combine like terms)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4a and 4b",
+        "source": [
+          "b398",
+          "b399",
+          "b400",
+          "b401",
+          "b402",
+          "b403",
+          "b404",
+          "b405",
+          "b406",
+          "b407"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify the following algebraic expressions:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. $12e+5f-4e-2f$",
+              "b. $2m+5-3m-4$",
+              "c. $11x-10y-10x+12y$",
+              "d. $3u-3+4v-2u+7-2v$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. a.",
+            "lines": [
+              "$12e+5f-4e-2f$ $=$ $12e-4e+5f-2f$ (Collect like terms)",
+              "$=$ $(12-4)e+(5-2)f$ (Subtract coefficients)",
+              "$=$ $8e+3f$ (Combine like terms)"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "b.",
+            "lines": [
+              "$2m+5-3m-4$ $=$ $2m-3m+5-4$ (Collect like terms)",
+              "$=$ $(2-3)m+(5-4)$ (Subtract coefficients)",
+              "$=$ $-m+1$ (Combine like terms)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4c and 4d",
+        "source": [
+          "b408",
+          "b409",
+          "b410",
+          "b411"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "c.",
+            "lines": [
+              "$11x-10y-10x+12y$ $=$ $11x-10x+12y-10y$",
+              "$=$ $(11-10)x+(12-10)y$",
+              "$=$ $x+2y$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "d.",
+            "lines": [
+              "$3u-3+4v-2u+7-2v$ $=$ $3u-2u+4v-2v+7-3$",
+              "$=$ $(3-2)u+(4-2)v+(7-3)$",
+              "$=$ $u+2v+4$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 4",
+        "source": [
+          "b413",
+          "b414",
+          "b415",
+          "b416",
+          "b417"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify the following algebraic expressions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Simplify: $4y-3x+5x-3y$",
+            "mode": "choice",
+            "answerKey": "$2x+y$",
+            "choices": [
+              {
+                "text": "$2x+y$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $-3x+5x+4y-3y$. Then combine: $2x+y$."
+              },
+              {
+                "text": "$2x+7y$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $3y$ has a minus sign, so subtract it."
+              },
+              {
+                "text": "$-2x+y$",
+                "correct": false,
+                "feedback": "Good try. $-3x+5x$ is positive, because 5 is bigger than 3."
+              }
+            ],
+            "hint": "Group the terms with the same letter together. Each term keeps the sign in front of it. Then combine each group.",
+            "solution": [
+              "To simplify, put like terms (same letter) together, then add or subtract their coefficients.",
+              "Each term keeps the sign in front of it. The terms are $+4y$, $-3x$, $+5x$, $-3y$.",
+              "Group them: $-3x+5x+4y-3y$.",
+              "The $x$ terms: $-3+5=2$, so $2x$.",
+              "The $y$ terms: $4-3=1$, so $1y$, which is written $y$.",
+              "Answer: $2x+y$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Simplify: $9a+4b-11a+3b$",
+            "mode": "choice",
+            "answerKey": "$-2a+7b$",
+            "choices": [
+              {
+                "text": "$-2a+7b$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $9a-11a+4b+3b$. Then combine: $-2a+7b$."
+              },
+              {
+                "text": "$2a+7b$",
+                "correct": false,
+                "feedback": "Good try. 11 is bigger than 9, so $9a-11a$ is negative."
+              },
+              {
+                "text": "$20a+7b$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $11a$ has a minus sign, so subtract it."
+              }
+            ],
+            "hint": "Collect the $a$ terms and the $b$ terms separately. Keep the minus sign with the term just after it.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients.",
+              "The terms are $+9a$, $+4b$, $-11a$, $+3b$.",
+              "Group them: $9a-11a+4b+3b$.",
+              "The $a$ terms: $9-11=-2$, so $-2a$.",
+              "The $b$ terms: $4+3=7$, so $7b$.",
+              "Answer: $-2a+7b$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Simplify: $12x-5+2y-7x+8$",
+            "mode": "choice",
+            "answerKey": "$5x+2y+3$",
+            "choices": [
+              {
+                "text": "$5x+2y+3$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $12x-7x+2y+8-5$. Then combine: $5x+2y+3$."
+              },
+              {
+                "text": "$5x+2y-3$",
+                "correct": false,
+                "feedback": "Good try. Check the integers: $-5$ and $+8$ combine to a positive number."
+              },
+              {
+                "text": "$19x+2y+3$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $7x$ has a minus sign, so subtract it."
+              }
+            ],
+            "hint": "Make three groups: $x$ terms, $y$ terms and plain numbers. Keep the sign in front of each term when you move it.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients. Plain numbers are like terms of each other.",
+              "The terms are $+12x$, $-5$, $+2y$, $-7x$, $+8$.",
+              "Group them: $12x-7x+2y-5+8$.",
+              "The $x$ terms: $12-7=5$, so $5x$.",
+              "There is only one $y$ term: $2y$.",
+              "The numbers: $-5+8=3$.",
+              "Answer: $5x+2y+3$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Simplify: $2a+5b-7+3a-b$",
+            "mode": "choice",
+            "answerKey": "$5a+4b-7$",
+            "choices": [
+              {
+                "text": "$5a+4b-7$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $2a+3a+5b-b-7$. Then combine: $5a+4b-7$."
+              },
+              {
+                "text": "$5a+5b-7$",
+                "correct": false,
+                "feedback": "Good try. Do not forget $-b$. It has a coefficient of $-1$."
+              },
+              {
+                "text": "$5a+6b-7$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $b$ has a minus sign, so subtract it."
+              }
+            ],
+            "hint": "Group the $a$ terms, the $b$ terms and the number. Remember $-b$ has a coefficient of $-1$.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients.",
+              "The terms are $+2a$, $+5b$, $-7$, $+3a$, $-b$.",
+              "Group them: $2a+3a+5b-b-7$.",
+              "The $a$ terms: $2+3=5$, so $5a$.",
+              "$-b$ means $-1b$. The $b$ terms: $5-1=4$, so $4b$.",
+              "There is only one number: $-7$.",
+              "Answer: $5a+4b-7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5 to 8",
+        "source": [
+          "b418",
+          "b419",
+          "b420",
+          "b421"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Simplify: $6m+11n-4m+2n-m+n$",
+            "mode": "choice",
+            "answerKey": "$m+14n$",
+            "choices": [
+              {
+                "text": "$m+14n$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $6m-4m-m+11n+2n+n$. Then combine: $m+14n$."
+              },
+              {
+                "text": "$2m+14n$",
+                "correct": false,
+                "feedback": "Good try. Do not forget $-m$. It has a coefficient of $-1$."
+              },
+              {
+                "text": "$m+13n$",
+                "correct": false,
+                "feedback": "Good try. Do not forget the last $n$. It has a coefficient of 1."
+              }
+            ],
+            "hint": "Put all the $m$ terms together and all the $n$ terms together. A letter on its own has a coefficient of 1 or $-1$.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients.",
+              "The terms are $+6m$, $+11n$, $-4m$, $+2n$, $-m$, $+n$.",
+              "Group them: $6m-4m-m+11n+2n+n$.",
+              "$-m$ means $-1m$. The $m$ terms: $6-4-1=1$, so $1m$, written $m$.",
+              "$n$ means $1n$. The $n$ terms: $11+2+1=14$, so $14n$.",
+              "Answer: $m+14n$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Simplify: $8n+9m+4m-10m-2n$",
+            "mode": "choice",
+            "answerKey": "$3m+6n$",
+            "choices": [
+              {
+                "text": "$3m+6n$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $9m+4m-10m+8n-2n$. Then combine: $3m+6n$."
+              },
+              {
+                "text": "$3m+10n$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $2n$ has a minus sign, so subtract it."
+              },
+              {
+                "text": "$23m+6n$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $10m$ has a minus sign, so subtract it."
+              }
+            ],
+            "hint": "Collect the $m$ terms together and the $n$ terms together. It is common to write the terms in letter order at the end.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients.",
+              "The terms are $+8n$, $+9m$, $+4m$, $-10m$, $-2n$.",
+              "Group them: $9m+4m-10m+8n-2n$.",
+              "The $m$ terms: $9+4-10=3$, so $3m$.",
+              "The $n$ terms: $8-2=6$, so $6n$.",
+              "Answer: $3m+6n$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Simplify: $4+7b-3a-3-2b+7a$",
+            "mode": "choice",
+            "answerKey": "$4a+5b+1$",
+            "choices": [
+              {
+                "text": "$4a+5b+1$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $7a-3a+7b-2b+4-3$. Then combine: $4a+5b+1$."
+              },
+              {
+                "text": "$10a+5b+1$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $3a$ has a minus sign, so subtract it."
+              },
+              {
+                "text": "$4a+9b+1$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The $2b$ has a minus sign, so subtract it."
+              }
+            ],
+            "hint": "Make three groups: $a$ terms, $b$ terms and plain numbers. Keep the sign in front of each term.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients. Plain numbers are like terms of each other.",
+              "The terms are $+4$, $+7b$, $-3a$, $-3$, $-2b$, $+7a$.",
+              "Group them: $7a-3a+7b-2b+4-3$.",
+              "The $a$ terms: $7-3=4$, so $4a$.",
+              "The $b$ terms: $7-2=5$, so $5b$.",
+              "The numbers: $4-3=1$.",
+              "Answer: $4a+5b+1$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Simplify: $m+2n+p-m+5n-2$",
+            "mode": "choice",
+            "answerKey": "$7n+p-2$",
+            "choices": [
+              {
+                "text": "$7n+p-2$",
+                "correct": true,
+                "feedback": "Yes. Collect like terms: $m-m+2n+5n+p-2$. The $m$ terms cancel, leaving $7n+p-2$."
+              },
+              {
+                "text": "$2m+7n+p-2$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. $m-m$ leaves no $m$."
+              },
+              {
+                "text": "$7n+p+2$",
+                "correct": false,
+                "feedback": "Good try. Keep the original sign on each term. The 2 has a minus sign."
+              }
+            ],
+            "hint": "Group the like terms. If a letter is added and then taken away, those terms cancel out.",
+            "solution": [
+              "To simplify, put like terms together, then add or subtract their coefficients.",
+              "The terms are $+m$, $+2n$, $+p$, $-m$, $+5n$, $-2$.",
+              "Group them: $m-m+2n+5n+p-2$.",
+              "The $m$ terms: $1-1=0$, so there is no $m$ left.",
+              "The $n$ terms: $2+5=7$, so $7n$.",
+              "There is only one $p$ term and one number: $p$ and $-2$.",
+              "Answer: $7n+p-2$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-115",
+    "title": "Simplifying Algebraic Expressions",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils should be able to simplify simple algebraic expressions."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the first question, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Who can write on the board an expression containing like terms?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(For example: $4x+2+x+2)$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask other pupils to identify the like terms on the board. (Example answer: $4x$ and $x$, 2 and 2)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The topic today is simplifying algebraic expressions. We will continue combining like terms.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b524",
+          "b525",
+          "b526",
+          "b527",
+          "b528"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this on the board: Simplify: 5 cups + 8 spoons +3 spoons + 13 cups.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the like terms in the expression? (Answer: 5 cups+13 cups and 8 spoons+3 spoons).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to add the like terms together (Answer: 18 cups + 11 spoons).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another expression on the board. Simplify $2a+7+5a-2$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the like terms in the expression. (Answer: $2a$ and $5a$ 7 and 2)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Now simplify the problem on the board (remind pupils that they can change the order of terms in addition and subtraction problems):",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$2a+7+5a+2$"
+          },
+          {
+            "kind": "do",
+            "text": "$=2a+5a+7-2$    ← collect like terms"
+          },
+          {
+            "kind": "do",
+            "text": "$=(2+5)a+7-2$  ← add or subtract any coefficients"
+          },
+          {
+            "kind": "do",
+            "text": "$=7a+5$      ← combine like terms"
+          },
+          {
+            "kind": "say",
+            "text": "Say: To simplify an algebraic expression, first collect any like terms together, then add them.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another example on the board: Simplify $5f-4-10f+7$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board to collect the like terms and rewrite the expression:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5f-10f+7-3$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to come to the board to combine like terms:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$(5-10)f+7-3$"
+          },
+          {
+            "kind": "do",
+            "text": "$=-5f+3$"
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Simplify $5a+2+3b-a+8$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to call out the like terms in the expression. (Answer: $5a$ and $–a$ 2 and 8)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different pupil to come to the board to do each step:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5a+2+3b-a+8$$=5a-a+3b+2+8$  ← collect like terms"
+          },
+          {
+            "kind": "do",
+            "text": "$=(5-1)a+3b+2+8$   ← add or subtract any coefficients$=4a+3b+10$    ← combine like terms"
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Simplify $4ab+3a+2ab-a$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to call out the like terms in the expression. (Answer: $4ab$ and $2ab$ $3a$ and $-a$)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Clear any misconceptions. For example, make sure pupils understand that like terms can have 2 variables as long as they are the same (any terms with $ab$ are like terms).",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different pupil to come to the board to do each step:",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$4ab+3a+2ab-a$"
+          },
+          {
+            "kind": "do",
+            "text": "$=4ab+2ab+3a-a$  ← collect like terms"
+          },
+          {
+            "kind": "do",
+            "text": "$=(4+2)ab+(3-1)a$  ← add or subtract any coefficients"
+          },
+          {
+            "kind": "do",
+            "text": "$=6ab+2a$    ← combine like terms"
+          }
+        ],
+        "source": [
+          "b529",
+          "b530",
+          "b531",
+          "b532",
+          "b533",
+          "b534",
+          "b535",
+          "b536",
+          "b537",
+          "b538",
+          "b539",
+          "b540",
+          "b541",
+          "b542",
+          "b543",
+          "b544",
+          "b545",
+          "b546",
+          "b547",
+          "b548",
+          "b549",
+          "b550",
+          "b551",
+          "b552",
+          "b553",
+          "b554",
+          "b555",
+          "b556",
+          "b557",
+          "b558",
+          "b559"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:  Simplify $h+7g-4-2g+4h-6$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on a pupil at the back of the class to write his or her answer on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $7g-2g+h+4h-6-4$    ← collect like terms"
+          },
+          {
+            "kind": "do",
+            "text": "$=(7-2)g+(1+4)h-6-4$  ← add or subtract coefficients"
+          },
+          {
+            "kind": "do",
+            "text": "$=5g+5h-10$      ← combine like terms"
+          }
+        ],
+        "source": [
+          "b560",
+          "b561",
+          "b562",
+          "b563",
+          "b564",
+          "b565",
+          "b566",
+          "b567"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board:\nSimplify:  (a) $4ab+3a+7-ab-2a-8$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(b) $4f+6+f-4$"
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class checking for pupils understanding and misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two different pupils to write their solutions on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(a)    $4ab-ab+3a-2a+7-8$"
+          },
+          {
+            "kind": "do",
+            "text": "$=(4-1)ab+(3-2)a+7-8$"
+          },
+          {
+            "kind": "do",
+            "text": "$=3ab+a-1$"
+          },
+          {
+            "kind": "do",
+            "text": "(b)   $4f+f+6-4$"
+          },
+          {
+            "kind": "do",
+            "text": "$=(4+1)f+6-4$"
+          },
+          {
+            "kind": "do",
+            "text": "$=5f+2$"
+          }
+        ],
+        "source": [
+          "b568",
+          "b569",
+          "b570",
+          "b571",
+          "b572",
+          "b573",
+          "b574",
+          "b575",
+          "b576",
+          "b577",
+          "b578",
+          "b579"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board as an exit ticket: Write 3 like terms for $5x$ and combine them into one term.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check their answers briefly before leaving class and make sure they understand the topic. (Example answer: $3x$, $8x$, and $x$ $3x+8x+x=(3+8+1)x=12x$)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b580",
+          "b581",
+          "b582"
+        ]
+      }
+    ]
+  }
+}

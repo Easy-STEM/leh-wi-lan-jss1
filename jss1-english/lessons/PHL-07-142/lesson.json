@@ -1,0 +1,521 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-142",
+  "code": "PHL-07-142",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 142,
+  "title": "Drama",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-142.png",
+    "alt": "A play script with Alfred: and Mum: before their lines, colons in red, labelled name and words said."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to read from the prescribed texts and role-play sections from the play."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Reading a play",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is important that you read a play before you role-play, or act it out. A **drama** or **play** looks different on the page than a story or poem. This is because a play is meant to be performed."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "How a play is written",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The character’s name is followed by a colon to show that he or she is speaking. When you perform a play you only read what the character says, you do not read the name."
+          },
+          {
+            "kind": "text",
+            "text": "A play can also have descriptions for the reader. These help the reader understand what is happening in a play."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Practise reading the dialogue from the play aloud. If possible, have friends or family members read the play with you so that you can role-play."
+          },
+          {
+            "kind": "text",
+            "text": "Alfred’s Birthday"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Alfred:",
+                "Mum, I’m going out with my friends."
+              ],
+              [
+                "Alfred’s Mum:",
+                "Alfred, you are not going out with your friends! I have a lot of things I need you to do. I am tired of you being lazy and not helping me."
+              ],
+              [
+                "Alfred:",
+                "But Mum, it’s my birthday! I should see my friends on my birthday."
+              ],
+              [
+                "Alfred’s Mum:",
+                "Don’t be ungrateful. We gave you a present this morning. You can’t avoid helping me all day because it is your birthday. Here is a list of things I want you to do in town. Go, and don’t come back until you have done everything."
+              ],
+              [
+                "Alfred leaves the house sad and angry. He sees his friend Hassan walking down the road."
+              ],
+              [
+                "Alfred:",
+                "Hassan! Come here. It’s my birthday but I have to do things for my mum. Can you keep me company while I go into town?"
+              ],
+              [
+                "Hassan:",
+                "No, sorry. I have too much homework to do for Monday."
+              ],
+              [
+                "Alfred:",
+                "Homework is more important than your friend? First my mum is unkind to me and now you. This is a terrible birthday."
+              ],
+              [
+                "Hassan:",
+                "Alfred, studying hard for school is more important to me than going with you on your birthday."
+              ],
+              [
+                "Alfred walks away angrier and sadder. He sees his friend Esther."
+              ],
+              [
+                "Alfred:",
+                "Esther! Come here, it’s my birthday but I have to do things for my mum. Can you keep me company while I go into town?"
+              ],
+              [
+                "Esther:",
+                "No, sorry. I am going home. There is a programme I want to listen to on the radio."
+              ],
+              [
+                "Alfred:",
+                "Listening to the radio is more important than your friend? First my mum is unkind to me, then Hassan, and now you. This is a terrible birthday."
+              ],
+              [
+                "Alfred walks away angrier and sadder than ever. He goes to town and does all the things his mum asked him to. When he comes back, he walks into the house. Alfred’s mum, Esther, Hassan and more friends are there."
+              ],
+              [
+                "Everybody:",
+                "SURPRISE!"
+              ],
+              [
+                "Alfred:",
+                "A party? For me? I thought you all hated me!"
+              ],
+              [
+                "Alfred’s Mum:",
+                "Of course not, Alfred. We all love you! We had to get you out of the way so we could plan your surprise party!"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the play."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the comprehension questions about the play: How does Alfred feel about the way his friends and family behave on his birthday?",
+            "mode": "choice",
+            "answerKey": "Alfred feels sad and angry.",
+            "choices": [
+              {
+                "text": "Alfred feels sad and angry.",
+                "correct": true,
+                "feedback": "Yes. The play says he ‘leaves the house sad and angry’, and he says it is a terrible birthday."
+              },
+              {
+                "text": "Alfred feels surprised and happy.",
+                "correct": false,
+                "feedback": "Good try. That is how he feels at the very end, at the party. The question asks how he feels about the way they behave before that."
+              },
+              {
+                "text": "Alfred feels lazy and tired.",
+                "correct": false,
+                "feedback": "Good try. His mum calls him lazy, but that is not how he feels. Read the descriptions after each talk."
+              }
+            ],
+            "hint": "Read the descriptions for the reader (the lines with no name). They tell you how Alfred feels as he walks away.",
+            "solution": [
+              "In a play, the descriptions for the reader help us understand what is happening.",
+              "After his mum sends him to town: ‘Alfred leaves the house sad and angry.’",
+              "After Hassan and Esther say no, he walks away ‘angrier and sadder’. He says, ‘This is a terrible birthday.’",
+              "So the answer is: Alfred feels sad and angry."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the comprehension questions about the play: How would you feel in Alfred’s position?",
+            "mode": "self-check",
+            "answerKey": "Answers will vary. Example answer: I would also be sad and angry if they did not make time for me on my birthday.",
+            "hint": "Imagine it is your birthday and everyone says no to you. How would that make you feel, and why?",
+            "solution": [
+              "‘In Alfred’s position’ means: if you were Alfred, with the same things happening to you.",
+              "On his birthday his mum gives him work, and Hassan and Esther will not keep him company.",
+              "Say how you would feel, and give a reason (‘because…’ or ‘if…’).",
+              "Your answer will be different. The handbook’s example: I would also be sad and angry if they did not make time for me on my birthday."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the comprehension questions about the play: How did Alfred feel at the end of the play?",
+            "mode": "choice",
+            "answerKey": "Alfred was surprised at the end of the play. He was happy they remembered his birthday.",
+            "choices": [
+              {
+                "text": "Alfred was surprised at the end of the play. He was happy they remembered his birthday.",
+                "correct": true,
+                "feedback": "Yes. He did not expect the party, and it showed him they all love him."
+              },
+              {
+                "text": "Alfred was angry at the end of the play. He thought they all hated him.",
+                "correct": false,
+                "feedback": "Good try. He thought they hated him before the party. When he sees the party he finds out they love him."
+              },
+              {
+                "text": "Alfred was sad at the end of the play. He had to do things for his mum.",
+                "correct": false,
+                "feedback": "Good try. He had to do the jobs in the middle of the play. At the end there is a surprise party for him."
+              }
+            ],
+            "hint": "Read the last three lines of the play. What does everybody shout, and what does Alfred say?",
+            "solution": [
+              "At the end Alfred comes home and everybody shouts ‘SURPRISE!’",
+              "He says, ‘A party? For me? I thought you all hated me!’ He did not expect a party.",
+              "His mum tells him they all love him.",
+              "So the answer is: Alfred was surprised at the end of the play. He was happy they remembered his birthday."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-142 Activity 1 (read the play aloud and role-play it) has no answer key, so it has no question block.",
+      "PHL-07-142 play: the speaker is written ‘Alfred’s Mum:’ and, in the last line, ‘Alfred’s mum:’; it should be ‘Alfred’s Mum:’ every time. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-142",
+    "title": "Drama",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to read from the prescribed texts, role playing sections from the play in class."
+    ],
+    "teachingAids": "Play at the end of the lesson plan",
+    "preparation": "Write the play at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What do you do on your birthday? Is it a special day or a normal day? How would you feel if no one cared about your birthday? Would you be angry? Would you be sad? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to read a play about a boy called Alfred who is very sad and angry on his birthday.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1480",
+          "b1481",
+          "b1482"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I’m going to read the play. For now just listen and follow along. Listen carefully to how I read the different characters. The names on the board show you which character is speaking.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: While you are listening and reading think of the answer to this question: Why is Alfred sad and angry?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the play slowly and clearly. Try to do different voices for the different characters.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why is Alfred sad and angry? (Answer: because his mum and his friends are too busy to be with him on his birthday)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am going to read the play again. Listen carefully to how I read it. Think of the answer to this question: What excuses do Alfred’s friends make to not go to town with him?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the play slowly and clearly. Try to do different voices for the different characters.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What excuses do Alfred’s friends make to not go to town with him? (Answers: Hassan has to do homework. Esther wants to listen to the radio.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you think Alfred is happy at the end of the play? Why or why not? Listen to pupils’ answers.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1483",
+          "b1484",
+          "b1485",
+          "b1486",
+          "b1487",
+          "b1488",
+          "b1489",
+          "b1490",
+          "b1491"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How many characters are in the play? (Answer: 4 - Alfred, Alfred’s mum, Hassan, Esther)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want us to practise the play with 4 different people.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 4 pupils to come to the front and role play. Each pupil will be a different character in the play. Tell the other pupils to watch them and follow along.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that it is important to speak slowly and clearly and with expression. The punctuation in the play tells you what to do with your voice when you read aloud.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 4 other pupils to come to the front and role play. Each pupil will be a different character in the play. Tell the other pupils to watch them and follow along.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1492",
+          "b1493",
+          "b1494",
+          "b1495",
+          "b1496",
+          "b1497"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 3
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to role play with your partner. Each pupil will need to read for 2 of the characters.",
+            "label": "2.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Give the pupils time to practise the play multiple times. Move around the classroom to check that they understand the task and are doing it.",
+            "label": "3.",
+            "level": 3
+          }
+        ],
+        "source": [
+          "b1498",
+          "b1499",
+          "b1500",
+          "b1501"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Do you think Alfred’s mum and his friends were right to trick him? How would you feel if that happened to you? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[PLAY]"
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:     Mum, I’m going out with my friends."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred’s mum:   Alfred you are not going out with your friends! I have a lot of things I need you to do. I am tired of you being lazy and not helping me."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:     But Mum it’s my birthday! I should see my friends on my birthday."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred’s mum:   Don’t be ungrateful. We gave you a present this morning. You can’t avoid helping me all day because it is your birthday. Here is a list of things I want you to do in town. Go, and don’t come back until you have done everything."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred leaves the house sad and angry. He sees his friend Hassan walking down the road."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:   Hassan! Come here. It’s my birthday but I have to do things for my mum. Can you keep me company while I go into town?"
+          },
+          {
+            "kind": "do",
+            "text": "Hassan:   No, sorry. I have too much homework to do for Monday."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:   Homework is more important than your friend? First my mum is unkind to me and now you. This is a terrible birthday."
+          },
+          {
+            "kind": "do",
+            "text": "Hassan:   Alfred, studying hard for school is more important to me than going with you on your birthday."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred walks away angrier and sadder. He sees his friend Esther."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:   Esther! Come here, it’s my birthday but I have to do things for my mum. Can you keep me company while I go into town?"
+          },
+          {
+            "kind": "do",
+            "text": "Esther:     No, sorry. I am going home. There is a program I want to listen to on the radio."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:   Listening to the radio is more important than your friend? First my mum is unkind to me, then Hassan, and now you. This is a terrible birthday."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred walks away angrier and sadder than ever. He goes to town and does all the things his mum asked him to. When he comes back he walks into the house."
+          },
+          {
+            "kind": "do",
+            "text": "Alfred’s mum, Esther, Hassan and more friends: SURPRISE!"
+          },
+          {
+            "kind": "do",
+            "text": "Alfred:     A party? For me? I thought you all hated me!"
+          },
+          {
+            "kind": "do",
+            "text": "Alfred’s mum:   Of course not Alfred. We all love you! We had to get you out of the way so we could plan your surprise party!"
+          }
+        ],
+        "source": [
+          "b1502",
+          "b1503",
+          "b1504",
+          "b1505",
+          "b1506",
+          "b1507",
+          "b1508",
+          "b1509",
+          "b1510",
+          "b1511",
+          "b1512",
+          "b1513",
+          "b1514",
+          "b1515",
+          "b1516",
+          "b1517",
+          "b1518",
+          "b1519",
+          "b1520",
+          "b1521"
+        ]
+      }
+    ]
+  }
+}

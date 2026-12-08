@@ -1,0 +1,539 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-125",
+  "code": "PHM-07-125",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 125,
+  "title": "Practice with the Cartesian Plane",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-125.png",
+    "alt": "A Cartesian plane with axes from −5 to 5 and three plotted points: (−1, −3), (2, 4) and (−4, 0)."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to draw or identify any given point on the Cartesian plane."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Practise plotting points",
+        "source": [
+          "b749"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will practise plotting points on the Cartesian plane."
+          },
+          {
+            "kind": "text",
+            "text": "You should be able to draw an accurate Cartesian plane, with all of the tick marks the same distance apart."
+          },
+          {
+            "kind": "text",
+            "text": "You should be able to plot a point anywhere on the plane."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b751",
+          "b752",
+          "b753",
+          "b754",
+          "b755"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a Cartesian plane with axes from $-5$ to $5$. Plot the following points: a. $(-1, -3)$, b. $(2, 4)$, c. $(-4, 0)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Draw both axes from $-5$ to $5$ and use a straight edge to plot the points:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image16.png",
+            "alt": "A Cartesian plane with axes from -5 to 5 and the three points plotted"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b756",
+          "b757",
+          "b758",
+          "b759",
+          "b760"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a Cartesian plane with y-axis from $-4$ to $6$ and x-axis from $-2$ to $8$. Plot the following points: a. $(0, -2)$, b. $(-1, 5)$, c. $(7, -3)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Notice that the axes extend to different numbers on the 2 axes.",
+              "Make sure your drawing is correct and the tick marks are the same distance apart."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image17.png",
+            "alt": "A Cartesian plane with y-axis from -4 to 6 and x-axis from -2 to 8, with the three points plotted"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b761",
+          "b762",
+          "b763",
+          "b764",
+          "b765",
+          "b766",
+          "b767"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a Cartesian plane with a scale of 1 cm to 1 unit on the x-axis, and 1 cm to 2 units on the y-axis. Plot the following points: a. $(5, -8)$, b. $(-2, 10)$, c. $(3, 6)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "In this problem, you are asked to draw the axes with scale. This tells you the exact size to draw the axes.",
+              "Use a ruler to mark tick marks 1 cm apart on the x-axis and y-axis.",
+              "On the x-axis, the scale is 1 cm to 1 unit. Label the tick marks with each unit (1, 2, 3, …).",
+              "On the y-axis, the scale is 1 cm to 2 units. Label the tick marks by 2’s (2, 4, 6, …).",
+              "The problem does not tell you how far to extend the axes.",
+              "Make sure your axes are long enough to plot each of the points given."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "The plane below is not the correct size. Make sure your own tick marks are each 1 cm apart."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image18.png",
+            "alt": "A Cartesian plane with the x-axis counting by 1s and the y-axis counting by 2s, with the three points plotted"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b769",
+          "b770"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Draw a Cartesian plane with axes from $-5$ to $5$. Plot the following points: a. $(-4, 0)$, b. $(-3, -3)$, c. $(5, -2)$",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image10.png]",
+            "answerPictures": [
+              "answers-t3/image10.png"
+            ],
+            "hint": "Number each axis from the negative end to the positive end with equal gaps. Then plot each point from the origin, x first.",
+            "solution": [
+              "Draw the x-axis across and the y-axis up and down. Mark equal spaces from $-5$ to 5 on each, with 0 at the origin where they cross.",
+              "A point $(x, y)$: positive x means right, negative x means left. Positive y means up, negative y means down.",
+              "a. $(-4, 0)$: 4 left, no move up or down. The dot is on the x-axis.",
+              "b. $(-3, -3)$: 3 left, then 3 down.",
+              "c. $(5, -2)$: 5 right, then 2 down.",
+              "Mark each dot and write its letter beside it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b771",
+          "b772"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw a Cartesian plane with y-axis from $-6$ to $6$ and x-axis from $-4$ to $8$. Plot the following points: a. $(7, 6)$, b. $(-2, -5)$, c. $(2, -3)$",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image11.png]",
+            "answerPictures": [
+              "answers-t3/image11.png"
+            ],
+            "hint": "The two axes have different ranges, so the origin will not be in the middle of the x-axis. Keep the same gap for each unit.",
+            "solution": [
+              "Draw the x-axis across, numbered from $-4$ to 8. Draw the y-axis up and down, numbered from $-6$ to 6. They cross at 0 on both.",
+              "The x-axis has 4 units left of 0 and 8 units right of 0, so the y-axis sits nearer the left side.",
+              "A point $(x, y)$: positive x means right, negative x means left. Positive y means up, negative y means down.",
+              "a. $(7, 6)$: 7 right, then 6 up.",
+              "b. $(-2, -5)$: 2 left, then 5 down.",
+              "c. $(2, -3)$: 2 right, then 3 down.",
+              "Mark each dot and write its letter beside it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b773",
+          "b774"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Draw a Cartesian plane with a scale of 1 cm to 2 units on the x-axis, and 1 cm to 1 unit on the y-axis. Plot the following points: a. $(12, 5)$, b. $(-10, -2)$, c. $(6, -3)$",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image12.png]",
+            "answerPictures": [
+              "answers-t3/image12.png"
+            ],
+            "hint": "On the x-axis each centimetre stands for 2 units, so halve an x value to find how many centimetres to move. On the y-axis 1 cm is 1 unit.",
+            "solution": [
+              "A scale tells you what each centimetre stands for. Here 1 cm on the x-axis is 2 units, and 1 cm on the y-axis is 1 unit.",
+              "Draw the axes crossing at the origin. On the x-axis, mark a line every 1 cm and label them 2, 4, 6, 8, 10, 12 to the right, and $-2$, $-4$, ... $-10$ to the left.",
+              "On the y-axis, mark a line every 1 cm and label them 1, 2, 3, ... up and $-1$, $-2$, $-3$, ... down.",
+              "a. $(12, 5)$: $12\\div2=6$, so go 6 cm right. Then go 5 cm up.",
+              "b. $(-10, -2)$: $10\\div2=5$, so go 5 cm left. Then go 2 cm down.",
+              "c. $(6, -3)$: $6\\div2=3$, so go 3 cm right. Then go 3 cm down.",
+              "Mark each dot and write its letter beside it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-125 Practice 1-3: the answer key answers are pictures, so each answerKey is copied as \"See below:\" followed by the picture as [img:answers-t3/...]. The app must show that picture when the answer is revealed.",
+      "PHM-07-125 Practice 3: the handbook says \"1 cm to 1 units on the y-axis\"; it should be \"1 cm to 1 unit\". Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-125",
+    "title": "Practice with the Cartesian Plane",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to draw or identify only one given point on the Cartesian plane."
+    ],
+    "teachingAids": "1. Ruler\n2. Cartesian plane",
+    "preparation": "1. Find enough rulers for each pair to use.\n2. Write the coordinates, in the Opening, on the board.\n3. Draw the Cartesian plane, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at these coordinates on the board: $E(-1, -2), F(3, 4), G(-4, 2), H(5, -4)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the quadrant where each of the points will lie and write the answers in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils randomly to give their answers. (Answers: Point E is in the 3rd quadrant, Point F is in the 1st quadrant, Point G is in the 2nd quadrant, Point H is in the 4th quadrant)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will do more of plotting and identifying points on the Cartesian plane.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1062",
+          "b1063",
+          "b1064",
+          "b1065",
+          "b1066"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Before plotting any point on the Cartesian plane, we must have an idea of where the point will lie.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Therefore, we must identify the specific quadrant for a given coordinate before plotting the point.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the Cartesian plane with axes from $-5$ to $+5$on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "List these coordinates on the board: $Q(-2, 4), R(4, 4), S(4, -1), T(-2, -1)$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the quadrant where point Q will lie. (Answer: 2nd quadrant)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the back seat to come to the board and plot point Q. (See diagram below)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can someone identify the area where point R will lie? (Answer: 1st quadrant)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the front seat to plot point R. (See diagram below)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the quadrants where points $S$ and $T$ will lie.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: the 4th and 3rd quadrants respectively)"
+          },
+          {
+            "kind": "do",
+            "text": "Call two pupils one at a time to plot points $S$ and $T$.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we connect these points, we have a shape. What shape is it? (Answer: rectangle)",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1067",
+          "b1068",
+          "b1069",
+          "b1070",
+          "b1071",
+          "b1072",
+          "b1073",
+          "b1074",
+          "b1075",
+          "b1076",
+          "b1077",
+          "b1078",
+          "b1079"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Put these points on the board: $M(-5, 4), N(3, 2), O(-3, -2), P(2, -4), Q(5, 0)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw a Cartesian plane with axes from $-6$to $+6$ in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Label the axes. Take note of equal spacing in labelling each axis and plot the points.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work in pairs.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round and make sure that each pupil participates in the pair work.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two pairs to come to the board one at a time and plot two points each using the Cartesian plane on the board.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1080",
+          "b1081",
+          "b1082",
+          "b1083",
+          "b1084",
+          "b1085",
+          "b1086"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a Cartesian plane with axes from $-5$ to $+5$ showing the points $J, K,$and $L$ as shown →",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the coordinate plane in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the coordinates for $J, K,$and $L$",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Plot the points: $(-1, 2), (1, -2), (4, -5)$",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Do both a and b on the same coordinate plane.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round and check for any misconceptions and clarify it. Make sure they understand both of the tasks.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Assist pupils where necessary.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do corrections together with pupils on the board.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a)$J=(2, 5), K=(-4, 2), L=(-4, -3)$ (b) see diagram below)"
+          }
+        ],
+        "source": [
+          "b1087",
+          "b1088",
+          "b1089",
+          "b1090",
+          "b1091",
+          "b1092",
+          "b1093",
+          "b1094",
+          "b1095",
+          "b1096",
+          "b1097"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to discuss and review. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain the word ‘Coordinate’ in his/her own words. (Example answer: A coordinate is a pair of numbers that describes the exact location of a point on a Cartesian plane. The first number is the x-value and the second number is the y-value)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to describe how to plot a point when both numbers are negative. (Example answer: count in the left (negative) direction on the x-axis and in the downward (negative) direction on the y-axis.)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1098",
+          "b1099",
+          "b1100",
+          "b1101"
+        ]
+      }
+    ]
+  }
+}

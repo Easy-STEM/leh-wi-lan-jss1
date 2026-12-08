@@ -1,0 +1,781 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-044",
+  "code": "PHM-07-044",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 44,
+  "title": "Apply Percentages to Problems with Money",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-044.png",
+    "alt": "Two price tags: Le 1,200 rises by 10% to Le 1,320, an increase of Le 120."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve problems with percentages involving money."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Percentages with money",
+        "source": [
+          "b1739"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will practise what you have learned in the previous 3 lessons on percentages."
+          },
+          {
+            "kind": "text",
+            "text": "You will apply these skills to real-life problems involving money."
+          },
+          {
+            "kind": "tip",
+            "text": "Review the information in Lessons 41 to 43 if needed."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1741",
+          "b1742",
+          "b1743",
+          "b1744"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Last year, Hawa’s profit from her business was Le 7,500,000.00. This year, her profit increased by 21%. What is her profit this year?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Use the formula to find the new profit after a percentage increase:",
+            "lines": [
+              "New profit $=$ $\\frac{100+percentage increase}{100}×\\frac{the given number}{1}$",
+              "New profit $=$ $\\frac{100+21}{100}× \\frac{Le 7,500,000}{1}$",
+              "New profit $=$ $\\frac{121}{1}×\\frac{Le 75,000}{1}$",
+              "New profit $=$ $121×Le 75,000$",
+              "New profit $=$ $Le 9,075,000.00$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1745",
+          "b1746",
+          "b1747",
+          "b1748",
+          "b1749",
+          "b1750",
+          "b1751"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Last year, Mustapha spent Le 800,000.00 on his children’s school fees. This year, he spent Le 760,000.00 on their school fees."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Did the school fees increase or decrease?",
+              "b. What is the percentage change?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "a. The school fees decreased. We know this because the new amount (Le 760,000.00) is less than the original amount (Le 800,000.00).",
+              "b. First, calculate the change in quantity: $800,000 – 760,000 = Le 40,000.00$",
+              "Percentage change $=$ $\\frac{change in quantity}{original quantity}×100$",
+              "Percentage change $=$ $\\frac{40,000}{800,000}× 100$",
+              "Percentage change $=$ $\\frac{40,000}{8,000}$",
+              "Percentage change $=$ $5\\%$ decrease"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1752",
+          "b1753",
+          "b1754",
+          "b1755"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sia sells rice in the market. Last month, she sold rice for Le 1,200.00 per cup. However, the price of rice increased. She wants to increase the cost of her rice by 10% per cup. How much will her rice cost per cup now?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Use the formula below for percentage increase to find the new cost of her rice:",
+            "lines": [
+              "New number $=$ $\\frac{100+percentage increase}{100}×\\frac{the given number}{1}$",
+              "New number $=$ $\\frac{100+10}{100}× \\frac{1200}{1}$",
+              "New number $=$ $\\frac{110}{1}× \\frac{12}{1}$",
+              "New number $=$ $110× 12$",
+              "New number $=$ Le 1,320.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1756",
+          "b1757",
+          "b1758",
+          "b1759"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Martin opened a new cookery shop. On the first day, his profit was Le 210,000.00. The second day, his profit was 5% lower. What was his profit the second day?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Use the formula below for percentage decrease to find his new profit:",
+            "lines": [
+              "New number $=$ $\\frac{100-percentage decrease}{100}×\\frac{the given number}{1}$",
+              "New number $=$ $\\frac{100-5}{100}×\\frac{210,000}{1}$",
+              "New number $=$ $\\frac{95}{1}×\\frac{2,100}{1}$",
+              "New number $=$ $95×2100$",
+              "New number $=$ Le $199,500.00$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1760",
+          "b1761",
+          "b1762",
+          "b1763",
+          "b1764"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu is an engineer. Her monthly salary is Le 1,200,000.00. Next year, her monthly salary will increase to Le 1,500,000.00. What is the percentage increase?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find the change in quantity: $1,500,000-1,200,000=300,000$",
+              "Step 2. Use the formula for percentage change:",
+              "Percentage change $=$ $\\frac{change in quantity}{original quantity}×100$",
+              "Percentage change $=$ $\\frac{300,000}{1,200,000}× 100$",
+              "Percentage change $=$ $\\frac{300,000}{12,000}$",
+              "Percentage change $=$ $25\\%$ increase"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1766"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Last year, Bendu’s profit from her business was Le 9,000,000.00. This year, her profit decreased by 15%. What is her profit this year?",
+            "mode": "choice",
+            "answerKey": "Le 7,650,000.00",
+            "choices": [
+              {
+                "text": "Le 7,650,000.00",
+                "correct": true,
+                "feedback": "Yes. Her profit decreased, so use the formula for percentage decrease with the given number Le 9,000,000.00."
+              },
+              {
+                "text": "Le 10,350,000.00",
+                "correct": false,
+                "feedback": "Good try. You used the formula for an increase. Her profit decreased, so subtract the percentage from 100."
+              },
+              {
+                "text": "Le 1,350,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the amount of the decrease. Subtract it from last year’s profit."
+              }
+            ],
+            "hint": "Her profit went down, so take the percentage away from 100. Then find that percentage of Le 9,000,000.00. Tip: 1% of it is Le 90,000.00.",
+            "solution": [
+              "Profit decreased means it became smaller, so this is a percentage decrease.",
+              "Rule for a decrease: new amount $=\\frac{100-\\text{percentage}}{100}\\times\\text{original}$.",
+              "The original profit is Le 9,000,000.00 and the percentage is 15%.",
+              "Percentage left: $100-15=85$.",
+              "Find 1%: $9000000\\div100=90000$, so 1% is Le 90,000.00.",
+              "Find 85%: $85\\times90000=7650000$.",
+              "Check: the decrease is $15\\times90000=1350000$, and $9000000-1350000=7650000$.",
+              "Her profit this year is Le 7,650,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1767"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Foday is a professional football player. His monthly salary is Le 2,500,000.00. Next year, his monthly salary will increase by 10%. What will his new salary be?",
+            "mode": "choice",
+            "answerKey": "Le 2,750,000.00",
+            "choices": [
+              {
+                "text": "Le 2,750,000.00",
+                "correct": true,
+                "feedback": "Yes. Use the formula for percentage increase with the given number Le 2,500,000.00."
+              },
+              {
+                "text": "Le 2,250,000.00",
+                "correct": false,
+                "feedback": "Good try. You used the formula for a decrease. His salary will increase, so add the percentage to 100."
+              },
+              {
+                "text": "Le 250,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the amount of the increase. Add it to his old salary."
+              }
+            ],
+            "hint": "His salary goes up, so add the percentage to 100. Then find that percentage of Le 2,500,000.00. Tip: 10% means divide by 10.",
+            "solution": [
+              "Increase means become bigger, so this is a percentage increase.",
+              "Rule for an increase: new amount $=\\frac{100+\\text{percentage}}{100}\\times\\text{original}$.",
+              "The original salary is Le 2,500,000.00 and the percentage is 10%.",
+              "New percentage: $100+10=110$.",
+              "Find 1%: $2500000\\div100=25000$, so 1% is Le 25,000.00.",
+              "Find 110%: $110\\times25000=2750000$.",
+              "Check: the increase is $10\\times25000=250000$, and $2500000+250000=2750000$.",
+              "His new salary will be Le 2,750,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1768",
+          "b1769",
+          "b1770"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sam sells vegetables in the market. On Monday, his profit was Le 120,000.00. On Tuesday, his profit was Le 138,000.00."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Did his profit increase or decrease?",
+            "mode": "choice",
+            "answerKey": "Increase",
+            "choices": [
+              {
+                "text": "Increase",
+                "correct": true,
+                "feedback": "Yes. The new amount (Le 138,000.00) is greater than the original amount (Le 120,000.00)."
+              },
+              {
+                "text": "Decrease",
+                "correct": false,
+                "feedback": "Good try. Compare the new amount with the original amount. Tuesday’s profit is greater than Monday’s."
+              }
+            ],
+            "hint": "Compare Monday's profit with Tuesday's profit. If the later amount is bigger, the profit went up.",
+            "solution": [
+              "Monday comes first, so Monday's profit, Le 120,000.00, is the original amount. Tuesday's profit, Le 138,000.00, is the new amount.",
+              "Compare them: 138,000 is bigger than 120,000, because $138000-120000=18000$ more.",
+              "When the new amount is bigger than the original, it is an increase.",
+              "His profit increased."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "What was the percentage change?",
+            "mode": "choice",
+            "answerKey": "15%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, Le 120,000.00, and multiply by 100."
+              },
+              {
+                "text": "13.04%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new amount. Express the change as a fraction of the original quantity, Le 120,000.00."
+              },
+              {
+                "text": "18%",
+                "correct": false,
+                "feedback": "Good try. The change in quantity is Le 18,000.00, but you must express it as a fraction of Le 120,000.00, then multiply by 100."
+              }
+            ],
+            "hint": "Find the change by subtracting. Then divide by Monday's profit, the original amount, and multiply by 100.",
+            "solution": [
+              "Percentage change means how much a number changed, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original is Monday: Le 120,000.00. The new amount is Tuesday: Le 138,000.00.",
+              "Change: $138000-120000=18000$, so Le 18,000.00.",
+              "Fraction of the original: $\\frac{18000}{120000}=\\frac{18}{120}=\\frac{3}{20}$.",
+              "Multiply by 100: $\\frac{3}{20}\\times100=\\frac{300}{20}=15$.",
+              "Do not divide by Tuesday's profit. Always divide by the original.",
+              "The percentage change is a 15% increase, so 15%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1771"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Sia is a doctor. Her monthly salary is Le 3,200,000.00. Next year, her monthly salary will increase to Le 3,360,000.00. What is the percentage increase?",
+            "mode": "choice",
+            "answerKey": "5%",
+            "choices": [
+              {
+                "text": "5%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, Le 3,200,000.00, and multiply by 100."
+              },
+              {
+                "text": "4.76%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new salary. Express the change as a fraction of the original salary, Le 3,200,000.00."
+              },
+              {
+                "text": "16%",
+                "correct": false,
+                "feedback": "Good try. The change is Le 160,000.00. Express it as a fraction of Le 3,200,000.00, then multiply by 100."
+              }
+            ],
+            "hint": "Find how much more she will earn. Write that over her old salary, Le 3,200,000.00, and multiply by 100. Tip: 1% of her old salary is Le 32,000.00.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original salary is Le 3,200,000.00. The new salary is Le 3,360,000.00.",
+              "Change: $3360000-3200000=160000$, so Le 160,000.00.",
+              "Fraction of the original: $\\frac{160000}{3200000}=\\frac{16}{320}=\\frac{1}{20}$.",
+              "Multiply by 100: $\\frac{1}{20}\\times100=5$.",
+              "The percentage increase is 5%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1772"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "The price of a bag of rice decreased by 5%. If the original price was Le 300,000.00 per bag, what is the new price of rice per bag?",
+            "mode": "choice",
+            "answerKey": "Le 285,000.00",
+            "choices": [
+              {
+                "text": "Le 285,000.00",
+                "correct": true,
+                "feedback": "Yes. Use the formula for percentage decrease with the given number Le 300,000.00."
+              },
+              {
+                "text": "Le 315,000.00",
+                "correct": false,
+                "feedback": "Good try. You used the formula for an increase. The price decreased, so subtract the percentage from 100."
+              },
+              {
+                "text": "Le 15,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the amount of the decrease. Subtract it from the original price."
+              }
+            ],
+            "hint": "The price went down, so take the percentage away from 100. Then find that percentage of Le 300,000.00. Tip: 1% of it is Le 3,000.00.",
+            "solution": [
+              "Decreased means became smaller, so this is a percentage decrease.",
+              "Rule for a decrease: new amount $=\\frac{100-\\text{percentage}}{100}\\times\\text{original}$.",
+              "The original price is Le 300,000.00 and the percentage is 5%.",
+              "Percentage left: $100-5=95$.",
+              "Find 1%: $300000\\div100=3000$, so 1% is Le 3,000.00.",
+              "Find 95%: $95\\times3000=285000$.",
+              "Check: the decrease is $5\\times3000=15000$, and $300000-15000=285000$.",
+              "The new price is Le 285,000.00 per bag."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-044",
+    "title": "Applying Percentages to Problem with Money",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve problems with percentages involving money."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board: There were 300 wild chimpanzees living in a certain area in 2015. In 2016, the population had fallen by 25%. How many chimpanzees remained?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is this an increase or decrease problem? (Answer: decrease, the word ‘remain’ tells us it’s a decrease (or subtraction) problem)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work on the problem in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call a pupil to solve the question on the board. Ask other pupils to check their answers. (Answer: $100-25=75;\\frac{75}{100}×\\frac{300}{1}=165$ chimpanzees).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to solve problems with percentages involving money.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2104",
+          "b2105",
+          "b2106",
+          "b2107",
+          "b2108",
+          "b2109"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The price of a bag of rice was increased by 5%. If the original price was Le250, 000 per bag, what is the new price of rice per bag?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone read the question on the board loudly while others seat and listen carefully?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to observe and think about it for a minute.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the given number? (Answer: 250,000)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the percent increase or decrease? (Answer: 5% increase)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils the steps used to calculate the new number when an increased in percent is given.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Add the increased percent to 100",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Divide the answer by 100",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Multiply the answer by the given number.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to tell you the formula for calculating the new price after a percentage increase. They can look at their notes from the previous class.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the formula on the board as they say it:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "New price$=\\frac{100+percentage increase}{100}×\\frac{original price}{1}$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and substitute the values from the problem into the formula. Ask all other pupils to do the task in their exercise books. (Answer: New price $=\\frac{105}{100}×\\frac{250,000}{1}$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the multiplication problem on the board while pupils do the same in their exercise books. (Answer: Le262,500)",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2110",
+          "b2111",
+          "b2112",
+          "b2113",
+          "b2114",
+          "b2115",
+          "b2116",
+          "b2117",
+          "b2118",
+          "b2119",
+          "b2120",
+          "b2121",
+          "b2122",
+          "b2123",
+          "b2124",
+          "b2125"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Beindu paid Le20, 000 for school fees last year. This year, her school fees will be decreased by 10%. How much will she pay for school fees this year?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Work around, check for understanding and help them to work with each other.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pair to present their answer on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to compare and discuss the answers on the board. (Answer: $100-10=90 \\frac{90}{100}×\\frac{20,000}{1}=Le18,000$).",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2126",
+          "b2127",
+          "b2128",
+          "b2129",
+          "b2130",
+          "b2131",
+          "b2132"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Francis opened a new cookery shop. On the first day, his profit was Le150, 000. The second day, his profit was 25% lower. What was his profit the second day?",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Juliet sells lappa in the market. Before, she sold it for le15, 000 per yard. However, the cost of her rent increased and she wants to increase the price of her lappa by 15%. What will be the new price per yard?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem independently in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round the class to observe and guide the pupils in their work and to ensure that they work correctly.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to exchange work with seatmates for review.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Take note of pupils struggling with the question so that you can help them.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on a pupil to present his/her work on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to comment on the answer on the board. (Answers: (i) $100-25=75\\frac{75}{100}×\\frac{150,000}{1}=Le112,500$ (ii) $100+15=115 \\frac{115}{100}×\\frac{15,000}{1}=Le17,250$)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2133",
+          "b2134",
+          "b2135",
+          "b2136",
+          "b2137",
+          "b2138",
+          "b2139",
+          "b2140",
+          "b2141",
+          "b2142"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to complete an exit ticket problem.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a question on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A market due was Le8, 000 per day. Later, it was decreased by 20%. Calculate the new market due."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to complete the problem in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to briefly check their answers and make sure they understood the topic.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $100-20=80 \\frac{80}{100}×\\frac{8,000}{1}=Le6,400$)."
+          }
+        ],
+        "source": [
+          "b2143",
+          "b2144",
+          "b2145",
+          "b2146",
+          "b2147",
+          "b2148",
+          "b2149"
+        ]
+      }
+    ]
+  }
+}

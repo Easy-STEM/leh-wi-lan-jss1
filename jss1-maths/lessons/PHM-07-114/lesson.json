@@ -1,0 +1,941 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-114",
+  "code": "PHM-07-114",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 114,
+  "title": "Combining Like Terms",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-114.png",
+    "alt": "Three blue a bars plus two green a bars join to make five a bars, showing 3a + 2a = 5a."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to group and combine like terms in a given algebraic expression."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Combining like terms",
+        "source": [
+          "b346"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Like terms can be combined by adding or subtracting to give a single term."
+          },
+          {
+            "kind": "text",
+            "text": "The result will have the same variable with the same power. The coefficients of the terms are added or subtracted."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Combining examples",
+        "source": [
+          "b346",
+          "b347",
+          "b348",
+          "b349"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Consider these examples:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$3a+2a=(3+2)a=5a$",
+              "$4a-a=(4-1)a=3a$",
+              "$4a+a-2a=(4+1-2)a=3a$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Unlike terms",
+        "source": [
+          "b350",
+          "b351",
+          "b352"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Unlike terms are two or more terms that are not like terms. They do not have the same variables or powers."
+          },
+          {
+            "kind": "text",
+            "text": "Unlike terms cannot be combined. For example, the following examples cannot be combined:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "$2a+3b+4c$",
+              "$3x+2x^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b354",
+          "b355",
+          "b356"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Combine the like terms: $15a-9a$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the coefficients:",
+            "lines": [
+              "$15a-9a=(15-9)a=6a$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b357",
+          "b358",
+          "b359"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $30z+9z$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the coefficients:",
+            "lines": [
+              "$30z+9z=(30+9)z=39z$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b360",
+          "b361",
+          "b362"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $6x-10x$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the coefficients:",
+            "lines": [
+              "$6x-10x=(6-10)x=-4x$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b363",
+          "b364",
+          "b365"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $-y+4y$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the coefficients:",
+            "lines": [
+              "$-y+4y=(-1+4)y=3y$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b366",
+          "b367",
+          "b368"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $-4b-3b$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the coefficients:",
+            "lines": [
+              "$-4b-3b=(-4-3)b=-7b$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b369",
+          "b370",
+          "b371"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $3ab+2ab$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the coefficients:",
+            "lines": [
+              "$3ab+2ab=(3+2)ab=5ab$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 5",
+        "source": [
+          "b373",
+          "b374",
+          "b375",
+          "b376",
+          "b377",
+          "b378"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Combine the like terms:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Combine the like terms: $8x-7x$",
+            "mode": "choice",
+            "answerKey": "$x$",
+            "choices": [
+              {
+                "text": "$x$",
+                "correct": true,
+                "feedback": "Yes. Subtract the coefficients: $(8-7)x$ gives one $x$, which is written $x$."
+              },
+              {
+                "text": "$1$",
+                "correct": false,
+                "feedback": "Good try. The result keeps the same variable. One $x$ is written $x$."
+              },
+              {
+                "text": "$15x$",
+                "correct": false,
+                "feedback": "Good try. The sign is minus, so subtract the coefficients, do not add them."
+              }
+            ],
+            "hint": "Work with the numbers in front and keep the letter. If a result is one lot of a letter, you do not need to write the 1.",
+            "solution": [
+              "Like terms have the same variable. To combine them, add or subtract their coefficients (the numbers in front) and keep the variable.",
+              "$8x$ and $7x$ are like terms. The sign between them is minus.",
+              "Subtract the coefficients: $8-7=1$. So the result is $1x$.",
+              "We do not write a coefficient of 1, so $1x$ is written $x$.",
+              "$1$ on its own is wrong: the letter must stay.",
+              "Answer: $x$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Combine the like terms: $15y+y$",
+            "mode": "choice",
+            "answerKey": "$16y$",
+            "choices": [
+              {
+                "text": "$16y$",
+                "correct": true,
+                "feedback": "Yes. $y$ has a coefficient of 1, so add the coefficients: $(15+1)y=16y$."
+              },
+              {
+                "text": "$15y$",
+                "correct": false,
+                "feedback": "Good try. $y$ on its own has a coefficient of 1. Add it to 15."
+              },
+              {
+                "text": "$16y^{2}$",
+                "correct": false,
+                "feedback": "Good try. When like terms are combined, the result has the same variable with the same power."
+              }
+            ],
+            "hint": "A letter with no number in front has a coefficient of 1. Add the coefficients and keep the same letter.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "$y$ on its own means $1y$, so its coefficient is 1.",
+              "Add the coefficients: $15+1=16$.",
+              "Keep the variable $y$ the same. The power does not change.",
+              "Answer: $16y$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Combine the like terms: $5x-10x$",
+            "mode": "choice",
+            "answerKey": "$-5x$",
+            "choices": [
+              {
+                "text": "$-5x$",
+                "correct": true,
+                "feedback": "Yes. Subtract the coefficients: $(5-10)x=-5x$."
+              },
+              {
+                "text": "$5x$",
+                "correct": false,
+                "feedback": "Good try. 10 is bigger than 5, so 5 take away 10 gives a negative number."
+              },
+              {
+                "text": "$-15x$",
+                "correct": false,
+                "feedback": "Good try. Only the 10 is subtracted. Work out 5 take away 10."
+              }
+            ],
+            "hint": "Subtract the numbers in front. When you take a bigger number from a smaller one, the result is negative.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "The coefficients are 5 and 10, and the sign between them is minus.",
+              "Work out $5-10$. Taking 10 away from 5 goes 5 below zero: $5-10=-5$.",
+              "Keep the variable $x$.",
+              "Answer: $-5x$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Combine the like terms: $4ab-ab$",
+            "mode": "choice",
+            "answerKey": "$3ab$",
+            "choices": [
+              {
+                "text": "$3ab$",
+                "correct": true,
+                "feedback": "Yes. $ab$ has a coefficient of 1, so subtract the coefficients: $(4-1)ab=3ab$."
+              },
+              {
+                "text": "$4$",
+                "correct": false,
+                "feedback": "Good try. Only the coefficients are subtracted. $ab$ has a coefficient of 1, and the variables stay the same."
+              },
+              {
+                "text": "$5ab$",
+                "correct": false,
+                "feedback": "Good try. The sign is minus, so subtract the coefficients."
+              }
+            ],
+            "hint": "$ab$ is treated like one variable. When there is no number in front, the coefficient is 1. Subtract the coefficients and keep $ab$.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "Both terms have $ab$, so they are like terms.",
+              "$ab$ on its own means $1ab$, so its coefficient is 1.",
+              "Subtract the coefficients: $4-1=3$.",
+              "Keep the variables $ab$.",
+              "Answer: $3ab$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Combine the like terms: $-2x-7x$",
+            "mode": "choice",
+            "answerKey": "$-9x$",
+            "choices": [
+              {
+                "text": "$-9x$",
+                "correct": true,
+                "feedback": "Yes. Subtract the coefficients: $(-2-7)x=-9x$."
+              },
+              {
+                "text": "$-5x$",
+                "correct": false,
+                "feedback": "Good try. Both terms are negative, so you move further below zero."
+              },
+              {
+                "text": "$9x$",
+                "correct": false,
+                "feedback": "Good try. Both terms are negative, so the answer is negative."
+              }
+            ],
+            "hint": "Both terms have a minus sign. Think of owing 2 and then owing 7 more: you go further below zero.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "The coefficients are $-2$ and $-7$.",
+              "Start at $-2$ and go down 7 more: $-2-7=-9$.",
+              "Keep the variable $x$.",
+              "$-5x$ is wrong: that would take 2 from 7. Both numbers are negative, so they add up below zero.",
+              "Answer: $-9x$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6 to 10",
+        "source": [
+          "b379",
+          "b380",
+          "b381",
+          "b382",
+          "b383"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Combine the like terms: $100z-20z$",
+            "mode": "choice",
+            "answerKey": "$80z$",
+            "choices": [
+              {
+                "text": "$80z$",
+                "correct": true,
+                "feedback": "Yes. Subtract the coefficients: $(100-20)z=80z$."
+              },
+              {
+                "text": "$120z$",
+                "correct": false,
+                "feedback": "Good try. The sign is minus, so subtract the coefficients."
+              },
+              {
+                "text": "$80$",
+                "correct": false,
+                "feedback": "Good try. The result keeps the same variable, $z$."
+              }
+            ],
+            "hint": "Subtract the numbers in front and keep the same letter. Think of 10 tens take away 2 tens.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "The coefficients are 100 and 20, and the sign between them is minus.",
+              "Subtract: $100-20=80$.",
+              "Keep the variable $z$.",
+              "Answer: $80z$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Combine the like terms: $xy-5xy$",
+            "mode": "choice",
+            "answerKey": "$-4xy$",
+            "choices": [
+              {
+                "text": "$-4xy$",
+                "correct": true,
+                "feedback": "Yes. $xy$ has a coefficient of 1, so subtract the coefficients: $(1-5)xy=-4xy$."
+              },
+              {
+                "text": "$4xy$",
+                "correct": false,
+                "feedback": "Good try. 5 is bigger than 1, so 1 take away 5 gives a negative number."
+              },
+              {
+                "text": "$-5xy$",
+                "correct": false,
+                "feedback": "Good try. $xy$ on its own has a coefficient of 1. Work out 1 take away 5."
+              }
+            ],
+            "hint": "A term with no number in front has a coefficient of 1. Then take away the second number. If you take a bigger number from a smaller one, the result is negative.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "$xy$ on its own means $1xy$, so its coefficient is 1.",
+              "Subtract the coefficients: $1-5=-4$. Taking 5 from 1 goes 4 below zero.",
+              "Keep the variables $xy$.",
+              "Answer: $-4xy$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Combine the like terms: $-5x+7x$",
+            "mode": "choice",
+            "answerKey": "$2x$",
+            "choices": [
+              {
+                "text": "$2x$",
+                "correct": true,
+                "feedback": "Yes. Add the coefficients: $(-5+7)x=2x$."
+              },
+              {
+                "text": "$-2x$",
+                "correct": false,
+                "feedback": "Good try. 7 is bigger than 5, so $-5$ plus 7 is positive."
+              },
+              {
+                "text": "$12x$",
+                "correct": false,
+                "feedback": "Good try. The 5 is negative. Work out $-5$ plus 7."
+              }
+            ],
+            "hint": "Use a number line. Start at the first coefficient and move up by the second one. Keep the same letter.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "The coefficients are $-5$ and $+7$.",
+              "Start at $-5$ on a number line and move 7 steps up: $-5+7=2$.",
+              "Keep the variable $x$.",
+              "Answer: $2x$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Combine the like terms: $-10x+x$",
+            "mode": "choice",
+            "answerKey": "$-9x$",
+            "choices": [
+              {
+                "text": "$-9x$",
+                "correct": true,
+                "feedback": "Yes. $x$ has a coefficient of 1, so add the coefficients: $(-10+1)x=-9x$."
+              },
+              {
+                "text": "$-11x$",
+                "correct": false,
+                "feedback": "Good try. The $x$ is added, so $-10$ plus 1 moves up towards zero."
+              },
+              {
+                "text": "$-10x$",
+                "correct": false,
+                "feedback": "Good try. $x$ on its own has a coefficient of 1. Add it to $-10$."
+              }
+            ],
+            "hint": "$x$ on its own has a coefficient of 1. Start at the first number on a number line and move up by 1.",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "$x$ on its own means $1x$, so its coefficient is 1.",
+              "Add the coefficients: start at $-10$ and move 1 step up: $-10+1=-9$.",
+              "Keep the variable $x$.",
+              "Answer: $-9x$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Combine the like terms: $14y-14y$",
+            "mode": "choice",
+            "answerKey": "$0$",
+            "choices": [
+              {
+                "text": "$0$",
+                "correct": true,
+                "feedback": "Yes. Subtract the coefficients: 14 take away 14 is 0, so the answer is $0$."
+              },
+              {
+                "text": "$y$",
+                "correct": false,
+                "feedback": "Good try. 14 take away 14 leaves no $y$ at all."
+              },
+              {
+                "text": "$28y$",
+                "correct": false,
+                "feedback": "Good try. The sign is minus, so subtract the coefficients."
+              }
+            ],
+            "hint": "Look at the two numbers in front. What happens when you take a number away from itself?",
+            "solution": [
+              "To combine like terms, add or subtract their coefficients and keep the variable.",
+              "The coefficients are 14 and 14, and the sign between them is minus.",
+              "Subtract: $14-14=0$.",
+              "$0y$ means zero lots of $y$, which is nothing.",
+              "Answer: $0$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-114",
+    "title": "Combining Like Terms",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to group and combine like terms in a given algebraic expression."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the first questions, in the Opening and Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this on the board: $3a+4+4a+5$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Identify the like terms in the expression.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share ideas in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their answers with the class. Write the correct answer on the board. (Answer: $3a$ and $4a$ are like terms. 4 and 5 are like terms.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to group and combine like terms.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b474",
+          "b475",
+          "b476",
+          "b477",
+          "b478",
+          "b479"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this on the board: Simplify $5 pens+2 rulers+3 pens+4 rulers+5 pencils$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the like terms in the expression?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss with a partner and share their knowledge. (For example, all the pens are like terms; the rulers are like terms; pencils are like terms.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Like terms in the expression can be combined.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is ‘5 pens’ combined with ‘3 pens’? (Answer: 8 pens)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is ‘2 rulers’ combined with ‘4 rulers’? (Answer: 6 rulers)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Does ‘5 pencils’ have a like term? (Answer: No, it is the only term of the expression with pencils.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Combine the like terms in the equation on the board:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5 pens+3 pens+2 rulers+4 rulers-5 pencils=8 pens+6 rulers-5 pencils$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: In math, we can collect like terms and add or subtract them. We can simplify an algebraic expression by collecting like terms together.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2x+3x$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they think this will simplify to, and allow them to share their answers. (For example, they might think it simplifies to $5x$ (correct) or $6x$ (incorrect).)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To combine like terms, add or subtract the coefficients. In this expression, we add the 2 and 3 together.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $2x+3x=(2+3)x=5x$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils why this is true by expanding the multiplication of each variable and coefficient. Remind them that $2x=x+x$ and $3x=x+x+x$:\n$2x+3x=(x+x)+(x+x+x)=x+x+x+x+x=5x$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $8y-2y$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they think this will simplify to, and allow them to share their answers. (For example, they might think it simplifies to $6x$ (correct) or $4x$ (incorrect).)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $8y-2y=(8-2)y=6y$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To subtract like terms, simply subtract the coefficients.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is also possible to have negative values when you combine like terms.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $3b-10b$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think this will simplify to?",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think about it for a moment before sharing their answers. (For example, they might say $7b$ (incorrect) or $-7b$ (correct).)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:$3b-10b=(3-10)b=-7b$",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We simply subtract the coefficients, and apply what we already know about negative numbers. When we subtract 10 from 3, we get negative 7. This is the coefficient in our answer.",
+            "label": "24.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b480",
+          "b481",
+          "b482",
+          "b483",
+          "b484",
+          "b485",
+          "b486",
+          "b487",
+          "b488",
+          "b489",
+          "b490",
+          "b491",
+          "b492",
+          "b493",
+          "b494",
+          "b495",
+          "b496",
+          "b497",
+          "b498",
+          "b499",
+          "b500",
+          "b501",
+          "b502",
+          "b503",
+          "b504",
+          "b505"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Combine the following like terms:  $(a) 9x+14x$       (b)  $-4a+7a$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Allow them to share and discuss.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and misconceptions. (For example, pupils may need to review negative numbers. Remind them that $-4+7=3$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to write the answers on the board (Answers: $23x$, $3a$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b506",
+          "b507",
+          "b508",
+          "b509",
+          "b510"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Combine the like terms:\ni) $-20x+9x$    ii)  $12a+35a$    iii)  $100s-21s$   iv)  $9y-42y$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around checking for understanding and misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 different pupils to come write their answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: $-11x$, $47a$, $79s$, $-33y$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their own work with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b511",
+          "b512",
+          "b513",
+          "b514",
+          "b515",
+          "b516",
+          "b517"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify $16e+e-3e$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to complete the problem before you leave the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their work and see whether they understood today’s topic.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the answer and explain. (Answer: $16e+e-3e=(16+1-3)e=14e$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b518",
+          "b519",
+          "b520",
+          "b521",
+          "b522"
+        ]
+      }
+    ]
+  }
+}

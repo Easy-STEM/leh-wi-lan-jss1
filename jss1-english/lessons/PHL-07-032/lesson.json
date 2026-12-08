@@ -1,0 +1,680 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-032",
+  "code": "PHL-07-032",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 32,
+  "title": "The Simple Past Tense (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-032.png",
+    "alt": "The sentence Last week we sang, with Last week marked as the time marker telling when, and sang marked as the past verb."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Review the simple past tense.",
+      "2. Identify key words used with the simple past tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The simple past tense",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **simple past tense** is used to describe an event that was completed in the past."
+          },
+          {
+            "kind": "text",
+            "text": "We use the simple past tense to tell stories about things that happened."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Regular and irregular verbs",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Most simple past tense verbs end in ‘-ed’. However, some verbs are irregular."
+          },
+          {
+            "kind": "tip",
+            "text": "You must memorise the irregular verbs."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Past time markers",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we describe an event, we need to be accurate. We want our listeners and readers to know exactly what happened."
+          },
+          {
+            "kind": "text",
+            "text": "We use words like ‘yesterday’, ‘last year’, ‘three months ago’ to say when the event happened. They are called ‘**past time markers’**."
+          },
+          {
+            "kind": "text",
+            "text": "We often put these time markers at the beginning or end of a sentence."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the simple past tense verb and the past time marker in each sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the simple past tense verb and the past time marker in each sentence: Last Christmas my family and I went to the beach.",
+            "mode": "choice",
+            "answerKey": "went; last Christmas",
+            "choices": [
+              {
+                "text": "went; last Christmas",
+                "correct": true,
+                "feedback": "Yes. ‘went’ is the past tense verb and ‘last Christmas’ says when it happened."
+              },
+              {
+                "text": "family; last Christmas",
+                "correct": false,
+                "feedback": "Good try. ‘Family’ is a noun, not an action. Find what my family did."
+              },
+              {
+                "text": "went; the beach",
+                "correct": false,
+                "feedback": "Good try. ‘The beach’ says where, not when."
+              }
+            ],
+            "hint": "Find the action word first. Then find the words that say when it happened; look at the beginning or end of the sentence.",
+            "solution": [
+              "The simple past tense describes an event that was completed in the past. Most of these verbs end in ‘-ed’; some are irregular.",
+              "Past time markers, like ‘yesterday’ or ‘three months ago’, say when the event happened. They are often at the beginning or end of a sentence.",
+              "‘Went’ is the past of ‘go’ (irregular). ‘Last Christmas’ at the beginning says when.",
+              "So: went; last Christmas."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the simple past tense verb and the past time marker in each sentence: My team played in a competition three months ago.",
+            "mode": "choice",
+            "answerKey": "played; three months ago",
+            "choices": [
+              {
+                "text": "played; three months ago",
+                "correct": true,
+                "feedback": "Yes. ‘played’ is the past tense verb and ‘three months ago’ says when it happened."
+              },
+              {
+                "text": "team; three months ago",
+                "correct": false,
+                "feedback": "Good try. ‘Team’ is a noun. Find what the team did."
+              },
+              {
+                "text": "played; in a competition",
+                "correct": false,
+                "feedback": "Good try. ‘In a competition’ says where, not when."
+              }
+            ],
+            "hint": "Find the action word first. Then find the words that say when it happened; look at the beginning or end of the sentence.",
+            "solution": [
+              "The simple past tense describes an event that was completed in the past. Most of these verbs end in ‘-ed’; some are irregular.",
+              "Past time markers, like ‘yesterday’ or ‘three months ago’, say when the event happened. They are often at the beginning or end of a sentence.",
+              "‘Played’ is ‘play’ + ‘-ed’. ‘Three months ago’ at the end says when.",
+              "So: played; three months ago."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the simple past tense verb and the past time marker in each sentence: My sister graduated five years ago.",
+            "mode": "choice",
+            "answerKey": "graduated; five years ago",
+            "choices": [
+              {
+                "text": "graduated; five years ago",
+                "correct": true,
+                "feedback": "Yes. ‘graduated’ is the past tense verb and ‘five years ago’ says when it happened."
+              },
+              {
+                "text": "sister; five years ago",
+                "correct": false,
+                "feedback": "Good try. ‘Sister’ is a noun. Find what she did."
+              },
+              {
+                "text": "graduated; my sister",
+                "correct": false,
+                "feedback": "Good try. ‘My sister’ says who, not when."
+              }
+            ],
+            "hint": "Find the action word first. Then find the words that say when it happened; look at the beginning or end of the sentence.",
+            "solution": [
+              "The simple past tense describes an event that was completed in the past. Most of these verbs end in ‘-ed’; some are irregular.",
+              "Past time markers, like ‘yesterday’ or ‘three months ago’, say when the event happened. They are often at the beginning or end of a sentence.",
+              "‘Graduated’ is ‘graduate’ + ‘d’. ‘Five years ago’ at the end says when.",
+              "So: graduated; five years ago."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the simple past tense verb and the past time marker in each sentence: Last week they saw a musician in concert.",
+            "mode": "choice",
+            "answerKey": "saw; last week",
+            "choices": [
+              {
+                "text": "saw; last week",
+                "correct": true,
+                "feedback": "Yes. ‘saw’ is the past tense verb and ‘last week’ says when it happened."
+              },
+              {
+                "text": "musician; last week",
+                "correct": false,
+                "feedback": "Good try. ‘Musician’ is a noun. Find what they did."
+              },
+              {
+                "text": "saw; in concert",
+                "correct": false,
+                "feedback": "Good try. ‘In concert’ says how they saw the musician (playing live), not when."
+              }
+            ],
+            "hint": "Find the action word first. Then find the words that say when it happened; look at the beginning or end of the sentence.",
+            "solution": [
+              "The simple past tense describes an event that was completed in the past. Most of these verbs end in ‘-ed’; some are irregular.",
+              "Past time markers, like ‘yesterday’ or ‘three months ago’, say when the event happened. They are often at the beginning or end of a sentence.",
+              "‘Saw’ is the past of ‘see’ (irregular). ‘Last week’ at the beginning says when.",
+              "So: saw; last week."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the simple past tense verb and the past time marker in each sentence: I passed my English examination last term.",
+            "mode": "choice",
+            "answerKey": "passed; last term",
+            "choices": [
+              {
+                "text": "passed; last term",
+                "correct": true,
+                "feedback": "Yes. ‘passed’ is the past tense verb and ‘last term’ says when it happened."
+              },
+              {
+                "text": "examination; last term",
+                "correct": false,
+                "feedback": "Good try. ‘Examination’ is a noun. Find what I did."
+              },
+              {
+                "text": "passed; my English examination",
+                "correct": false,
+                "feedback": "Good try. That says what I passed, not when."
+              }
+            ],
+            "hint": "Find the action word first. Then find the words that say when it happened; look at the beginning or end of the sentence.",
+            "solution": [
+              "The simple past tense describes an event that was completed in the past. Most of these verbs end in ‘-ed’; some are irregular.",
+              "Past time markers, like ‘yesterday’ or ‘three months ago’, say when the event happened. They are often at the beginning or end of a sentence.",
+              "‘Passed’ is ‘pass’ + ‘-ed’. ‘Last term’ at the end says when.",
+              "So: passed; last term."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add a past time marker to each sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Add a past time marker to each sentence: She went to visit her family up country.",
+            "mode": "self-check",
+            "answerKey": "She went to visit her family up country **two weeks ago**.",
+            "hint": "Ask yourself: when did this happen? Put words that answer that at the beginning or end of the sentence.",
+            "solution": [
+              "A past time marker says when the event happened, for example ‘yesterday’, ‘last year’ or ‘three months ago’.",
+              "We often put the time marker at the beginning or end of a sentence.",
+              "Choose a time that makes sense, and add it to the sentence.",
+              "Your sentence will be different. Example: She went to visit her family up country **two weeks ago**."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Add a past time marker to each sentence: I completed all my chores.",
+            "mode": "self-check",
+            "answerKey": "I completed all my chores **this morning**.",
+            "hint": "Ask yourself: when did this happen? Put words that answer that at the beginning or end of the sentence.",
+            "solution": [
+              "A past time marker says when the event happened, for example ‘yesterday’, ‘last year’ or ‘three months ago’.",
+              "We often put the time marker at the beginning or end of a sentence.",
+              "Choose a time that makes sense, and add it to the sentence.",
+              "Your sentence will be different. Example: I completed all my chores **this morning**."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Add a past time marker to each sentence: I went to bed too late.",
+            "mode": "self-check",
+            "answerKey": "**Last night** I went to bed too late.",
+            "hint": "Ask yourself: when did this happen? Put words that answer that at the beginning or end of the sentence.",
+            "solution": [
+              "A past time marker says when the event happened, for example ‘yesterday’, ‘last year’ or ‘three months ago’.",
+              "We often put the time marker at the beginning or end of a sentence.",
+              "Choose a time that makes sense, and add it to the sentence.",
+              "Your sentence will be different. Example: **Last night** I went to bed too late."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Add a past time marker to each sentence: My brother had malaria.",
+            "mode": "self-check",
+            "answerKey": "My brother had malaria **two months ago**.",
+            "hint": "Ask yourself: when did this happen? Put words that answer that at the beginning or end of the sentence.",
+            "solution": [
+              "A past time marker says when the event happened, for example ‘yesterday’, ‘last year’ or ‘three months ago’.",
+              "We often put the time marker at the beginning or end of a sentence.",
+              "Choose a time that makes sense, and add it to the sentence.",
+              "Your sentence will be different. Example: My brother had malaria **two months ago**."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Add a past time marker to each sentence: We wore our best dresses to the party.",
+            "mode": "self-check",
+            "answerKey": "We wore our best dresses to the party **last night**.",
+            "hint": "Ask yourself: when did this happen? Put words that answer that at the beginning or end of the sentence.",
+            "solution": [
+              "A past time marker says when the event happened, for example ‘yesterday’, ‘last year’ or ‘three months ago’.",
+              "We often put the time marker at the beginning or end of a sentence.",
+              "Choose a time that makes sense, and add it to the sentence.",
+              "Your sentence will be different. Example: We wore our best dresses to the party **last night**."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write one sentence using each of the following prompts."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write one sentence using each of the following prompts: Something that happened last month.",
+            "mode": "self-check",
+            "answerKey": "Last month I went to my sister’s wedding.",
+            "hint": "Think of one real event. Put the verb in the simple past tense and add a past time marker.",
+            "solution": [
+              "The sentence is about something that already happened, so use the simple past tense.",
+              "Use a past time marker that fits the prompt, such as ‘last month’, at the beginning or end.",
+              "Check the verb is in the past: ‘-ed’, or the irregular form.",
+              "Your sentence will be different. Example: Last month I went to my sister’s wedding."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write one sentence using each of the following prompts: Something that happened last year.",
+            "mode": "self-check",
+            "answerKey": "My sister learned how to ride a bike last year.",
+            "hint": "Think of one real event. Put the verb in the simple past tense and add a past time marker.",
+            "solution": [
+              "The sentence is about something that already happened, so use the simple past tense.",
+              "Use a past time marker that fits the prompt, such as ‘last year’, at the beginning or end.",
+              "Check the verb is in the past: ‘-ed’, or the irregular form.",
+              "Your sentence will be different. Example: My sister learned how to ride a bike last year."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write one sentence using each of the following prompts: Something that happened before you were born.",
+            "mode": "self-check",
+            "answerKey": "My mother and father were married in 1985.",
+            "hint": "Think of one real event. Put the verb in the simple past tense and add a past time marker.",
+            "solution": [
+              "The sentence is about something that already happened, so use the simple past tense.",
+              "Use a past time marker that fits the prompt, such as ‘before I was born’, at the beginning or end.",
+              "Check the verb is in the past: ‘-ed’, or the irregular form.",
+              "Your sentence will be different. Example: My mother and father were married in 1985."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-032",
+    "title": "The Simple Past Tense (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Review the simple past tense.",
+      "2. Identify key words used with the simple past tense."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Yesterday you wrote the uses of the simple past tense in your exercise books. Ask: Can you open your books and find what you wrote?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to read what they wrote about the simple past.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this heading on board: Uses of the Simple Past Tense. Under the heading, write:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "To tell a story",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "To describe an event in the past",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember, most simple past verb end in ‘ed’. However, some verbs are different.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn more about the simple past tense.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1305",
+          "b1306",
+          "b1307",
+          "b1308",
+          "b1309",
+          "b1310",
+          "b1311",
+          "b1312"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Yesterday we used the simple past tense to tell a story. Today we will use the simple past to describe events in the past. Remember an event is something that happened. For example, a party, or an accident or an exam.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell me about an event they remember well? Raise your hands.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Listen to answers from a few pupils. Respond with: ‘That’s interesting ‘or ‘Very good’.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we describe an event we need to be accurate. We want our listeners and readers to know exactly what happened. We want them to know when things happened.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: yesterday, last year, three months ago. Say: We use words like these to say when the event happened. They are called ‘past time markers’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they can tell you any other past time markers. Write them on the board. (Example answers: last Friday, the day before yesterday, last Christmas/Eid, yesterday evening)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We often put past time markers at the beginning or end of a sentence.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: Yesterday I had a bad accident. We studied verbs last week. Underline the verbs ‘had’ and ‘studied’ and the past time markers ‘yesterday’ and ‘last week’. (Yesterday I had a bad accident. We studied verbs last week.) Ask pupils to copy the sentences in their exercise books.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1313",
+          "b1314",
+          "b1315",
+          "b1316",
+          "b1317",
+          "b1318",
+          "b1319",
+          "b1320",
+          "b1321"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board (Yesterday I had a bad accident. We studied verbs last week.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write as many sentences as they can. Tell them to use the same sentences as the ones on the board, but change the past time markers. (Example: Last night I had a bad accident. We studied verbs last month.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a few minutes, ask pupils to work in pairs and compare and share their sentences with each other.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to read their sentences aloud. After each sentence, ask the rest of the class what past time marker they heard.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1322",
+          "b1323",
+          "b1324",
+          "b1325",
+          "b1326",
+          "b1327"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Review verbs in the simple past tense with the pupils. Say: I will say a verb and I want you to tell me the simple past tense of the verb. Say: play. Pupils Say: played. Say: make. Pupils Say: made. Say: see. Pupils Say: saw. Repeat with other verbs like watch, wash, study, read, go, look, walk.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the sentences below on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Something that happened yesterday",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Something that happened last Sunday",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Something that happened last term",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Something that happened 5 years ago",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and write 1 sentence for a, b, c and d.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to read their sentences aloud. After each sentence, ask the rest of the class which time marker and simple past tense verb they used.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1328",
+          "b1329",
+          "b1330",
+          "b1331",
+          "b1332",
+          "b1333",
+          "b1334",
+          "b1335",
+          "b1336",
+          "b1337"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to tell you all the past time markers they have used in the lesson. (Example answers: yesterday, the day before yesterday, last Sunday, last weekend, last week, two weeks ago, last year, five years ago)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look for past time markers in things that they read today. For example, textbooks, the newspaper, stories.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1338",
+          "b1339",
+          "b1340"
+        ]
+      }
+    ]
+  }
+}

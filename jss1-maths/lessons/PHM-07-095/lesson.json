@@ -1,0 +1,631 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-095",
+  "code": "PHM-07-095",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 95,
+  "title": "Finding Unknown Angles in Composite Shapes",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-095.png",
+    "alt": "A house-shaped figure made of a rectangle and an isosceles triangle, with right angles at the bottom, 40, 40 and 100 degrees in the triangle and 130 degrees at the two top corners."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify unknown angles in composite shapes involving rectangles, squares and triangles."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What composite shapes are",
+        "source": [
+          "b2119"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the previous lessons, you learned to find the measures of angles in squares, rectangles and triangles. In this lesson, you will find the angles of composite shapes."
+          },
+          {
+            "kind": "text",
+            "text": "Composite means made up of different parts. Composite shapes are made of other, smaller shapes."
+          },
+          {
+            "kind": "tip",
+            "text": "You already know all of the information you need to find angles in composite shapes. Today you will practise using your problem-solving skills."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1: angles E, A, H",
+        "source": [
+          "b2121",
+          "b2122",
+          "b2123",
+          "b2124",
+          "b2125",
+          "b2126"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The 5-sided shape below is EARTH. Find the measure of each of its angles."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image172.png",
+            "alt": "The 5-sided shape EARTH, made of rectangle EATH and triangle ART"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. EARTH is a composite shape made up of rectangle EATH and triangle ART. Find the angles of the smaller shapes and use them to find the angles of EARTH.",
+            "lines": [
+              "First, identify that $E=H=90°$. These are marked right angles.",
+              "The angle A is made up of smaller angles $90°$ and $40°$.",
+              "Add them to find the measure of angle A: $90°+40°=130°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1: angles T, R",
+        "source": [
+          "b2127",
+          "b2128",
+          "b2129",
+          "b2130"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "To find angles R and T, we need to first solve for the missing angles in the triangle.",
+            "lines": [
+              "It is isosceles, so the angle of the triangle at A is equal to the angle of the triangle at T.",
+              "The angle of the triangle at T is $40°$.",
+              "This gives us $T=90°+40°=130°$.",
+              "Find the measure of angle R using triangle ART: $R=180°-40°-40°=100°$",
+              "$R+40°+40°$ $=$ $180°$",
+              "$R+80°$ $=$ $180°$",
+              "$R$ $=$ $180°-80°$",
+              "$R$ $=$ $100°$",
+              "We have now found all of the angles of EARTH: $E=90°$, $A=130°$, $R=100°$, $T=130°, H=90°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2131",
+          "b2132",
+          "b2133",
+          "b2134",
+          "b2135",
+          "b2136",
+          "b2137",
+          "b2138"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the measure of angles A and T in triangle BAT."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image173.png",
+            "alt": "Triangle BAT split into 2 right-angled triangles by a dashed line"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Triangle BAT is a composite shape made up of 2 smaller right-angled triangles. We can solve for angle T using its right-angled triangle.",
+            "lines": [
+              "$T+90°+40°$ $=$ $180°$",
+              "$T+130°$ $=$ $180°$",
+              "$T$ $=$ $180°-130°$",
+              "$T$ $=$ $50°$",
+              "Now that we know the measures of B and T, we can solve for angle A in triangle BAT:",
+              "$A+60°+50°$ $=$ $180°$",
+              "$A+110°$ $=$ $180°$",
+              "$A$ $=$ $180°-110°$",
+              "$A$ $=$ $70°$",
+              "The answer is $T=50°$ and $A=70°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2140",
+          "b2141"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image174.png",
+            "alt": "Figure RAPI with a dashed line AD, right angles at A, P, I and D, and 30° at R"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find the measure of angles R, A, P, I and D in the figure below.",
+            "mode": "self-check",
+            "answerKey": "$R=30°$, $A=150°$, $P=90°$, $I=90°, D=180°$.",
+            "hint": "The dashed line AD cuts the figure into a triangle and a rectangle. Find the missing angle of the triangle at A first, then add the angles that sit side by side.",
+            "solution": [
+              "A composite shape is made of smaller shapes. The dashed line AD splits RAPI into triangle RAD and rectangle ADIP.",
+              "Angles P and I are marked with small squares, so $P=90°$ and $I=90°$. Angle R is marked: $R=30°$.",
+              "In triangle RAD, the angle at D is a right angle, $90°$. The 3 angles of a triangle add up to $180°$.",
+              "Angle RAD $=180°-30°-90°$. Work it out: $180-30-90=60$. So angle RAD is $60°$.",
+              "Angle A is made of angle RAD and the right angle DAP: $60+90=150$. So $A=150°$.",
+              "At D the two right angles sit side by side on the straight line RI: $90+90=180$. So $D=180°$.",
+              "So $R=30°$, $A=150°$, $P=90°$, $I=90°$, $D=180°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2142",
+          "b2143"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image175.png",
+            "alt": "Quadrilateral CRAB with a dashed line RB, 60° at C and 30° at A"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The quadrilateral shape below is CRAB. Find the measure of each of its angles.",
+            "mode": "self-check",
+            "answerKey": "$C=60°$, $R=120°$, $A=30°$, $B=150°$",
+            "hint": "The dashed line RB cuts CRAB into two right-angled triangles. Find the missing angle in each triangle, then add the angles that sit side by side at R and at B.",
+            "solution": [
+              "The dashed line RB splits CRAB into triangle CRB and triangle RAB. Both have a right angle, $90°$.",
+              "The 3 angles of a triangle add up to $180°$.",
+              "Triangle CRB: the angle at R is $180°-60°-90°$. Work it out: $180-60-90=30$. So it is $30°$.",
+              "Triangle RAB: the angle at B is $180°-30°-90°$. Work it out: $180-30-90=60$. So it is $60°$.",
+              "Angle R is $30°$ plus the right angle: $30+90=120$. So $R=120°$.",
+              "Angle B is the right angle plus $60°$: $90+60=150$. So $B=150°$.",
+              "Angles C and A are marked. So $C=60°$, $R=120°$, $A=30°$, $B=150°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2144",
+          "b2145"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image176.png",
+            "alt": "Quadrilateral PINK with two dashed lines, 38° at P and 45° inside the triangle at K"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "The quadrilateral below is PINK. Find the measure of each of its angles.",
+            "mode": "self-check",
+            "answerKey": "$P=38°$, $I=142°$, $N=45°$, $K=135°$",
+            "hint": "The two dashed lines cut PINK into a triangle, a rectangle and another triangle. Find the missing angle in each triangle, then add the angles that sit side by side.",
+            "solution": [
+              "The two dashed lines split PINK into a left triangle, a rectangle in the middle, and a right triangle.",
+              "The 3 angles of a triangle add up to $180°$. Each corner of a rectangle is $90°$.",
+              "Left triangle: the angles are $38°$ and $90°$. The angle at I is $180-38-90=52$, so it is $52°$.",
+              "Angle I is $52°$ plus the rectangle corner: $52+90=142$. So $I=142°$.",
+              "Right triangle: the angles are $45°$ at K and $90°$. The angle at N is $180-45-90=45$. So $N=45°$.",
+              "Angle K is the rectangle corner plus $45°$: $90+45=135$. So $K=135°$.",
+              "Angle P is marked. So $P=38°$, $I=142°$, $N=45°$, $K=135°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b2146",
+          "b2147"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image177.png",
+            "alt": "Triangle CAT with a dashed line from A to CT making right angles, 47° at A and 58° at T"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find the measures of angles C and A in triangle CAT.",
+            "mode": "self-check",
+            "answerKey": "$C=43°$, $A=79°$",
+            "hint": "The dashed line from A cuts CAT into two right-angled triangles. Find the missing angles in each one, and remember that angle A is made of two parts.",
+            "solution": [
+              "The dashed line from A meets CT at a right angle. It splits CAT into a left triangle and a right triangle.",
+              "The 3 angles of a triangle add up to $180°$.",
+              "Left triangle: the angles are $47°$ and $90°$. So $C=180°-47°-90°$. Work it out: $180-47-90=43$. So $C=43°$.",
+              "Right triangle: the angles are $58°$ and $90°$. The angle at A is $180-58-90=32$, so it is $32°$.",
+              "Angle A is made of the two parts: $47+32=79$. So $A=79°$.",
+              "Check the big triangle: $43+79+58=180$.",
+              "So $C=43°$ and $A=79°$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-095",
+    "title": "Find Unknown Angles in Composite Shapes",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to identify unknown angles in composite shapes involving rectangles, squares and triangles."
+    ],
+    "teachingAids": "None",
+    "preparation": "Draw the shape ABCDE, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the shape ABCDE on the board→",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the shape in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the shape in their own words. (Examples: it looks like a house, it is an equilateral triangle on top of a square)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This diagram has a square and an equilateral triangle. They share a side. We call this a composite shape.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to find unknown angles in composite shapes.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2596",
+          "b2597",
+          "b2598",
+          "b2599",
+          "b2600",
+          "b2601"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: composite shape",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: ‘Composite’ means made up of different parts. Composite shapes are made of other, smaller shapes.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You already know all of the information you need to find angles in composite shapes. Today you will practise using your problem solving skills.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The composite shape on the board has 5 angles: A, B, C, D, and E. Let’s find the measure of all of them. We can find some of them just by observing the shape.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the measure of angle C? (Answer: 90°)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the measure of angle D? (Answer: 90°)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at equilateral triangle ABE.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you know about the sides of an equilateral triangle?  (Answer: they are all equal)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The angles are also equal.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do the angles of the equilateral triangle add up to? (Answer: 180°)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think the angles of an equilateral triangle are?",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm and share their answers. Guide them to see that the angles are each 60 degrees, because $60+60+60=180$, or $3×60=180$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the angles inside the equilateral triangle as 60° →",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at angle E. Angle E is made from two smaller angles, one angle from the triangle and one angle from the square.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These smaller angles are both at point E, but we can give them different names to identify them. We name them according to the points at the end of each angle line.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  $∠AEB=60°$ and $∠BED=90°$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point out each of these angles on the diagram and make sure pupils understand.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we find the measure of angle E?",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find the measure of angle E, add together angle AEB and angle BED.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the measures of AEB and BED. (Answer: 60° and 90°)",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $E=60°+90°$",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to add the numbers and give the answer. ($E=60°+90°=150°$)",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process to find the measure of angle B. (Answer: $B=60°+90°=150°$)",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write down each of the angle measures (A, B, C, D, and E) in their exercise book. (Answers: $A=60°$, $B=150°$, $C=90°$, $D=90°$, $E=150°$)",
+            "label": "25.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2602",
+          "b2603",
+          "b2604",
+          "b2605",
+          "b2606",
+          "b2607",
+          "b2608",
+          "b2609",
+          "b2610",
+          "b2611",
+          "b2612",
+          "b2613",
+          "b2614",
+          "b2615",
+          "b2616",
+          "b2617",
+          "b2618",
+          "b2619",
+          "b2620",
+          "b2621",
+          "b2622",
+          "b2623",
+          "b2624",
+          "b2625",
+          "b2626",
+          "b2627"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the value of the lettered angles in the shape below, called MATHS.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear any misconceptions. For example, clarify that pupils should find the unknown angle in the triangle ($∠TAH$) before they can find A. They may be confused by angle H, but remind them that even a straight line can be measured in degrees.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different pair to stand and give the answer for each letter. (Answers: $M=90°$ $A=90°+60°=150°$ $T=30°$ $H=90°+90°=180°$ $S=90°$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2628",
+          "b2629",
+          "b2630",
+          "b2631",
+          "b2632"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the value of the lettered angles in the shapes below.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Assign 1 or 2 diagrams depending on the time remaining and level of your pupils.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around, check for understanding and clear misconceptions in their work. For example, remind pupils that the angles in triangle MAS (diagram a) are all 60 degrees because it’s an equilateral triangle.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answers for the angles in shape MANGOS.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: $M=60°$ $A=60°+90°=150°$ $N=60°+90°=150°$ $G=90°$ $O=30°+90°=120°$ $S=90°+60°=150°$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answers for the angles in shape ABCD. (Answers: $A=50°$ $B=30°+40°=70$ $C=60°$ $D=90°+90°=180°$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2633",
+          "b2634",
+          "b2635",
+          "b2636",
+          "b2637",
+          "b2638",
+          "b2639",
+          "b2640"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw a composite shape of their own using only rectangles, squares, and triangles.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check their drawings. Make sure they have a good understanding of composite shapes. The shapes should share sides. They may label the angles if they have time.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2641",
+          "b2642",
+          "b2643"
+        ]
+      }
+    ]
+  }
+}

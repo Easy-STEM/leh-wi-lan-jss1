@@ -1,0 +1,718 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-011",
+  "code": "PHL-07-011",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 11,
+  "title": "Meaning of Prose",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-011.png",
+    "alt": "Two pages: prose written in full lines across the page, and poetry in short lines such as Riding, riding from The Highwayman."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to define prose and differentiate between prose and other forms of writing."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What prose is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Prose** is the regular style of writing you use to communicate."
+          },
+          {
+            "kind": "text",
+            "text": "You read prose every day in letters, stories, text messages and newspapers."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What poetry is",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Poetry** is an expression of feelings and ideas. Poems can be easily identified by the way they sound and the way they look on the page."
+          },
+          {
+            "kind": "text",
+            "text": "Poems usually have different language and rhythm than prose. We can find poetry in poems and songs."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a poet is",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **poet** is someone who writes poetry. Poets use language and rhythm to create different images and feelings for the reader."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following poem aloud three times. Remember to practise voice modulation when you read aloud."
+          },
+          {
+            "kind": "text",
+            "text": "The Highwayman by Alfred Noyes"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "When the road is a ribbon of moonlight over the purple moor,",
+              "A highwayman comes riding,",
+              "Riding, riding",
+              "A highwayman comes riding, up to the old inn-door."
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "tip",
+            "text": "Note: A ‘moor’ is high, uncultivated land. A ‘highwayman’ is an old and historical word for a robber on a horse who took money and jewellery from people travelling on roads, especially at night."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following questions about the poem."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following questions about the poem: Which word is repeated four times in the poem?",
+            "mode": "choice",
+            "answerKey": "riding",
+            "choices": [
+              {
+                "text": "riding",
+                "correct": true,
+                "feedback": "Yes. ‘Riding’ is in line 2 once, line 3 twice and line 4 once: four times."
+              },
+              {
+                "text": "highwayman",
+                "correct": false,
+                "feedback": "Good try. ‘Highwayman’ is repeated, but count again: it is in only two lines."
+              },
+              {
+                "text": "road",
+                "correct": false,
+                "feedback": "Good try. ‘Road’ is only in the first line. Count the word that comes back in the other lines."
+              }
+            ],
+            "hint": "Read the poem line by line and count each word that comes back again and again. One word appears in every line except the first.",
+            "solution": [
+              "A word that is repeated is used again and again.",
+              "Count it in each line: ‘comes riding’ (1), ‘Riding, riding’ (2 and 3), ‘comes riding’ (4).",
+              "So the word repeated four times is ‘riding’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following questions about the poem: Which word in the poem rhymes with door?",
+            "mode": "choice",
+            "answerKey": "moor",
+            "choices": [
+              {
+                "text": "moor",
+                "correct": true,
+                "feedback": "Yes. ‘Moor’ and ‘door’ end with the same sound."
+              },
+              {
+                "text": "riding",
+                "correct": false,
+                "feedback": "Good try. ‘Riding’ ends lines 2 and 3, but its ending sound is not like ‘door’."
+              },
+              {
+                "text": "moonlight",
+                "correct": false,
+                "feedback": "Good try. ‘Moonlight’ does not end with the same sound as ‘door’. Rhyming words end with the same sound."
+              }
+            ],
+            "hint": "Words rhyme when their ends sound the same. Look at the last word of each line and say it aloud next to ‘door’.",
+            "solution": [
+              "Two words rhyme when their ending sounds are the same, like ‘cat’ and ‘hat’.",
+              "The last line ends with ‘inn-door’. Look at the last words of the other lines: ‘moor’, ‘riding’, ‘riding’.",
+              "‘Moor’ ends with the same sound as ‘door’.",
+              "So the word that rhymes with door is ‘moor’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following questions about the poem: What do you think the highwayman is riding? Why?",
+            "mode": "self-check",
+            "answerKey": "He is riding a horse because that is how highwaymen traveled.",
+            "hint": "Read the note under the poem. It says what a highwayman is and how he got around.",
+            "solution": [
+              "The question asks what he is riding and why you think so.",
+              "The poem says he ‘comes riding’ up to the inn-door.",
+              "The note says a highwayman is ‘a robber on a horse’.",
+              "Your words may be different. The answer key: He is riding a horse because that is how highwaymen traveled."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following questions about the poem: In the poem the road is compared to a ‘ribbon of moonlight’. Do you think this means he could or could not see the road?",
+            "mode": "choice",
+            "answerKey": "It means he could see it because moonlight allows us to see at night.",
+            "choices": [
+              {
+                "text": "It means he could see it because moonlight allows us to see at night.",
+                "correct": true,
+                "feedback": "Yes. The moon lights up the road like a bright ribbon, so he could see it."
+              },
+              {
+                "text": "It means he could not see it because it was night.",
+                "correct": false,
+                "feedback": "Good try. It was night, but the road is a ribbon of moonlight: the moon is shining on it."
+              },
+              {
+                "text": "It means he could not see it because the road was purple.",
+                "correct": false,
+                "feedback": "Good try. The moor is purple, not the road. The road is lit by moonlight."
+              }
+            ],
+            "hint": "Think about a road at night with a bright moon in the sky. Is it dark, or is there light on the road?",
+            "solution": [
+              "The road is compared to ‘a ribbon of moonlight’: the moon is shining on it, so the road looks like a long, bright ribbon.",
+              "Moonlight lets us see at night.",
+              "So: It means he could see it because moonlight allows us to see at night."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether the following are examples of prose or poetry."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Identify whether the following are examples of prose or poetry: The day was sparkling anew / Above a grand and joyous view",
+            "mode": "choice",
+            "answerKey": "1. Poetry",
+            "choices": [
+              {
+                "text": "Poetry",
+                "correct": true,
+                "feedback": "Yes. The two lines end in words that rhyme (‘anew’, ‘view’), and the language is not the regular style we use to communicate."
+              },
+              {
+                "text": "Prose",
+                "correct": false,
+                "feedback": "Good try. Prose is the regular style of writing, like a story or letter. These short lines rhyme and have rhythm."
+              }
+            ],
+            "hint": "Look at the ends of the two lines: ‘anew’ and ‘view’. Do they sound alike? Is this how you would write a letter or a news story?",
+            "solution": [
+              "**Prose** is the regular style of writing you use to communicate, as in letters, stories, text messages and newspapers. **Poetry** has different language and rhythm, and looks different on the page.",
+              "The two lines end in words that rhyme (‘anew’, ‘view’), and the language is not the regular style we use to communicate.",
+              "So it is poetry."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Identify whether the following are examples of prose or poetry: A small snake scared my sister while she did the dishes.",
+            "mode": "choice",
+            "answerKey": "2. Prose",
+            "choices": [
+              {
+                "text": "Prose",
+                "correct": true,
+                "feedback": "Yes. This is one ordinary sentence telling what happened, the regular style of writing you use to communicate, as in a story."
+              },
+              {
+                "text": "Poetry",
+                "correct": false,
+                "feedback": "Good try. Poetry uses special language and rhythm. This is an ordinary sentence telling what happened."
+              }
+            ],
+            "hint": "Is this how you would tell a friend what happened at home? Does it have rhythm or rhyme?",
+            "solution": [
+              "**Prose** is the regular style of writing you use to communicate, as in letters, stories, text messages and newspapers. **Poetry** has different language and rhythm, and looks different on the page.",
+              "This is one ordinary sentence telling what happened, the regular style of writing you use to communicate, as in a story.",
+              "So it is prose."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Identify whether the following are examples of prose or poetry: At 5:00 a.m. on Tuesday morning a robbery took place at the Corner Restaurant. The thieves made off with cash from the cash register.",
+            "mode": "choice",
+            "answerKey": "3. Prose",
+            "choices": [
+              {
+                "text": "Prose",
+                "correct": true,
+                "feedback": "Yes. It tells facts (the time, the day, the place, what was taken) in the regular style of a newspaper report."
+              },
+              {
+                "text": "Poetry",
+                "correct": false,
+                "feedback": "Good try. It gives facts like a newspaper report. Newspapers are written in prose."
+              }
+            ],
+            "hint": "Where might you read this: in a newspaper or in a song? Think about what kind of writing tells facts like the time and place.",
+            "solution": [
+              "**Prose** is the regular style of writing you use to communicate, as in letters, stories, text messages and newspapers. **Poetry** has different language and rhythm, and looks different on the page.",
+              "It tells facts (the time, the day, the place, what was taken) in the regular style of a newspaper report.",
+              "So it is prose."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Identify whether the following are examples of prose or poetry: The few leaves sat lonely on the tree, as the wind / – unforgiving – took their friends.",
+            "mode": "choice",
+            "answerKey": "4. Poetry",
+            "choices": [
+              {
+                "text": "Poetry",
+                "correct": true,
+                "feedback": "Yes. It uses special language to create a feeling: the leaves are ‘lonely’ and the wind ‘took their friends’. The lines are set out like a poem."
+              },
+              {
+                "text": "Prose",
+                "correct": false,
+                "feedback": "Good try. Leaves cannot really feel lonely. The writer uses special language to create a feeling, which poets do."
+              }
+            ],
+            "hint": "Read it aloud. The leaves ‘sat lonely’ and the wind ‘took their friends’. Is this the regular way we talk about leaves and wind?",
+            "solution": [
+              "**Prose** is the regular style of writing you use to communicate, as in letters, stories, text messages and newspapers. **Poetry** has different language and rhythm, and looks different on the page.",
+              "It uses special language to create a feeling: the leaves are ‘lonely’ and the wind ‘took their friends’. The lines are set out like a poem.",
+              "So it is poetry."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Identify whether the following are examples of prose or poetry: We ate in silence because father was so angry. No one dared say a word.",
+            "mode": "choice",
+            "answerKey": "5. Prose",
+            "choices": [
+              {
+                "text": "Prose",
+                "correct": true,
+                "feedback": "Yes. These are two ordinary sentences telling what happened at a meal, the regular style of a story."
+              },
+              {
+                "text": "Poetry",
+                "correct": false,
+                "feedback": "Good try. It is ordinary sentences that tell what happened, like a story. Stories are written in prose."
+              }
+            ],
+            "hint": "Is this how someone would tell you about a meal at home? Look for rhyme or rhythm.",
+            "solution": [
+              "**Prose** is the regular style of writing you use to communicate, as in letters, stories, text messages and newspapers. **Poetry** has different language and rhythm, and looks different on the page.",
+              "These are two ordinary sentences telling what happened at a meal, the regular style of a story.",
+              "So it is prose."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-011 Activity 2 Q3 answer key: ‘traveled’ is the American spelling; the British spelling is ‘travelled’. Kept as in the Word file.",
+      "PHL-07-011 Activity 3 Q1 and Q4: the lines of each poem are split in the Word file; the prompt joins them with ‘ / ’.",
+      "PHL-07-011 Activity 1 (reading aloud) has nothing to check in the answer key; the poem is shown with the note, and the questions follow in Activity 2."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-011",
+    "title": "Meaning of Prose",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to define prose and differentiate between prose and other forms of writing."
+    ],
+    "teachingAids": "1. Poem ‘The Highwayman’ at the end of the lesson plan\n2. Sentences",
+    "preparation": "1. Write the poem ‘The Highwayman’, at the end of the lesson plan, on the board.\n2. Write the sentences of poetry and prose in the Guided Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these 3 nouns on the board: football, school, Friday.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: How many sentences can you make with these 3 nouns? (Example answer: Abdou played football after school on Friday.) Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You have been writing prose. Prose is the kind of writing that we see in newspapers. It is everyday writing used to communicate.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn more about prose.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b440",
+          "b441",
+          "b442",
+          "b443",
+          "b444"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: Liverpool is in the race to sign Alexander Isak. He has already scored nine times for his club. He is only 17 years old.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class to read the sentences.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We call this kind of writing ‘prose’. Write the heading ‘Prose’ above the sentences.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this definition under the sentences: Prose is the normal style of writing used to communicate. We read prose in things like letters, stories and newspapers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you think of other examples where we might read prose? (Example answers: textbooks, emails, notices, essays)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the sentences and the definition of prose in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s look at some writing that is not prose. Listen carefully.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the poem on the board, The Highway Man, to pupils.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who knows what kind of writing this is? Give pupils a little time to answer. Tell them the answer if they don’t know. (Answer: poetry or a poem)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We know it is a poem because of how it sounds and how it looks on the page. In a poem, we choose words for their meaning and for their sound.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Poetry’ on the board. Read the poem to pupils again. Read slowly and clearly.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now read the poem with me.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the poem together as a class.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this definition under the heading ‘Poetry’: Poetry is an expression of feelings and ideas through especially chosen language and rhythm. We find poetry in poems and songs.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the heading and definition of poetry in their exercise books.",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b445",
+          "b446",
+          "b447",
+          "b448",
+          "b449",
+          "b450",
+          "b451",
+          "b452",
+          "b453",
+          "b454",
+          "b455",
+          "b456",
+          "b457",
+          "b458",
+          "b459",
+          "b460"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "While pupils are writing the definition of poetry in their exercise books, write these sentences on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a)  It was hot, sultry evening and everywhere was very quiet. A man was out walking his dog …"
+          },
+          {
+            "kind": "do",
+            "text": "b)  I knew a simple soldier boy"
+          },
+          {
+            "kind": "do",
+            "text": "Who grinned at life in empty joy …"
+          },
+          {
+            "kind": "do",
+            "text": "c)  I wandered lonely as a cloud"
+          },
+          {
+            "kind": "do",
+            "text": "That floats on high o’er dales and hills …"
+          },
+          {
+            "kind": "do",
+            "text": "d)  The accident happened at 6.00 a.m. on Monday morning in the city centre. Police were"
+          },
+          {
+            "kind": "do",
+            "text": "called to the scene of the accident. The car, a blue …"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and discuss which sentences are prose and which sentences are poetry. (Answer: prose - a, d, poetry - b, c)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to read a sentence aloud and then ask the class if it is prose or poetry.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b461",
+          "b462",
+          "b463",
+          "b464",
+          "b465",
+          "b466",
+          "b467",
+          "b468",
+          "b469",
+          "b470",
+          "b471"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "With a partner, ask pupils to add 1 or 2 sentences to the example of prose:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Liverpool is in the race to sign Alexander Isak. He has already scored nine times for his club. He is only 17 years old."
+          },
+          {
+            "kind": "do",
+            "text": "With a partner, ask pupils to add 2-4 lines to the poem, The Highwayman.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 1 or 2 pupils to read their sentences of prose.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 1 or 2 pupils to read their lines of poetry.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b472",
+          "b473",
+          "b474",
+          "b475",
+          "b476",
+          "b477",
+          "b478",
+          "b479"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is the difference between prose and poetry? Guide pupils to use the definitions in their exercise books or to use their own words. (Example answers: poetry is an expression of feelings and ideas, prose is the normal style of writing)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to give you an example of ‘prose’ and an example of ‘poetry’. They can use any of the examples from the lesson or their own examples. (Example answers: prose: newspaper, story, poetry: poem, song)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[POEM] The Highwayman by Alfred Noyes"
+          },
+          {
+            "kind": "do",
+            "text": "When the road is a ribbon of moonlight over the purple moor,"
+          },
+          {
+            "kind": "do",
+            "text": "A highwayman comes riding"
+          },
+          {
+            "kind": "do",
+            "text": "Riding, riding"
+          },
+          {
+            "kind": "do",
+            "text": "A highwayman comes riding, up to the old inn-door."
+          },
+          {
+            "kind": "do",
+            "text": "Note: A ‘moor’ is high, uncultivated land. A ‘highwayman’ is an old and historical word for a robber on a horse who took money and jewellery from people travelling on roads."
+          }
+        ],
+        "source": [
+          "b480",
+          "b481",
+          "b482",
+          "b483",
+          "b484",
+          "b485",
+          "b486",
+          "b487",
+          "b488"
+        ]
+      }
+    ]
+  }
+}

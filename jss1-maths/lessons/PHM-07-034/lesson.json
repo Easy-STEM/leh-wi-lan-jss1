@@ -1,0 +1,877 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-034",
+  "code": "PHM-07-034",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 34,
+  "title": "Estimation",
+  "theme": "Everyday Arithmetic",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-034.png",
+    "alt": "A number line from 2,000 to 3,000 with 2,420 rounded down to 2,000, and the estimate 4 × 2,420 ≈ 8,000."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Round numbers to find rough estimates before calculating.",
+      "2. Check answers by calculating."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What estimating means",
+        "source": [
+          "b1336"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we estimate an amount, we find the approximate value or quantity. We find something close to the answer, but not the exact answer."
+          },
+          {
+            "kind": "text",
+            "text": "We can often make a rough estimate of a calculation by rounding numbers first, then applying operations."
+          },
+          {
+            "kind": "tip",
+            "text": "Estimation is very useful in everyday life because it allows us to find amounts without using a calculator."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The approximately equal sign",
+        "source": [
+          "b1337"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The symbol $≈$ means is approximately equal to. It is used to show rounded or approximated numbers."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1339",
+          "b1340",
+          "b1341",
+          "b1342",
+          "b1343"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Estimate $4×2,420$ to the nearest thousand."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Round $2,420$ to the nearest thousand: $2,420≈2,000$",
+              "Step 2. Multiply: $4×2,000=8,000$",
+              "Therefore, $4×2,420≈8,000$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1344",
+          "b1345",
+          "b1346",
+          "b1347",
+          "b1348"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Estimate $514+391$ to the nearest hundred."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Round the numbers: $514≈500$ and $391≈400$",
+              "Step 2. Add: $500+400=900$",
+              "Therefore, $514+391≈900$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1349",
+          "b1350",
+          "b1351"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sia spends Le 29,500 per month on transportation. How much does she spend per year? Find a rough estimate."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "By rounding to the nearest ten thousand, we find that Sia spends around Le 30,000 per month on transportation.",
+              "Using this estimate, she spends $30,000×12=Le 360,000$ per year on transportation."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1352",
+          "b1353",
+          "b1354",
+          "b1355"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A budget for local councils was organised in 2015. A council requested $3,825,000$ Leones for a radio broadcast. Give at least three ways in which a newspaper might have reported this amount."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The newspaper could have reported an estimate. Possibilities include 4,000,000, 3,800,000, or 3,830,000 Leones.",
+              "These numbers can also be written 4 million, 3.8 million, and 3.83 million.",
+              "Newspapers often report large numbers in this way."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1356",
+          "b1357",
+          "b1358",
+          "b1359",
+          "b1360",
+          "b1361",
+          "b1362"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The monthly salary of a director of studies is $Le 794,306.00$ per month."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Find an estimate for the director’s monthly salary.",
+              "b. Use the estimate to find how much she makes in a year."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $Le 794,306.00≈Le 800,000.00$",
+              "b. There are 12 months in a year. Multiply her estimated monthly salary by 12 to estimate how much she makes in a year:",
+              "$Le 800,000×12=Le 9,600,000.00$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b1363",
+          "b1364",
+          "b1365",
+          "b1366"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Use a calculator to find the value of $\\frac{3.967×0.0992}{2.06}$.",
+              "b. Check your result by making a rough estimate."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "a. $\\frac{3.967×0.0992}{2.06}$",
+              "$=\\frac{0.3935264}{2.06}$ (Multiply the numerator)",
+              "$=0.191032$ (Divide (rounded to 6 decimal places))",
+              "b. $\\frac{3.967×0.0992}{2.06}$",
+              "$=\\frac{4×0.1}{2}$ (Use rough estimates of the numbers)",
+              "$=\\frac{0.4}{2}$ (Multiply and simplify)",
+              "$=0.2$",
+              "The answer to b is near the answer to a. It is a good estimate."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1368"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Estimate $34,980-15,420$ to the nearest thousand.",
+            "mode": "choice",
+            "answerKey": "20,000",
+            "choices": [
+              {
+                "text": "20,000",
+                "correct": true,
+                "feedback": "Yes. Round each number to the nearest thousand first, then subtract."
+              },
+              {
+                "text": "19,560",
+                "correct": false,
+                "feedback": "Good try. That is the exact answer. To estimate, round each number to the nearest thousand first, then subtract."
+              },
+              {
+                "text": "19,000",
+                "correct": false,
+                "feedback": "Good try. 34,980 is nearer to 35,000 than to 34,000. Round each number to the nearest thousand again."
+              }
+            ],
+            "hint": "Round each number to the nearest thousand first. Look at the hundreds digit: 5 or more rounds up, 4 or less rounds down.",
+            "solution": [
+              "To estimate, round each number first, then do the sum with the rounded numbers.",
+              "To round to the nearest thousand, look at the hundreds digit. If it is 5 or more, round up. If it is 4 or less, round down.",
+              "$34,980$: the hundreds digit is 9, so round up to $35,000$.",
+              "$15,420$: the hundreds digit is 4, so round down to $15,000$.",
+              "Subtract the rounded numbers: $35,000-15,000=20,000$.",
+              "So the estimate is 20,000. The exact answer, 19,560, is not an estimate."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1369"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Estimate $221+592$ to the nearest hundred.",
+            "mode": "choice",
+            "answerKey": "800",
+            "choices": [
+              {
+                "text": "800",
+                "correct": true,
+                "feedback": "Yes. Round each number to the nearest hundred first, then add."
+              },
+              {
+                "text": "813",
+                "correct": false,
+                "feedback": "Good try. That is the exact answer. To estimate, round each number to the nearest hundred first, then add."
+              },
+              {
+                "text": "700",
+                "correct": false,
+                "feedback": "Good try. 592 is nearer to 600 than to 500. Round each number to the nearest hundred again."
+              }
+            ],
+            "hint": "Round each number to the nearest hundred before you add. Look at the tens digit to decide whether to round up or down.",
+            "solution": [
+              "To estimate, round each number first, then do the sum with the rounded numbers.",
+              "To round to the nearest hundred, look at the tens digit. If it is 5 or more, round up. If it is 4 or less, round down.",
+              "$221$: the tens digit is 2, so round down to $200$.",
+              "$592$: the tens digit is 9, so round up to $600$.",
+              "Add the rounded numbers: $200+600=800$.",
+              "So the estimate is 800. The exact answer, 813, is not an estimate."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1370",
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below gives the estimated population of 5 districts of Sierra Leone in 2012."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "District",
+                "Population",
+                "Estimated Population"
+              ],
+              [
+                "Kailahun",
+                "525,372",
+                ""
+              ],
+              [
+                "Kenema",
+                "609,873",
+                ""
+              ],
+              [
+                "Kono",
+                "505,767",
+                ""
+              ],
+              [
+                "Kambia",
+                "343,686",
+                ""
+              ],
+              [
+                "Koinadugu",
+                "408,097",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Round the populations to the nearest hundred thousand and complete the table. Use the rounded figures to answer the following questions.",
+            "mode": "self-check",
+            "answerKey": "District | Population | Estimated Population\nKailahun | 525,372 | 500,000\nKenema | 609,873 | 600,000\nKono | 505,767 | 500,000\nKambia | 343,686 | 300,000\nKoinadugu | 408,097 | 400,000",
+            "hint": "For the nearest hundred thousand, look at the ten thousands digit (the second digit of a 6-digit number). If it is 5 or more, round up; if not, round down.",
+            "solution": [
+              "To round to the nearest hundred thousand, look at the ten thousands digit. If it is 5 or more, round up. If it is 4 or less, round down.",
+              "Kailahun $525,372$: the ten thousands digit is 2, so round down to $500,000$.",
+              "Kenema $609,873$: the ten thousands digit is 0, so round down to $600,000$.",
+              "Kono $505,767$: the ten thousands digit is 0, so round down to $500,000$.",
+              "Kambia $343,686$: the ten thousands digit is 4, so round down to $300,000$.",
+              "Koinadugu $408,097$: the ten thousands digit is 0, so round down to $400,000$.",
+              "Write these in the Estimated Population column. Compare your table with the answer."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "What is the approximate population difference between the districts with the highest and lowest populations?",
+            "mode": "choice",
+            "answerKey": "300,000",
+            "choices": [
+              {
+                "text": "300,000",
+                "correct": true,
+                "feedback": "Yes. Use the rounded figures: the highest is Kenema with 600,000 and the lowest is Kambia with 300,000. Subtract to find the difference."
+              },
+              {
+                "text": "266,187",
+                "correct": false,
+                "feedback": "Good try. That uses the exact populations. The question asks you to use the rounded figures."
+              },
+              {
+                "text": "100,000",
+                "correct": false,
+                "feedback": "Good try. Check which district has the lowest population. Kambia has the lowest, not Kono or Kailahun."
+              }
+            ],
+            "hint": "Use your rounded figures from the table. Find the biggest and the smallest, then subtract.",
+            "solution": [
+              "Use the rounded populations from the table.",
+              "The highest is Kenema with $600,000$. The lowest is Kambia with $300,000$.",
+              "\"Difference\" means subtract the smaller from the larger: $600,000-300,000=300,000$.",
+              "So the approximate difference is 300,000. The number 266,187 is the exact difference, not an estimate."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "What is the approximate total population of the 5 districts?",
+            "mode": "choice",
+            "answerKey": "2,300,000",
+            "choices": [
+              {
+                "text": "2,300,000",
+                "correct": true,
+                "feedback": "Yes. Add the 5 rounded figures to find the approximate total."
+              },
+              {
+                "text": "2,392,795",
+                "correct": false,
+                "feedback": "Good try. That is the total of the exact populations. The question asks you to use the rounded figures."
+              },
+              {
+                "text": "1,900,000",
+                "correct": false,
+                "feedback": "Good try. It looks like one district was left out. Add all 5 rounded figures."
+              }
+            ],
+            "hint": "Add the five rounded figures. It is easier to add the hundred thousands as small numbers, such as 5 + 6 + ..., then put the zeros back.",
+            "solution": [
+              "\"Total\" means add them all. Use the rounded populations from the table.",
+              "Count in hundred thousands: $5+6+5+3+4=23$ hundred thousands.",
+              "In full: $500,000+600,000+500,000+300,000+400,000=2,300,000$.",
+              "So the approximate total is 2,300,000."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1375"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "A pupil writes 9 words on each line of writing. His exercise book has 29 lines in each page. Approximately how many words can he write on the page?",
+            "mode": "self-check",
+            "answerKey": "There are different possible answers based on how you estimate: $10×29=290$ words or $10×30=300$ words",
+            "hint": "Round 9 to the nearest ten so it is easy to multiply. You may also round the 29 lines to the nearest ten.",
+            "solution": [
+              "\"Approximately\" means you can round the numbers to make the sum easy.",
+              "9 words on each line is close to 10. Round 9 up to $10$.",
+              "Words on a page = words on each line times number of lines.",
+              "Keep 29 lines: $10\\times29=290$ words.",
+              "Or round 29 up to 30 as well: $10\\times30=300$ words.",
+              "Both are good estimates: about 290 or about 300 words."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1376"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "A petty trader makes Le 61,250.00 each day. If she works 5 days in a week, approximately how much money does she make each week? Estimate to the nearest ten thousand.",
+            "mode": "choice",
+            "answerKey": "$Le60,000×5=Le300,000.00$",
+            "choices": [
+              {
+                "text": "Le 300,000.00",
+                "correct": true,
+                "feedback": "Yes. Round Le 61,250.00 to the nearest ten thousand first, then multiply by 5."
+              },
+              {
+                "text": "Le 306,250.00",
+                "correct": false,
+                "feedback": "Good try. That is the exact amount. To estimate, round to the nearest ten thousand first, then multiply."
+              },
+              {
+                "text": "Le 350,000.00",
+                "correct": false,
+                "feedback": "Good try. Le 61,250.00 is nearer to Le 60,000.00 than to Le 70,000.00. Round first, then multiply by 5."
+              }
+            ],
+            "hint": "Round the money each day to the nearest ten thousand. Then multiply by the number of days she works.",
+            "solution": [
+              "To estimate, round first, then work out the sum with the rounded number.",
+              "To round to the nearest ten thousand, look at the thousands digit. If it is 5 or more, round up. If it is 4 or less, round down.",
+              "Le 61,250.00: the thousands digit is 1, so round down to Le 60,000.00.",
+              "She works 5 days, so multiply: $60,000\\times5=300,000$.",
+              "So she makes about Le 300,000.00 each week. Le 306,250.00 is the exact amount, not an estimate."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-034 Practice 3: the handbook says the 5 districts are 'in the eastern part of Sierra Leone'; this is wrong, as Kambia and Koinadugu are in the North. It should be '5 districts of Sierra Leone'. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-034",
+    "title": "Estimation",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Round numbers to find rough estimates before calculating.",
+      "2. Check answers by calculating."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a few numbers on the board: 315  16,348    2196",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask questions about place value and call on different pupils to stand and give the answer. For example:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the place value of 3 in 315? (Answer: 3 in 315 is 3 Hundreds).",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the place value of 6 in 16,348? (Answer: 6 in 16,348 is 6 Thousands).",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to practise rounding numbers. We will use rounded numbers to find rough estimates for calculations.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1593",
+          "b1594",
+          "b1595",
+          "b1596",
+          "b1597",
+          "b1598"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $308+1369$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can solve this problem by adding the two numbers together. It could take us a few minutes. We can save time and find an estimate by rounding the numbers and adding those together.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s round both of the numbers on the board to the nearest Tens place.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come to the board and round the 2 numbers to the nearest Tens place. Ask all other pupils to do the task in their exercise books. (Answer: $310+1370$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to add the two numbers on the board. Ask all other pupils to do the task in their exercise books. (Answer: $310+1370=1680$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 1,680 is an estimation for the answer to the addition problem $308+1369$.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $308+1369≈1680$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This symbol looks like a curvy equals sign. It means ‘is approximately equal to.’",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come to the board and round the 2 numbers to the nearest hundreds place. Ask all other pupils to do the task in their exercise books. (Answer: $300+1400$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can anyone solve this problem without writing?",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers. Guide them to understand that they can simply add the 3 and 14 and write the same 2 zeros after their answer.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 3 hundreds plus 14 hundreds equals 17 hundreds because 3 plus 14 gives us 17.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $300+1400=1700$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 1700 is another estimation for the answer to the addition problem $308+1369$. If we round to a high enough place value, we get a math problem that we can solve mentally. This means we can estimate an answer very quickly.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $308+1369≈1700$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to add the two original numbers in their exercise books.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board:$308+1369=1677$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer and the two estimated answers together: 1680   1700  1677",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they notice about the 3 numbers and allow them to share their ideas.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The first two numbers are what we get when we round the answer to the Tens and Hundreds places.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 1 addition and 1 subtraction problem on the board:",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Estimate 237 + 568 to the nearest hundred",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Estimate 6719 – 4312 to the nearest thousand",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Solve each problem with the pupils. Guide them to round each number and estimate the sum or difference mentally:",
+            "label": "22.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1599",
+          "b1600",
+          "b1601",
+          "b1602",
+          "b1603",
+          "b1604",
+          "b1605",
+          "b1606",
+          "b1607",
+          "b1608",
+          "b1609",
+          "b1610",
+          "b1611",
+          "b1612",
+          "b1613",
+          "b1614",
+          "b1615",
+          "b1616",
+          "b1617",
+          "b1618",
+          "b1619",
+          "b1620",
+          "b1621",
+          "b1622",
+          "b1623"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: (a) Round 419865 to the nearest Ten Thousands place (b) Estimate 5706 – 1973 to the nearest Thousands place.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems with their seatmates.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask representatives from 2 seats to solve each problem on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) 420,000;   (b) 6000 – 2000 = 4000)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare the answer on the board with the answer you got.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1624",
+          "b1625",
+          "b1626",
+          "b1627",
+          "b1628",
+          "b1629",
+          "b1630"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board: (a) Round 63,194 to nearest Thousands; (b) Estimate 828 + 43 to the nearest Tens place (c) Estimate 23,489 – 2373 to the nearest Thousands place.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually. They may discuss with their seatmates if needed.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to solve the problems on the board. (Answer: (a) 63,000 (b) 870 (c) 21,000)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare your answers with the answers on the board.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1631",
+          "b1632",
+          "b1633",
+          "b1634",
+          "b1635"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a few addition problems on the board with rounded numbers. For example: (a) $500+1100$ (b) $23,000+6000$ (c) $780-120$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve them mentally as quickly as they can. Ask them to write down the answers and raise their hands when they’re finished.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answers. (Answers: (a) 1600 (b) 29,000 (c) 660)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Write a few estimation problems, for example: (a) Round 1678 to nearest Tens place (b) Estimate 6032 – 4684 to the nearest Thousands place. (Answers: (a) 1680 (b) 1000)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1636",
+          "b1637",
+          "b1638",
+          "b1639",
+          "b1640"
+        ]
+      }
+    ]
+  }
+}

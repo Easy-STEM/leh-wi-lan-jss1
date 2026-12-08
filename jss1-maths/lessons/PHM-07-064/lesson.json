@@ -1,0 +1,934 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-064",
+  "code": "PHM-07-064",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 64,
+  "title": "Division of Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-064.png",
+    "alt": "Twelve negative counters shared into 3 equal groups of 4, showing -12 divided by 3 = -4."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to divide any two positive or negative integers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Rules for dividing integers",
+        "source": [
+          "b843",
+          "b844"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve division problems with positive and negative numbers."
+          },
+          {
+            "kind": "text",
+            "text": "The rules in dividing integers are the same as in multiplying integers."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive $÷$ Positive = Positive",
+                "$(+)÷(+)=+$"
+              ],
+              [
+                "Negative $÷$ Negative = Positive",
+                "$(-)÷(-)=+$"
+              ],
+              [
+                "Positive $÷$ Negative = Negative",
+                "$(+)÷(-)=-$"
+              ],
+              [
+                "Negative $÷$ Positive = Negative",
+                "$(-)÷(+)=-$"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Same or different signs",
+        "source": [
+          "b845"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we divide integers with the same sign, we get a positive quotient."
+          },
+          {
+            "kind": "text",
+            "text": "When we divide integers with different sign we get a negative quotient."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use multiplication facts",
+        "source": [
+          "b846"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Try to solve division problems on your own using multiplication facts that you know."
+          },
+          {
+            "kind": "tip",
+            "text": "If you need help, use the multiplication table in the previous lesson to divide."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b848",
+          "b849",
+          "b850",
+          "b851",
+          "b852",
+          "b853",
+          "b854",
+          "b855",
+          "b856",
+          "b857"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide the following numbers: a. $(-21)÷(-7)$, b. $\\frac{-40}{-8}$, c. $(-25)÷(-5)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Each problem is division of 2 negative integers.",
+              "Use the rule $(-)÷(-)=+$. The answers will all be positive.",
+              "Remember that fractions are the same as division, so $\\frac{-40}{-8}=-40÷-8$.",
+              "a. $(-21)÷(-7)=3$",
+              "b. $\\frac{-40}{-8}=5$",
+              "c. $(-25)÷(-5)=5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b858",
+          "b859",
+          "b860",
+          "b861",
+          "b862",
+          "b863",
+          "b864",
+          "b865",
+          "b866",
+          "b867",
+          "b868"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide the following numbers: a. $(-60)÷3$, b. $6÷(-3)$, c. $(-10)÷10$, d. $48÷(-8)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Each problem is division of a positive and negative integer.",
+              "Use the rules $(+)÷(-)=-$ and $(-)÷(+)=-$. The answers will all be negative.",
+              "a. $(-60)÷3=-20$",
+              "b. $6÷(-3)=-2$",
+              "c. $(-10)÷10=-1$",
+              "d. $48÷(-8)=-6$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b870",
+          "b871"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide the numbers."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Divide the numbers: $-45÷9$",
+            "mode": "choice",
+            "answerKey": "$-5$",
+            "choices": [
+              {
+                "text": "$-5$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the quotient is negative: $(-)÷(+)=-$."
+              },
+              {
+                "text": "$5$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with different signs we get a negative quotient."
+              },
+              {
+                "text": "$-36$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Divide instead, using the multiplication facts you know."
+              }
+            ],
+            "hint": "Ask yourself: 9 times what number makes 45? Then look at the two signs to decide if the answer is positive or negative.",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $45÷9=5$, because $9×5=45$.",
+              "$-45$ is negative and 9 is positive. The signs are different.",
+              "Different signs give a negative quotient: $-45÷9=-5$.",
+              "The answer is $-5$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b872"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Divide the numbers: $-30÷(-5)$",
+            "mode": "choice",
+            "answerKey": "$6$",
+            "choices": [
+              {
+                "text": "$6$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the quotient is positive: $(-)÷(-)=+$."
+              },
+              {
+                "text": "$-6$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with the same sign, we get a positive quotient."
+              },
+              {
+                "text": "$150$",
+                "correct": false,
+                "feedback": "Good try. This multiplies the numbers. Divide instead."
+              }
+            ],
+            "hint": "Ask: 5 times what number makes 30? Then remember that two signs that are the same give a positive answer.",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $30÷5=6$, because $5×6=30$.",
+              "$-30$ and $-5$ are both negative. The signs are the same.",
+              "Same signs give a positive quotient: $-30÷(-5)=6$.",
+              "The answer is $6$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b873"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Divide the numbers: $32÷(-4)$",
+            "mode": "choice",
+            "answerKey": "$-8$",
+            "choices": [
+              {
+                "text": "$-8$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the quotient is negative: $(+)÷(-)=-$."
+              },
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with different signs we get a negative quotient."
+              },
+              {
+                "text": "$-128$",
+                "correct": false,
+                "feedback": "Good try. This multiplies the numbers. Divide instead."
+              }
+            ],
+            "hint": "Ask: 4 times what number makes 32? Then compare the two signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $32÷4=8$, because $4×8=32$.",
+              "32 is positive and $-4$ is negative. The signs are different.",
+              "Different signs give a negative quotient: $32÷(-4)=-8$.",
+              "The answer is $-8$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b874"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Divide the numbers: $-14÷(-7)$",
+            "mode": "choice",
+            "answerKey": "$2$",
+            "choices": [
+              {
+                "text": "$2$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the quotient is positive: $(-)÷(-)=+$."
+              },
+              {
+                "text": "$-2$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with the same sign, we get a positive quotient."
+              },
+              {
+                "text": "$-7$",
+                "correct": false,
+                "feedback": "Good try. Divide 14 by 7, then give the correct sign."
+              }
+            ],
+            "hint": "Ask: 7 times what number makes 14? Then decide the sign: same signs or different signs?",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $14÷7=2$, because $7×2=14$.",
+              "$-14$ and $-7$ are both negative. The signs are the same.",
+              "Same signs give a positive quotient: $-14÷(-7)=2$.",
+              "The answer is $2$. It is not $-2$: same signs give a positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b875"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Divide the numbers: $\\frac{-1}{1}$",
+            "mode": "choice",
+            "answerKey": "$-1$",
+            "choices": [
+              {
+                "text": "$-1$",
+                "correct": true,
+                "feedback": "Yes. Fractions are the same as division. The signs are different, so the quotient is negative."
+              },
+              {
+                "text": "$1$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with different signs we get a negative quotient."
+              },
+              {
+                "text": "$0$",
+                "correct": false,
+                "feedback": "Good try. A fraction is a division, not a subtraction. Divide the numerator by the denominator."
+              }
+            ],
+            "hint": "A fraction bar means divide the top number by the bottom number. Divide the sizes first, then decide the sign from the two signs.",
+            "solution": [
+              "A fraction is a division: $\\frac{-1}{1}$ means $-1÷1$.",
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $1÷1=1$.",
+              "$-1$ is negative and 1 is positive. The signs are different.",
+              "Different signs give a negative quotient: $-1÷1=-1$.",
+              "The answer is $-1$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b876"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Divide the numbers: $-320÷10$",
+            "mode": "choice",
+            "answerKey": "$-32$",
+            "choices": [
+              {
+                "text": "$-32$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the quotient is negative: $(-)÷(+)=-$."
+              },
+              {
+                "text": "$32$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with different signs we get a negative quotient."
+              },
+              {
+                "text": "$-3,200$",
+                "correct": false,
+                "feedback": "Good try. This multiplies by 10. Divide by 10 instead."
+              }
+            ],
+            "hint": "To divide by ten, take one zero off the end of the number. Then decide the sign.",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $320÷10=32$, because $10×32=320$.",
+              "$-320$ is negative and 10 is positive. The signs are different.",
+              "Different signs give a negative quotient: $-320÷10=-32$.",
+              "The answer is $-32$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b877"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Divide the numbers: $\\frac{400}{-20}$",
+            "mode": "choice",
+            "answerKey": "$-20$",
+            "choices": [
+              {
+                "text": "$-20$",
+                "correct": true,
+                "feedback": "Yes. Fractions are the same as division. The signs are different, so the quotient is negative."
+              },
+              {
+                "text": "$20$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with different signs we get a negative quotient."
+              },
+              {
+                "text": "$-2$",
+                "correct": false,
+                "feedback": "Good try. Check the zeros: how many 20’s make 400?"
+              }
+            ],
+            "hint": "A fraction bar means divide. Try $40÷2$ to help with the sizes, since $400÷20$ gives the same answer. Then decide the sign.",
+            "solution": [
+              "A fraction is a division: $\\frac{400}{-20}$ means $400÷(-20)$.",
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs. Take one zero off both numbers: $400÷20$ is the same as $40÷2$.",
+              "$40÷2=20$, because $2×20=40$.",
+              "400 is positive and $-20$ is negative. The signs are different, so the quotient is negative.",
+              "The answer is $-20$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b878"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Divide the numbers: $9÷(-3)$",
+            "mode": "choice",
+            "answerKey": "$-3$",
+            "choices": [
+              {
+                "text": "$-3$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the quotient is negative: $(+)÷(-)=-$."
+              },
+              {
+                "text": "$3$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with different signs we get a negative quotient."
+              },
+              {
+                "text": "$-27$",
+                "correct": false,
+                "feedback": "Good try. This multiplies the numbers. Divide instead."
+              }
+            ],
+            "hint": "Ask: 3 times what number makes 9? Then compare the two signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $9÷3=3$, because $3×3=9$.",
+              "9 is positive and $-3$ is negative. The signs are different.",
+              "Different signs give a negative quotient: $9÷(-3)=-3$.",
+              "The answer is $-3$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b879"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Divide the numbers: $-16÷(-8)$",
+            "mode": "choice",
+            "answerKey": "$2$",
+            "choices": [
+              {
+                "text": "$2$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the quotient is positive: $(-)÷(-)=+$."
+              },
+              {
+                "text": "$-2$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with the same sign, we get a positive quotient."
+              },
+              {
+                "text": "$128$",
+                "correct": false,
+                "feedback": "Good try. This multiplies the numbers. Divide instead."
+              }
+            ],
+            "hint": "Ask: 8 times what number makes 16? Then decide the sign: same signs or different signs?",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $16÷8=2$, because $8×2=16$.",
+              "$-16$ and $-8$ are both negative. The signs are the same.",
+              "Same signs give a positive quotient: $-16÷(-8)=2$.",
+              "The answer is $2$. It is not $128$: that multiplies instead of dividing."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 10",
+        "source": [
+          "b880"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Divide the numbers: $-500÷(-10)$",
+            "mode": "choice",
+            "answerKey": "$50$",
+            "choices": [
+              {
+                "text": "$50$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the quotient is positive: $(-)÷(-)=+$."
+              },
+              {
+                "text": "$-50$",
+                "correct": false,
+                "feedback": "Good try. When we divide integers with the same sign, we get a positive quotient."
+              },
+              {
+                "text": "$5$",
+                "correct": false,
+                "feedback": "Good try. Check the zeros: how many 10’s make 500?"
+              }
+            ],
+            "hint": "To divide by ten, take one zero off the end of the number. Then look at the two signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the quotient (the answer to a division) is positive. When they have different signs, the quotient is negative.",
+              "Divide the sizes without the signs: $500÷10=50$, because $10×50=500$.",
+              "$-500$ and $-10$ are both negative. The signs are the same.",
+              "Same signs give a positive quotient: $-500÷(-10)=50$.",
+              "The answer is $50$. It is not $5$: dividing by 10 takes off only one zero."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-064 Example 2a: the handbook prints \"$(-60)÷3=-$20\" with the 20 outside the maths; it should be $(-60)÷3=-20$. Corrected.",
+      "PHM-07-064 Practice 10: the handbook prints \"$-500÷(-10$)\" with the closing bracket outside the maths; it should be $-500÷(-10)$. Corrected."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-064",
+    "title": "Division of Integers",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to divide any two positive or negative integers."
+    ],
+    "teachingAids": "Problems",
+    "preparation": "Write the problems, in the Guided Practice Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What product do we get when we multiply integers of the same sign?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: a positive product)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What product do we get when we multiply a positive and negative integer?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: a negative product)"
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: $(a)-6×(-4) (b)8×(-3)$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems in their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 other pupils to each say the answer of the problems 1 at a time. (Answers: (a) $24$ (b) $-24$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to learn how to divide positive and negative integers.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b932",
+          "b933",
+          "b934",
+          "b935",
+          "b936",
+          "b937",
+          "b938",
+          "b939",
+          "b940"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The rules in dividing integers are the same as in multiply integers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we divide integers with the same sign we get a positive quotient. When we divide integers with different sign we get a negative quotient.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: $(a) (-36)÷(-4) (b) (-36)÷(4)$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the integers in the first problem.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Negative integers or integers with the same sign)."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What did I explain earlier about dividing integers with the same sign? (Answer: We get a positive quotient).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you notice about the 2 problems? (Answer: they have the same numbers; the first problem has 2 negative integers; the second problem has 1 negative integer and 1 positive integer).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What happens when we divide integers with different signs? (Answer: the quotient is always a negative integer.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answers in their exercise books.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 different pupils to say the answers. (Answers: (a) $9$   (b) $-9$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: $\\frac{-42}{6}$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that the line between the 2 integers represents division.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the integers in the problem on the board.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: A positive and a negative integer or integers with different signs)."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What sign will the quotient have? (Answer: negative)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answer in their exercise books.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to say the answer to the problem. (Answer: $=-7$)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the rules on the board and tell pupils to remember these:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "positive $÷$ positive = positive    negative $÷$ negative = positive"
+          },
+          {
+            "kind": "do",
+            "text": "positive $÷$ negative = negative    negative $÷$ positive = negative"
+          }
+        ],
+        "source": [
+          "b941",
+          "b942",
+          "b943",
+          "b944",
+          "b945",
+          "b946",
+          "b947",
+          "b948",
+          "b949",
+          "b950",
+          "b951",
+          "b952",
+          "b953",
+          "b954",
+          "b955",
+          "b956",
+          "b957",
+          "b958",
+          "b959",
+          "b960",
+          "b961"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these problems on the board:  $(a) (-20)÷(+4) (b) 350÷(-7)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss the problem in pairs and solve them.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and check for understanding and clear any misconception. Remind pupils to follow the usual division rules, and just write the correct sign on the quotient. They can use long division to solve question (b).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each solve the problems on the board 1 at a time. (Answers: (a) -5 (b) -50)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare the answers on the board with the answers they got.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b962",
+          "b963",
+          "b964",
+          "b965",
+          "b966",
+          "b967"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(a) $(+28)÷(+4)$     (b) $(-49)÷7$    (c) $(-1500)÷(-10)$  (d) $(+550)÷(-11)$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem on the board individually in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 different pupils to come write the answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) 7; (b) -7 (c) 150 (d) -50)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare the answers on the board with the answers in their exercise books.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b968",
+          "b969",
+          "b970",
+          "b971",
+          "b972",
+          "b973",
+          "b974"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to revise the rules in adding, subtracting, multiplying and dividing integers with same sign and different signs. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What do we do to add integers with negative signs? (Answer: Add the numbers and use a negative sign on the sum)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What do we do to multiply a negative and positive integer? (Answer: Multiply the numbers and use a negative sign on the product)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What do we do to divide two negative integers? (Answer: Divide the numbers and let the product be positive)",
+            "label": "c.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b975",
+          "b976",
+          "b977",
+          "b978",
+          "b979"
+        ]
+      }
+    ]
+  }
+}

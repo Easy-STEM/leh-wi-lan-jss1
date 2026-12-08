@@ -1,0 +1,872 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-082",
+  "code": "PHM-07-082",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 82,
+  "title": "Circumference of Circles",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-082.png",
+    "alt": "A circle with a thick gold edge and a radius of 21 cm, next to C = 2πr and C = 132 cm."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the circumference of a circle using the formula $(C=2πr)$."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The circumference formula",
+        "source": [
+          "b1611"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The circumference is the distance around a circle, or its perimeter."
+          },
+          {
+            "kind": "tip",
+            "text": "The circumference of a circle is given by the formula $C=2πr$ where $r$ is the radius of the circle."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What pi is",
+        "source": [
+          "b1612",
+          "b1613"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The $π$ symbol in the formula is called ‘pi’ and it is a constant number that never changes."
+          },
+          {
+            "kind": "text",
+            "text": "If we write pi as a decimal, it will be very long. We won’t find the end of it. We have a fraction and a rounded off decimal that we use in this formula to give us an approximate value for pi."
+          },
+          {
+            "kind": "tip",
+            "text": "Pi is approximately$π≈\\frac{22}{7}≈3.14$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Which value of pi",
+        "source": [
+          "b1614"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You will often be told which estimated value of pi to use to solve a problem, the fraction or the decimal."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1616",
+          "b1617",
+          "b1618"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the circumference of a circle whose radius is 21 cm. Take $π=\\frac{22}{7}$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Substitute $r=21 cm$ and $π=\\frac{22}{7}$ into the formula for circumference:",
+            "lines": [
+              "$C$ $=$ $2πr$ Formula",
+              "$=$ $2×\\frac{22}{7}×21$ Substitute values",
+              "$=$ $2×22×3$ Cancel 7",
+              "$=$ $132$ cm",
+              "The circumference of the circle is $132$ cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1619",
+          "b1620",
+          "b1621"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The radius of a circle is 7 cm. What is the length of its circumference? Take $π=\\frac{22}{7}$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$C$ $=$ $2πr$ Formula",
+              "$=$ $2×\\frac{22}{7}×7$ Substitute values",
+              "$=$ $2×22$ Cancel 7",
+              "$=$ $44$cm"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1622",
+          "b1623",
+          "b1624",
+          "b1625",
+          "b1626",
+          "b1627",
+          "b1628",
+          "b1629"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the circumference of a circle with diameter 28 m. Take $π=\\frac{22}{7}$."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem gives the diameter. We need to find the radius to use it in the circumference formula."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 1. Find the radius:",
+            "lines": [
+              "$r$ $=$ $\\frac{d}{2}$",
+              "$=$ $\\frac{28}{2}$",
+              "$=$ $14$ m"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Find the circumference:",
+            "lines": [
+              "$C$ $=$ $2πr$ Formula",
+              "$=$ $2×\\frac{22}{7}×14$ Substitute values",
+              "$=$ $2×22×2$ Cancel 7",
+              "$=$ $88$m",
+              "The circumference is 88 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1630",
+          "b1631",
+          "b1632",
+          "b1633",
+          "b1634",
+          "b1635",
+          "b1636",
+          "b1637"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The diameter of a circle is 40 cm. Find its circumference using $π=3.14$."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem gives the diameter. We need to find the radius to use it in the circumference formula."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 1. Find the radius:",
+            "lines": [
+              "$r$ $=$ $\\frac{d}{2}$",
+              "$=$ $\\frac{40}{2}$",
+              "$=$ $20$ cm"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Find the circumference:",
+            "lines": [
+              "$C$ $=$ $2πr$ Formula",
+              "$=$ $2×3.14×20$ Substitute values",
+              "$=$ $6.28×20$ Multiply",
+              "$=$ $125.6$cm",
+              "The circumference is 125.6 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1639"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find the circumference of a circle with diameter 14 cm, using$π=\\frac{22}{7}$.",
+            "mode": "choice",
+            "answerKey": "44 cm",
+            "choices": [
+              {
+                "text": "44 cm",
+                "correct": true,
+                "feedback": "Yes. First find the radius with $r=\\frac{d}{2}$, then use $C=2πr$."
+              },
+              {
+                "text": "88 cm",
+                "correct": false,
+                "feedback": "Good try. You used the diameter as the radius. Find the radius first: $r=\\frac{d}{2}$."
+              },
+              {
+                "text": "22 cm",
+                "correct": false,
+                "feedback": "Good try. Remember the 2 in $C=2πr$. Find the radius, then multiply by 2 and by $π$."
+              }
+            ],
+            "hint": "Halve the diameter to get the radius first. Then use $C=2πr$. With $π=\\frac{22}{7}$, look for a 7 you can cancel.",
+            "solution": [
+              "The circumference is the distance all the way around a circle. The formula is $C=2πr$, where $r$ is the radius.",
+              "The question gives the diameter, 14 cm. The radius is half of it: $r=\\frac{14}{2}=7$ cm.",
+              "Substitute $r=7$ and $π=\\frac{22}{7}$: $C=2\\times\\frac{22}{7}\\times7$.",
+              "Cancel the 7s: $\\frac{22}{7}\\times7=22$.",
+              "Multiply: $2\\times22=44$.",
+              "The circumference is 44 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1640"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The radius of a circle is 100 cm. Find its circumference using $π=3.14$.",
+            "mode": "choice",
+            "answerKey": "628 cm",
+            "choices": [
+              {
+                "text": "628 cm",
+                "correct": true,
+                "feedback": "Yes. Substitute $r=100$ and $π=3.14$ into $C=2πr$."
+              },
+              {
+                "text": "314 cm",
+                "correct": false,
+                "feedback": "Good try. You found $π×100$. Remember the 2 in $C=2πr$."
+              },
+              {
+                "text": "1,256 cm",
+                "correct": false,
+                "feedback": "Good try. You used 200 cm as the radius. The radius is already given: 100 cm."
+              }
+            ],
+            "hint": "Use $C=2πr$. Work out $2\\times3.14$ first. Multiplying by 100 is easy: move the decimal point 2 places to the right.",
+            "solution": [
+              "The circumference is the distance all the way around a circle. The formula is $C=2πr$, where $r$ is the radius.",
+              "Substitute $r=100$ and $π=3.14$: $C=2\\times3.14\\times100$.",
+              "First: $2\\times3.14=6.28$.",
+              "Then: $6.28\\times100=628$. Multiplying by 100 moves the decimal point 2 places to the right.",
+              "The circumference is 628 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1641"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the circumference of a circle whose radius is 35 cm. Take $π=\\frac{22}{7}$.",
+            "mode": "choice",
+            "answerKey": "220 cm",
+            "choices": [
+              {
+                "text": "220 cm",
+                "correct": true,
+                "feedback": "Yes. Substitute $r=35$ into $C=2πr$ and cancel 7."
+              },
+              {
+                "text": "110 cm",
+                "correct": false,
+                "feedback": "Good try. You found $π×35$. Remember the 2 in $C=2πr$."
+              },
+              {
+                "text": "440 cm",
+                "correct": false,
+                "feedback": "Good try. You doubled the radius before using $C=2πr$. Use the radius, 35 cm, as it is."
+              }
+            ],
+            "hint": "Use $C=2πr$ with the radius as it is. The 7 under 22 goes into the radius exactly, so cancel it first to make the sum easy.",
+            "solution": [
+              "The circumference is the distance all the way around a circle. The formula is $C=2πr$, where $r$ is the radius.",
+              "Substitute $r=35$ and $π=\\frac{22}{7}$: $C=2\\times\\frac{22}{7}\\times35$.",
+              "Cancel 7: $35\\div7=5$, so $\\frac{22}{7}\\times35=22\\times5=110$.",
+              "Multiply by 2: $2\\times110=220$.",
+              "The circumference is 220 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1642"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find the circumference of a circle whose diameter is 140 cm. Take $π=\\frac{22}{7}$.",
+            "mode": "choice",
+            "answerKey": "440 cm",
+            "choices": [
+              {
+                "text": "440 cm",
+                "correct": true,
+                "feedback": "Yes. First find the radius with $r=\\frac{d}{2}$, then use $C=2πr$."
+              },
+              {
+                "text": "880 cm",
+                "correct": false,
+                "feedback": "Good try. You used the diameter as the radius. Find the radius first: $r=\\frac{d}{2}$."
+              },
+              {
+                "text": "220 cm",
+                "correct": false,
+                "feedback": "Good try. Remember the 2 in $C=2πr$. Find the radius, then multiply by 2 and by $π$."
+              }
+            ],
+            "hint": "Halve the diameter to get the radius first. Then use $C=2πr$, and cancel the 7 before you multiply.",
+            "solution": [
+              "The circumference is the distance all the way around a circle. The formula is $C=2πr$, where $r$ is the radius.",
+              "The question gives the diameter, 140 cm. The radius is half of it: $r=\\frac{140}{2}=70$ cm.",
+              "Substitute $r=70$ and $π=\\frac{22}{7}$: $C=2\\times\\frac{22}{7}\\times70$.",
+              "Cancel 7: $70\\div7=10$, so $\\frac{22}{7}\\times70=22\\times10=220$.",
+              "Multiply by 2: $2\\times220=440$.",
+              "The circumference is 440 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1643",
+          "b1644"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image95.png",
+            "alt": "A circle with a radius of 28 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Find the circumference of the circle, using $π=\\frac{22}{7}$:",
+            "mode": "choice",
+            "answerKey": "176 m",
+            "choices": [
+              {
+                "text": "176 m",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the radius. Substitute it into $C=2πr$ and cancel 7."
+              },
+              {
+                "text": "88 m",
+                "correct": false,
+                "feedback": "Good try. You found $π×28$. Remember the 2 in $C=2πr$."
+              },
+              {
+                "text": "352 m",
+                "correct": false,
+                "feedback": "Good try. The line in the diagram goes from the centre to the edge, so it is the radius. Do not double it before using $C=2πr$."
+              }
+            ],
+            "hint": "Decide if the line in the diagram is a radius or a diameter. Then use $C=2πr$ and cancel the 7 first.",
+            "solution": [
+              "The circumference is the distance all the way around a circle. The formula is $C=2πr$, where $r$ is the radius.",
+              "The line in the diagram goes from the centre to the edge, so it is the radius: $r=28$ m.",
+              "Substitute $r=28$ and $π=\\frac{22}{7}$: $C=2\\times\\frac{22}{7}\\times28$.",
+              "Cancel 7: $28\\div7=4$, so $\\frac{22}{7}\\times28=22\\times4=88$.",
+              "Multiply by 2: $2\\times88=176$.",
+              "The circumference is 176 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1645",
+          "b1646"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image96.png",
+            "alt": "A circle with a diameter of 60 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Find the circumference of the circle, using $π=3.14$:",
+            "mode": "choice",
+            "answerKey": "188.4 cm",
+            "choices": [
+              {
+                "text": "188.4 cm",
+                "correct": true,
+                "feedback": "Yes. The diagram shows the diameter. Find the radius with $r=\\frac{d}{2}$, then use $C=2πr$."
+              },
+              {
+                "text": "376.8 cm",
+                "correct": false,
+                "feedback": "Good try. You used the diameter as the radius. The line goes right across the circle, so halve it first."
+              },
+              {
+                "text": "94.2 cm",
+                "correct": false,
+                "feedback": "Good try. Remember the 2 in $C=2πr$. Find the radius, then multiply by 2 and by 3.14."
+              }
+            ],
+            "hint": "Decide if the line in the diagram is a radius or a diameter. If it goes right across, halve it first. Then use $C=2πr$.",
+            "solution": [
+              "The circumference is the distance all the way around a circle. The formula is $C=2πr$, where $r$ is the radius.",
+              "The line in the diagram goes right across the circle through the centre, so it is the diameter: 60 cm.",
+              "The radius is half of it: $r=\\frac{60}{2}=30$ cm.",
+              "Substitute $r=30$ and $π=3.14$: $C=2\\times3.14\\times30$.",
+              "First: $2\\times3.14=6.28$.",
+              "Then: $6.28\\times30=188.4$.",
+              "The circumference is 188.4 cm."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-082",
+    "title": "Circumference of Circles",
+    "theme": "Measurement and estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to calculate the circumference of a circle using the formula $(C=2πr)$."
+    ],
+    "teachingAids": "A circle",
+    "preparation": "Draw a circle on the board.",
+    "sections": [
+      {
+        "name": "Before the lesson",
+        "minutes": null,
+        "items": [
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image24.png]"
+          },
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image25.png]"
+          }
+        ],
+        "source": []
+      },
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the circle on the board. Ask pupils to come up to draw and identify the following: circumference, centre, diameter, and radius.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask all pupils to do the task in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the relationship between diameter and radius? (Answer: Diameter is twice the radius; $d=2r$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you will learn how to calculate the circumference of a circle.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1921",
+          "b1922",
+          "b1923",
+          "b1924",
+          "b1925"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe circumference in their own words. (Example answers: The circumference of a circle is the same as the perimeter of the circle, it is the distance around a circle)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils about the perimeter of plane shapes as the total distance right around the edges of the shape.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sketch a circle of radius 7cm on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a formula that we can use to find the circumference.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $C=2πr$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the formula out loud and ask pupils to repeat: ‘C equals two pie r’",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The C in this formula is circumference, and r is radius. These numbers change for each circle. The other symbol in the formula is called ‘pi’ and it is a constant number that never changes.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we write pi as a decimal, it will be very long. We won’t find the end of it. We have a fraction and a rounded off decimal that we use in this formula to give us an approximate value for pi.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $pi= π≈\\frac{22}{7}≈3.14$0020",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now, let’s calculate the circumference of the circle on the board.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value for r? (Answer: 7 cm)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the calculation on the board (use $\\frac{22}{7}$ for $π$): $C=2πr=2×\\frac{22}{7}×7 cm=44 cm$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Calculate the circumference of a circle of diameter 28 cm.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1 pupil to read the question aloud to the class.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to come draw a diagram for this problem on the board. Ask all other pupils to complete the task in their exercise books.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the radius of the circle in their exercise books.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to give the radius and explain. (Answer: $r=\\frac{d}{2}=\\frac{28 cm}{2}=14 cm$.)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the circumference on the board (use $\\frac{22}{7}$ for $π$): $C=2×\\frac{22}{7}×14 cm=88 cm$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write one more question on the board:",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The radius of the circular base of a round hut is 5 m. Calculate the circumference of the base of the hut (use 3.14 for value of $π$)."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to read the question aloud to the class.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to come draw a diagram for this problem on the board. Ask all other pupils to complete the task in their exercise books.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to come to the board and substitute the values into the formula. Ask all other pupils to complete the task in their exercise books. (Answer: $C=2×3.14×5 m$)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What will be the easiest way to solve this multiplication problem? (Answer: multiply the two whole numbers together first, then the decimal)",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $C=2×3.14×5 m=2×5 m×3.14=10 m×3.14=31.4 m$",
+            "label": "24.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1926",
+          "b1927",
+          "b1928",
+          "b1929",
+          "b1930",
+          "b1931",
+          "b1932",
+          "b1933",
+          "b1934",
+          "b1935",
+          "b1936",
+          "b1937",
+          "b1938",
+          "b1939",
+          "b1940",
+          "b1941",
+          "b1942",
+          "b1943",
+          "b1944",
+          "b1945",
+          "b1946",
+          "b1947",
+          "b1948",
+          "b1949",
+          "b1950",
+          "b1951"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the circumference of a circle of radius 35 cm. (use $\\frac{22}{7}$ for the value of $π$).",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the circumference of a circle of diameter 20 cm. (use 3.14 for the value of $π).$",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or with seatmates.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one group to present their answer to the first question. Ask another group to present their answer to the second question. (Answers: (a) $=2πr=2×\\frac{22}{7} ×35 cm=2×22×5 cm=44×5 cm=220 cm$(b)$r=\\frac{20 cm.}{2}=10 cm$ → $C=2πr=2×3.14×10 cm=20 cm×3.14=62.8 cm$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1952",
+          "b1953",
+          "b1954",
+          "b1955",
+          "b1956",
+          "b1957",
+          "b1958"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the circumference of a circle with radius 21 cm? (Use $\\frac{22}{7}$ for the value of $π).$",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the circumference of a circle with diameter 56 in? (Use $\\frac{22}{7}$ for the value of $π).$",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come write the answers on the board. Ask other pupils to check their answers against these. (Answers: (a.)$C=2πr=2×\\frac{22}{7}×21 cm=132 cm$  (b.) $=\\frac{56 in.}{2}=28 in$ →$C=2πr=2×\\frac{22}{7}×28 in=2×22×4 in=44×4 in=176 in$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1959",
+          "b1960",
+          "b1961",
+          "b1962",
+          "b1963",
+          "b1964",
+          "b1965"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions to review circles. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the relationship between diameter and radius? (Example answers: radius is half  diameter; diameter is twice radius)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the formula for circumference? (Answer: $C=2πr$)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Describe circumference in your own words. (Example answer: the distance around a circle)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What are two different estimates we use for pi? (Answer: 3.14 and $\\frac{22}{7}$)",
+            "label": "d.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1966",
+          "b1967",
+          "b1968",
+          "b1969",
+          "b1970",
+          "b1971"
+        ]
+      }
+    ]
+  }
+}

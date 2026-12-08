@@ -1,0 +1,785 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-029",
+  "code": "PHL-07-029",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 29,
+  "title": "Verb Tenses",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-029.png",
+    "alt": "A time line marked past, now and future, with the verb forms washed, wash and will wash under each point."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify verb tenses.",
+      "2. Use them in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What verb tense is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Verbs change depending on whether you are talking about the past, present or future."
+          },
+          {
+            "kind": "text",
+            "text": "**Verb tense** can tell you when something happens. Verbs show tense by changing their form."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The simple past tense",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To talk about the past, add ‘-ed’ to regular verbs. This is called the **simple past tense**."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Verb",
+                "Simple past tense",
+                "Example sentences"
+              ],
+              [
+                "ask",
+                "asked",
+                "I asked for some food."
+              ],
+              [
+                "help",
+                "helped",
+                "My mother helped me with homework."
+              ],
+              [
+                "play",
+                "played",
+                "He played in the house."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The simple future tense",
+        "source": [
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To talk about the future, we can add an ‘auxiliary verb’ or helping verb in front of the main verb. This is called the **simple future tense**."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Auxiliary Verb",
+                "Main verb",
+                "Example sentences"
+              ],
+              [
+                "will",
+                "wear",
+                "I will wear my red shirt tomorrow."
+              ],
+              [
+                "going to",
+                "eat",
+                "I am going to eat a banana at break."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether the following sentences are in past, present or future tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify whether the following sentences are in past, present or future tense: We needed to milk the cow.",
+            "mode": "choice",
+            "answerKey": "simple past tense",
+            "choices": [
+              {
+                "text": "simple past tense",
+                "correct": true,
+                "feedback": "Yes. ‘Needed’ is ‘need’ + ‘-ed’, so it tells us about the past."
+              },
+              {
+                "text": "present tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘-ed’ on the end?"
+              },
+              {
+                "text": "future tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘-ed’ on the end?"
+              }
+            ],
+            "hint": "Look at the end of the first verb.",
+            "solution": [
+              "Verb tense tells you when something happens. Verbs show tense by changing their form.",
+              "Past: add ‘-ed’ to regular verbs. Future: put a helping verb such as ‘will’ or ‘going to’ in front of the main verb.",
+              "‘Needed’ is ‘need’ + ‘-ed’, so it tells us about the past.",
+              "So the sentence is in the simple past tense."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify whether the following sentences are in past, present or future tense: She is going to give her a present.",
+            "mode": "choice",
+            "answerKey": "future tense",
+            "choices": [
+              {
+                "text": "simple past tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘will’ or ‘going to’ in front of it?"
+              },
+              {
+                "text": "present tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘will’ or ‘going to’ in front of it?"
+              },
+              {
+                "text": "future tense",
+                "correct": true,
+                "feedback": "Yes. ‘Going to’ is a helping verb in front of ‘give’, so it tells us about the future."
+              }
+            ],
+            "hint": "Look for a helping verb in front of the main verb ‘give’.",
+            "solution": [
+              "Verb tense tells you when something happens. Verbs show tense by changing their form.",
+              "Past: add ‘-ed’ to regular verbs. Future: put a helping verb such as ‘will’ or ‘going to’ in front of the main verb.",
+              "‘Going to’ is a helping verb in front of ‘give’, so it tells us about the future.",
+              "So the sentence is in the future tense."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify whether the following sentences are in past, present or future tense: My brother saved some food for me.",
+            "mode": "choice",
+            "answerKey": "simple past tense",
+            "choices": [
+              {
+                "text": "simple past tense",
+                "correct": true,
+                "feedback": "Yes. ‘Saved’ is ‘save’ + ‘d’ (the ‘-ed’ ending), so it tells us about the past."
+              },
+              {
+                "text": "present tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘-ed’ on the end?"
+              },
+              {
+                "text": "future tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘-ed’ on the end?"
+              }
+            ],
+            "hint": "Look at the end of the verb ‘saved’.",
+            "solution": [
+              "Verb tense tells you when something happens. Verbs show tense by changing their form.",
+              "Past: add ‘-ed’ to regular verbs. Future: put a helping verb such as ‘will’ or ‘going to’ in front of the main verb.",
+              "‘Saved’ is ‘save’ + ‘d’ (the ‘-ed’ ending), so it tells us about the past.",
+              "So the sentence is in the simple past tense."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify whether the following sentences are in past, present or future tense: I want to play soccer.",
+            "mode": "choice",
+            "answerKey": "present tense",
+            "choices": [
+              {
+                "text": "simple past tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. There is no ‘-ed’ and no ‘will’ or ‘going to’."
+              },
+              {
+                "text": "present tense",
+                "correct": true,
+                "feedback": "Yes. ‘Want’ has no ‘-ed’ and no helping verb like ‘will’, so it is about now."
+              },
+              {
+                "text": "future tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. There is no ‘-ed’ and no ‘will’ or ‘going to’."
+              }
+            ],
+            "hint": "Check the verb ‘want’: does it have ‘-ed’? Is there ‘will’ or ‘going to’ in front?",
+            "solution": [
+              "Verb tense tells you when something happens. Verbs show tense by changing their form.",
+              "Past: add ‘-ed’ to regular verbs. Future: put a helping verb such as ‘will’ or ‘going to’ in front of the main verb.",
+              "‘Want’ has no ‘-ed’ and no helping verb like ‘will’, so it is about now.",
+              "So the sentence is in the present tense."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify whether the following sentences are in past, present or future tense: My father will watch me play netball tomorrow.",
+            "mode": "choice",
+            "answerKey": "future tense",
+            "choices": [
+              {
+                "text": "simple past tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘will’ or ‘going to’ in front of it?"
+              },
+              {
+                "text": "present tense",
+                "correct": false,
+                "feedback": "Good try. Look at the verb again. Is there ‘will’ or ‘going to’ in front of it?"
+              },
+              {
+                "text": "future tense",
+                "correct": true,
+                "feedback": "Yes. ‘Will’ is a helping verb in front of ‘watch’, and ‘tomorrow’ is later, so it tells us about the future."
+              }
+            ],
+            "hint": "Look at the word just before ‘watch’, and the word at the end of the sentence.",
+            "solution": [
+              "Verb tense tells you when something happens. Verbs show tense by changing their form.",
+              "Past: add ‘-ed’ to regular verbs. Future: put a helping verb such as ‘will’ or ‘going to’ in front of the main verb.",
+              "‘Will’ is a helping verb in front of ‘watch’, and ‘tomorrow’ is later, so it tells us about the future.",
+              "So the sentence is in the future tense."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following verbs in a sentence in the simple past tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Write the following verbs in a sentence in the simple past tense: wash",
+            "mode": "self-check",
+            "answerKey": "Ebu washed all the windows.",
+            "hint": "Add ‘-ed’ to the end of the verb, then say who did it and what happened.",
+            "solution": [
+              "The simple past tense talks about the past. For regular verbs, add ‘-ed’.",
+              "‘wash’ + ‘-ed’ = ‘washed’.",
+              "Write who did it, then ‘washed’, then finish the idea. End with a full stop.",
+              "Your sentence will be different. Example: Ebu washed all the windows."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Write the following verbs in a sentence in the simple past tense: open",
+            "mode": "self-check",
+            "answerKey": "My father opened the car door.",
+            "hint": "Add ‘-ed’ to the end of the verb, then say who did it and what happened.",
+            "solution": [
+              "The simple past tense talks about the past. For regular verbs, add ‘-ed’.",
+              "‘open’ + ‘-ed’ = ‘opened’.",
+              "Write who did it, then ‘opened’, then finish the idea. End with a full stop.",
+              "Your sentence will be different. Example: My father opened the car door."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Write the following verbs in a sentence in the simple past tense: follow",
+            "mode": "self-check",
+            "answerKey": "My little sister followed me to school.",
+            "hint": "Add ‘-ed’ to the end of the verb, then say who did it and what happened.",
+            "solution": [
+              "The simple past tense talks about the past. For regular verbs, add ‘-ed’.",
+              "‘follow’ + ‘-ed’ = ‘followed’.",
+              "Write who did it, then ‘followed’, then finish the idea. End with a full stop.",
+              "Your sentence will be different. Example: My little sister followed me to school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Write the following verbs in a sentence in the simple past tense: knock",
+            "mode": "self-check",
+            "answerKey": "I knocked on the door loudly.",
+            "hint": "Add ‘-ed’ to the end of the verb, then say who did it and what happened.",
+            "solution": [
+              "The simple past tense talks about the past. For regular verbs, add ‘-ed’.",
+              "‘knock’ + ‘-ed’ = ‘knocked’.",
+              "Write who did it, then ‘knocked’, then finish the idea. End with a full stop.",
+              "Your sentence will be different. Example: I knocked on the door loudly."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Write the following verbs in a sentence in the simple past tense: help",
+            "mode": "self-check",
+            "answerKey": "My brother helped me with the chores.",
+            "hint": "Add ‘-ed’ to the end of the verb, then say who did it and what happened.",
+            "solution": [
+              "The simple past tense talks about the past. For regular verbs, add ‘-ed’.",
+              "‘help’ + ‘-ed’ = ‘helped’.",
+              "Write who did it, then ‘helped’, then finish the idea. End with a full stop.",
+              "Your sentence will be different. Example: My brother helped me with the chores."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following verbs in a sentence in the simple future tense. Remember to use an auxiliary verb."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write the following verbs in a sentence in the simple future tense. Remember to use an auxiliary verb: wash",
+            "mode": "self-check",
+            "answerKey": "I will be washing the clothes tomorrow.",
+            "hint": "Put a helping verb, such as ‘will’ or ‘am going to’, in front of the verb. Add a word that says when, like ‘tomorrow’.",
+            "solution": [
+              "The simple future tense talks about the future. We add an auxiliary (helping) verb in front of the main verb.",
+              "The helping verb can be ‘will’ or ‘going to’. Here: ‘will’ + ‘wash’.",
+              "Write who will do it, the helping verb, the main verb, then finish the idea.",
+              "Your sentence will be different. Example: I will wash the clothes tomorrow."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write the following verbs in a sentence in the simple future tense. Remember to use an auxiliary verb: open",
+            "mode": "self-check",
+            "answerKey": "I am going to open the store at 9.00.",
+            "hint": "Put a helping verb, such as ‘will’ or ‘am going to’, in front of the verb. Add a word that says when, like ‘tomorrow’.",
+            "solution": [
+              "The simple future tense talks about the future. We add an auxiliary (helping) verb in front of the main verb.",
+              "The helping verb can be ‘will’ or ‘going to’. Here: ‘am going to’ + ‘open’.",
+              "Write who will do it, the helping verb, the main verb, then finish the idea.",
+              "Your sentence will be different. Example: I am going to open the store at 9.00."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write the following verbs in a sentence in the simple future tense. Remember to use an auxiliary verb: follow",
+            "mode": "self-check",
+            "answerKey": "The dog will follow you everywhere.",
+            "hint": "Put a helping verb, such as ‘will’ or ‘am going to’, in front of the verb. Add a word that says when, like ‘tomorrow’.",
+            "solution": [
+              "The simple future tense talks about the future. We add an auxiliary (helping) verb in front of the main verb.",
+              "The helping verb can be ‘will’ or ‘going to’. Here: ‘will’ + ‘follow’.",
+              "Write who will do it, the helping verb, the main verb, then finish the idea.",
+              "Your sentence will be different. Example: The dog will follow you everywhere."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Write the following verbs in a sentence in the simple future tense. Remember to use an auxiliary verb: knock",
+            "mode": "self-check",
+            "answerKey": "I will knock three times and you will know it is me.",
+            "hint": "Put a helping verb, such as ‘will’ or ‘am going to’, in front of the verb. Add a word that says when, like ‘tomorrow’.",
+            "solution": [
+              "The simple future tense talks about the future. We add an auxiliary (helping) verb in front of the main verb.",
+              "The helping verb can be ‘will’ or ‘going to’. Here: ‘will’ + ‘knock’.",
+              "Write who will do it, the helping verb, the main verb, then finish the idea.",
+              "Your sentence will be different. Example: I will knock three times and you will know it is me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Write the following verbs in a sentence in the simple future tense. Remember to use an auxiliary verb: help",
+            "mode": "self-check",
+            "answerKey": "Mary is going to help you with your studies.",
+            "hint": "Put a helping verb, such as ‘will’ or ‘am going to’, in front of the verb. Add a word that says when, like ‘tomorrow’.",
+            "solution": [
+              "The simple future tense talks about the future. We add an auxiliary (helping) verb in front of the main verb.",
+              "The helping verb can be ‘will’ or ‘going to’. Here: ‘is going to’ + ‘help’.",
+              "Write who will do it, the helping verb, the main verb, then finish the idea.",
+              "Your sentence will be different. Example: Mary is going to help you with your studies."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-029 Activity 3 Q1: the handbook’s example answer ‘I will be washing the clothes tomorrow’ is the future continuous, not the simple future; it should be ‘I will wash the clothes tomorrow’. Corrected in Sensebod (corrections file).",
+      "PHL-07-029 Activity 1: the key uses ‘future tense’ and ‘present tense’, while the lesson teaches ‘simple future tense’; present tense is not taught in this lesson (it comes in PHL-07-030). Kept as printed.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-029",
+    "title": "Verb Tenses",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify verb tenses.",
+      "2. Use them in sentences."
+    ],
+    "teachingAids": "Verb Tenses table at the end of the lesson.",
+    "preparation": "Write the Verb Tenses table at the end of the lesson on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about time. We call this a timeline. Draw a timeline on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "1800s ….. 1961 ….. 2002 ….. 2017 ….. 2018 ….. 2066 ….. 2100s"
+          },
+          {
+            "kind": "do",
+            "text": "Point to 1961. Ask: What happened in Sierra Leone in 1961? (Answer: In 1961, Sierra Leone became independent.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the current year. Ask: What is happening now? Invite pupils to give their ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to a date in the future. Ask: What do you think will happen in the future? Invite pupils to give their ideas.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about the different verb tenses and practise using them in sentences.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1189",
+          "b1190",
+          "b1191",
+          "b1192",
+          "b1193",
+          "b1194",
+          "b1195"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Sierra Leone obtained independence in 1961. Write the sentence on the board and underline the verb ‘obtained’. Ask: Is this sentence past, present or future? (Answer: past). Say: We are talking about the past so we use the verb in the past tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the word ‘Tense’ on the board. Say: Verbs can tell you the time something happens. This is called tense. Verbs show tense by changing their form. Sometimes the end of the verb changes.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these verbs on the board: wash, open.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we usually add to show that a verb happened in the past? Point to the verb ‘obtained’ on the board. Ask pupils to raise their hands if they know the answer. (Answer: ‘ed’)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Yes, we add ‘ed’ to make the simple past tense.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to wash and open. Ask: How do we change these verbs to the simple past tense? (Answer: add ‘ed’) Write washed and opened on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I washed my hair this morning. I opened the window last night.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give you some more examples using these two verbs in the simple past. (Example answers: We washed our shoes. She opened the lid of the box.)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Sometimes verbs show time by adding ‘helping verbs’ called ‘auxiliary verbs’ in front. If I want to talk about something in the future, I can add ‘will’ or the verb ‘be’ and ‘going to’.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: I will wash my T-shirt tomorrow. I am going to open the door at the end of the lesson.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to read the sentences. Ask: Who can underline the auxiliary verb?",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to volunteer to come and underline the auxiliary verbs. (Answer: I will wash my T-shirt tomorrow. I am going to open the door at the end of the lesson.)",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1196",
+          "b1197",
+          "b1198",
+          "b1199",
+          "b1200",
+          "b1201",
+          "b1202",
+          "b1203",
+          "b1204",
+          "b1205",
+          "b1206",
+          "b1207",
+          "b1208"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (at end of lesson plan).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: Read the sentence and decide if it is in the past, present or future tense? Mark an ‘x’ in the correct column A, B or C.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, Ask: Which tense is sentence 1? (Answer: past). Repeat this step for the other sentences in the table. Write the ‘x’ in the table on the board as pupils give you the answers. (Answers: 1: past, 2: past, 3: present, 4: future, 5: present)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Did you put all the sentences in the correct column?",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1209",
+          "b1210",
+          "b1211",
+          "b1212",
+          "b1213",
+          "b1214"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these verbs on the board: cook, play, wash, open, move, watch, live.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils of the past form of the verbs. (Answer: cooked, played, washed, opened, moved, watched, lived)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that to make a verb in the future tense they can add ‘will’ or the verb ‘be’ and ‘going to’ before the verb.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these times on the board: last year, every day, next year.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask them to write 5 sentences. Tell them to make sure they use different tenses.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1215",
+          "b1216",
+          "b1217",
+          "b1218",
+          "b1219",
+          "b1220"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite different pupils to read some of their sentences. Ask other pupils in the class which tense they used: past, present or future.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done. You can now write sentences in the past, present and future.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Sentence",
+                "A: Past",
+                "B: Present",
+                "C: Future"
+              ],
+              [
+                "1. Arsenal defeated Spurs 4-1.",
+                "",
+                "",
+                ""
+              ],
+              [
+                "2. They moved to the USA.",
+                "",
+                "",
+                ""
+              ],
+              [
+                "3. He cooks very well.",
+                "",
+                "",
+                ""
+              ],
+              [
+                "4. She will go to the police station.",
+                "",
+                "",
+                ""
+              ],
+              [
+                "5. I never play basketball.",
+                "",
+                "",
+                ""
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1221",
+          "b1222",
+          "b1223",
+          "b1224",
+          "b1225"
+        ]
+      }
+    ]
+  }
+}

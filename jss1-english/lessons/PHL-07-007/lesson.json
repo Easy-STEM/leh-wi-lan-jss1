@@ -1,0 +1,698 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-007",
+  "code": "PHL-07-007",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 7,
+  "title": "Reading Comprehension (from a Selected Passage)",
+  "theme": "Reading and Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-007.png",
+    "alt": "An open book with one line highlighted, the question Who fell? and its answer from the passage: the sailor and Helmar."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read and improve on your reading skills.",
+      "2. Learn new vocabulary words.",
+      "3. Answer questions from a short passage/text."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What reading comprehension is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Reading comprehension** is the ability to read a text or story and understand its meaning."
+          },
+          {
+            "kind": "text",
+            "text": "When you have good reading comprehension, you will also be able to remember what you read and answer questions about it. When you understand a text’s meaning, you will enjoy it more."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Factual and inferential questions",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Reading comprehension skills include:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Understanding **factual questions**: To understand factual questions you need to be able to identify facts written in the text. For example, the names of characters or events in the story.",
+              "Understanding **inferential questions**: Inferential questions require you to understand the story as a whole. For example, why a character behaved in a certain way."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the text aloud. While you are reading, practice correct voice modulation."
+          },
+          {
+            "kind": "text",
+            "text": "The Island of Dr Moreau"
+          },
+          {
+            "kind": "text",
+            "text": "On the third day, Helmar said the thing we were all thinking: ‘There is not enough water for three people.’ Then he looked at the sailor. The sailor got to his feet. He attacked Helmar with his two hands. I tried to help Helmar. I took the sailor’s legs."
+          },
+          {
+            "kind": "text",
+            "text": "The boat suddenly moved. The sailor stumbled and clutched Helmar. The two men fell against the side of the boat and fell in the sea together. They sank like stones. I laughed and wondered why I was laughing."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 4)",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the text."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the comprehension questions about the text: How did the sailor attack Helmar?",
+            "mode": "choice",
+            "answerKey": "The sailor attacked Helmar with his two hands.",
+            "choices": [
+              {
+                "text": "The sailor attacked Helmar with his two hands.",
+                "correct": true,
+                "feedback": "Yes. The text says, ‘He attacked Helmar with his two hands.’"
+              },
+              {
+                "text": "The sailor took Helmar’s legs.",
+                "correct": false,
+                "feedback": "Good try. The storyteller took the sailor’s legs to help Helmar. Read the sentence with ‘attacked’ again."
+              },
+              {
+                "text": "The sailor pushed Helmar into the sea.",
+                "correct": false,
+                "feedback": "Good try. They both fell into the sea later, when the boat moved. Read the sentence with ‘attacked’ again."
+              }
+            ],
+            "hint": "Find the word ‘attacked’ in the first paragraph. Read the rest of that sentence: it tells you what he used.",
+            "solution": [
+              "This is a factual question: the answer is written in the text.",
+              "The first paragraph says: ‘He attacked Helmar with his two hands.’",
+              "‘He’ is the sailor, who had just got to his feet.",
+              "So: The sailor attacked Helmar with his two hands."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the comprehension questions about the text: What does the word ‘attack’ mean?",
+            "mode": "choice",
+            "answerKey": "Attack means to try to hurt someone or something.",
+            "choices": [
+              {
+                "text": "Attack means to try to hurt someone or something.",
+                "correct": true,
+                "feedback": "Yes. The sailor tried to hurt Helmar, so the storyteller tried to help him."
+              },
+              {
+                "text": "Attack means to help someone.",
+                "correct": false,
+                "feedback": "Good try. It was the storyteller who tried to help. The sailor did the opposite."
+              },
+              {
+                "text": "Attack means to stand up.",
+                "correct": false,
+                "feedback": "Good try. The sailor got to his feet first, then he attacked. Think of what he did to Helmar."
+              }
+            ],
+            "hint": "In the text the sailor attacks Helmar, and the storyteller tries to help Helmar. Was the sailor being kind or trying to do harm?",
+            "solution": [
+              "Look at how the word is used: the sailor attacked Helmar, and the storyteller tried to help Helmar.",
+              "So the sailor was trying to do harm to Helmar.",
+              "Attack means to try to hurt someone or something."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the comprehension questions about the text: Which men fell into the sea?",
+            "mode": "choice",
+            "answerKey": "Helmar and the sailor fell into the sea.",
+            "choices": [
+              {
+                "text": "Helmar and the sailor fell into the sea.",
+                "correct": true,
+                "feedback": "Yes. The sailor clutched Helmar and the two men fell in the sea together."
+              },
+              {
+                "text": "The storyteller and the sailor fell into the sea.",
+                "correct": false,
+                "feedback": "Good try. The storyteller stayed in the boat: he laughed afterwards. Look at who the sailor clutched."
+              },
+              {
+                "text": "Only the sailor fell into the sea.",
+                "correct": false,
+                "feedback": "Good try. The text says ‘the two men’ fell in the sea together. Look at who the sailor clutched."
+              }
+            ],
+            "hint": "Find the words ‘fell in the sea’ in the second paragraph. Who are ‘the two men’ in that sentence? Look at the sentence just before it.",
+            "solution": [
+              "This is a factual question: the answer is in the second paragraph.",
+              "‘The sailor stumbled and clutched Helmar. The two men fell against the side of the boat and fell in the sea together.’",
+              "The two men are the sailor and Helmar.",
+              "So: Helmar and the sailor fell into the sea."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the comprehension questions about the text: What does the word ‘sank’ mean?",
+            "mode": "choice",
+            "answerKey": "Sank means to go under the water.",
+            "choices": [
+              {
+                "text": "Sank means to go under the water.",
+                "correct": true,
+                "feedback": "Yes. Like stones, the two men went down under the water."
+              },
+              {
+                "text": "Sank means to swim.",
+                "correct": false,
+                "feedback": "Good try. A stone cannot swim. The men ‘sank like stones’: think of what a stone does in water."
+              },
+              {
+                "text": "Sank means to float on the water.",
+                "correct": false,
+                "feedback": "Good try. That is the opposite. A stone does not stay on top of the water."
+              }
+            ],
+            "hint": "The men fell in the sea and ‘sank like stones’. Think of what a stone does when you drop it in a river.",
+            "solution": [
+              "Look at how the word is used: the men fell in the sea and ‘sank like stones’.",
+              "When you drop a stone in water, it goes down to the bottom.",
+              "Sank means to go under the water."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (5 to 7)",
+        "source": [
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the comprehension questions about the text: What happened after the boat moved suddenly?",
+            "mode": "choice",
+            "answerKey": "The sailor stumbled and clutched Helmar.",
+            "choices": [
+              {
+                "text": "The sailor stumbled and clutched Helmar.",
+                "correct": true,
+                "feedback": "Yes. Right after the boat moved, the sailor stumbled and clutched Helmar."
+              },
+              {
+                "text": "Helmar said there was not enough water.",
+                "correct": false,
+                "feedback": "Good try. Helmar said that earlier, on the third day, before the fight."
+              },
+              {
+                "text": "The storyteller took the sailor’s legs.",
+                "correct": false,
+                "feedback": "Good try. That happened before the boat moved. Read the sentence just after ‘The boat suddenly moved.’"
+              }
+            ],
+            "hint": "Find the sentence ‘The boat suddenly moved.’ The answer is in the sentence right after it.",
+            "solution": [
+              "This is a factual question: the answer is in the second paragraph.",
+              "The text says: ‘The boat suddenly moved. The sailor stumbled and clutched Helmar.’",
+              "So: The sailor stumbled and clutched Helmar."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the comprehension questions about the text: What does the word ‘stumble’ mean?",
+            "mode": "choice",
+            "answerKey": "Stumble means to trip or nearly fall when walking.",
+            "choices": [
+              {
+                "text": "Stumble means to trip or nearly fall when walking.",
+                "correct": true,
+                "feedback": "Yes. The boat moved under the sailor’s feet, so he tripped and nearly fell."
+              },
+              {
+                "text": "Stumble means to hold something very tightly.",
+                "correct": false,
+                "feedback": "Good try. That is ‘clutch’, the word just after it. Think of what the sailor’s feet did when the boat moved."
+              },
+              {
+                "text": "Stumble means to go under the water.",
+                "correct": false,
+                "feedback": "Good try. That is ‘sank’. The sailor stumbled while he was still in the boat."
+              }
+            ],
+            "hint": "The boat suddenly moved and the sailor ‘stumbled’. Think of what happens to your feet when the ground moves under you.",
+            "solution": [
+              "Look at how the word is used: the boat suddenly moved and the sailor stumbled.",
+              "When the floor moves under your feet, you lose your balance and almost go down.",
+              "Stumble means to trip or nearly fall when walking."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Answer the comprehension questions about the text: What does the word ‘clutch’ mean?",
+            "mode": "choice",
+            "answerKey": "Clutch means to hold something very tightly.",
+            "choices": [
+              {
+                "text": "Clutch means to hold something very tightly.",
+                "correct": true,
+                "feedback": "Yes. As he fell, the sailor held on to Helmar very tightly, and they fell together."
+              },
+              {
+                "text": "Clutch means to trip or nearly fall when walking.",
+                "correct": false,
+                "feedback": "Good try. That is ‘stumble’, the word just before it. Think of what the sailor did to Helmar."
+              },
+              {
+                "text": "Clutch means to try to hurt someone or something.",
+                "correct": false,
+                "feedback": "Good try. That is ‘attack’. Here the sailor was falling and held on to Helmar."
+              }
+            ],
+            "hint": "The sailor was falling and he ‘clutched Helmar’. What do you do with your hands to someone when you are about to fall?",
+            "solution": [
+              "Look at how the word is used: the sailor stumbled and clutched Helmar.",
+              "When you are falling, you grab someone and hold on hard.",
+              "Clutch means to hold something very tightly."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The words below are from the text. Write your own sentence for each word."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "The words below are from the text. Write your own sentence for each word: attacked",
+            "mode": "self-check",
+            "answerKey": "The dog **attacked** the chicken.",
+            "hint": "Remember what ‘attack’ means from Activity 2. Who or what could try to hurt someone? Use ‘attacked’ as the action in your sentence.",
+            "solution": [
+              "‘Attacked’ comes from the text. First make sure you know what it means: to attack means to try to hurt someone or something.",
+              "A sentence starts with a capital letter, ends with a full stop, and has a subject (who or what) and a verb (the action).",
+              "Think of something from your own life that fits the meaning, and use ‘attacked’ as the action in your sentence.",
+              "Your sentence will be different. The handbook’s example: The dog attacked the chicken."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "The words below are from the text. Write your own sentence for each word: stumbled",
+            "mode": "self-check",
+            "answerKey": "He stumbled while walking to school.",
+            "hint": "Remember what ‘stumble’ means from Activity 2. Think of a time someone tripped while walking somewhere.",
+            "solution": [
+              "‘Stumbled’ comes from the text. First make sure you know what it means: to stumble means to trip or nearly fall when walking.",
+              "A sentence starts with a capital letter, ends with a full stop, and has a subject (who or what) and a verb (the action).",
+              "Think of something from your own life that fits the meaning, and use ‘stumbled’ as the action in your sentence.",
+              "Your sentence will be different. The handbook’s example: He stumbled while walking to school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "The words below are from the text. Write your own sentence for each word: clutched",
+            "mode": "self-check",
+            "answerKey": "I **clutched** my purse.",
+            "hint": "Remember what ‘clutch’ means from Activity 2. Think of something you would hold on to very tightly.",
+            "solution": [
+              "‘Clutched’ comes from the text. First make sure you know what it means: to clutch means to hold something very tightly.",
+              "A sentence starts with a capital letter, ends with a full stop, and has a subject (who or what) and a verb (the action).",
+              "Think of something from your own life that fits the meaning, and use ‘clutched’ as the action in your sentence.",
+              "Your sentence will be different. The handbook’s example: I clutched my purse."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "The words below are from the text. Write your own sentence for each word: sank",
+            "mode": "self-check",
+            "answerKey": "We watched as the stone **sank** in the river.",
+            "hint": "Remember what ‘sank’ means from Activity 2. Think of something that goes under the water.",
+            "solution": [
+              "‘Sank’ comes from the text. First make sure you know what it means: sank means went under the water.",
+              "A sentence starts with a capital letter, ends with a full stop, and has a subject (who or what) and a verb (the action).",
+              "Think of something from your own life that fits the meaning, and use ‘sank’ as the action in your sentence.",
+              "Your sentence will be different. The handbook’s example: We watched as the stone sank in the river."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "The words below are from the text. Write your own sentence for each word: laughed",
+            "mode": "self-check",
+            "answerKey": "She **laughed** at my joke.",
+            "hint": "Think of something funny that made someone laugh. Use ‘laughed’ as the action in your sentence.",
+            "solution": [
+              "‘Laughed’ comes from the text. First make sure you know what it means: to laugh is to make the happy sound people make when something is funny.",
+              "A sentence starts with a capital letter, ends with a full stop, and has a subject (who or what) and a verb (the action).",
+              "Think of something from your own life that fits the meaning, and use ‘laughed’ as the action in your sentence.",
+              "Your sentence will be different. The handbook’s example: She laughed at my joke."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-007 Activity 1 (reading aloud) has nothing to check in the answer key: kept as a practice step with the text, and no question block.",
+      "PHL-07-007 Activity 1: ‘practice correct voice modulation’ uses the noun spelling; the British verb is ‘practise’. Kept as in the Word file.",
+      "PHL-07-007 Activity 3 Q5: the solution explains ‘laugh’ in plain words because the lesson does not define it."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-007",
+    "title": "Reading Comprehension (from a Selected Passage)",
+    "theme": "Reading and Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read and improve on their reading skills.",
+      "2. Learn new vocabulary words.",
+      "3. Answer questions from a short passage/text."
+    ],
+    "teachingAids": "1. Text at the end of the lesson plan\n2, Sentences",
+    "preparation": "1. Write the text at the end of the lesson plan on the board.\n2. Practise reading the story at the end of the lesson plan with voice modulation.\n3. Write sentences a-e from the Guided Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Yesterday we read the beginning of a story about 3 men who had trouble at sea. What do you think will happen next? Listen to pupils’ ideas.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read more of the story. We will answer questions about the story and learn some new words too.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b285",
+          "b286",
+          "b287"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I am going to read you the next part of the story. Listen carefully and read the text on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the text on the board as you read.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When you finish reading, Ask: What happened to the two other men? (Example answers: They fell out of the boat. They fell in the sea. They died. They drowned.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the passage again. Pause when you reach a full stop (.) or a comma (,). Ask pupils to listen and repeat each sentence. Ask pupils to try to copy your voice. Be sure to speak slowly, clearly and with expression.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come to the board and underline new words they do not know. Explain or do the action for any new words. (Example answers: attacked: simple past of ‘attack’ – to try to hurt someone or something; stumbled: simple past of ‘stumble’ – to nearly fall over when walking, clutched: simple past of ‘clutch’ – to hold something very tightly, sank: simple past of ‘sink’ – to go below the water, laughed: simple past of ‘laugh’ - the sound we make when something is funny)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Many of the new words in this story are actions. These words are verbs.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who likes acting? Who wants to be an actor?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 3 pupils to come to the front. Give each pupil a character from the story: Helmar, the sailor, the storyteller.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the story again. Tell the actors to do what the text says. (Example: The reader says: ‘The sailor got to his feet’. The pupil playing the sailor stands up.)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b288",
+          "b289",
+          "b290",
+          "b291",
+          "b292",
+          "b293",
+          "b294",
+          "b295",
+          "b296",
+          "b297"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Who moved first?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why did the storyteller take the sailor’s legs?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why did the sailor stumble?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why did Helmar look at the sailor?",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do you think this was an accident?",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to work in pairs and discuss the answers together.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that there are 2 types of questions, factual questions and interpretation questions. Explain the difference between them. Check answers as a class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Note: Questions a-c are factual questions. The answers to factual question are found in the text. Pupils’ answers are either ‘right’ or ‘wrong’. Questions d and e are interpretation questions. The answers to these questions show if the pupil understands the story as a whole."
+          },
+          {
+            "kind": "do",
+            "text": "Right answer: The sailor moved first.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Right answer: The storyteller wanted to help Helmar.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Right answer: The sailor stumbled because the boat suddenly moved.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Good answer: He did not want to share the water with the sailor.",
+            "label": "d.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Good answer: On the one hand, it was an accident. The men fell into the sea because the boat moved suddenly. On the other hand, all 3 men played some part. Helmar made the sailor angry. The sailor attacked Helmar. The storyteller took the sailor’s legs.",
+            "label": "e.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b298",
+          "b299",
+          "b300",
+          "b301",
+          "b302",
+          "b303",
+          "b304",
+          "b305",
+          "b306",
+          "b307",
+          "b308",
+          "b309",
+          "b310",
+          "b311",
+          "b312"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with a partner to practise reading the story aloud.",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b313",
+          "b314"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: What do you think happens next in the story?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to give their ideas.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "On the third day, Helmar said the thing we were all thinking: ‘There is not enough water for three people.’ Then he looked at the sailor. The sailor got to his feet. He attacked Helmar with his two hands. I tried to help Helmar. I took the sailor’s legs."
+          },
+          {
+            "kind": "do",
+            "text": "The boat suddenly moved. The sailor stumbled and clutched Helmar. The two men fell against the side of the boat and fell in the sea together. They sank like stones. I laughed and wondered why I was laughing."
+          }
+        ],
+        "source": [
+          "b315",
+          "b316",
+          "b317",
+          "b318",
+          "b319",
+          "b320"
+        ]
+      }
+    ]
+  }
+}

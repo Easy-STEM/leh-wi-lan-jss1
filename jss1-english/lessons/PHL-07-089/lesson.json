@@ -1,0 +1,609 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-089",
+  "code": "PHL-07-089",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 89,
+  "title": "Conversations",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-089.png",
+    "alt": "Two people talking in speech bubbles: one asks 'What is your favourite event?' and the other answers 'The Lantern Festival!' beside a lantern."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Talk about/describe occasions and special events.",
+      "2. Discuss various topics from texts and be able to express yourselves clearly."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Conversation skills",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is important to develop your **conversation skills**. This is your ability to talk with others about different topics."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Special events and occasions",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you will talk about and describe special events and occasions."
+          },
+          {
+            "kind": "text",
+            "text": "For example, special events and festivals in Sierra Leone include the Tangains Festival, Lantern Festival and Independence Day."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Celebrations",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Celebrations are when people come together to honour or recognise something."
+          },
+          {
+            "kind": "text",
+            "text": "These include religious or cultural holidays that your family celebrates. They also include birthdays or weddings."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Practise reading the following radio interview aloud."
+          },
+          {
+            "kind": "text",
+            "text": "My Favourite Event of the Year"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Interviewer:",
+                "So, out of all the events in the Sierra Leonean calendar, which one is your favourite?"
+              ],
+              [
+                "Interviewee:",
+                "My favourite event of the year has got to be the Tangains Festival. Why? Because everything about Sierra Leone is on display for the world to see! Arts and craft, drama and dancing, football matches, traditional games, a beauty contest and lots of games for children. I think this event is interesting for us and for visitors too.\nPeople from Gambia, Mali and Ghana come to find out more about their neighbour. Is this festival your favourite as well?"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Adapted from http://awoko.org/2011/12/22/tangains-festival-opens-today/"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 and 2)",
+        "source": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the radio interview. Look back at the interview in Activity 1."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the radio interview: Which event is the interviewee’s favourite?",
+            "mode": "choice",
+            "answerKey": "1. The interviewee’s favourite event is the Tangains Festival.",
+            "choices": [
+              {
+                "text": "The interviewee’s favourite event is the Tangains Festival.",
+                "correct": true,
+                "feedback": "Yes. She says her favourite event ‘has got to be the Tangains Festival’."
+              },
+              {
+                "text": "The interviewee’s favourite event is the Lantern Festival.",
+                "correct": false,
+                "feedback": "Good try. The Lantern Festival is named earlier in the lesson, but not by the interviewee. Read her first sentence again."
+              },
+              {
+                "text": "The interviewee’s favourite event is Independence Day.",
+                "correct": false,
+                "feedback": "Good try. Independence Day is named earlier in the lesson, but not by the interviewee. Read her first sentence again."
+              }
+            ],
+            "hint": "Find the interviewee’s first sentence. She names her favourite event straight away.",
+            "solution": [
+              "The interviewee is the person who answers the questions.",
+              "Her first sentence says: ‘My favourite event of the year has got to be the Tangains Festival.’",
+              "So the answer is: The interviewee’s favourite event is the Tangains Festival."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the radio interview: Why is it her favourite?",
+            "mode": "choice",
+            "answerKey": "2. It is her favourite because everything about Sierra Leone is on display for the world to see.",
+            "choices": [
+              {
+                "text": "It is her favourite because everything about Sierra Leone is on display for the world to see.",
+                "correct": true,
+                "feedback": "Yes. That is the sentence straight after ‘Why?’."
+              },
+              {
+                "text": "It is her favourite because there are lots of games for children.",
+                "correct": false,
+                "feedback": "Good try. There are games for children, but that is one of the activities, not the reason she gives after ‘Why?’."
+              },
+              {
+                "text": "It is her favourite because people from Gambia, Mali and Ghana come to it.",
+                "correct": false,
+                "feedback": "Good try. Visitors do come, but that is not the reason she gives after ‘Why?’."
+              }
+            ],
+            "hint": "She asks herself ‘Why?’ in the interview. Read the sentence that comes straight after it.",
+            "solution": [
+              "Find where the interviewee asks ‘Why?’.",
+              "The next sentence gives the reason: ‘Because everything about Sierra Leone is on display for the world to see!’",
+              "So the answer is: It is her favourite because everything about Sierra Leone is on display for the world to see."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (3 to 5)",
+        "source": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the radio interview: What activities are there at the Tangains Festival?",
+            "mode": "self-check",
+            "answerKey": "3. There are arts and crafts, drama and dancing, football matches, traditional games and a beauty contest.",
+            "hint": "Look for the sentence in the interview that is a long list, with commas between the things people can do.",
+            "solution": [
+              "Activities are the things people do at the festival.",
+              "After ‘everything about Sierra Leone is on display’, the interviewee lists them.",
+              "The list is: arts and craft, drama and dancing, football matches, traditional games, a beauty contest and lots of games for children.",
+              "So: There are arts and crafts, drama and dancing, football matches, traditional games, a beauty contest and lots of games for children."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the radio interview: Where do people come from for the festival?",
+            "mode": "choice",
+            "answerKey": "4. People come from Gambia, Mali and Ghana for the event.",
+            "choices": [
+              {
+                "text": "People come from Gambia, Mali and Ghana for the event.",
+                "correct": true,
+                "feedback": "Yes. She says people from these three countries come to find out more about their neighbour."
+              },
+              {
+                "text": "People come from Gambia and Mali for the event.",
+                "correct": false,
+                "feedback": "Good try. Read the sentence again: she names three countries, not two."
+              },
+              {
+                "text": "People come only from Sierra Leone for the event.",
+                "correct": false,
+                "feedback": "Good try. She says visitors come from other countries to find out more about their neighbour."
+              }
+            ],
+            "hint": "Find the sentence that starts with ‘People from…’.",
+            "solution": [
+              "Look at the end of the interviewee’s answer.",
+              "She says: ‘People from Gambia, Mali and Ghana come to find out more about their neighbour.’",
+              "So the answer is: People come from Gambia, Mali and Ghana for the event."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the radio interview: What Sierra Leonean things would be on display at the Tangains Festival?",
+            "mode": "self-check",
+            "answerKey": "5. Answers will vary. Example: food, dance, clothes",
+            "hint": "Everything about Sierra Leone is on display. Think of things that are special to Sierra Leone: what people eat, wear and do.",
+            "solution": [
+              "The interviewee says ‘everything about Sierra Leone is on display’.",
+              "Think about what makes Sierra Leone special: its food, music, dancing, clothes, arts and crafts.",
+              "Write a few of these as your answer.",
+              "Answers will vary. Example: food, dance, clothes."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Describe a wedding or another celebration that you have been to in three to five sentences.",
+            "mode": "self-check",
+            "answerKey": "My cousin’s wedding was a colourful event. There was loud music and dancing. I saw many relatives that I have not seen in a very long time. The food was delicious and the wedding cake was even better.",
+            "hint": "Start with a sentence that says which celebration it was. Then add what you saw, heard and ate, and how you felt.",
+            "solution": [
+              "Celebrations are when people come together to honour or recognise something, like weddings, birthdays or holidays.",
+              "Sentence 1: say which celebration it was and whose it was.",
+              "Sentences 2 to 4: describe what happened: the music, the people, the food.",
+              "Last sentence: say how it felt or what you liked best. Write three to five sentences in all.",
+              "Your paragraph will be different. Example: My cousin’s wedding was a colourful event. There was loud music and dancing.",
+              "I saw many relatives that I have not seen in a very long time. The food was delicious and the wedding cake was even better."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-089 Activity 1 (reading the interview aloud) has nothing to check, so it has no question block.",
+      "PHL-07-089 Activity 2 Q3: the answer key ‘There are arts and crafts, drama and dancing, football matches, traditional games and a beauty contest.’ is wrong: it leaves out ‘lots of games for children’, which the interview lists. It should be ‘There are arts and crafts, drama and dancing, football matches, traditional games, a beauty contest and lots of games for children.’ Corrected in Sensebod (corrections file).",
+      "PHL-07-089 Activity 1: the interview gives the source as a web address (awoko.org). Kept as in the Word file; it cannot be opened offline.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-089",
+    "title": "Conversations",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Talk about/describe occasions and special events.",
+      "2. Discuss various topics from texts to be able to express themselves clearly."
+    ],
+    "teachingAids": "Table and listening text at the end of the lesson plan",
+    "preparation": "1. Draw the table at the end of the lesson plan on the board.\n2. Read the text at the end of the lesson plan.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we talked about different events in Sierra Leone. Ask: Can you remember the names of any events? (Example answers: New Year, Lantern Festival or Tangains Festival, Independence Day)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk more about these events.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1592",
+          "b1593",
+          "b1594"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to listen to a radio programme where someone is talking about her favourite event in Sierra Leone.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘My Favourite Event of the Year’ at the top of the board. Ask pupils to copy this into their exercise book.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (found at the end of the lesson plan). Ask pupils to copy the table into their exercise book. Check that they understand the headings.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to listen to the text and answer this question: Which special day are they talking about? (Answer: Tangains Festival)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text to pupils. Read slowly and clearly with expression to make the text interesting.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the table in their exercise book and make notes under each heading while they listen to you read the text again.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text to pupils. Read slowly and clearly with expression to make the text interesting.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their answers in pairs and add more information to their table.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the listening text one more time.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers with the whole class. (Answers below)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Name of festival",
+                "Activities",
+                "Visitors from…"
+              ],
+              [
+                "Tangains Festival",
+                "arts and craft\ndrama and dancing\nfootball matches traditional games\nbeauty contest\ngames for children",
+                "Gambia\nMali\nGhana"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1595",
+          "b1596",
+          "b1597",
+          "b1598",
+          "b1599",
+          "b1600",
+          "b1601",
+          "b1602",
+          "b1603",
+          "b1604",
+          "b1605",
+          "b1606"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Has anyone been to the Tangains Festival? If so, what did you do? Did you like it? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the list of important events in Sierra Leone on the board. Ask pupils to suggest others and add these to the list.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "New Year",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Lantern Festival",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Independence Day",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Eid al-Fitr",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to discuss the different events. They should talk about what happens at the event, why it is important and identify which even they think is the best and most important of the year.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1607",
+          "b1608",
+          "b1609",
+          "b1610",
+          "b1611",
+          "b1612",
+          "b1613",
+          "b1614",
+          "b1615"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with a new partner.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We talked about events. Now I want you to talk about celebrations. Celebrations are when people come together to honor or celebrate something. For example, a birthday, a wedding or a religious holiday.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to talk to their new partner about their favourite birthday. They should talk about what they do to celebrate their birthday and why that birthday was their favourite.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1616",
+          "b1617",
+          "b1618",
+          "b1619",
+          "b1620"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 1-2 pupils to tell the class about their favourite event in Sierra Leone or their favourite birthday.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils they will use this list in the next lesson so they should keep it safe.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Name of festival",
+                "Activities",
+                "Visitors from…"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "[LISTENING TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Radio Interview - My Favourite Event of the Year"
+          },
+          {
+            "kind": "do",
+            "text": "Interviewer:  So, out of all the events in the Sierra Leonean calendar, which one is your favourite?"
+          },
+          {
+            "kind": "do",
+            "text": "Interviewee:  My favourite event of the year has got to be the Tangains Festival. Why? Because"
+          },
+          {
+            "kind": "do",
+            "text": "everything about Sierra Leone is on display for the world to see! Arts and craft,"
+          },
+          {
+            "kind": "do",
+            "text": "drama and dancing, football matches, traditional games, a beauty contest and lots"
+          },
+          {
+            "kind": "do",
+            "text": "of games for children. I think this event is interesting for us and for visitors too."
+          },
+          {
+            "kind": "do",
+            "text": "People from Gambia, Mali and Ghana come to find out more about their neighbour."
+          },
+          {
+            "kind": "do",
+            "text": "Is this festival your favourite as well?"
+          },
+          {
+            "kind": "do",
+            "text": "Adapted from http://awoko.org/2011/12/22/tangains-festival-opens-today/"
+          }
+        ],
+        "source": [
+          "b1621",
+          "b1622",
+          "b1623",
+          "b1624",
+          "b1625",
+          "b1626",
+          "b1627",
+          "b1628",
+          "b1629",
+          "b1630",
+          "b1631",
+          "b1632",
+          "b1633",
+          "b1634",
+          "b1635"
+        ]
+      }
+    ]
+  }
+}

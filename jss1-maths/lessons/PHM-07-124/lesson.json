@@ -1,0 +1,659 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-124",
+  "code": "PHM-07-124",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 124,
+  "title": "Plotting Points in All Quadrants of the Cartesian Plane",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-124.png",
+    "alt": "A Cartesian plane with the signs of the coordinates in each quadrant: (+, +), (−, +), (−, −) and (+, −)."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to plot given points in any quadrant of the Cartesian plane."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Points in all 4 quadrants",
+        "source": [
+          "b721"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will plot points in all 4 quadrants of the Cartesian plane."
+          },
+          {
+            "kind": "text",
+            "text": "You will be able to plot any ordered pair $(x, y)$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negative coordinates",
+        "source": [
+          "b722"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you plotted points where both $x$ and $y$ were positive numbers."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will plot points with both positive and negative coordinates."
+          },
+          {
+            "kind": "tip",
+            "text": "If $x$ or $y$ are negative, move along the correct axis in the negative direction."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Signs tell the quadrant",
+        "source": [
+          "b723",
+          "b724",
+          "b725",
+          "b726",
+          "b727"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Note that the signs on the coordinates tell you which quadrant the point will be in:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Quadrant I: both positive $(+, +)$",
+              "Quadrant II: negative $x$, positive $y$ $(-, +)$",
+              "Quadrant III: both negative $(-, -)$",
+              "Quadrant IV: positive $x$, negative $y$ $(+, -)$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b729",
+          "b730",
+          "b731",
+          "b732",
+          "b733"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Plot the following points on the Cartesian plane below: $A(-1,7)$, $B(0, -3)$, $C(5, 5)$, $D(3, -1),$ $E(0, -7)$, $F(-4, -6)$, $G(-5, 0)$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image11.png",
+            "alt": "An empty Cartesian plane with a grid"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "For each point, start at the origin.",
+              "Move in the x-direction the given number of units, then move in the y-direction the given number of units.",
+              "Label each point with its letter.",
+              "It is not necessary to write both the letter and coordinates."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image14.png",
+            "alt": "The Cartesian plane with points A to G plotted and labelled with their letters"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b734",
+          "b735",
+          "b736",
+          "b737",
+          "b738",
+          "b739"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a Cartesian plane and plot the point $(-2, -5)$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that you do not need to draw the grid.",
+              "Make sure the tick marks on your axes are all the same distance apart.",
+              "Use a ruler or any type of straight edge (for example, the side of a book) to locate the point.",
+              "Put your ruler at $-2$ on the x-axis, and draw a vertical line.",
+              "Put your ruler at $-5$ on the y-axis and draw a horizontal line.",
+              "Label the point with its coordinates, $(-2, -5)$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image15.png",
+            "alt": "Two axes with the point (-2, -5) plotted in the third quadrant"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b741"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Draw a Cartesian plane and plot the point $(4, -6)$.",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image6.png]",
+            "answerPictures": [
+              "answers-t3/image6.png"
+            ],
+            "hint": "Start at the origin. A positive first number means move right; a negative second number means move down.",
+            "solution": [
+              "Draw the x-axis across and the y-axis up and down, crossing at the origin $(0, 0)$. Number each axis both ways, from $-7$ to 7 or more.",
+              "A point $(x, y)$: positive x means right, negative x means left. Positive y means up, negative y means down.",
+              "For $(4, -6)$: start at the origin, move 4 units right, then 6 units down. Mark a dot and write its label.",
+              "The dot is right and down, so it is in Quadrant IV.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b742"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw a Cartesian plane and plot the point $(-3, 7)$.",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image7.png]",
+            "answerPictures": [
+              "answers-t3/image7.png"
+            ],
+            "hint": "Look at the signs first. A negative first number means move left from the origin; a positive second number means move up.",
+            "solution": [
+              "Draw the x-axis across and the y-axis up and down, crossing at the origin $(0, 0)$. Number each axis both ways, from $-7$ to 7 or more.",
+              "A point $(x, y)$: positive x means right, negative x means left. Positive y means up, negative y means down.",
+              "For $(-3, 7)$: start at the origin, move 3 units left, then 7 units up. Mark a dot and write its label.",
+              "The dot is left and up, so it is in Quadrant II.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b743",
+          "b744"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image11.png",
+            "alt": "An empty Cartesian plane with a grid"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Plot the following points on the Cartesian plane above: $A(-7,0)$, $B(0, 6)$, $C(5, 1)$, $D(-3, -1),$ $E(0, -1)$, $F(7, -6)$, $G(8, 0)$.",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image8.png]",
+            "answerPictures": [
+              "answers-t3/image8.png"
+            ],
+            "hint": "Take one point at a time and start each one at the origin. When a number is 0, the point sits on an axis.",
+            "solution": [
+              "Every point $(x, y)$ starts at the origin. Positive x is right, negative x is left. Positive y is up, negative y is down.",
+              "$A(-7,0)$: 7 left, no move up or down. It is on the x-axis. $B(0, 6)$: no move left or right, 6 up. It is on the y-axis.",
+              "$C(5, 1)$: 5 right, 1 up. $D(-3, -1)$: 3 left, 1 down.",
+              "$E(0, -1)$: no move left or right, 1 down. It is on the y-axis.",
+              "$F(7, -6)$: 7 right, 6 down. $G(8, 0)$: 8 right, no move up or down. It is on the x-axis.",
+              "Mark a dot at each place and write its letter beside it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b745",
+          "b746"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image11.png",
+            "alt": "An empty Cartesian plane with a grid"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Plot the following points on the Cartesian plane above: $T(-1,-1)$, $U(7, 7)$, $V(1, 6)$, $W(-3, -3),$ $X(0, -5)$, $Y(-6, 4)$, $Z(7, -4)$.",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image9.png]",
+            "answerPictures": [
+              "answers-t3/image9.png"
+            ],
+            "hint": "Do one point at a time from the origin. Read the sign of each number to choose left or right, then up or down.",
+            "solution": [
+              "Every point $(x, y)$ starts at the origin. Positive x is right, negative x is left. Positive y is up, negative y is down.",
+              "$T(-1,-1)$: 1 left, 1 down. $U(7, 7)$: 7 right, 7 up.",
+              "$V(1, 6)$: 1 right, 6 up. $W(-3, -3)$: 3 left, 3 down.",
+              "$X(0, -5)$: no move left or right, 5 down. It is on the y-axis.",
+              "$Y(-6, 4)$: 6 left, 4 up. $Z(7, -4)$: 7 right, 4 down.",
+              "Mark a dot at each place and write its letter beside it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-124 Practice 1-4: the answer key answers are pictures, so each answerKey is copied as \"See below:\" followed by the picture as [img:answers-t3/...]. The app must show that picture when the answer is revealed."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-124",
+    "title": "Plotting Points in All Quadrants of the Cartesian Plane",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to plot given points in any quadrant of the Cartesian plane."
+    ],
+    "teachingAids": "Rulers",
+    "preparation": "1. Find enough rulers for each pair to use.\n2. Draw the Cartesian plane, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a few questions to review Cartesian plane:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a quadrant? (Example answer: it is one of the four regions of a Cartesian plane, divided by the x and y axes)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Where is the origin on a Cartesian plane? (Example answers: where the two axes intersect, where both axes equal zero)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is an ordered pair? (Example answer: the coordinates that tell us where to plot a point on the Cartesian plane, written as an x- and y-value in brackets)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to plot given points in any quadrant of the Cartesian plane.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1011",
+          "b1012",
+          "b1013",
+          "b1014",
+          "b1015",
+          "b1016"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the Cartesian plane on the board with the quadrants labelled$→$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw it in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask questions to review the signs on x and y in each quadrant:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What are the signs on x and y in quadrant I? (Answer: both positive)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What are the signs on x and y in quadrant II? (Answer: x is negative, y is positive)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What are the signs on x and y in quadrant III? (Answer: both negative)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What are the signs on x and y in quadrant IV? (Answer: x is positive, y is negative)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Plot the points: P(-1, 1), Q(-2, -3) and R(3, 4),  S(4,0), T (0,3)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will plot each of these points.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at point P.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The x-coordinate for P is negative. Can anyone tell me which direction to move on the x-axis? (Answer: to the left)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The y-coordinate for P is positive. Can anyone tell me which direction to move on the y-axis? (Answer: up)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The first number is -1, which shows that we count 1 space to the left or in the negative direction on the x-axis. The second number is +1, which shows that we count 1 space up in the positive direction on the y-axis.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Plot point P on the Cartesian plane on the board. Ask pupils to do the same in their exercise books.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process to plot points Q and R. Involve the pupils by asking them to tell you the steps.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to observe point S on the board.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Where do you this point will lie?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answers: on the x-axis (correct), on the y-axis (incorrect), we can’t plot this point (incorrect))",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Point S has a y-coordinate of zero. All points that lie exactly on the x-axis have y-coordinate zero. That is, the second number in the coordinate is zero.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Plot point S (4, 0).",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: With x=4, I need to move it 4 units to the right. Having y=0 implies that we will not move up or down along the y-axis.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at point T and share their ideas about plotting it.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Point T has an x-coordinate of zero. All points that lie exactly on the y-axis have x-coordinate zero. That is, the first number in the coordinate is zero.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: since x=0, this means that that there is no movement along the x-axis. However, y=3 implies that I need to move it 3 units in the upward direction.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to plot point T (0, 3).",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now you can plot any points on the coordinate plane. Just be sure to count in the correct direction.",
+            "label": "22.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1017",
+          "b1018",
+          "b1019",
+          "b1020",
+          "b1021",
+          "b1022",
+          "b1023",
+          "b1024",
+          "b1025",
+          "b1026",
+          "b1027",
+          "b1028",
+          "b1029",
+          "b1030",
+          "b1031",
+          "b1032",
+          "b1033",
+          "b1034",
+          "b1035",
+          "b1036",
+          "b1037",
+          "b1038",
+          "b1039",
+          "b1040",
+          "b1041",
+          "b1042",
+          "b1043"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Plot the points: A(4,2), B(0,-3), C(-3,-2) and D(-4,3).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around assisting pupils and clearing any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 pairs to each come plot one of the points on the coordinate plane on the board.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1044",
+          "b1045",
+          "b1046",
+          "b1047",
+          "b1048"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw a Cartesian plane with axes from -6 to 6. Plot the points: R(6,4)\nS(-3, 4), T(-5, 0), U(3, -2)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to do the work in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around, ensure that each pupil is doing the work in his/her exercise book.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to share answers with a partner.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 pupils to come to the board and each plot a point.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1049",
+          "b1050",
+          "b1051",
+          "b1052",
+          "b1053",
+          "b1054"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils review questions:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What are coordinates? (Example answers: An ordered pair, Points along the x and y-axes or sometimes called x values and y values).",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a Cartesian plane? (Example answer: A flat surface or area or space where we can use coordinates to draw shapes, lines)",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the point called where the x and y axes intersect?",
+            "label": "(c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: the point of origin 0)."
+          }
+        ],
+        "source": [
+          "b1055",
+          "b1056",
+          "b1057",
+          "b1058",
+          "b1059",
+          "b1060"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,845 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-077",
+  "code": "PHM-07-077",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 77,
+  "title": "Area of Rectangles and Squares",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-077.png",
+    "alt": "A 4 m by 2 m rectangle split into 8 unit squares, with 4 × 2 = 8 m² beside it."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the area of rectangles and squares using the formulae (Square: $A=l^{2}$; Rectangle: $A=l×w$)."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What area is",
+        "source": [
+          "b1408"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In maths, “area” is the size of the space inside of a shape."
+          },
+          {
+            "kind": "text",
+            "text": "Imagine you want to cover the floor of your house with mats. Your floor is a certain area. If you measure the area of your floor, you will be able to buy the correct number of mats."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiply the two sides",
+        "source": [
+          "b1409"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To find the area of a square or rectangle, multiply the measurements of the two sides, length and width."
+          },
+          {
+            "kind": "text",
+            "text": "For a square, the sides are the same length, so the area will be length squared."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The area formulae",
+        "source": [
+          "b1410",
+          "b1411",
+          "b1413",
+          "b1412"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The formulae are:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Shape",
+                "Area"
+              ],
+              [
+                "Square",
+                "$A=l ×l=l^{2}$\n$Area =length ×length$"
+              ],
+              [
+                "Rectangle",
+                "$A=l ×w$\n$Area =length ×width$"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "For the shapes:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image58.png",
+            "alt": "A square with each side labelled l"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image59.png",
+            "alt": "A rectangle with length labelled l and width labelled w"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Units squared",
+        "source": [
+          "b1414"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Area is always given in units squared. Remember to write the unit squared with your answer."
+          },
+          {
+            "kind": "text",
+            "text": "For example, $64 m^{2}$ is read as “64 square metres” or “64 metres squared”."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Why the formulae work",
+        "source": [
+          "b1415",
+          "b1416"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To see why the formulae work, consider a rectangle with length 4 metres and width 2 metres. We can draw a grid on the rectangle like this:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/phm-07-077-grid-4x2.png",
+            "alt": "A rectangle 4 m long and 2 m wide, divided by a grid into 8 squares of 1 m by 1 m"
+          },
+          {
+            "kind": "text",
+            "text": "The area gives the number of squares inside of a shape. So if I ask you to find the area of this rectangle, it means to find the number of square metres that fit inside."
+          },
+          {
+            "kind": "text",
+            "text": "You can count the squares inside this rectangle, and notice that there are 8. The size of the rectangle is 8 square metres."
+          },
+          {
+            "kind": "text",
+            "text": "We can also find this with the formula: $A=l ×w=4 ×2=8 m^{2}$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1418",
+          "b1419",
+          "b1420",
+          "b1421",
+          "b1422"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the square:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image61.png",
+            "alt": "A square with sides of 8 m"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Substitute the given length in the formula:",
+            "lines": [
+              "$A=l^{2}=8 m× 8 m =64 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1423",
+          "b1424",
+          "b1425",
+          "b1426",
+          "b1427"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the rectangle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image62.png",
+            "alt": "A rectangle with length 5 m and width 2 m"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Substitute the given length and width in the formula:",
+            "lines": [
+              "$A=l × w=5 m× 2 m =10 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1428",
+          "b1429",
+          "b1430",
+          "b1431"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of a square with sides of length $15 cm$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Substitute $l=15 cm$ into the formula:",
+            "lines": [
+              "$A=l^{2}=15 cm× 15 cm =225 cm^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1432",
+          "b1433",
+          "b1434",
+          "b1435"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of a rectangle with length 20 metres and width 3 metres."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Substitute $l=20 m$ and $w=3 m$ into the formula:",
+            "lines": [
+              "$A=l × w=20 m× 3 m =60 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1437",
+          "b1438"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the following shapes:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image65.png",
+            "alt": "Shape a: a rectangle with length 25 m and width 14 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the area of shape a.",
+            "mode": "choice",
+            "answerKey": "350 m2",
+            "choices": [
+              {
+                "text": "$350 m^{2}$",
+                "correct": true,
+                "feedback": "Yes. It is a rectangle, so multiply the length by the width: $A=l × w$. Area is given in units squared."
+              },
+              {
+                "text": "$78 m$",
+                "correct": false,
+                "feedback": "Good try. You found the distance around the shape: $25+14+25+14=78$. For area, multiply the length by the width."
+              },
+              {
+                "text": "$39 m^{2}$",
+                "correct": false,
+                "feedback": "Good try. You added the two sides: $25+14=39$. For area, multiply them instead."
+              }
+            ],
+            "hint": "Area is the space inside the shape. For a rectangle, multiply the length by the width. Write the unit squared.",
+            "solution": [
+              "Area means the amount of flat space inside a shape. It is measured in square units, like $m^{2}$.",
+              "Shape a is a rectangle with length 25 m and width 14 m.",
+              "The rule for a rectangle is $A=l\\times w$.",
+              "Put in the numbers: $A=25\\times14$.",
+              "Work it out in parts: $25\\times10=250$ and $25\\times4=100$.",
+              "Add the parts: $250+100=350$.",
+              "The area of shape a is 350 m2 ($350 m^{2}$)."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image66.png",
+            "alt": "Shape b: a square with sides of 6.2 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the area of shape b.",
+            "mode": "choice",
+            "answerKey": "38.44 m2",
+            "choices": [
+              {
+                "text": "$38.44 m^{2}$",
+                "correct": true,
+                "feedback": "Yes. It is a square, so the area is length squared: $A=l^{2}$."
+              },
+              {
+                "text": "$12.4 m^{2}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the side by 2: $6.2×2=12.4$. For a square, multiply the side by itself."
+              },
+              {
+                "text": "$24.8 m$",
+                "correct": false,
+                "feedback": "Good try. You found the distance around the square: $4×6.2=24.8$. For area, multiply the side by itself."
+              }
+            ],
+            "hint": "A square has equal sides, so multiply the side by itself. Split 6.2 into 6 and 0.2 to make the sum easier.",
+            "solution": [
+              "Area means the amount of flat space inside a shape. It is measured in square units.",
+              "Shape b is a square. Each side is 6.2 m.",
+              "The rule for a square is $A=l\\times l=l^{2}$.",
+              "Put in the side: $A=6.2\\times6.2$.",
+              "Split the first 6.2 into 6 and 0.2: $6\\times6.2=37.2$ and $0.2\\times6.2=1.24$.",
+              "Add the parts: $37.2+1.24=38.44$.",
+              "The area of shape b is 38.44 m2 ($38.44 m^{2}$)."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1439"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the area of a square with sides of $14$ cm.",
+            "mode": "choice",
+            "answerKey": "196 cm2",
+            "choices": [
+              {
+                "text": "$196 cm^{2}$",
+                "correct": true,
+                "feedback": "Yes. Use $A=l^{2}$: multiply 14 cm by 14 cm and write the unit squared."
+              },
+              {
+                "text": "$28 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You worked out $14×2=28$. Squaring means multiplying 14 by itself."
+              },
+              {
+                "text": "$56 cm$",
+                "correct": false,
+                "feedback": "Good try. You found the distance around the square: $4×14=56$. For area, multiply the side by itself."
+              }
+            ],
+            "hint": "Squaring means multiplying a number by itself, not by 2. Try $14\\times10$ and $14\\times4$, then add.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "For a square, all sides are equal. The rule is $A=l\\times l=l^{2}$.",
+              "Here the side is 14 cm, so $A=14\\times14$.",
+              "Work it out in parts: $14\\times10=140$ and $14\\times4=56$.",
+              "Add the parts: $140+56=196$.",
+              "The area of the square is 196 cm2 ($196 cm^{2}$)."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1440"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the area of a rectangle with a length of 35 cm and a width of 4 cm.",
+            "mode": "choice",
+            "answerKey": "140 $cm^{2}$",
+            "choices": [
+              {
+                "text": "$140 cm^{2}$",
+                "correct": true,
+                "feedback": "Yes. Use $A=l × w$: multiply 35 cm by 4 cm and write the unit squared."
+              },
+              {
+                "text": "$78 cm$",
+                "correct": false,
+                "feedback": "Good try. You found the distance around the rectangle: $35+4+35+4=78$. For area, multiply the length by the width."
+              },
+              {
+                "text": "$39 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You added the length and width: $35+4=39$. For area, multiply them."
+              }
+            ],
+            "hint": "Multiply the length by the width. Doubling 35 and then doubling again is an easy way to multiply by 4.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The rule for a rectangle is $A=l\\times w$.",
+              "Here the length is 35 cm and the width is 4 cm, so $A=35\\times4$.",
+              "Double 35: $35\\times2=70$. Double again: $70\\times2=140$.",
+              "The area is in square centimetres because we multiplied cm by cm.",
+              "The area of the rectangle is 140 $cm^{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1441"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "A square has sides of length 4 cm. A rectangle has a length of 5 cm and a width of 3 cm. Which shape has a greater area?",
+            "mode": "choice",
+            "answerKey": "The square has a greater area. The square has an area of 16 cm2, and the rectangle has an area of 15 cm2.",
+            "choices": [
+              {
+                "text": "The square",
+                "correct": true,
+                "feedback": "Yes. The square has an area of 16 cm2, and the rectangle has an area of 15 cm2."
+              },
+              {
+                "text": "The rectangle",
+                "correct": false,
+                "feedback": "Good try. Find each area with its formula: square $A=l^{2}$, rectangle $A=l × w$. Then compare."
+              },
+              {
+                "text": "They are the same",
+                "correct": false,
+                "feedback": "Good try. The distances around both shapes are the same (16 cm), but the areas are not. Find each area with its formula."
+              }
+            ],
+            "hint": "Find the area of each shape with its own rule, then compare the two numbers. The bigger number is the bigger area.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "Square: the rule is $A=l\\times l$. Each side is 4 cm, so $A=4\\times4=16$ cm2.",
+              "Rectangle: the rule is $A=l\\times w$. Here $A=5\\times3=15$ cm2.",
+              "Compare: 16 is more than 15.",
+              "Both shapes have the same perimeter (16 cm), but that does not make their areas the same.",
+              "The square has a greater area. The square has an area of 16 cm2, and the rectangle has an area of 15 cm2."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-077 Why the formulae work: the handbook says \"We can draw a grid on the rectangle like this:\" but the grid picture is missing; it should show the 4 m by 2 m rectangle split into 8 one-metre squares. Redrawn and added in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-077",
+    "title": "Area of Rectangles and Squares",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate the area of rectangles and squares using the formulae (Square: $A=l^{2}$; Rectangle: $A=l×w$)"
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to come to the board and draw a square.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the square in their own words (For example, it has 4 sides of the same length).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to come to the board to draw a rectangle.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the rectangle in their own words (for example, it has 4 sides, but two are long and two are short).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to find the area of squares and rectangles.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1656",
+          "b1657",
+          "b1658",
+          "b1659",
+          "b1660",
+          "b1661"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is area?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the meaning of area with pupils. Allow them to share their own ideas (for example, area is the size of the space inside a shape a neighbourhood can be called an area).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In maths, area is the size inside of a shape. Imagine you want to cover the floor of your house with mat. Your floor is a certain area. If you measure the area of your floor, you will be able to buy the correct number of mats.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw and label one square and two rectangles on the board, as shown:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils to say the name of each shape (square, rectangle, rectangle).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the longest side of a rectangle called? (length)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the shortest side of a rectangle called? (width)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The sides of the square are also ‘length.’",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the shapes on the board with the names of the sides:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a grid in one of the rectangles, as shown:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The area gives the number of squares inside of a shape. So if I ask you to find the area of this rectangle, it means to find the number of square metres that fit inside. Let’s count them.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Count the 8 squares inside the shape.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we calculate the area of a square or rectangle?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas for 1 minute.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find the area of a square or rectangle, multiply the lengths of the two sides.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the formulae for area of a square and rectangle on the board:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Square: $A=length × length=l ×l=l^{2}$  Rectangle: $A=length × width=l ×w$"
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the area of the rectangle from the grid shown above:",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$Area=l× w=4 m× 2 m =8 m^{2}$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Area is always written in units squared.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the area of the square on the board. Remind pupils that the sides of a square are all the same length: $Area=l × l=6 cm. × 6 cm. =36 cm.^{2}$",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1662",
+          "b1663",
+          "b1664",
+          "b1665",
+          "b1666",
+          "b1667",
+          "b1668",
+          "b1669",
+          "b1670",
+          "b1671",
+          "b1672",
+          "b1673",
+          "b1674",
+          "b1675",
+          "b1676",
+          "b1677",
+          "b1678",
+          "b1679",
+          "b1680",
+          "b1681",
+          "b1682",
+          "b1683"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the square and one of the rectangles on the board with the measurements below.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to calculate the area of the two shapes.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room to check for understanding and clear misconceptions. Check that their answers are in cm2 and m2",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 different pairs to give their answers to the 2 problems (answers: $A=l×l=4 cm×4 cm=16 cm.^{2}$ and $A=l×w=8 m ×3m=24 m^{2}$).",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1684",
+          "b1685",
+          "b1686",
+          "b1687",
+          "b1688",
+          "b1689"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write one story problem on the board from the list at the end of the lesson.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their neighbour and compare answers for 2 minutes.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil from the back of the class to stand and say her answer.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1690",
+          "b1691",
+          "b1692",
+          "b1693",
+          "b1694",
+          "b1695"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why is it useful to know how to find the area of a square or rectangle?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers (examples: to know the amount of mats to be purchased for a room; to estimate the yield of a farm planted in a rectangular field).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Assign pupils another story problem from the list at the end of the lesson.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "Area story problems"
+          },
+          {
+            "kind": "do",
+            "text": "Problem: Sam planted a garden that was 12 metres long and 5 metres wide. What is the area of his garden?"
+          },
+          {
+            "kind": "do",
+            "text": "Solution: $A=l×w=12 m × 5 m=60 m^{2}$    Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "Problem: Bendu wants to buy mats for the floor of her bedroom. Her bedroom is 4 metres long and 3 metres wide. What is the area of her bedroom?"
+          },
+          {
+            "kind": "do",
+            "text": "Solution: $A=l×w=4 m × 3 m=12 m^{2}$    Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "Problem: Yusuf wants to make curtains for his house. He has a piece of lappa 1 yard wide and 3 yards long. What is the area of his lappa?"
+          },
+          {
+            "kind": "do",
+            "text": "Solution: $A=l×w=1 yd × 3 yd=3 yd^{2}$    Diagram:"
+          }
+        ],
+        "source": [
+          "b1696",
+          "b1697",
+          "b1698",
+          "b1699",
+          "b1700",
+          "b1701",
+          "b1702",
+          "b1703",
+          "b1704",
+          "b1705",
+          "b1706",
+          "b1707"
+        ]
+      }
+    ]
+  }
+}

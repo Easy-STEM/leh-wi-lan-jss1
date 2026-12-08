@@ -1,0 +1,1023 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-025",
+  "code": "PHM-07-025",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 25,
+  "title": "Fractions to Decimals",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-025.png",
+    "alt": "A number line from 0 to 1 in tenths with the fraction 1/5 marked at 0.2, and the sum 1 ÷ 5 = 0.2."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express fractions as decimals."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Denominators that are powers of 10",
+        "source": [
+          "b952"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the denominator of a fraction is a power of 10 such as 10, 100, or 1,000, we can easily change the fraction to a decimal."
+          },
+          {
+            "kind": "text",
+            "text": "We follow rules that are the opposite of the rules in the previous lesson:"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rules for decimal places",
+        "source": [
+          "b953",
+          "b954",
+          "b955"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "If the fraction is over 10, the decimal number has 1 decimal place. Example: $\\frac{3}{10}=0.3$",
+              "If the fraction is over 100, the decimal number has 2 decimal places. Example: $\\frac{17}{100}=0.17$",
+              "If the fraction is over 1,000, the decimal number has 3 decimal places. Example: $\\frac{4}{1,000}=0.004$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Using long division",
+        "source": [
+          "b956"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To express any other fraction as a decimal, divide the numerator by the denominator. You will do long division."
+          },
+          {
+            "kind": "text",
+            "text": "Make sure you write a decimal number after the numerator in the long division problem. You will place a decimal number directly above it in the answer."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Where the decimal goes",
+        "source": [
+          "b957",
+          "b958"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "2"
+              ],
+              [
+                "5",
+                "1.",
+                "0"
+              ],
+              [
+                "−",
+                "1",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "For example, this long division shows $\\frac{1}{5}=0.2$. Look at where the decimal is placed."
+          },
+          {
+            "kind": "tip",
+            "text": "Be very careful to write the decimal in the correct place in your problems and answers."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b960",
+          "b961",
+          "b962",
+          "b963",
+          "b964",
+          "b965",
+          "b966",
+          "b967",
+          "b968",
+          "b969",
+          "b970"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the following fractions to decimals: a. $\\frac{7}{10}$, b. $\\frac{3}{100}$, c. $\\frac{312}{1,000}$, d. $3\\frac{13}{1,000}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Follow the rules from the Overview to decide how many decimal places to give each answer:",
+            "lines": [
+              "a. $\\frac{7}{10}=0.7$",
+              "b. $\\frac{3}{100}=0.03$",
+              "c. $\\frac{312}{1,000}=0.312$",
+              "d. $3\\frac{13}{1,000}=3.013$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b971",
+          "b972",
+          "b973",
+          "b974",
+          "b975"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert $\\frac{1}{2}$ to a decimal."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Divide the numerator (1) by the denominator (2)."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "5"
+              ],
+              [
+                "2",
+                "1.",
+                "0"
+              ],
+              [
+                "−",
+                "1",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: $\\frac{1}{2}=0.5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b976",
+          "b977",
+          "b978",
+          "b979",
+          "b980"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert $\\frac{7}{8}$ to a decimal."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Divide the numerator (7) by the denominator (8)."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "8",
+                "7",
+                "5"
+              ],
+              [
+                "8",
+                "7.",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "−",
+                "6",
+                "4",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "6",
+                "0",
+                ""
+              ],
+              [
+                "",
+                "−",
+                "5",
+                "6",
+                ""
+              ],
+              [
+                "",
+                "",
+                "",
+                "4",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "−",
+                "4",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "",
+                "",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: $\\frac{7}{8}=0.875$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b981",
+          "b982",
+          "b983",
+          "b984"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert $\\frac{7}{20}$ to a decimal."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Divide the numerator (7) by the denominator (20)."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "3",
+                "5"
+              ],
+              [
+                "20",
+                "7.",
+                "0",
+                "0"
+              ],
+              [
+                "−",
+                "6",
+                "0",
+                ""
+              ],
+              [
+                "",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "−",
+                "1",
+                "0",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: $\\frac{7}{20}=0.35$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b986",
+          "b987"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the fractions to decimals:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Convert the fraction to a decimal: $\\frac{7}{10}$",
+            "mode": "choice",
+            "answerKey": "0.7",
+            "choices": [
+              {
+                "text": "0.7",
+                "correct": true,
+                "feedback": "Yes. The fraction is over 10, so the decimal number has 1 decimal place."
+              },
+              {
+                "text": "0.07",
+                "correct": false,
+                "feedback": "Good try. If the fraction is over 10, the decimal number has 1 decimal place, not 2."
+              },
+              {
+                "text": "7.10",
+                "correct": false,
+                "feedback": "Good try. Do not write the numerator and denominator next to each other. The fraction is over 10, so the decimal number has 1 decimal place."
+              }
+            ],
+            "hint": "The bottom number is 10, so the decimal has 1 digit after the point. Write the top number in that one place.",
+            "solution": [
+              "A fraction over 10 is a number of tenths. Tenths are the first place after the decimal point.",
+              "Over 10 means 1 decimal place.",
+              "Write 7 in the first place after the point, with 0 in the ones place.",
+              "The answer is 0.7. (0.07 has 2 decimal places; that would be $\\frac{7}{100}$.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b988"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Convert the fraction to a decimal: $\\frac{31}{1,000}$",
+            "mode": "choice",
+            "answerKey": "0.031",
+            "choices": [
+              {
+                "text": "0.031",
+                "correct": true,
+                "feedback": "Yes. The fraction is over 1,000, so the decimal number has 3 decimal places."
+              },
+              {
+                "text": "0.31",
+                "correct": false,
+                "feedback": "Good try. If the fraction is over 1,000, the decimal number has 3 decimal places, not 2."
+              },
+              {
+                "text": "0.0031",
+                "correct": false,
+                "feedback": "Good try. If the fraction is over 1,000, the decimal number has 3 decimal places, not 4."
+              }
+            ],
+            "hint": "The bottom number is 1,000, so the decimal must have exactly 3 digits after the point. Fill any empty places at the front with zeros.",
+            "solution": [
+              "A fraction over 1,000 is a number of thousandths. Over 1,000 means 3 decimal places.",
+              "The top number, 31, has only 2 digits, but we need 3 digits after the point.",
+              "Put a zero in front to make 3 digits: 031.",
+              "Write them after the point, with 0 in the ones place: 0.031.",
+              "The answer is 0.031. (0.31 has only 2 decimal places, so it would be $\\frac{31}{100}$.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b989"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Convert the fraction to a decimal: $1\\frac{99}{100}$",
+            "mode": "choice",
+            "answerKey": "1.99",
+            "choices": [
+              {
+                "text": "1.99",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 1. The fraction is over 100, so the decimal number has 2 decimal places."
+              },
+              {
+                "text": "1.099",
+                "correct": false,
+                "feedback": "Good try. If the fraction is over 100, the decimal number has 2 decimal places, not 3."
+              },
+              {
+                "text": "0.99",
+                "correct": false,
+                "feedback": "Good try. Remember to keep the whole number 1 before the decimal point."
+              }
+            ],
+            "hint": "The whole number stays in front of the point. The bottom number is 100, so the fraction part needs 2 digits after the point.",
+            "solution": [
+              "Keep the whole number, 1, in front of the decimal point.",
+              "The fraction part is $\\frac{99}{100}$. Over 100 means 2 decimal places.",
+              "Write 99 in the 2 places after the point.",
+              "The answer is 1.99."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b990"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Convert the fraction to a decimal: $\\frac{3}{5}$",
+            "mode": "choice",
+            "answerKey": "0.6",
+            "choices": [
+              {
+                "text": "0.6",
+                "correct": true,
+                "feedback": "Yes. Divide the numerator (3) by the denominator (5) using long division: the answer is 0.6."
+              },
+              {
+                "text": "0.35",
+                "correct": false,
+                "feedback": "Good try. Do not write the numerator and denominator next to each other. Divide the numerator by the denominator."
+              },
+              {
+                "text": "1.6",
+                "correct": false,
+                "feedback": "Good try. 3 is smaller than 5, so the answer is less than one. Write the decimal in the correct place."
+              }
+            ],
+            "hint": "Change the fraction so the bottom number is 10: what do you multiply 5 by to get 10? Do the same to the top. Or divide the top by the bottom.",
+            "solution": [
+              "5 is not 10, 100 or 1,000, so first make the bottom number 10.",
+              "$5×2=10$, so multiply the top and bottom by 2: $\\frac{3×2}{5×2}=\\frac{6}{10}$.",
+              "A fraction over 10 has 1 decimal place, so $\\frac{6}{10}=0.6$.",
+              "Check by dividing: $3÷5=0.6$.",
+              "The answer is 0.6. (0.35 just puts the two numbers side by side, which is not how to change a fraction.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b991"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Convert the fraction to a decimal: $\\frac{3}{8}$",
+            "mode": "choice",
+            "answerKey": "0.375",
+            "choices": [
+              {
+                "text": "0.375",
+                "correct": true,
+                "feedback": "Yes. Divide the numerator (3) by the denominator (8) using long division: the answer is 0.375."
+              },
+              {
+                "text": "0.38",
+                "correct": false,
+                "feedback": "Good try. Do not write the numerator and denominator next to each other. Divide the numerator by the denominator."
+              },
+              {
+                "text": "2.666",
+                "correct": false,
+                "feedback": "Good try. You divided the denominator by the numerator. Divide the numerator (3) by the denominator (8)."
+              }
+            ],
+            "hint": "Divide the top number by the bottom number with long division. Write 3 as 3.000 so you can keep dividing after the decimal point.",
+            "solution": [
+              "To change a fraction to a decimal, divide the top number by the bottom number: $3÷8$.",
+              "8 does not go into 3, so write 0 and a decimal point. Write 3 as 3.000.",
+              "Bring down a 0 to make 30. 8 goes into 30 three times, because $8×3=24$. Write 3. Then $30-24=6$ is left over.",
+              "Bring down a 0 to make 60. 8 goes into 60 seven times, because $8×7=56$. Write 7. Then $60-56=4$ is left over.",
+              "Bring down a 0 to make 40. $40÷8=5$ with nothing left over, because $8×5=40$. Write 5.",
+              "The digits after the point are 3, 7, 5. The answer is 0.375."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b992"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Convert the fraction to a decimal: $\\frac{9}{20}$",
+            "mode": "choice",
+            "answerKey": "0.45",
+            "choices": [
+              {
+                "text": "0.45",
+                "correct": true,
+                "feedback": "Yes. Divide the numerator (9) by the denominator (20) using long division: the answer is 0.45."
+              },
+              {
+                "text": "0.920",
+                "correct": false,
+                "feedback": "Good try. Do not write the numerator and denominator next to each other. Divide the numerator by the denominator."
+              },
+              {
+                "text": "4.5",
+                "correct": false,
+                "feedback": "Good try. 9 is smaller than 20, so the answer is less than one. Be very careful to write the decimal in the correct place."
+              }
+            ],
+            "hint": "Change the fraction so the bottom number is 100: what do you multiply 20 by to get 100? Multiply the top by the same number.",
+            "solution": [
+              "20 is not 10, 100 or 1,000, so first make the bottom number 100.",
+              "$20×5=100$, so multiply the top and bottom by 5: $\\frac{9×5}{20×5}=\\frac{45}{100}$.",
+              "A fraction over 100 has 2 decimal places, so $\\frac{45}{100}=0.45$.",
+              "The answer is 0.45. (0.920 just writes the two numbers next to each other.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b993"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Convert the fraction to a decimal: $4\\frac{1}{2}$",
+            "mode": "choice",
+            "answerKey": "4.5",
+            "choices": [
+              {
+                "text": "4.5",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 4, and $\\frac{1}{2}=0.5$, as in Solved Example 2."
+              },
+              {
+                "text": "4.12",
+                "correct": false,
+                "feedback": "Good try. Do not write the numerator and denominator next to each other. Divide 1 by 2 to change $\\frac{1}{2}$ to a decimal."
+              },
+              {
+                "text": "0.5",
+                "correct": false,
+                "feedback": "Good try. Remember to keep the whole number 4 before the decimal point."
+              }
+            ],
+            "hint": "Keep the whole number in front of the point. Then change the half to tenths: how many tenths make one half?",
+            "solution": [
+              "Keep the whole number, 4, in front of the decimal point.",
+              "Change $\\frac{1}{2}$ to tenths: $2×5=10$, so $\\frac{1×5}{2×5}=\\frac{5}{10}$.",
+              "$\\frac{5}{10}=0.5$.",
+              "Put the whole number and the decimal together: $4+0.5=4.5$.",
+              "The answer is 4.5. (4.12 just writes the 1 and 2 after the point.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b994"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Convert the fraction to a decimal: $\\frac{1}{16}$",
+            "mode": "choice",
+            "answerKey": "0.0625",
+            "choices": [
+              {
+                "text": "0.0625",
+                "correct": true,
+                "feedback": "Yes. Divide the numerator (1) by the denominator (16) using long division: the answer is 0.0625."
+              },
+              {
+                "text": "0.625",
+                "correct": false,
+                "feedback": "Good try. Be very careful to write the decimal in the correct place. 16 does not go into 10, so the first digit after the point is 0."
+              },
+              {
+                "text": "0.116",
+                "correct": false,
+                "feedback": "Good try. Do not write the numerator and denominator next to each other. Divide the numerator by the denominator."
+              }
+            ],
+            "hint": "Divide the top number by the bottom number with long division. Write 1 as 1.0000 and keep bringing down zeros until there is no remainder.",
+            "solution": [
+              "To change a fraction to a decimal, divide the top number by the bottom number: $1÷16$.",
+              "16 does not go into 1, so write 0 and a decimal point. 16 does not go into 10 either, so write 0 in the tenths place.",
+              "Bring down a 0 to make 100. 16 goes into 100 six times, because $16×6=96$. Write 6. Then $100-96=4$ is left over.",
+              "Bring down a 0 to make 40. 16 goes into 40 two times, because $16×2=32$. Write 2. Then $40-32=8$ is left over.",
+              "Bring down a 0 to make 80. $80÷16=5$ with nothing left over, because $16×5=80$. Write 5.",
+              "The digits after the point are 0, 6, 2, 5. The answer is 0.0625."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-025 long division tables (Overview and Examples 2 to 4): the handbook shows the minus sign as a Symbol-font character (U+F02D) that phones cannot show; it is written here as −. A person may want to redraw these long divisions as pictures.",
+      "PHM-07-025 Example 1b: the handbook writes $\\frac{3}{100}=.03$ without the 0 before the point; it should be 0.03, as elsewhere in the lesson. Corrected in the lesson.",
+      "PHM-07-025 Example 4: the handbook gives the long division only and no answer line; it should end with $\\frac{7}{20}=0.35$, as Examples 2 and 3 do. Added the answer line in the lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-025",
+    "title": "Fractions to Decimal",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to express fractions as decimals."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Express 0.8 as a decimal",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem in their exercise books and raise their hands when they’re finished.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When most pupils are finished, ask one pupil to give the answer and explain. (Answer: 0.8 = $\\frac{8}{10}$ =$\\frac{4}{5}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson we converted decimals to fractions. Today we will convert fractions to decimals.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1149",
+          "b1150",
+          "b1151",
+          "b1152",
+          "b1153"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: Change to a decimal (a) $\\frac{3}{10}$     (b) $\\frac{17}{100}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the denominator of a fraction is a power of 10 such as 10, 100, or 1000, we can easily change the fraction to a decimal.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at (a)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If a fraction has a denominator of 10, how many decimal places will the decimal have? (Answer: 1 decimal place)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{3}{10}=0.3$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at (b)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If a fraction has a denominator of 100, how many decimal places will the decimal have? (Answer: 2 decimal places)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to find the decimal for (b) on the board. Ask all other pupils to complete the task in their exercise books. (Answer: $\\frac{17}{100}=0.17$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 more problems on the board: Change to a decimal (c) $\\frac{1}{5}$           (d) 1$\\frac{1}{2}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These fractions do not have a power of 10 in the decimal. We need to divide to find the decimal for each.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To express a fraction as decimal, divide the numerator by the denominator.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve (c) on the board using long division, and explain each step to the pupils (The numerator is the dividend, and the denominator is the divisor. Place a decimal point after the dividend, and another directly above in the answer. Add a zero after the decimal point in the dividend, and use it to divide ($10÷5=2$).)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at question (d).",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To express a mixed number as decimal, keep the same whole number and change the fraction to a decimal. This whole number is 1, so we know there will be a 1 before the decimal point in the decimal answer.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Convert $\\frac{1}{2}$ to a decimal on the board:",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Express $\\frac{3}{4}$ as a decimal.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we express a proper fraction as decimal? (Answer: we divide the numerator by the denominator)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem in their exercise books.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board and ask them to check their work.",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1154",
+          "b1155",
+          "b1156",
+          "b1157",
+          "b1158",
+          "b1159",
+          "b1160",
+          "b1161",
+          "b1162",
+          "b1163",
+          "b1164",
+          "b1165",
+          "b1166",
+          "b1167",
+          "b1168",
+          "b1169",
+          "b1170",
+          "b1171",
+          "b1172",
+          "b1173"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: Express as decimal: (a)  $\\frac{7}{100}$             (b)   1$\\frac{1}{4}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss the problems with their seatmates and solve.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class and check for understanding and clear misconceptions. For example, remind pupils that (a) should have 2 decimal places, and the 7 should be in the last decimal place.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils from different seats to each solve a problem on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers: (a) $\\frac{7}{100}=0.07$    (b)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1174",
+          "b1175",
+          "b1176",
+          "b1177",
+          "b1178",
+          "b1179",
+          "b1180"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board: (a)     $\\frac{4}{5}$          (b)   $1\\frac{19}{100}$  (c) $39\\frac{1}{2}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work the problems individually in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class checking for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to solve the problems on the board one at a time.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:  (a)  (b) $1\\frac{19}{100}=1.19$"
+          },
+          {
+            "kind": "do",
+            "text": "(c)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1181",
+          "b1182",
+          "b1183",
+          "b1184",
+          "b1185",
+          "b1186",
+          "b1187",
+          "b1188"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give an exit ticket problem.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the following problem as a class exercise on a piece of paper: Express $\\frac{1}{8}$ as a decimal",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to submit their work for correction before you leave class. Make sure they understood the topic.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1189",
+          "b1190",
+          "b1191",
+          "b1192"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,675 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-082",
+  "code": "PHL-07-082",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 82,
+  "title": "Adjectives: Adjectives of Quality",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-082.png",
+    "alt": "How much is shown with water, which cannot be counted, and how many is shown with three eggs, which can be counted."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define adjectives of quality.",
+      "2. Identify adjectives of quality.",
+      "3. Differentiate between ‘how much’ and ‘how many’."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Adjectives of quality",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Adjectives of quality** describe things like the appearance of a noun."
+          },
+          {
+            "kind": "text",
+            "text": "An adjective of quality can describe the shape, size, age, colour and taste of a noun."
+          },
+          {
+            "kind": "text",
+            "text": "If you were to describe a food that you like, you might use adjectives like delicious, red, soft, wonderful, sweet, spicy or bitter. These are all adjectives of quality."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "‘How much’ or ‘how many’",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When talking about nouns, it is important to know when to use ‘how much’ or ‘how many’."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "‘How much’ is used for uncountable nouns. For example: beef, air, water, furniture, paper",
+              "How much beef do you need for the beef stew?",
+              "‘How many’ is used for countable nouns. For example: teachers, eggs, apples, rooms, pupils",
+              "How many tomatoes do you need for egusi soup?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with ‘much’ or ‘many’."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How ________ books have you read?",
+            "mode": "choice",
+            "answerKey": "many",
+            "choices": [
+              {
+                "text": "many",
+                "correct": true,
+                "feedback": "Yes. ‘Books’ is a countable noun, so we use ‘how many’."
+              },
+              {
+                "text": "much",
+                "correct": false,
+                "feedback": "Good try. ‘How much’ is used for uncountable nouns, but ‘books’ is countable. Can you count it one by one?"
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘books’.",
+              "You can count books one by one: one book, two books, three books.",
+              "So ‘books’ is a countable noun.",
+              "So the answer is many: ‘How many books have you read?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How __________ sugar do you like in your tea?",
+            "mode": "choice",
+            "answerKey": "much",
+            "choices": [
+              {
+                "text": "much",
+                "correct": true,
+                "feedback": "Yes. ‘Sugar’ is an uncountable noun, so we use ‘how much’."
+              },
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "Good try. ‘How many’ is used for countable nouns, but ‘sugar’ is uncountable. You cannot count it one by one."
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘sugar’.",
+              "You cannot count sugar one by one: we do not say ‘one sugar, two sugars’. We measure it instead.",
+              "So ‘sugar’ is an uncountable noun.",
+              "So the answer is much: ‘How much sugar do you like in your tea?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How _________ time do you have?",
+            "mode": "choice",
+            "answerKey": "much",
+            "choices": [
+              {
+                "text": "much",
+                "correct": true,
+                "feedback": "Yes. ‘Time’ is an uncountable noun, so we use ‘how much’."
+              },
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "Good try. ‘How many’ is used for countable nouns, but ‘time’ is uncountable. You cannot count it one by one."
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘time’.",
+              "You cannot count time one by one: we do not say ‘one time, two times’ for an amount of time.",
+              "So ‘time’ is an uncountable noun.",
+              "So the answer is much: ‘How much time do you have?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How _________ trees are in the yard?",
+            "mode": "choice",
+            "answerKey": "many",
+            "choices": [
+              {
+                "text": "many",
+                "correct": true,
+                "feedback": "Yes. ‘Trees’ is a countable noun, so we use ‘how many’."
+              },
+              {
+                "text": "much",
+                "correct": false,
+                "feedback": "Good try. ‘How much’ is used for uncountable nouns, but ‘trees’ is countable. Can you count it one by one?"
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘trees’.",
+              "You can count trees one by one: one tree, two trees, three trees.",
+              "So ‘trees’ is a countable noun.",
+              "So the answer is many: ‘How many trees are in the yard?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How _________ barrels of water do you have?",
+            "mode": "choice",
+            "answerKey": "many",
+            "choices": [
+              {
+                "text": "many",
+                "correct": true,
+                "feedback": "Yes. ‘Barrels’ is a countable noun, so we use ‘how many’."
+              },
+              {
+                "text": "much",
+                "correct": false,
+                "feedback": "Good try. Water is uncountable, but the question asks about the barrels, and you can count barrels."
+              }
+            ],
+            "hint": "Look at the noun straight after the blank, not the last word. Can you count it one by one?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘barrels’.",
+              "The question is about the barrels, and you can count barrels: one barrel, two barrels.",
+              "So ‘barrels’ is a countable noun.",
+              "So the answer is many: ‘How many barrels of water do you have?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How _________water do you need?",
+            "mode": "choice",
+            "answerKey": "much",
+            "choices": [
+              {
+                "text": "much",
+                "correct": true,
+                "feedback": "Yes. ‘Water’ is an uncountable noun, so we use ‘how much’."
+              },
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "Good try. ‘How many’ is used for countable nouns, but ‘water’ is uncountable. You cannot count it one by one."
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘water’.",
+              "You cannot count water one by one: we do not say ‘one water, two waters’. We measure it instead.",
+              "So ‘water’ is an uncountable noun.",
+              "So the answer is much: ‘How much water do you need?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How _________apples do you want?",
+            "mode": "choice",
+            "answerKey": "many",
+            "choices": [
+              {
+                "text": "many",
+                "correct": true,
+                "feedback": "Yes. ‘Apples’ is a countable noun, so we use ‘how many’."
+              },
+              {
+                "text": "much",
+                "correct": false,
+                "feedback": "Good try. ‘How much’ is used for uncountable nouns, but ‘apples’ is countable. Can you count it one by one?"
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘apples’.",
+              "You can count apples one by one: one apple, two apples, three apples.",
+              "So ‘apples’ is a countable noun.",
+              "So the answer is many: ‘How many apples do you want?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Fill in the blanks with ‘much’ or ‘many’. How ________ money do you have?",
+            "mode": "choice",
+            "answerKey": "much",
+            "choices": [
+              {
+                "text": "much",
+                "correct": true,
+                "feedback": "Yes. ‘Money’ is an uncountable noun, so we use ‘how much’."
+              },
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "Good try. ‘How many’ is used for countable nouns, but ‘money’ is uncountable. You cannot count it one by one."
+              }
+            ],
+            "hint": "Look at the noun after the blank. Try counting it: can you say one, two, three of it?",
+            "solution": [
+              "‘How much’ is used for uncountable nouns. ‘How many’ is used for countable nouns.",
+              "Look at the noun after the blank: ‘money’.",
+              "We do not say ‘one money, two moneys’. Money is an amount, so it is uncountable.",
+              "So ‘money’ is an uncountable noun.",
+              "So the answer is much: ‘How much money do you have?’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following paragraph and identify all the adjectives of quality."
+          },
+          {
+            "kind": "text",
+            "text": "Last weekend I went to a wedding. It was so much fun! The bride was beautiful. She wore a long, colourful dress. All the guests were dressed up in the most wonderful clothes. The food was spicy and delicious. The best part was the cake. It was huge! It was so sweet and sticky. I never wanted the wedding to end!"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Read the following paragraph and identify all the adjectives of quality.",
+            "mode": "self-check",
+            "answerKey": "Last weekend I went to a wedding. It was so much fun! The bride was **beautiful**. She wore a **long, colourful** dress. All the guests were dressed up in the most **wonderful** clothes. The food was **spicy** and **delicious**. The **best** part was the cake. It was **huge**! It was so **sweet** and **sticky**. I never wanted the wedding to end!",
+            "hint": "Read one sentence at a time. Look for the words that tell you what the bride, the dress, the clothes, the food, the part and the cake were like.",
+            "solution": [
+              "**Adjectives of quality** describe things like the appearance of a noun: shape, size, age, colour and taste.",
+              "Look at each noun and ask: what was it like?",
+              "The bride was beautiful. The dress was long and colourful. The clothes were wonderful.",
+              "The food was spicy and delicious. The best part was the cake.",
+              "The cake was huge, and so sweet and sticky.",
+              "So the adjectives of quality are beautiful, long, colourful, wonderful, spicy, delicious, best, huge, sweet and sticky."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-082 Activity 2 is self-check: the answer is the whole paragraph with the adjectives of quality in bold, as in the key."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-082",
+    "title": "Adjectives: Adjectives of Quality",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define adjectives of quality.",
+      "2. Identify adjectives of quality.",
+      "3. Differentiate between ‘how much’ and ‘how many’."
+    ],
+    "teachingAids": "1.\n1.\nRhyme at the end of the lesson plan",
+    "preparation": "1. Practise the listening text at the end of the lesson plan.\n2. Write the rhyme at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils what food they like and dislike. Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to listen to someone talking about food that she likes and dislikes and learn more about adjectives.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1242",
+          "b1243",
+          "b1244"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to open their exercise books to a new page.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am going to read you a text about food I like and dislike. As you listen, write down the adjectives you hear. For example, delicious, green.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text to pupils. Read slowly, clearly and with expression to make the text interesting for pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text a second time. After reading, ask pupils to compare their answers in pairs.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: delicious, red, soft, wonderful, sweet, spicy, sweet, bitter)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are adjective of quality. Adjectives of quality describe things like the appearance of a noun.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How much beef do you need for beef stew?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many tomatoes do you need for egusi soup?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: I wonder why we say ‘how much’ chicken but ‘how many’ tomatoes?",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these rules on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How much….? is used for uncountable nouns e.g. beef, air, water, furniture, paper"
+          },
+          {
+            "kind": "do",
+            "text": "How many….? is used for countable nouns e.g. teachers, eggs, apples, rooms, pupils"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the rules into their exercise books.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1245",
+          "b1246",
+          "b1247",
+          "b1248",
+          "b1249",
+          "b1250",
+          "b1251",
+          "b1252",
+          "b1253",
+          "b1254",
+          "b1255",
+          "b1256",
+          "b1257",
+          "b1258",
+          "b1259"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the ‘How much…? How many…?’ rhyme on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We need to fill in the missing words in this rhyme. We will put ‘how much’ or ‘how many’.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What kinds of words use ‘how much’? (Answer: uncountable nouns)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What kinds of words use ‘how many’? (Answer: countable nouns)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s do the first line together. Read the line: How ___ birds in the sky? Say: Birds are countable so I should ask, ‘How many birds in the sky?’",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs. Fill in the gaps with either ‘much’ or ‘many’.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: How many….potatoes, pupils, boats, mangoes. How much….fish, sugar, milk)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to listen to the rhyme as you say it.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1260",
+          "b1261",
+          "b1262",
+          "b1263",
+          "b1264",
+          "b1265",
+          "b1266",
+          "b1267",
+          "b1268"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say the rhyme and ask pupils to repeat it together after you. Do this twice.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to practise the rhyme.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pupils have had the chance to practise the rhyme, ask them to write 2 more lines for the rhyme.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1269",
+          "b1270",
+          "b1271",
+          "b1272",
+          "b1273"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to present the rhyme with the extra lines they have added to it.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[LISTENING TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "My Favourite Food"
+          },
+          {
+            "kind": "do",
+            "text": "I love cooking…..And I love eating! There are lots of things that I enjoy. My favourite food is probably chicken stew. I love the delicious red tomato sauce and the soft pieces of chicken in it. Mmmmm. Then there’s egusi soup, with its wonderful mix of slightly sweet pumpkin seeds and spicy chili pepper. I have my own recipe that my mother gave me and the whole family always says how good it is. There are things I don’t like of course…I’m not a fan of cakes and biscuits as I find them too sweet. Oh and garden eggs, I like them cooked but not raw. They’re too bitter for me!"
+          },
+          {
+            "kind": "do",
+            "text": "[RHYME]"
+          },
+          {
+            "kind": "do",
+            "text": "How much….? How many….?"
+          },
+          {
+            "kind": "do",
+            "text": "How      birds are there in the sky?"
+          },
+          {
+            "kind": "do",
+            "text": "How ________ potatoes in a delicious pie?"
+          },
+          {
+            "kind": "do",
+            "text": "How ________ pupils are there in a group?"
+          },
+          {
+            "kind": "do",
+            "text": "How ________ fish in a tasty fish soup?"
+          },
+          {
+            "kind": "do",
+            "text": "How ________ boats are there on the sea?"
+          },
+          {
+            "kind": "do",
+            "text": "How _______ sugar in this very sweet tea?"
+          },
+          {
+            "kind": "do",
+            "text": "How _______ milk in your cup of coffee?"
+          },
+          {
+            "kind": "do",
+            "text": "How _______ mangoes on your grandma’s tree?"
+          }
+        ],
+        "source": [
+          "b1274",
+          "b1275",
+          "b1276",
+          "b1277",
+          "b1278",
+          "b1279",
+          "b1280",
+          "b1281",
+          "b1282",
+          "b1283",
+          "b1284",
+          "b1285",
+          "b1286",
+          "b1287",
+          "b1288"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,730 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-093",
+  "code": "PHM-07-093",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 93,
+  "title": "Measurement of Angles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-093.png",
+    "alt": "A protractor with its centre on the vertex and its baseline along one arm, showing the other arm passing through 117 degrees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Estimate the measure of a given angle.",
+      "2. Measure given angles (acute, obtuse, right angle) using a protractor."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "How to measure an angle",
+        "source": [
+          "b2052"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To measure an angle, place a protractor over the angle so that its centre is exactly over the vertex of the angle."
+          },
+          {
+            "kind": "text",
+            "text": "The baseline of the protractor is exactly along one line of the angle. Count the degrees from the baseline to the other line of the angle."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading angle SOR",
+        "source": [
+          "b2053",
+          "b2054"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image145.png",
+            "alt": "A protractor measuring angle SOR, with line SO passing through 117"
+          },
+          {
+            "kind": "text",
+            "text": "The first diagram shows angle SOR. The baseline of the protractor is along the line OR."
+          },
+          {
+            "kind": "text",
+            "text": "The line SO tells us the measure of the angle. It passes through 117. The measure of angle SOR is 117. This can be written $∠SOR=117°$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Angles opening on the left",
+        "source": [
+          "b2055"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image146.png",
+            "alt": "A protractor measuring an angle that opens on the left"
+          },
+          {
+            "kind": "text",
+            "text": "You can measure an angle using either side of the protractor. The angle shown here opens on the left."
+          },
+          {
+            "kind": "tip",
+            "text": "If your protractor has 2 sets of numbers, count the degrees using the outside numbers, starting on the left, from the baseline to where the other ray of the angle is pointing."
+          },
+          {
+            "kind": "text",
+            "text": "The angle shown here is $50°$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2056",
+          "b2058",
+          "b2059",
+          "b2060",
+          "b2061"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image147.png",
+            "alt": "A protractor on angle GHI, with the baseline along HI and line GH crossing the scale"
+          },
+          {
+            "kind": "text",
+            "text": "Identify the measure of angle GHI."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The measure of the angle is given by the degree that GH passes through.",
+              "$∠GHI=120°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2062",
+          "b2063",
+          "b2064",
+          "b2065",
+          "b2066",
+          "b2067",
+          "b2068"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the values of the angles illustrated below. Determine whether each angle is acute or obtuse."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image148.png",
+            "alt": "A protractor measuring angle a",
+            "caption": "a."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image149.png",
+            "alt": "A protractor measuring angle b",
+            "caption": "b."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image150.png",
+            "alt": "A protractor measuring angle c",
+            "caption": "c."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Identify which degree the arm of each angle passes through. The answers are:",
+            "lines": [
+              "a. 110$°$, obtuse",
+              "b. 163$°$, obtuse",
+              "c. 83$°$, acute"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b2068",
+          "b2069",
+          "b2070",
+          "b2071"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use a protractor to measure angle ABC:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image151.png",
+            "alt": "Angle ABC, with vertex B, arm BC going right and arm BA going up to the left"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Place your protractor on the angle as shown in the diagrams above.",
+              "You will find that its measure is $∠ABC=115°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2073",
+          "b2074"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Give the values of the angles illustrated in the measurements below. Determine whether each angle is acute or obtuse."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image152.png",
+            "alt": "A protractor measuring angle a",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "a. Give the value of the angle illustrated in the measurement. Determine whether the angle is acute or obtuse.",
+            "mode": "choice",
+            "answerKey": "$50°$, acute",
+            "hint": "Find the 0 that sits on the arm along the baseline. Count up from that 0 on the same row of numbers until you reach the other arm.",
+            "solution": [
+              "A protractor has two rows of numbers. Use the row that starts at 0 on the baseline arm of the angle.",
+              "The angle opens from the arm on the right. On the right, the 0 is on the inner row.",
+              "Follow the inner row up from 0: 10, 20, 30, 40, 50. The other arm crosses the scale at 50.",
+              "So the angle is $50°$. The outer row shows 130, but that row starts at 0 on the left, so it is not this angle.",
+              "An acute angle is less than $90°$. An obtuse angle is more than $90°$ but less than $180°$.",
+              "$50°$ is less than $90°$. So the answer is $50°$, acute."
+            ],
+            "choices": [
+              {
+                "text": "$50°$, acute",
+                "correct": true,
+                "feedback": "Yes. Count the degrees from the baseline to the other line of the angle. The angle is acute."
+              },
+              {
+                "text": "$130°$, obtuse",
+                "correct": false,
+                "feedback": "Good try. You read the other set of numbers. Start counting from 0 on the baseline the angle sits on."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image153.png",
+            "alt": "A protractor measuring angle b",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "b. Give the value of the angle illustrated in the measurement. Determine whether the angle is acute or obtuse.",
+            "mode": "choice",
+            "answerKey": "$125°$, obtuse",
+            "hint": "Find the 0 that sits on the arm along the baseline. Count up from that 0 on the same row, and check if the opening is wider than a square corner.",
+            "solution": [
+              "A protractor has two rows of numbers. Use the row that starts at 0 on the baseline arm of the angle.",
+              "The angle opens from the arm on the right. On the right, the 0 is on the inner row.",
+              "Follow the inner row up from 0 past 90. The other arm crosses the scale at 125.",
+              "So the angle is $125°$. The outer row shows 55, but that row starts at 0 on the left, so it is not this angle.",
+              "An acute angle is less than $90°$. An obtuse angle is more than $90°$ but less than $180°$.",
+              "$125°$ is more than $90°$ and less than $180°$. So the answer is $125°$, obtuse."
+            ],
+            "choices": [
+              {
+                "text": "$55°$, acute",
+                "correct": false,
+                "feedback": "Good try. You read the other set of numbers. Start counting from 0 on the baseline the angle sits on."
+              },
+              {
+                "text": "$125°$, obtuse",
+                "correct": true,
+                "feedback": "Yes. Count the degrees from the baseline to the other line of the angle. The angle is obtuse."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image154.png",
+            "alt": "A protractor measuring angle XOY",
+            "caption": "c."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "c. Give the value of the angle illustrated in the measurement. Determine whether the angle is acute or obtuse.",
+            "mode": "choice",
+            "answerKey": "$∠XOY=40°$, acute",
+            "hint": "Arm OY lies along the baseline. Start at the 0 next to Y and count along that row until you reach arm OX.",
+            "solution": [
+              "A protractor measures angles. On this one the 0 is at the right end of the baseline, and the numbers go up to 180 at the left end.",
+              "Arm OY lies along the baseline on the right. The 0 next to Y is where you start.",
+              "Count up from 0: 10, 20, 30, 40. Arm OX crosses the scale at 40.",
+              "So $∠XOY=40°$. The gap between OX and the left end of the baseline would be 140°, but that is not the angle between OX and OY.",
+              "An acute angle is less than $90°$. An obtuse angle is more than $90°$ but less than $180°$.",
+              "$40°$ is less than $90°$. So the answer is $∠XOY=40°$, acute."
+            ],
+            "choices": [
+              {
+                "text": "$∠XOY=40°$, acute",
+                "correct": true,
+                "feedback": "Yes. Count the degrees from the baseline to the other line of the angle. The angle is acute."
+              },
+              {
+                "text": "$∠XOY=140°$, obtuse",
+                "correct": false,
+                "feedback": "Good try. 140° is the gap from OX to the left end of the baseline, not from OY. Start at the 0 next to Y and count up to arm OX."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image155.png",
+            "alt": "A protractor measuring angle SOR, with line SO between 130 and 140",
+            "caption": "d."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "d. Give the value of the angle illustrated in the measurement. Determine whether the angle is acute or obtuse.",
+            "mode": "choice",
+            "answerKey": "$∠SOR=139°$, obtuse",
+            "hint": "Arm OR lies along the baseline on the right. Start at the 0 next to R, count all the way round, and see where arm OS crosses.",
+            "solution": [
+              "A protractor measures angles. On this one the 0 is at the right end of the baseline, and the numbers go up to 180 at the left end.",
+              "Arm OR lies along the baseline on the right. The 0 next to R is where you start.",
+              "Count up from 0, past 90, towards the left. Arm OS crosses the scale between 130 and 140.",
+              "Count the small marks after 130: arm OS is at the 9th mark, so it is at 139.",
+              "So $∠SOR=139°$. The angle opens wider than a square corner, so it cannot be 41.",
+              "An acute angle is less than $90°$. An obtuse angle is more than $90°$ but less than $180°$.",
+              "$139°$ is more than $90°$ and less than $180°$. So the answer is $∠SOR=139°$, obtuse."
+            ],
+            "choices": [
+              {
+                "text": "$∠SOR=41°$, acute",
+                "correct": false,
+                "feedback": "Good try. 41° is the gap between OS and the left end of the baseline. Angle SOR is counted from arm OR, starting at the 0 on the right."
+              },
+              {
+                "text": "$∠SOR=139°$, obtuse",
+                "correct": true,
+                "feedback": "Yes. Count the degrees from the baseline to the line SO. The angle is obtuse."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2075",
+          "b2076"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use a protractor to measure the following angles:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image156.png",
+            "alt": "Angle a to measure",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "a. Use a protractor to measure the angle.",
+            "mode": "choice",
+            "answerKey": "$67°$",
+            "hint": "Before you measure, decide if the angle is smaller or bigger than a square corner. That tells you which of the two readings is right.",
+            "solution": [
+              "Place the centre of the protractor exactly on the vertex, where the two arms meet.",
+              "Turn the protractor so that the baseline lies along one arm.",
+              "Find the 0 on that arm. Count up from it on the same row of numbers until you reach the other arm.",
+              "The other arm crosses the scale at 67.",
+              "Check: the angle is smaller than a square corner, so it must be less than $90°$. That is why 113 is not the answer.",
+              "So the angle measures $67°$."
+            ],
+            "choices": [
+              {
+                "text": "$67°$",
+                "correct": true,
+                "feedback": "Yes. Put the centre on the vertex and the baseline along one line, then count the degrees to the other line. The angle is acute."
+              },
+              {
+                "text": "$113°$",
+                "correct": false,
+                "feedback": "Good try. You read the other set of numbers. This angle is acute, so its measure is less than 90."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image157.png",
+            "alt": "Angle b to measure",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "b. Use a protractor to measure the angle.",
+            "mode": "choice",
+            "answerKey": "$105°$",
+            "hint": "Before you measure, decide if the angle is smaller or bigger than a square corner. That tells you which of the two readings is right.",
+            "solution": [
+              "Place the centre of the protractor exactly on the vertex, where the two arms meet.",
+              "Turn the protractor so that the baseline lies along one arm.",
+              "Find the 0 on that arm. Count up from it on the same row of numbers until you reach the other arm.",
+              "The other arm crosses the scale at 105.",
+              "Check: the angle is wider than a square corner, so it must be more than $90°$. That is why 75 is not the answer.",
+              "So the angle measures $105°$."
+            ],
+            "choices": [
+              {
+                "text": "$75°$",
+                "correct": false,
+                "feedback": "Good try. You read the other set of numbers. This angle is obtuse, so its measure is more than 90."
+              },
+              {
+                "text": "$105°$",
+                "correct": true,
+                "feedback": "Yes. Put the centre on the vertex and the baseline along one line, then count the degrees to the other line. The angle is obtuse."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image158.png",
+            "alt": "Angle c to measure",
+            "caption": "c."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "c. Use a protractor to measure the angle.",
+            "mode": "choice",
+            "answerKey": "$30°$",
+            "hint": "Before you measure, decide if the angle is smaller or bigger than a square corner. That tells you which of the two readings is right.",
+            "solution": [
+              "Place the centre of the protractor exactly on the vertex, where the two arms meet.",
+              "Turn the protractor so that the baseline lies along one arm.",
+              "Find the 0 on that arm. Count up from it on the same row of numbers until you reach the other arm.",
+              "The other arm crosses the scale at 30.",
+              "Check: the angle is much smaller than a square corner, so it must be less than $90°$. That is why 150 is not the answer.",
+              "So the angle measures $30°$."
+            ],
+            "choices": [
+              {
+                "text": "$30°$",
+                "correct": true,
+                "feedback": "Yes. Put the centre on the vertex and the baseline along one line, then count the degrees to the other line. The angle is acute."
+              },
+              {
+                "text": "$150°$",
+                "correct": false,
+                "feedback": "Good try. You read the other set of numbers. This angle is acute, so its measure is less than 90."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-093: in the extracted source, picture pupil-t2/image147.jpg (angle GHI) sits in overview block b2056 and picture pupil-t2/image151.png (angle ABC) sits inside block b2068. In the handbook they belong to Solved Examples 1 and 3, so they are shown there.",
+      "PHM-07-093 Practice 1: the handbook table has no 'd.' label for the fourth picture (image155.png); the answer key gives a part d, so it is shown as 1d.",
+      "PHM-07-093 Example 2: the handbook says \"Identify which degree the arm of each triangle passes through\"; it should be \"each angle\", because the pictures show angles on a protractor, not triangles. Corrected in the interactive text."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-093",
+    "title": "Measurement of Angles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Estimate the measure of a given angle.",
+      "2. Measure given angles (acute, obtuse, right angle) using a protractor."
+    ],
+    "teachingAids": "Protractors",
+    "preparation": "1.Find protractors, pupils have been asked to bring mathematical sets to class or see lesson M-07-092.\n2. Write the angles, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the angle measures on the board: (i) 930 (ii) 1750  (iii) 860 (iv) 790 (v) 900  (vi) 1120",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to choose the acute angles and write them in their exercise books. (Answer: 860, 790)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on two pupils to give the acute angles.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the same for obtuse and right angles (Answer: Obtuse: 930, 1750, and 1120, Right: 900)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will be measuring these types of angles.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2505",
+          "b2506",
+          "b2507",
+          "b2508",
+          "b2509",
+          "b2510"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask three different pupils to come to the board and draw examples of acute, obtuse, and right angles. Ask all other pupils to do the task in their exercise books.\nExamples:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many degrees is angle NOM? (Answer: 90)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image30.png][img:plan-t2/image35.png]Ask: How many degrees do you think angle QOP is?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (For example: 30, 40, 50; guide them to see that it must be less than 90).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many degrees do you think angle SOR is?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (For example: 100, 110, 120, guide them to see that it is more than 90)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use $∠$NOM to review how to measure right angles.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are using the same protractor to measure acute and obtuse angles.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image38.png][img:plan-t2/image42.png]Show pupils how to measure the acute angle on the board while telling them the instructions in the next step (in the example, the angle measures 33°, but your angle might be different).",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To measure an acute angle, place a protractor over the angle so that its Centre O, is exactly over the vertex of the angle and the baseline is exactly along one line of the angle. Count the degrees from the baseline to the other line of the angle.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the angle measure on the board. (Example: $∠QOP=33°$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image40.png][img:plan-t2/image44.png]Follow the same process to show pupils how to measure the obtuse angle on the board. (Example: $∠SOR=117°$)",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2511",
+          "b2512",
+          "b2513",
+          "b2514",
+          "b2515",
+          "b2516",
+          "b2517",
+          "b2518",
+          "b2519",
+          "b2520",
+          "b2521",
+          "b2522",
+          "b2523"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw an acute angle and an obtuse angle. Estimate the measure of each, then measure them with a protractor.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: After drawing your angles, write your estimation for how big they are. Then measure them and write the correct measure.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for their understanding of the concept and clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange with another pair and measure their angles if there is enough time.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Example answers:"
+          }
+        ],
+        "source": [
+          "b2524",
+          "b2525",
+          "b2526",
+          "b2527",
+          "b2528",
+          "b2529",
+          "b2530"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 9,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Draw an acute, obtuse and right angle of your own in your exercise book.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with a neighbour and measure the angles in their partner’s book. Then they exchange back, and the person who drew the angle checks the measurement of their partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around, check for understanding and clear misconceptions where necessary.\nExamples:",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2531",
+          "b2532",
+          "b2533",
+          "b2534",
+          "b2535"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Without using protractor, try to draw angles of the following sizes. (a) 450   (b) 1200",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to try drawing the angles. After trying, they can check their work with a protractor.\nExamples:",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2536",
+          "b2537",
+          "b2538"
+        ]
+      }
+    ]
+  }
+}

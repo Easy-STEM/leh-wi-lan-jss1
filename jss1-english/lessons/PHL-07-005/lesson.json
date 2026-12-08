@@ -1,0 +1,796 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-005",
+  "code": "PHL-07-005",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 5,
+  "title": "Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-005.png",
+    "alt": "Three cards for the three kinds of noun: a person, a place (a house) and a thing (a book), with mother, school, book."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define nouns.",
+      "2. Use nouns in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a noun is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **noun** is a person, place or thing."
+          },
+          {
+            "kind": "text",
+            "text": "A noun is one of the eight parts of speech."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Types of nouns",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below shows examples of the different types of nouns:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Person",
+                "Place",
+                "Thing"
+              ],
+              [
+                "father",
+                "bedroom",
+                "bottle"
+              ],
+              [
+                "mother",
+                "Kenya",
+                "book"
+              ],
+              [
+                "Mohamed",
+                "school",
+                "pencil"
+              ],
+              [
+                "Yenor",
+                "Mount Kilimanjaro",
+                "shoes"
+              ],
+              [
+                "Amara",
+                "church",
+                "tree"
+              ],
+              [
+                "Sallay",
+                "river",
+                "elephant"
+              ],
+              [
+                "doctor",
+                "home",
+                "house"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the sentences and identify the noun or nouns."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Read the sentence and identify the noun or nouns: We wanted to eat bananas.",
+            "mode": "choice",
+            "answerKey": "bananas",
+            "choices": [
+              {
+                "text": "bananas",
+                "correct": true,
+                "feedback": "Yes. Bananas are things, so ‘bananas’ is a noun."
+              },
+              {
+                "text": "We",
+                "correct": false,
+                "feedback": "Good try. ‘We’ stands in place of people’s names: it is a pronoun, not a noun."
+              },
+              {
+                "text": "wanted, eat",
+                "correct": false,
+                "feedback": "Good try. ‘Wanted’ and ‘eat’ are actions (verbs). Look for a person, place or thing."
+              }
+            ],
+            "hint": "A noun is a person, place or thing. Go through the sentence one word at a time and ask: is this a person, a place or a thing?",
+            "solution": [
+              "A noun is a person, place or thing.",
+              "‘We’ replaces the names of people, so it is a pronoun. ‘Wanted’ and ‘eat’ are actions (verbs).",
+              "‘Bananas’ are things.",
+              "So the noun is bananas."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Read the sentence and identify the noun or nouns: Mateneh wore a nice dress.",
+            "mode": "choice",
+            "answerKey": "Mateneh, dress",
+            "choices": [
+              {
+                "text": "Mateneh, dress",
+                "correct": true,
+                "feedback": "Yes. Mateneh is a person and a dress is a thing."
+              },
+              {
+                "text": "Mateneh",
+                "correct": false,
+                "feedback": "Good try. Mateneh is a noun, but there is another one: what did she wear?"
+              },
+              {
+                "text": "nice, dress",
+                "correct": false,
+                "feedback": "Good try. ‘Dress’ is a noun, but ‘nice’ describes the dress. Look for the person too."
+              }
+            ],
+            "hint": "A noun is a person, place or thing. Go through the sentence one word at a time and ask: is this a person, a place or a thing?",
+            "solution": [
+              "A noun is a person, place or thing.",
+              "‘Mateneh’ is a person. ‘Dress’ is a thing.",
+              "‘Wore’ is an action and ‘nice’ describes the dress, so they are not nouns.",
+              "So the nouns are Mateneh, dress."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Read the sentence and identify the noun or nouns: Sallay and Abu ran to school.",
+            "mode": "choice",
+            "answerKey": "Sallay, Abu, school",
+            "choices": [
+              {
+                "text": "Sallay, Abu, school",
+                "correct": true,
+                "feedback": "Yes. Sallay and Abu are people, and school is a place."
+              },
+              {
+                "text": "Sallay, Abu",
+                "correct": false,
+                "feedback": "Good try. Sallay and Abu are nouns, but a place can be a noun too. Where did they run?"
+              },
+              {
+                "text": "ran, school",
+                "correct": false,
+                "feedback": "Good try. ‘School’ is a noun, but ‘ran’ is an action. Look for the people too."
+              }
+            ],
+            "hint": "A noun is a person, place or thing. Go through the sentence one word at a time and ask: is this a person, a place or a thing?",
+            "solution": [
+              "A noun is a person, place or thing.",
+              "‘Sallay’ and ‘Abu’ are people. ‘School’ is a place.",
+              "‘And’ joins words and ‘ran’ is an action, so they are not nouns.",
+              "So the nouns are Sallay, Abu, school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Read the sentence and identify the noun or nouns: He sat under a tree and read a book.",
+            "mode": "choice",
+            "answerKey": "tree, book",
+            "choices": [
+              {
+                "text": "tree, book",
+                "correct": true,
+                "feedback": "Yes. A tree and a book are things."
+              },
+              {
+                "text": "He, tree, book",
+                "correct": false,
+                "feedback": "Good try. ‘Tree’ and ‘book’ are nouns, but ‘He’ replaces a noun: it is a pronoun."
+              },
+              {
+                "text": "sat, read",
+                "correct": false,
+                "feedback": "Good try. ‘Sat’ and ‘read’ are actions (verbs). Look for the things."
+              }
+            ],
+            "hint": "A noun is a person, place or thing. Go through the sentence one word at a time and ask: is this a person, a place or a thing?",
+            "solution": [
+              "A noun is a person, place or thing.",
+              "‘He’ replaces a person’s name, so it is a pronoun. ‘Sat’ and ‘read’ are actions.",
+              "‘Tree’ and ‘book’ are things.",
+              "So the nouns are tree, book."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Read the sentence and identify the noun or nouns: The doctor looked in my ear.",
+            "mode": "choice",
+            "answerKey": "doctor, ear",
+            "choices": [
+              {
+                "text": "doctor, ear",
+                "correct": true,
+                "feedback": "Yes. A doctor is a person and an ear is a thing."
+              },
+              {
+                "text": "doctor",
+                "correct": false,
+                "feedback": "Good try. ‘Doctor’ is a noun, but there is another one: where did the doctor look?"
+              },
+              {
+                "text": "looked, ear",
+                "correct": false,
+                "feedback": "Good try. ‘Ear’ is a noun, but ‘looked’ is an action. Look for the person too."
+              }
+            ],
+            "hint": "A noun is a person, place or thing. Go through the sentence one word at a time and ask: is this a person, a place or a thing?",
+            "solution": [
+              "A noun is a person, place or thing.",
+              "‘Doctor’ is a person. ‘Ear’ is a thing (a part of the body).",
+              "‘Looked’ is an action, so it is not a noun.",
+              "So the nouns are doctor, ear."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with a noun from the word bank."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "mother",
+                "clouds",
+                "tyre"
+              ],
+              [
+                "Sallay",
+                "store",
+                "school"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Fill in the blanks with a noun from the word bank (mother, clouds, tyre, Sallay, store, school): We walked to the __________.",
+            "mode": "choice",
+            "answerKey": "store",
+            "choices": [
+              {
+                "text": "store",
+                "correct": true,
+                "feedback": "Yes. ‘We walked to the store.’ A store is a place you can walk to."
+              },
+              {
+                "text": "clouds",
+                "correct": false,
+                "feedback": "Good try. You cannot walk to the clouds. Look for a place in the word bank."
+              },
+              {
+                "text": "mother",
+                "correct": false,
+                "feedback": "Good try. A mother is a person, and you walk to a place. Look for a place in the word bank."
+              }
+            ],
+            "hint": "Each word in the word bank is used once. Which one is a place you can walk to and fits after ‘the’? Sentence 5 needs a place too, without ‘the’.",
+            "solution": [
+              "Each blank needs a noun from the word bank, and each word is used once.",
+              "‘We walked to the …’ needs a place. The places in the word bank are store and school.",
+              "Sentence 5 says ‘go to … today’ with no ‘the’, which fits school. So this one takes the other place.",
+              "So the answer is store: ‘We walked to the store.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Fill in the blanks with a noun from the word bank (mother, clouds, tyre, Sallay, store, school): Alie played with the ___________.",
+            "mode": "choice",
+            "answerKey": "tyre",
+            "choices": [
+              {
+                "text": "tyre",
+                "correct": true,
+                "feedback": "Yes. A tyre is a thing you can play with."
+              },
+              {
+                "text": "clouds",
+                "correct": false,
+                "feedback": "Good try. You cannot hold clouds to play with them. Look for a thing you can play with."
+              },
+              {
+                "text": "store",
+                "correct": false,
+                "feedback": "Good try. A store is a place. Look for a thing you can play with."
+              }
+            ],
+            "hint": "Which word in the word bank is a thing you can play with?",
+            "solution": [
+              "The blank needs a noun from the word bank: something Alie played with.",
+              "Look at the word bank: mother and Sallay are people, store and school are places, clouds are in the sky. A tyre is a thing you can play with, for example by rolling it.",
+              "So the answer is tyre: ‘Alie played with the tyre.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Fill in the blanks with a noun from the word bank (mother, clouds, tyre, Sallay, store, school): My __________ seemed upset.",
+            "mode": "choice",
+            "answerKey": "mother",
+            "choices": [
+              {
+                "text": "mother",
+                "correct": true,
+                "feedback": "Yes. ‘My mother seemed upset.’ A mother is a person who can feel upset."
+              },
+              {
+                "text": "tyre",
+                "correct": false,
+                "feedback": "Good try. A tyre is a thing and cannot feel upset. Look for a person."
+              },
+              {
+                "text": "school",
+                "correct": false,
+                "feedback": "Good try. A school is a place and cannot feel upset. Look for a person."
+              }
+            ],
+            "hint": "Only a person can feel upset. Which word in the word bank is a person and fits after ‘My’?",
+            "solution": [
+              "Feeling upset is something a person does, so the blank needs a person.",
+              "The people in the word bank are mother and Sallay. ‘My Sallay’ does not sound right; ‘My mother’ does.",
+              "So the answer is mother: ‘My mother seemed upset.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Fill in the blanks with a noun from the word bank (mother, clouds, tyre, Sallay, store, school): There were grey ____________ in the sky.",
+            "mode": "choice",
+            "answerKey": "clouds",
+            "choices": [
+              {
+                "text": "clouds",
+                "correct": true,
+                "feedback": "Yes. Clouds are in the sky, and rain clouds are grey."
+              },
+              {
+                "text": "store",
+                "correct": false,
+                "feedback": "Good try. A store is on the ground, not in the sky."
+              },
+              {
+                "text": "Sallay",
+                "correct": false,
+                "feedback": "Good try. Sallay is a person, not something in the sky."
+              }
+            ],
+            "hint": "What can be grey and up in the sky?",
+            "solution": [
+              "The blank needs a noun: something that is grey and in the sky.",
+              "‘There were’ tells us it is more than one thing.",
+              "So the answer is clouds: ‘There were grey clouds in the sky.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Fill in the blanks with a noun from the word bank (mother, clouds, tyre, Sallay, store, school): I did not want to go to __________ today.",
+            "mode": "choice",
+            "answerKey": "school",
+            "choices": [
+              {
+                "text": "school",
+                "correct": true,
+                "feedback": "Yes. ‘I did not want to go to school today.’ A school is a place."
+              },
+              {
+                "text": "tyre",
+                "correct": false,
+                "feedback": "Good try. A tyre is a thing, not a place you go to."
+              },
+              {
+                "text": "clouds",
+                "correct": false,
+                "feedback": "Good try. You cannot go to the clouds. Look for a place."
+              }
+            ],
+            "hint": "Which word in the word bank is a place you go to on most days, and sounds right with no ‘the’ before it?",
+            "solution": [
+              "The blank needs a place you go to.",
+              "We say ‘go to school’ with no ‘the’ before it.",
+              "So the answer is school: ‘I did not want to go to school today.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Fill in the blanks with a noun from the word bank (mother, clouds, tyre, Sallay, store, school): __________ left in a hurry.",
+            "mode": "choice",
+            "answerKey": "Sallay",
+            "choices": [
+              {
+                "text": "Sallay",
+                "correct": true,
+                "feedback": "Yes. ‘Sallay left in a hurry.’ Sallay is a person’s name."
+              },
+              {
+                "text": "clouds",
+                "correct": false,
+                "feedback": "Good try. Clouds can move, but the sentence needs someone who leaves. Look for a person."
+              },
+              {
+                "text": "tyre",
+                "correct": false,
+                "feedback": "Good try. A tyre is a thing and cannot leave by itself. Look for a person."
+              }
+            ],
+            "hint": "Someone left in a hurry, so the blank needs a person. Each word in the word bank is used once: which person in the word bank is not used yet?",
+            "solution": [
+              "Leaving in a hurry is something a person does, so the blank needs a person.",
+              "The people in the word bank are mother and Sallay. Each word is used once, and ‘mother’ is already used in sentence 3 (‘My mother seemed upset.’).",
+              "So the answer is Sallay: ‘Sallay left in a hurry.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Name 5 nouns in your home.",
+            "mode": "self-check",
+            "answerKey": "Answers will vary. Example answers: mother, mosquito net, table, light, dishes, bed, father",
+            "hint": "Think of the people who live in your home, the rooms, and the things you use every day.",
+            "solution": [
+              "A noun is a person, place or thing.",
+              "Think of the people in your home, the places in it (rooms) and the things in it.",
+              "Write five of them in your exercise book.",
+              "Answers will vary. The handbook’s example answers: mother, mosquito net, table, light, dishes, bed, father."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-005 table: the Word file has ‘home’ as the last place; the printed handbook (page 10) has ‘market’. Kept as in the Word file.",
+      "PHL-07-005 Activity 2 Q1: ‘We walked to the school’ also makes sense; the key's ‘store’ only follows because each word bank word is used once and Q5 needs ‘school’. The hint and solution say so."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-005",
+    "title": "Nouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define nouns.",
+      "2. Use nouns in sentences."
+    ],
+    "teachingAids": "Text at the end of the lesson plan",
+    "preparation": "Write the text at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want to see how many people or things you can name in the classroom.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to name someone or something in the classroom. Tell them that they must point to or show the person or thing they identify.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good work! Today we are going to learn about nouns.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b206",
+          "b207",
+          "b208",
+          "b209"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we talked about parts of speech. Ask: Can you remember how many parts of speech there are? (Answer: 8)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you remember what the different parts of speech are? (Answer: noun, pronoun, adjective, verb, adverb, determiner, preposition, conjunction)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell us what a noun is? Listen to pupils’ answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: A noun is a person, place or thing.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to repeat some of the names of people and things that they identified at the beginning of the lesson. (Example answers: teacher, desk, door, Joseph, pencil)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the nouns pupils say on the board under the heading ‘Nouns’.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about people, places and things. Ask them to give you more examples of nouns. Writes pupils’ examples on the board. Make sure to only write correct answers on the board.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b210",
+          "b211",
+          "b212",
+          "b213",
+          "b214",
+          "b215",
+          "b216",
+          "b217"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the text on the board to pupils.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Zeinab cut herself with the knife. She washed her finger in cold water. Her mother tied a handkerchief around her hand."
+          },
+          {
+            "kind": "do",
+            "text": "Check that pupils understand the text. Ask: Who is the text about? (Answer: Zeinab) What happened to her? (Answer: she cut herself with a knife) What did she do to solve the problem? (Answer: she washed her finger, her mother tied a handkerchief)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s find the nouns in this text.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the first sentence: Zeinab cut herself with a knife.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember a noun is a person place or thing. How many nouns are there in this sentence? (Answer: 2) Ask: What are the nouns in the sentence? (Answer: Zeinab, knife) Say: Zeinab is the name of a person. ‘Knife’ is the name of a thing. Underline ‘Zeinab’ and ‘knife’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now look at the second sentence: She washed her finger in cold water.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Raise your hands if you can find the nouns. There are 2 nouns in this sentence. Listen to pupils’ answers.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline ‘finger’ and ‘water’. Say: Yes, finger and water are nouns.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I will give you a minute. Read the third sentence carefully and find 3 nouns.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Where are the nouns? (Answer: mother, handkerchief, hand) Say: There are 3 nouns in this sentence. ‘Mother’ is the name of a person. ‘Handkerchief’ is the name of a thing. ’Hand’ is the name of a part of the body.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b218",
+          "b219",
+          "b220",
+          "b221",
+          "b222",
+          "b223",
+          "b224",
+          "b225",
+          "b226",
+          "b227",
+          "b228",
+          "b229"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: Joseph arrived at school and…",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Finish the sentence about Joseph. Write another 2 or 3 sentences to continue the short story about Joseph.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When you finish writing, underline all the nouns in your sentences.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check work. Have pupils share their finished work with a partner.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, 2-3 pupils to read their sentences aloud. After each pupil finishes reading, ask the other pupils to identify which nouns they heard. Write the nouns on the board under the heading ‘Nouns’.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b230",
+          "b231",
+          "b232",
+          "b233",
+          "b234",
+          "b235"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Erase the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell us what a noun is? (Answer: a person, place or thing)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What nouns are here in our classroom? Listen to pupils’ answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done! Now you know what a noun is and how to use nouns in sentences.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Zeinab cut herself with a knife. She washed her finger in cold water. Her mother tied a handkerchief around her hand."
+          }
+        ],
+        "source": [
+          "b236",
+          "b237",
+          "b238",
+          "b239",
+          "b240",
+          "b241",
+          "b242"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1081 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-112",
+  "code": "PHM-07-112",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 112,
+  "title": "Solving for a Variable with a Coefficient",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-112.png",
+    "alt": "A bar model: two x boxes sit above six unit squares, three under each x, showing 2x = 6 and so x = 3."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to find the value of a variable in simple algebraic expressions involving multiplication."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Equations with coefficients",
+        "source": [
+          "b272"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve simple algebraic equations involving coefficients. For example, you will solve $2x=6$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Divide to get x alone",
+        "source": [
+          "b273"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that to solve for a variable, we want to get the variable alone on one side of the equals sign."
+          },
+          {
+            "kind": "text",
+            "text": "Consider our example, $2x=6$. On the left-hand side, we have $x$ multiplied by 2. We can get $x$ alone by dividing by 2."
+          },
+          {
+            "kind": "text",
+            "text": "If we divide on both sides of the equals sign, it is still a true math equation."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Divide both sides",
+        "source": [
+          "b274",
+          "b275",
+          "b276"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve for $x$ by dividing by 2 on both sides:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$2x$",
+                "$=$",
+                "$6$",
+                "Equation"
+              ],
+              [
+                "$\\frac{2x}{2}$",
+                "$=$",
+                "$\\frac{6}{2}$",
+                "Divide both sides by 2"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$3$",
+                "Simplify"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "We have solved the equation. The answer is $x=3$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Check your answer",
+        "source": [
+          "b276",
+          "b277",
+          "b278",
+          "b279"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can check your answer by substituting it into the given equation."
+          },
+          {
+            "kind": "text",
+            "text": "Check:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$2x$",
+                "$=$",
+                "$6$",
+                "Equation"
+              ],
+              [
+                "$2(3)$",
+                "$=$",
+                "$6$",
+                "Substitute"
+              ],
+              [
+                "$6$",
+                "$=$",
+                "$6$",
+                "Simplify"
+              ],
+              [
+                "LHS",
+                "$=$",
+                "RHS",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The solution is correct because the left-hand side is equal to the right-hand side."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b281",
+          "b282",
+          "b283",
+          "b284"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the variable in $2y=10$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Divide both sides of the equation by 2 to cancel 2 from the left-hand side.",
+            "lines": [
+              "$2y$ $=$ $10$ (Equation)",
+              "$\\frac{2y}{2}$ $=$ $\\frac{10}{2}$ (Divide both sides by 2)",
+              "$y$ $=$ $5$ (Simplify)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b285",
+          "b286",
+          "b287",
+          "b288"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $3a=6$ for $a$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Divide both sides of the equation by 3 to cancel 3 from the left-hand side.",
+            "lines": [
+              "$3a$ $=$ $6$ (Equation)",
+              "$\\frac{3a}{3}$ $=$ $\\frac{6}{3}$ (Divide both sides by 3)",
+              "$a$ $=$ $2$ (Simplify)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b289",
+          "b290",
+          "b291",
+          "b292"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $-4x=16$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Divide both sides of the equation by $-4$ to cancel $-4$ from the left-hand side.",
+            "lines": [
+              "Remember the rules for multiplying and dividing negative numbers.",
+              "A positive number divided by a negative gives a negative: $(+)÷(-)=(-)$.",
+              "$-4x$ $=$ $16$ (Equation)",
+              "$\\frac{-4x}{-4}$ $=$ $\\frac{16}{-4}$ (Divide both sides by -4)",
+              "$x$ $=$ $-4$ (The result is negative)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b293",
+          "b294",
+          "b295",
+          "b296"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $-5y=-20$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Divide both sides of the equation by $-5$ to cancel $-5$ from the left-hand side.",
+            "lines": [
+              "Remember the rules for multiplying and dividing negative numbers.",
+              "A negative number divided by a negative gives a positive: $(-)÷(-)=(+)$.",
+              "$-5y$ $=$ $-20$ (Equation)",
+              "$\\frac{-5y}{-5}$ $=$ $\\frac{-20}{-5}$ (Divide both sides by -5)",
+              "$y$ $=$ $4$ (The result is positive)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b297",
+          "b298",
+          "b299",
+          "b300"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $2x=3+5$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Simplify the right-hand side before solving for $x$.",
+            "lines": [
+              "$2x$ $=$ $3+5$ (Equation)",
+              "$2x$ $=$ $8$ (Add RHS)",
+              "$\\frac{2x}{2}$ $=$ $\\frac{8}{2}$ (Divide both sides by 2)",
+              "$x$ $=$ $4$ (Simplify)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 5",
+        "source": [
+          "b302",
+          "b303",
+          "b304",
+          "b305",
+          "b306",
+          "b307"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the variable in each of the following expressions. Check your answers."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find the value of the variable: $3x=12$",
+            "mode": "choice",
+            "answerKey": "$x=4$",
+            "choices": [
+              {
+                "text": "$x=4$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by 3: $x=\\frac{12}{3}=4$."
+              },
+              {
+                "text": "$x=36$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 3. To get $x$ alone, divide both sides by 3."
+              },
+              {
+                "text": "$x=9$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 3. The 3 multiplies $x$, so divide both sides by 3."
+              }
+            ],
+            "hint": "The number in front of the letter multiplies it. Do the opposite: divide both sides by that number. Check by putting your answer back in.",
+            "solution": [
+              "$3x$ means 3 multiplied by $x$.",
+              "To get $x$ on its own, do the opposite of multiplying by 3: divide both sides by 3.",
+              "Left side: $\\frac{3x}{3}=x$. Right side: $\\frac{12}{3}=4$.",
+              "Check: $3×4=12$. This is correct.",
+              "Answer: $x=4$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the value of the variable: $2y=20$",
+            "mode": "choice",
+            "answerKey": "$y=10$",
+            "choices": [
+              {
+                "text": "$y=10$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by 2: $y=\\frac{20}{2}=10$."
+              },
+              {
+                "text": "$y=40$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 2. To get $y$ alone, divide both sides by 2."
+              },
+              {
+                "text": "$y=18$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 2. The 2 multiplies $y$, so divide both sides by 2."
+              }
+            ],
+            "hint": "Ask yourself: 2 times what number gives 20? Or divide both sides by the number in front of $y$.",
+            "solution": [
+              "$2y$ means 2 multiplied by $y$.",
+              "To get $y$ on its own, divide both sides by 2.",
+              "Left side: $\\frac{2y}{2}=y$. Right side: $\\frac{20}{2}=10$.",
+              "Check: $2×10=20$. This is correct.",
+              "Answer: $y=10$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the value of the variable: $-2x=8$",
+            "mode": "choice",
+            "answerKey": "$x=-4$",
+            "choices": [
+              {
+                "text": "$x=-4$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by $-2$. A positive number divided by a negative gives a negative, so $x=-4$."
+              },
+              {
+                "text": "$x=4$",
+                "correct": false,
+                "feedback": "Good try. Remember the sign rule: a positive number divided by a negative gives a negative."
+              },
+              {
+                "text": "$x=-16$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by $-2$. Divide both sides by $-2$ instead."
+              }
+            ],
+            "hint": "Divide both sides by the whole coefficient, including its minus sign. Remember: a positive divided by a negative gives a negative.",
+            "solution": [
+              "$-2x$ means $-2$ multiplied by $x$.",
+              "To get $x$ on its own, divide both sides by $-2$.",
+              "Left side: $\\frac{-2x}{-2}=x$.",
+              "Right side: $8÷2=4$. A positive number divided by a negative number gives a negative number, so $\\frac{8}{-2}$ is $-4$.",
+              "Check: $-2×-4=8$. A negative times a negative is positive, so this is correct.",
+              "Answer: $x=-4$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find the value of the variable: $8p=24$",
+            "mode": "choice",
+            "answerKey": "$p=3$",
+            "choices": [
+              {
+                "text": "$p=3$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by 8: $p=\\frac{24}{8}=3$."
+              },
+              {
+                "text": "$p=16$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 8. The 8 multiplies $p$, so divide both sides by 8."
+              },
+              {
+                "text": "$p=4$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $8×4=32$, not 24."
+              }
+            ],
+            "hint": "Divide both sides by the number in front of $p$. Think of your 8 times table to help.",
+            "solution": [
+              "$8p$ means 8 multiplied by $p$.",
+              "To get $p$ on its own, divide both sides by 8.",
+              "Left side: $\\frac{8p}{8}=p$. Right side: $\\frac{24}{8}=3$.",
+              "Check: $8×3=24$. This is correct.",
+              "Answer: $p=3$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Find the value of the variable: $-3a=-9$",
+            "mode": "choice",
+            "answerKey": "$a=3$",
+            "choices": [
+              {
+                "text": "$a=3$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by $-3$. A negative number divided by a negative gives a positive, so $a=3$."
+              },
+              {
+                "text": "$a=-3$",
+                "correct": false,
+                "feedback": "Good try. Remember the sign rule: a negative number divided by a negative gives a positive."
+              },
+              {
+                "text": "$a=-6$",
+                "correct": false,
+                "feedback": "Good try. You added 3. The $-3$ multiplies $a$, so divide both sides by $-3$."
+              }
+            ],
+            "hint": "Divide both sides by the coefficient with its minus sign. A negative divided by a negative gives a positive.",
+            "solution": [
+              "$-3a$ means $-3$ multiplied by $a$.",
+              "To get $a$ on its own, divide both sides by $-3$.",
+              "Left side: $\\frac{-3a}{-3}=a$.",
+              "Right side: $9÷3=3$. A negative number divided by a negative number gives a positive number, so $\\frac{-9}{-3}$ is 3.",
+              "Check: $-3×3=-9$. This is correct.",
+              "Answer: $a=3$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6 to 10",
+        "source": [
+          "b308",
+          "b309",
+          "b310",
+          "b311",
+          "b312"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Find the value of the variable: $10x=100$",
+            "mode": "choice",
+            "answerKey": "$x=10$",
+            "choices": [
+              {
+                "text": "$x=10$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by 10: $x=\\frac{100}{10}=10$."
+              },
+              {
+                "text": "$x=90$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 10. The 10 multiplies $x$, so divide both sides by 10."
+              },
+              {
+                "text": "$x=1000$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 10. Divide both sides by 10 instead."
+              }
+            ],
+            "hint": "Divide both sides by the number in front of $x$. Dividing by 10 is easy: take one zero off the end.",
+            "solution": [
+              "$10x$ means 10 multiplied by $x$.",
+              "To get $x$ on its own, divide both sides by 10.",
+              "Left side: $\\frac{10x}{10}=x$. Right side: $\\frac{100}{10}=10$.",
+              "Check: $10×10=100$. This is correct.",
+              "Answer: $x=10$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Find the value of the variable: $2a=50$",
+            "mode": "choice",
+            "answerKey": "$a=25$",
+            "choices": [
+              {
+                "text": "$a=25$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by 2: $a=\\frac{50}{2}=25$."
+              },
+              {
+                "text": "$a=100$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 2. Divide both sides by 2 instead."
+              },
+              {
+                "text": "$a=48$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 2. The 2 multiplies $a$, so divide both sides by 2."
+              }
+            ],
+            "hint": "Dividing by 2 is the same as finding half. Divide both sides by the number in front of $a$.",
+            "solution": [
+              "$2a$ means 2 multiplied by $a$.",
+              "To get $a$ on its own, divide both sides by 2.",
+              "Left side: $\\frac{2a}{2}=a$. Right side: $\\frac{50}{2}=25$.",
+              "Check: $2×25=50$. This is correct.",
+              "Answer: $a=25$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Find the value of the variable: $3x=-12$",
+            "mode": "choice",
+            "answerKey": "$x=-4$",
+            "choices": [
+              {
+                "text": "$x=-4$",
+                "correct": true,
+                "feedback": "Yes. Divide both sides by 3. A negative number divided by a positive gives a negative, so $x=-4$."
+              },
+              {
+                "text": "$x=4$",
+                "correct": false,
+                "feedback": "Good try. The right-hand side is negative, so the answer is negative."
+              },
+              {
+                "text": "$x=-15$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 3. The 3 multiplies $x$, so divide both sides by 3."
+              }
+            ],
+            "hint": "Divide both sides by the number in front of $x$. The right side is negative, so think about the sign rule for dividing.",
+            "solution": [
+              "$3x$ means 3 multiplied by $x$.",
+              "To get $x$ on its own, divide both sides by 3.",
+              "Left side: $\\frac{3x}{3}=x$.",
+              "Right side: $12÷3=4$. A negative number divided by a positive number gives a negative number, so $\\frac{-12}{3}$ is $-4$.",
+              "Check: $3×-4=-12$. This is correct.",
+              "Answer: $x=-4$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Find the value of the variable: $4z=3+9$",
+            "mode": "choice",
+            "answerKey": "$z=3$",
+            "choices": [
+              {
+                "text": "$z=3$",
+                "correct": true,
+                "feedback": "Yes. Simplify the right-hand side first: $4z=12$. Then divide both sides by 4: $z=3$."
+              },
+              {
+                "text": "$z=8$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 4 from 12. Divide both sides by 4 instead."
+              },
+              {
+                "text": "$z=48$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 4. Divide both sides by 4 instead."
+              }
+            ],
+            "hint": "First add the numbers on the right side to get one number. Then divide both sides by the number in front of $z$.",
+            "solution": [
+              "First work out the right side: $3+9=12$.",
+              "So the equation becomes $4z=12$.",
+              "$4z$ means 4 multiplied by $z$. To get $z$ on its own, divide both sides by 4.",
+              "Left side: $\\frac{4z}{4}=z$. Right side: $\\frac{12}{4}=3$.",
+              "Check: $4×3=12$, and $3+9=12$. Both sides match.",
+              "Answer: $z=3$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Find the value of the variable: $10x=12+8$",
+            "mode": "choice",
+            "answerKey": "$x=2$",
+            "choices": [
+              {
+                "text": "$x=2$",
+                "correct": true,
+                "feedback": "Yes. Simplify the right-hand side first: $10x=20$. Then divide both sides by 10: $x=2$."
+              },
+              {
+                "text": "$x=10$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 10 from 20. Divide both sides by 10 instead."
+              },
+              {
+                "text": "$x=200$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 10. Divide both sides by 10 instead."
+              }
+            ],
+            "hint": "Start by adding the two numbers on the right side. Then divide both sides by the number in front of $x$.",
+            "solution": [
+              "First work out the right side: $12+8=20$.",
+              "So the equation becomes $10x=20$.",
+              "$10x$ means 10 multiplied by $x$. To get $x$ on its own, divide both sides by 10.",
+              "Left side: $\\frac{10x}{10}=x$. Right side: $\\frac{20}{10}=2$.",
+              "Check: $10×2=20$, and $12+8=20$. Both sides match.",
+              "Answer: $x=2$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-112 Example 1: the handbook works $2y=10$ but writes $\\frac{2x}{2}=\\frac{10}{2}$ and $x=5$; it should be $\\frac{2y}{2}=\\frac{10}{2}$ and $y=5$. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-112",
+    "title": "Solving for a Variable with a Coefficient",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to find the value of a variable in simple algebraic equation involving multiplication."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify $t+t+t+t+t+t+t$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to rewrite this as a variable with a coefficient.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on a pupil to write answer on the board. (Answer: $7t$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 7 is the coefficient of the variable$t$.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The topic today is solving for a variable in an equation with a coefficient.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b351",
+          "b352",
+          "b353",
+          "b354",
+          "b355",
+          "b356"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $2x=6$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the coefficient of $x$. (Answer: 2)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to explain what $2x$ means. (Answer: 2 is multiplied by an unknown variable$x$).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What number, when multiplied by 2, gives an answer of 6?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and arrive at the answer, 3.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2×3=6$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of $x$ in the equation $2x=6$? (Answer: $3$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $x=3$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have solved $2x=6$ and found that $x=3$. We can also solve problems with coefficients by using division. Divide each term in the equation by the value of the coefficient.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To cancel the 2 from $2x$, we can divide by 2. If we divide both sides of the equation by the same 2, it is still a true math equation.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{2x}{2}=\\frac{6}{2}$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$x=3$"
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $4y=18-2$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will find the value of $y$ in the equation.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We need to simplify first. What can we do to simplify? (Answer: subtract the right-hand side of the equation; $18-2=16$)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $4y=16$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the coefficient of the unknown variable? (Answer: $4$)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain what $4y$ means. (Answer: 4 is multiplied by an unknown variable$y$).",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of $y$ in the equation $4y=16$?",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss. Guide them to understand that $y=4$ because $4×4=16$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $y=4$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we solve this problem using division?",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss. Guide them to understand that we can divide both sides by 4 to get the $y$ alone on the left side.",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:$\\frac{4y}{4}=\\frac{16}{4}$",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$y=4$"
+          },
+          {
+            "kind": "do",
+            "text": "Solve another problem with the pupils: $4+5=3x$",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide them to find the solution by first simplifying, then dividing both sides by 3:",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$9=3x$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{9}{3}=\\frac{3x}{3}$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=3$"
+          }
+        ],
+        "source": [
+          "b357",
+          "b358",
+          "b359",
+          "b360",
+          "b361",
+          "b362",
+          "b363",
+          "b364",
+          "b365",
+          "b366",
+          "b367",
+          "b368",
+          "b369",
+          "b370",
+          "b371",
+          "b372",
+          "b373",
+          "b374",
+          "b375",
+          "b376",
+          "b377",
+          "b378",
+          "b379",
+          "b380",
+          "b381",
+          "b382",
+          "b383",
+          "b384",
+          "b385",
+          "b386",
+          "b387"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the value of $t$ in the expression $5t=20+5$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share ideas and solve the problem in their exercise books. Move around checking for understanding and clearing misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can someone from the back write his/her answer for us on the board. Please give an explanation.\nAnswer:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5t = 20 + 5$"
+          },
+          {
+            "kind": "do",
+            "text": "$5t=25$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{5t}{5}=\\frac{25}{5}$"
+          },
+          {
+            "kind": "do",
+            "text": "$t=5$"
+          }
+        ],
+        "source": [
+          "b388",
+          "b389",
+          "b390",
+          "b391",
+          "b392",
+          "b393",
+          "b394",
+          "b395",
+          "b396"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify and find the value of the variable in the expression",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a)   $3×t=9-3$  b)    $2u=10$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss with a partner.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on two pupils to solve the problems on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$3×t=9-3$      b. $2u=10$",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$3t=6$                             $\\frac{2u}{2}=\\frac{10}{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{3t}{3}=\\frac{6}{3}$                 $u=5$"
+          },
+          {
+            "kind": "do",
+            "text": "$t=2$"
+          }
+        ],
+        "source": [
+          "b397",
+          "b398",
+          "b399",
+          "b400",
+          "b401",
+          "b402",
+          "b403",
+          "b404",
+          "b405",
+          "b406",
+          "b407"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let’s check our answers from independent practice by substituting them into the equations.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide pupils to check each answer by putting it in place of the variable in the equation:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$3(2)=9-3$       $2(5)=106=6$   ✓      $10=10$  ✓"
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Find the value of the variables in the expressions: a)$7z=21$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "b)$4t=15-3$   c)$12y=24$                   (Answers: a) $z=3$ b) $t=3$ c) $y=2$)"
+          }
+        ],
+        "source": [
+          "b408",
+          "b409",
+          "b410",
+          "b411",
+          "b412",
+          "b413"
+        ]
+      }
+    ]
+  }
+}

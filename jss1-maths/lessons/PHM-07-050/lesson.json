@@ -1,0 +1,1077 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-050",
+  "code": "PHM-07-050",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 50,
+  "title": "Ratios and Decimals",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-050.png",
+    "alt": "A number line from 0 to 1 cut into fifths, with 3 : 5 marked at the point 0.6."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express ratios as decimals."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Ratio to decimal",
+        "source": [
+          "b222",
+          "b223",
+          "b224",
+          "b225"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson you will express ratios as decimals. To write a ratio as a decimal, there are 2 steps:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Convert the ratio to a fraction.",
+              "Convert the fraction to decimal."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that to express fractions as decimals, we divide the numerator by the denominator."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Decimal to ratio",
+        "source": [
+          "b226",
+          "b227",
+          "b228",
+          "b229"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You may also be asked to convert a decimal to a ratio. Follow the above 2 steps in reverse:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Convert the decimal to a fraction.",
+              "Convert the fraction to a ratio."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that to express a decimal as a fraction, we write the decimal digits in the numerator of the fraction, and the correct power of 10 in the denominator."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1a and 1b",
+        "source": [
+          "b231",
+          "b232",
+          "b233",
+          "b234",
+          "b235",
+          "b236",
+          "b237",
+          "b238",
+          "b239",
+          "b241"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following ratios as decimals: a. 35 : 100, b. 9 : 10, c. 3 : 5, d. 1 : 4"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Convert to a fraction: $35 : 100=\\frac{35}{100}$",
+              "Convert to a decimal: $\\frac{35}{100}=0.35$",
+              "b. Convert to a fraction: $9 : 10=\\frac{9}{10}$",
+              "Convert to a decimal: $\\frac{9}{10}=0.9$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1c",
+        "source": [
+          "b242",
+          "b243",
+          "b240"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "c. Express 3 : 5 as a decimal."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Convert to a fraction: $3 : 5=\\frac{3}{5}$",
+              "Convert to a decimal: $\\frac{3}{5}=0.6$.",
+              "Show the division"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "6"
+              ],
+              [
+                "5",
+                "3.",
+                "0"
+              ],
+              [
+                "",
+                "-3.",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "0"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1d",
+        "source": [
+          "b245",
+          "b246",
+          "b244"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "d. Express 1 : 4 as a decimal."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Convert to a fraction: $1 : 4=\\frac{1}{4}$",
+              "Convert to a decimal: $\\frac{1}{4}=0.25$.",
+              "Show the division"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "2",
+                "5"
+              ],
+              [
+                "4",
+                "1.",
+                "0",
+                "0"
+              ],
+              [
+                "",
+                "-",
+                "8",
+                ""
+              ],
+              [
+                "",
+                "",
+                "2",
+                "0"
+              ],
+              [
+                "",
+                "-",
+                "2",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "",
+                "0"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b247",
+          "b248",
+          "b249",
+          "b250",
+          "b251",
+          "b252",
+          "b253",
+          "b254",
+          "b255",
+          "b256",
+          "b257",
+          "b258",
+          "b259",
+          "b260"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following decimals as ratios: a. 0.85, b. 0.7, c. 0.08, d. 0.12"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Convert to a fraction: $0.85=\\frac{85}{100}=\\frac{17}{20}$",
+              "Convert to a ratio: $\\frac{17}{20}=17 :20$",
+              "b. Convert to a fraction: $0.7=\\frac{7}{10}$",
+              "Convert to a ratio: $\\frac{7}{10}=7 :10$",
+              "c. Convert to a fraction: $0.08=\\frac{8}{100}=\\frac{2}{25}$",
+              "Convert to a ratio: $\\frac{2}{25}=2 :25$",
+              "d. Convert to a fraction: $0.12=\\frac{12}{100}=\\frac{3}{25}$",
+              "Convert to a ratio: $\\frac{3}{25}=3 :25$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b261",
+          "b262",
+          "b263",
+          "b264",
+          "b265",
+          "b266",
+          "b267",
+          "b268"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express 30 cm : 200 cm as a decimal."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Convert the ratio to a fraction: $30 : 200 =\\frac{30}{200}=\\frac{3}{20}$",
+              "Convert the fraction to a decimal: Note that $\\frac{3}{20}=\\frac{15}{100}$.",
+              "It is easiest to convert to the equivalent fraction with a power of 10 in the denominator because this can be easily converted to a decimal: $\\frac{15}{100}=0.15$.",
+              "Or we can do the long division as shown below.",
+              "Note that $\\frac{3}{20}=3÷20$.",
+              "The answer is 0.15."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "0.",
+                "1 5",
+                ""
+              ],
+              [
+                "20",
+                "3.",
+                "0 0",
+                ""
+              ],
+              [
+                "",
+                "-2",
+                "0",
+                ""
+              ],
+              [
+                "",
+                "1",
+                "0 0",
+                ""
+              ],
+              [
+                "",
+                "-1",
+                "0 0",
+                ""
+              ],
+              [
+                "",
+                "",
+                "0",
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b269",
+          "b270",
+          "b271",
+          "b272",
+          "b273",
+          "b274",
+          "b275"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express 4 m : 10 m as a fraction, decimal, and percentage."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. First, convert the ratio to a fraction. Then, convert the fraction to both a decimal and a percentage.",
+            "lines": [
+              "Fraction: $4 : 10=\\frac{4}{10}=\\frac{2}{5}$",
+              "Decimal: $4 : 10=\\frac{4}{10}=0.4$",
+              "Percentage: $4 : 10=0.4=40\\%$",
+              "These are all equivalent, so we have $4 : 10=\\frac{2}{5}=0.4=40\\%$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b276",
+          "b277",
+          "b278",
+          "b279",
+          "b280",
+          "b281"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express 0.65 as a fraction, ratio, and percentage."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Fraction: $0.65=\\frac{65}{100}=\\frac{13}{20}$",
+              "Ratio: $0.65=\\frac{13}{20}=13 :20$",
+              "Percentage: $0.65=65\\%$",
+              "These are all equivalent, so we have $0.65=\\frac{13}{20}=13 :20=65\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b283",
+          "b284",
+          "b285",
+          "b286",
+          "b287"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following ratios as decimals:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Express the following ratio as a decimal: 19 : 100",
+            "mode": "choice",
+            "answerKey": "0.19",
+            "hint": "Dividing by 100 moves the decimal point 2 places to the left.",
+            "solution": [
+              "To change a ratio to a decimal, first write it as a fraction (first number on top), then divide the top by the bottom.",
+              "$19 : 100$ is $\\frac{19}{100}$.",
+              "Dividing by 100 moves the decimal point 2 places to the left: 19 hundredths.",
+              "The answer is 0.19. Check: 1 tenth and 9 hundredths."
+            ],
+            "choices": [
+              {
+                "text": "0.19",
+                "correct": true,
+                "feedback": "Yes. $19 : 100=\\frac{19}{100}=0.19$."
+              },
+              {
+                "text": "1.9",
+                "correct": false,
+                "feedback": "Good try. Dividing by 100 moves the decimal point two places, not one."
+              },
+              {
+                "text": "0.019",
+                "correct": false,
+                "feedback": "Good try. Dividing by 100 moves the decimal point two places, not three."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Express the following ratio as a decimal: 3 : 10",
+            "mode": "choice",
+            "answerKey": "0.3",
+            "hint": "Dividing by 10 moves the decimal point 1 place to the left.",
+            "solution": [
+              "To change a ratio to a decimal, first write it as a fraction (first number on top), then divide the top by the bottom.",
+              "$3 : 10$ is $\\frac{3}{10}$, which is 3 tenths.",
+              "Dividing by 10 moves the decimal point 1 place to the left.",
+              "The answer is 0.3. It is not 0.03, because that would be 3 hundredths."
+            ],
+            "choices": [
+              {
+                "text": "0.03",
+                "correct": false,
+                "feedback": "Good try. The denominator is 10, not 100, so there is one decimal place."
+              },
+              {
+                "text": "0.3",
+                "correct": true,
+                "feedback": "Yes. $3 : 10=\\frac{3}{10}=0.3$."
+              },
+              {
+                "text": "3.1",
+                "correct": false,
+                "feedback": "Good try. Write the ratio as a fraction, $\\frac{3}{10}$, then divide the numerator by the denominator."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Express the following ratio as a decimal: 4 : 20",
+            "mode": "choice",
+            "answerKey": "0.2",
+            "hint": "Simplify the fraction first. Then make the bottom number 10, so you can read the decimal easily.",
+            "solution": [
+              "To change a ratio to a decimal, first write it as a fraction (first number on top), then divide the top by the bottom.",
+              "$4 : 20$ is $\\frac{4}{20}$.",
+              "Divide the top and the bottom by 4: $4÷4=1$ and $20÷4=5$. This gives $\\frac{1}{5}$.",
+              "Multiply the top and the bottom by 2 to get tenths: $1×2=2$ and $5×2=10$. This gives $\\frac{2}{10}$.",
+              "2 tenths is 0.2. The answer is 0.2. It is not 5, because that is 20 divided by 4, the wrong way round."
+            ],
+            "choices": [
+              {
+                "text": "0.42",
+                "correct": false,
+                "feedback": "Good try. Do not just join the numbers. Write $\\frac{4}{20}$ and divide 4 by 20."
+              },
+              {
+                "text": "5",
+                "correct": false,
+                "feedback": "Good try. That is 20 divided by 4. Divide the numerator, 4, by the denominator, 20."
+              },
+              {
+                "text": "0.2",
+                "correct": true,
+                "feedback": "Yes. $4 : 20=\\frac{4}{20}=\\frac{2}{10}=0.2$."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Express the following ratio as a decimal: 2 : 5",
+            "mode": "choice",
+            "answerKey": "0.4",
+            "hint": "Make the bottom number 10. What do you multiply 5 by to get 10? Do the same to the top.",
+            "solution": [
+              "To change a ratio to a decimal, first write it as a fraction (first number on top), then divide the top by the bottom.",
+              "$2 : 5$ is $\\frac{2}{5}$.",
+              "Multiply the top and the bottom by 2: $2×2=4$ and $5×2=10$. This gives $\\frac{4}{10}$.",
+              "4 tenths is 0.4.",
+              "The answer is 0.4. It is not 2.5, because that is 5 divided by 2, the wrong way round."
+            ],
+            "choices": [
+              {
+                "text": "0.4",
+                "correct": true,
+                "feedback": "Yes. $2 : 5=\\frac{2}{5}=\\frac{4}{10}=0.4$."
+              },
+              {
+                "text": "2.5",
+                "correct": false,
+                "feedback": "Good try. That is 5 divided by 2. Divide the numerator, 2, by the denominator, 5."
+              },
+              {
+                "text": "0.25",
+                "correct": false,
+                "feedback": "Good try. Do not just join the numbers. Write $\\frac{2}{5}$ and divide 2 by 5."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b288",
+          "b289",
+          "b290",
+          "b291",
+          "b292"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following decimals as ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Express the following decimal as a ratio: 0.8",
+            "mode": "choice",
+            "answerKey": "8 : 10 or 4 : 5",
+            "hint": "Count the decimal places. One place means the fraction is over 10. Then see if you can simplify it.",
+            "solution": [
+              "To change a decimal to a ratio, first write it as a fraction. One decimal place means tenths (over 10). Two decimal places means hundredths (over 100).",
+              "0.8 has 1 decimal place, so it is 8 tenths: $\\frac{8}{10}$.",
+              "As a ratio, $\\frac{8}{10}$ is 8 : 10.",
+              "Both numbers can be divided by 2: $8÷2=4$ and $10÷2=5$.",
+              "The answer is 8 : 10, or 4 : 5 in its simplest form."
+            ],
+            "choices": [
+              {
+                "text": "4 : 5",
+                "correct": true,
+                "feedback": "Yes. $0.8=\\frac{8}{10}=\\frac{4}{5}$, so the ratio is 8 : 10 or 4 : 5."
+              },
+              {
+                "text": "8 : 100",
+                "correct": false,
+                "feedback": "Good try. 0.8 has one decimal place, so the denominator is 10, not 100."
+              },
+              {
+                "text": "1 : 8",
+                "correct": false,
+                "feedback": "Good try. Write the decimal digits in the numerator: $0.8=\\frac{8}{10}$."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Express the following decimal as a ratio: 0.03",
+            "mode": "choice",
+            "answerKey": "3 : 100",
+            "hint": "Count the decimal places. Two places means the fraction is over 100.",
+            "solution": [
+              "To change a decimal to a ratio, first write it as a fraction. One decimal place means tenths (over 10). Two decimal places means hundredths (over 100).",
+              "0.03 has 2 decimal places, so it is 3 hundredths: $\\frac{3}{100}$.",
+              "The top number is the first number in the ratio. The bottom is the second.",
+              "The answer is 3 : 100. It is not 3 : 10, because 0.3 would be 3 tenths."
+            ],
+            "choices": [
+              {
+                "text": "3 : 10",
+                "correct": false,
+                "feedback": "Good try. 0.03 has two decimal places, so the denominator is 100."
+              },
+              {
+                "text": "3 : 100",
+                "correct": true,
+                "feedback": "Yes. $0.03=\\frac{3}{100}$, so the ratio is 3 : 100."
+              },
+              {
+                "text": "30 : 100",
+                "correct": false,
+                "feedback": "Good try. That would be 0.30. The digit 3 is in the hundredths place, so it is 3 out of 100."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Express the following decimal as a ratio: 0.5",
+            "mode": "choice",
+            "answerKey": "5 : 10 or 1 : 2",
+            "hint": "Count the decimal places. One place means the fraction is over 10. Then see if you can simplify it.",
+            "solution": [
+              "To change a decimal to a ratio, first write it as a fraction. One decimal place means tenths (over 10). Two decimal places means hundredths (over 100).",
+              "0.5 has 1 decimal place, so it is 5 tenths: $\\frac{5}{10}$.",
+              "As a ratio, $\\frac{5}{10}$ is 5 : 10.",
+              "Both numbers can be divided by 5: $5÷5=1$ and $10÷5=2$.",
+              "The answer is 5 : 10, or 1 : 2 in its simplest form. It is not 2 : 1, which is the wrong way round."
+            ],
+            "choices": [
+              {
+                "text": "5 : 100",
+                "correct": false,
+                "feedback": "Good try. 0.5 has one decimal place, so the denominator is 10, not 100."
+              },
+              {
+                "text": "2 : 1",
+                "correct": false,
+                "feedback": "Good try. Order matters. $0.5=\\frac{5}{10}=\\frac{1}{2}$, and the numerator is the first number."
+              },
+              {
+                "text": "1 : 2",
+                "correct": true,
+                "feedback": "Yes. $0.5=\\frac{5}{10}=\\frac{1}{2}$, so the ratio is 5 : 10 or 1 : 2."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Express the following decimal as a ratio: 0.79",
+            "mode": "choice",
+            "answerKey": "79 : 100",
+            "hint": "Count the decimal places. Two places means the fraction is over 100.",
+            "solution": [
+              "To change a decimal to a ratio, first write it as a fraction. One decimal place means tenths (over 10). Two decimal places means hundredths (over 100).",
+              "0.79 has 2 decimal places, so it is 79 hundredths: $\\frac{79}{100}$.",
+              "No number bigger than 1 divides both 79 and 100.",
+              "The answer is 79 : 100."
+            ],
+            "choices": [
+              {
+                "text": "79 : 100",
+                "correct": true,
+                "feedback": "Yes. $0.79=\\frac{79}{100}$, so the ratio is 79 : 100."
+              },
+              {
+                "text": "79 : 10",
+                "correct": false,
+                "feedback": "Good try. 0.79 has two decimal places, so the denominator is 100."
+              },
+              {
+                "text": "7 : 9",
+                "correct": false,
+                "feedback": "Good try. Write all the decimal digits in the numerator and the correct power of 10 in the denominator."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b293"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Express 15 minutes: 30 minutes as a fraction, decimal and percentage.",
+            "mode": "self-check",
+            "answerKey": "$\\frac{1}{2}$ , 0.5, 50%",
+            "hint": "Both amounts are in minutes, so write the first over the second and simplify. Then divide the top by the bottom for the decimal, and multiply the fraction by 100 for the percentage.",
+            "solution": [
+              "Both amounts are in minutes, so we can compare them. The ratio is $15 : 30$.",
+              "As a fraction: $\\frac{15}{30}$. Divide the top and the bottom by 15: $15÷15=1$ and $30÷15=2$. This gives $\\frac{1}{2}$.",
+              "Decimal: $\\frac{1}{2}=\\frac{5}{10}$, because $1×5=5$ and $2×5=10$. 5 tenths is 0.5.",
+              "Percentage: $\\frac{1}{2}×\\frac{100}{1}=\\frac{100}{2}=50$, so it is 50%.",
+              "The answers are $\\frac{1}{2}$, 0.5 and 50%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b294"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Express 0.8 as a fraction, ratio and percentage.",
+            "mode": "self-check",
+            "answerKey": "$\\frac{4}{5}$, 4 : 5, 80%",
+            "hint": "Count the decimal places to write it over 10, then simplify. The ratio comes from the fraction. For the percentage, multiply the decimal by 100.",
+            "solution": [
+              "Fraction: 0.8 has 1 decimal place, so it is $\\frac{8}{10}$.",
+              "Divide the top and the bottom by 2: $8÷2=4$ and $10÷2=5$. This gives $\\frac{4}{5}$.",
+              "Ratio: the top number comes first and the bottom number second, so $\\frac{4}{5}$ is 4 : 5.",
+              "Percentage: multiply by 100. $0.8×100=80$, so it is 80%.",
+              "The answers are $\\frac{4}{5}$, 4 : 5 and 80%."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-050 Example 1: in the handbook the long-division table for 3 ÷ 5 = 0.6 sits under part b and the table for 1 ÷ 4 = 0.25 sits under part c (beside the text in the printed page). Here each table is shown with the part it works out (c and d). Please confirm.",
+      "PHM-07-050 Example 3: the handbook says the long division is 'shown on the right'; on a phone it is shown below, so the line reads 'as shown below'."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-050",
+    "title": "Ratio and Decimal",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to express ratios as decimals."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of decimal numbers and write them on the board as they call them out. (Examples: 3.4, 0.6)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write $\\frac{2}{5}$ on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to express the fraction as a decimal number. (Answer: $\\frac{2}{5}=0.4)$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that in previous lessons you learned how to convert between fractions and decimals. Today we will learn how to express ratios as decimals.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b253",
+          "b254",
+          "b255",
+          "b256",
+          "b257"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Express 95:100 as a decimal.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and express the ratio as a fraction.  (Answer: $\\frac{95}{100}$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to express the fraction as a decimal. (Answer: 0.95)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $95:100=\\frac{95}{100}=0.95$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: All of these are equal. Any ratio can be converted to a fraction or decimal.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Express 50 cm.: 500 cm. as a decimal.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to express this ratio as a fraction. (Answer: $\\frac{50 cm.}{500 cm.}$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to read the fraction to its lowest term. (Answer: $\\frac{1}{10}$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils how this would be written as a decimal. (Answer: 0.1)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{50 cm.}{500 cm.}=\\frac{1}{10}=0.1$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Express 3:4 as a decimal.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils how this ratio is written as a fraction. (Answer: $\\frac{3}{4}$)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To express ratios as decimals, first express the ratio as a fraction and then divide to convert the fraction to a decimal.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write  $\\frac{3}{4}$ as a decimal following the steps as shown to the right. (Answer: 0.75)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board, $3:4=\\frac{3}{4}=0.75$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last class we learned how to convert a ratio to a percentage. Can anyone tell us what percentage 3:4 is equal to? (Answer: 75%; pupils can find this by converting the ratio, fraction, or decimal to percentage.)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this next to the answer on the board: $3:4=\\frac{3}{4}=0.75=75\\%$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Ratios, fractions, decimals, and percentages all describe parts of a whole. We can convert between all of them.",
+            "label": "18.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b258",
+          "b259",
+          "b260",
+          "b261",
+          "b262",
+          "b263",
+          "b264",
+          "b265",
+          "b266",
+          "b267",
+          "b268",
+          "b269",
+          "b270",
+          "b271",
+          "b272",
+          "b273",
+          "b274",
+          "b275",
+          "b276"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express 450cm: 600 cm as a decimal.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Express 30:120 as a decimal.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to observe pupils work. Make sure that every pupil participates in their pair’s work.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check for any misconception and understandings.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do corrections together. (Answers: a. $\\frac{450 cm.}{600 cm.}=\\frac{3}{4}=0.75$; b. $\\frac{30}{120}=\\frac{1}{4}=0.25$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b277",
+          "b278",
+          "b279",
+          "b280",
+          "b281",
+          "b282",
+          "b283",
+          "b284"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express 400 cm: 1000 cm. as a fraction, decimal, and percentage.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Express 45 minutes: 180 minutes as a fraction, decimal, and percentage.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write answer to (a) on the board.  (Answer: $\\frac{400 cm}{1000 cm} = \\frac{2}{5} =0.4=40\\%)$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call another pupil to write answer to (b) on the board. (Answer: $\\frac{45 min}{180 min} = \\frac{1}{4} =0.25=25\\%$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b285",
+          "b286",
+          "b287",
+          "b288",
+          "b289",
+          "b290",
+          "b291",
+          "b292"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give an exit exercise.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 1 question on the board: Express 10 days: 50 days as a decimal.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to check on pupils work.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange their exercise books for marking.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the answer to the class before leaving. (Answer: $\\frac{10}{50}=0.2$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b293",
+          "b294",
+          "b295",
+          "b296",
+          "b297",
+          "b298"
+        ]
+      }
+    ]
+  }
+}

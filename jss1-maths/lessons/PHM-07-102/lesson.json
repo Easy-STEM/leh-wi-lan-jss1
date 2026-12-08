@@ -1,0 +1,578 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-102",
+  "code": "PHM-07-102",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 102,
+  "title": "Construction of Triangles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-102.png",
+    "alt": "Triangle ABC built with compass arcs, with sides of 6 cm, 7 cm and 8 cm."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use a pair of compasses to construct a triangle given the lengths of the 3 sides."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Triangles from 3 sides",
+        "source": [
+          "b2378",
+          "b2379"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image214.png",
+            "alt": "A pair of compasses opened against a ruler"
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will construct a triangle given the lengths of its 3 sides."
+          },
+          {
+            "kind": "text",
+            "text": "To construct a triangle given 3 sides, you will need to set the radius of your compass equal to the lengths of the sides of the triangle. This is done in the same way as the previous lesson."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Sketch the triangle first",
+        "source": [
+          "b2380",
+          "b2381",
+          "b2382",
+          "b2383"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Consider an example problem: Construct a triangle $ABC$ with sides 6 cm, 7 cm, and 8 cm."
+          },
+          {
+            "kind": "tip",
+            "text": "Before starting your construction, it is helpful to quickly sketch a picture of what the constructed triangle will look like. Don’t worry about sketching it to scale, this sketch is just to guide your construction."
+          },
+          {
+            "kind": "text",
+            "text": "Sketch:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image219.png",
+            "alt": "A rough sketch of triangle ABC with sides 6 cm, 7 cm and 8 cm"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Draw the base AB",
+        "source": [
+          "b2384",
+          "b2385",
+          "b2386",
+          "b2387"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To construct $ABC$, follow these steps:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Draw a line and label point $A$ on one end.",
+              "Open your compass to the length of 7 cm. Use it to mark point $B$ 7 cm from point $A$. This gives line segment $\\overline{AB}=7 cm$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image220.png",
+            "alt": "Line segment AB of 7 cm"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Draw the two arcs",
+        "source": [
+          "b2388",
+          "b2389",
+          "b2390"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Open your compass to the length of 6 cm. Use $A$ as the centre, and draw an arc of 6 cm above $\\overline{AB}$.",
+              "Open your compass to the length of 8 cm. With the point $B$ as the centre, draw an arc that intersects with the arc you drew from point $A$. Label the point of intersection $C$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image221.png",
+            "alt": "Two arcs from A and B crossing at point C above line AB"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Join and label",
+        "source": [
+          "b2391",
+          "b2392",
+          "b2393",
+          "b2394"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Join $\\overline{AC}$ and $\\overline{BC}$. This is the required triangle $ABC$.",
+              "Label the sides with the correct lengths:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image222.png",
+            "alt": "The finished triangle ABC with sides labelled 6 cm, 7 cm and 8 cm"
+          },
+          {
+            "kind": "tip",
+            "text": "Note that the triangles in this lesson are not drawn to the correct length. They are in the correct shape. Use a ruler to draw your triangles with the correct length."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2396",
+          "b2397",
+          "b2398",
+          "b2399"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Construct triangle $XYZ$ with sides of length 5 cm, 6 cm, and 7 cm."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Note that your triangles could be turned in any direction. For example, line $XY$ or $YZ$ could be the base."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image223.png",
+            "alt": "Triangle XYZ constructed with sides 5 cm, 6 cm and 7 cm"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2400",
+          "b2401",
+          "b2402"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Using a ruler and a pair of compasses only, construct a triangle $PQR$ with $|PR|=6$ cm, $|PQ|=7$ cm and $|QR|=6.5$ cm."
+          },
+          {
+            "kind": "text",
+            "text": "Solution"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image224.jpg",
+            "alt": "Triangle PQR constructed with arcs, PR 6 cm, PQ 7 cm and QR 6.5 cm"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b2403",
+          "b2404",
+          "b2405"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Construct a triangle with sides of length $3$ cm, $9$ cm and $8.5$ cm."
+          },
+          {
+            "kind": "text",
+            "text": "Solution"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image225.png",
+            "alt": "A triangle constructed with arcs, sides 3 cm, 9 cm and 8.5 cm"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2407"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Construct a triangle $ABC$ such that $|AB|=5$ cm, $|BC|=6$ cm and $|AC|=4$ cm.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image22.jpg"
+            ],
+            "hint": "Draw the longest side first as the base. Then set your compasses to each of the other two lengths in turn and draw arcs from each end of the base. The arcs cross at the third corner.",
+            "solution": [
+              "A triangle has 3 sides. To construct it, draw one side with a ruler, then use arcs from a pair of compasses to find the third corner.",
+              "Draw side $BC$ first, exactly 6 cm long, with a ruler. Mark the two ends $B$ and $C$.",
+              "The third corner $A$ must be 5 cm from $B$. Open the compasses to 5 cm, put the point on $B$ and draw an arc above the line.",
+              "The third corner must also be 4 cm from $C$. Open the compasses to 4 cm, put the point on $C$ and draw an arc that crosses the first arc.",
+              "The point where the two arcs cross is $A$. Label it.",
+              "Use a ruler to join $A$ to $B$ and $A$ to $C$. This gives triangle $ABC$.",
+              "Check: measure all 3 sides with your ruler. Each one should match the length in the question.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2408"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Construct triangle $JKL$ where $|JK|$ is $9$ cm, $|KL|$ is $7$cm and $|LJ|$ is $6$ cm.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image23.jpg"
+            ],
+            "hint": "Draw the longest side first as the base. Then set your compasses to each of the other two lengths in turn and draw arcs from each end of the base. The arcs cross at the third corner.",
+            "solution": [
+              "A triangle has 3 sides. To construct it, draw one side with a ruler, then use arcs from a pair of compasses to find the third corner.",
+              "Draw side $JK$ first, exactly 9 cm long, with a ruler. Mark the two ends $J$ and $K$.",
+              "The third corner $L$ must be 7 cm from $K$. Open the compasses to 7 cm, put the point on $K$ and draw an arc above the line.",
+              "The third corner must also be 6 cm from $J$. Open the compasses to 6 cm, put the point on $J$ and draw an arc that crosses the first arc.",
+              "The point where the two arcs cross is $L$. Label it.",
+              "Use a ruler to join $L$ to $K$ and $L$ to $J$. This gives triangle $JKL$.",
+              "Check: measure all 3 sides with your ruler. Each one should match the length in the question.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2409"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Using a ruler and a pair of compasses, construct a triangle $ABC$ such that $|AB|=6.0$ cm, $|BC|=8.0$ cm and $|AC|=7.0$ cm.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image24.jpg"
+            ],
+            "hint": "Draw the longest side first as the base. Then set your compasses to each of the other two lengths in turn and draw arcs from each end of the base. The arcs cross at the third corner.",
+            "solution": [
+              "A triangle has 3 sides. To construct it, draw one side with a ruler, then use arcs from a pair of compasses to find the third corner.",
+              "Draw side $BC$ first, exactly 8 cm long, with a ruler. Mark the two ends $B$ and $C$.",
+              "The third corner $A$ must be 6 cm from $B$. Open the compasses to 6 cm, put the point on $B$ and draw an arc above the line.",
+              "The third corner must also be 7 cm from $C$. Open the compasses to 7 cm, put the point on $C$ and draw an arc that crosses the first arc.",
+              "The point where the two arcs cross is $A$. Label it.",
+              "Use a ruler to join $A$ to $B$ and $A$ to $C$. This gives triangle $ABC$.",
+              "Check: measure all 3 sides with your ruler. Each one should match the length in the question.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-102 Practice 1-3: the answer key is only drawings (answers-t2/image22.jpeg to image24.jpeg) plus a note that they are not to scale. The note is used as answerKey and each drawing is shown under its question with the caption 'Answer key drawing'. Ideally the app should show the drawing only after the learner taps to check.",
+      "PHM-07-102: the handbook writes line segments such as AB and BC with a hat (^), the angle mark; it should be a bar over the letters ($\\overline{AB}$), as the lesson itself says. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-102",
+    "title": "Construction of Triangles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to construct a triangle given the lengths of the 3 sides."
+    ],
+    "teachingAids": "1. Ruler and compass",
+    "preparation": "1. Find a ruler and a compass.\n2. Ask pupils to bring mathematical set to class.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils some questions to review triangles:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many sides does a triangle have? (Answer: 3)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many angles does a triangle have? (Answer: 3)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the sum of the 3 angles in a triangle? (Answer: 180°)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name some instruments used for geometric constructions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: ruler, pair of compasses and protractor.)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to construct a triangle when the lengths of the 3 sides are given.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2962",
+          "b2963",
+          "b2964",
+          "b2965",
+          "b2966",
+          "b2967",
+          "b2968",
+          "b2969"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw the triangle to be constructed on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will construct this triangle. Its 3 sides are length 6 cm, 7 cm and 8 cm.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils the steps to construct a triangle with given sides. Say:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a line and label point P on one end.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Open your compass to the length of 7 cm. Use it to mark point Q 7 cm from point P. This gives line segment $\\hat{PQ}=7 cm$",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Open your compass to the length of 6 cm. Use P as centre, and draw an arc of 6 cm. above $\\hat{PQ}$.",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Open your compass to the length of 8cm. With the point Q as centre, draw an arc that intersects with the arc you drew from point P. Label the point of intersection R.",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Join $\\overline{PR}$ and $\\hat{QR}$. This is the required triangle PQR. Label the sides with the correct lengths:",
+            "label": "e.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: From ancient times, mathematicians have been interested in the kinds of geometric constructions that can be done with only a straight edge (an unmarked ruler) and a compass.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Example of triangles can be found in even the houses in which we live."
+          }
+        ],
+        "source": [
+          "b2970",
+          "b2971",
+          "b2972",
+          "b2973",
+          "b2974",
+          "b2975",
+          "b2976",
+          "b2977",
+          "b2978",
+          "b2979",
+          "b2980"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Try to make sure every pair has at least one compass, or to share among groups.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: construct triangle ABC such that $\\overline{AB}$ = 5 cm, $\\overline{BC}$ = 6 cm and $\\overline{AC}$ = 7 cm",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Make a rough sketch of the triangle first. Then construct it with a compass and ruler.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to ensure the participation of every pupil and guide the groups.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one group to repeat the construction exercise on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2981",
+          "b2982",
+          "b2983",
+          "b2984",
+          "b2985",
+          "b2986"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to construct a triangle. If some pupils do not have a compass, they may continue to share.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Construct triangle LMN such that $\\overline{LM}$ = 9 cm, $\\overline{LN}$ = 8.5 cm and $\\overline{MN}$ = 3 cm",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class, check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2987",
+          "b2988",
+          "b2989",
+          "b2990"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come in front of the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask him/her to explain in his/her own way how to construct a triangle when the 3 sides are given.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the other pupils to ask him/her questions on the topic.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2991",
+          "b2992",
+          "b2993",
+          "b2994"
+        ]
+      }
+    ]
+  }
+}

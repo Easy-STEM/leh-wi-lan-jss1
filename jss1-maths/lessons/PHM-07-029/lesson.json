@@ -1,0 +1,891 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-029",
+  "code": "PHM-07-029",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 29,
+  "title": "Multiplying and Dividing Whole Numbers and Decimals by Powers of 10",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-029.png",
+    "alt": "The digits 2, 1, 5 and an added 0 in boxes, with the decimal point jumping 3 places right: 2.15 × 1,000 = 2,150."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to multiply and divide whole numbers and decimals by powers of 10."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Powers of 10",
+        "source": [
+          "b1127",
+          "b1128",
+          "b1129",
+          "b1130"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Recall that the powers of 10 are equal to 10, 100, 1,000, and so on:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "$10^{1}=10$",
+              "$10^{2}=10×10=100$",
+              "$10^{3}=10×10×10=1,000$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Moving the point",
+        "source": [
+          "b1131"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To multiply or divide decimals and whole numbers by powers of 10, we move the point to the right for multiplication and to the left for division."
+          },
+          {
+            "kind": "tip",
+            "text": "The power (or the number of zeros) tells us the number of places to move."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiplying whole numbers",
+        "source": [
+          "b1132"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To multiply whole numbers by powers of 10, we add zeros. This is because if we move the decimal place to the right we need to add zeroes to hold the place."
+          },
+          {
+            "kind": "text",
+            "text": "Therefore, the power tells us the number of zeros to be added to the number."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$327×10^{2}=32,700$",
+              "This is the same as $327×100=32,700$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Dividing whole numbers",
+        "source": [
+          "b1133"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To divide a whole number by a power of 10, remember that the decimal point is to the right of the whole number and move it to the left."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$835÷10^{3}=0.835$",
+              "This is the same as $835÷1,000=0.835$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1135",
+          "b1136",
+          "b1137",
+          "b1138"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply: $0.0027×1,000$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There are 3 zeros in 1,000, so we move the decimal place to the right 3 places:",
+              "$0.0027×1,000=2.7$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1139",
+          "b1140",
+          "b1141",
+          "b1142"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $32,600÷100$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There are 2 zeros in 100, so we move the decimal place to the left 2 places:",
+              "$32,600÷100=326$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1143"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply: $2.15×10^{3}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The power on 10 is 3, so we move the decimal place to the right 3 places:",
+              "$2.15×10^{3}=2,150$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1144",
+          "b1145",
+          "b1146",
+          "b1147"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $31.9÷10^{2}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The power on 10 is 2, so we move the decimal place to the left 2 places:",
+              "$31.9÷10^{2}=0.319$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1149",
+          "b1150"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Evaluate the following: $0.15×10^{2}$",
+            "mode": "choice",
+            "answerKey": "$15$",
+            "choices": [
+              {
+                "text": "$15$",
+                "correct": true,
+                "feedback": "Yes. The power on 10 is 2, so we move the decimal place to the right 2 places."
+              },
+              {
+                "text": "$1.5$",
+                "correct": false,
+                "feedback": "Good try. You moved the point only 1 place. The power on 10 is 2, so move it 2 places."
+              },
+              {
+                "text": "$0.0015$",
+                "correct": false,
+                "feedback": "Good try. For multiplication, move the point to the right, not to the left."
+              }
+            ],
+            "hint": "The small number on 10 tells you how many places to move the decimal point. Multiplying makes the number bigger, so move it to the right.",
+            "solution": [
+              "$10^{2}$ means $10\\times10=100$. The power 2 tells us there are 2 zeros.",
+              "Multiplying by a power of 10 moves the decimal point to the right, one place for each zero in the power of 10.",
+              "Move the point in $0.15$ one place to the right: it becomes $1.5$.",
+              "Move it one more place to the right: it becomes $15$. A zero at the front of a whole number is not written.",
+              "Check: $0.15\\times100=15$.",
+              "The answer is $15$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1151"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Evaluate the following: $2,419÷10^{2}$",
+            "mode": "choice",
+            "answerKey": "$24.19$",
+            "choices": [
+              {
+                "text": "$24.19$",
+                "correct": true,
+                "feedback": "Yes. The decimal point is to the right of the whole number. The power on 10 is 2, so we move it to the left 2 places."
+              },
+              {
+                "text": "$241,900$",
+                "correct": false,
+                "feedback": "Good try. For division, move the point to the left, not to the right."
+              },
+              {
+                "text": "$241.9$",
+                "correct": false,
+                "feedback": "Good try. You moved the point only 1 place. The power on 10 is 2, so move it 2 places."
+              }
+            ],
+            "hint": "A whole number has its decimal point at the end. Dividing makes the number smaller, so move the point to the left.",
+            "solution": [
+              "$10^{2}$ means $10\\times10=100$. The power 2 tells us to move the point 2 places.",
+              "Dividing by a power of 10 moves the decimal point to the left, one place for each zero in the power of 10.",
+              "In the whole number $2,419$ the decimal point is after the last digit: $2419.$",
+              "Move it one place to the left: $241.9$. Move it one more place to the left: $24.19$. Stopping at 241.9 moves it only 1 place.",
+              "Check: $24.19\\times100=2419$.",
+              "The answer is $24.19$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1152"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Evaluate the following: $2.01×10$",
+            "mode": "choice",
+            "answerKey": "$20.1$",
+            "choices": [
+              {
+                "text": "$20.1$",
+                "correct": true,
+                "feedback": "Yes. There is 1 zero in 10, so we move the decimal place to the right 1 place."
+              },
+              {
+                "text": "$2.010$",
+                "correct": false,
+                "feedback": "Good try. Adding a zero after the decimal digits does not change the number. Move the point to the right 1 place."
+              },
+              {
+                "text": "$0.201$",
+                "correct": false,
+                "feedback": "Good try. For multiplication, move the point to the right, not to the left."
+              }
+            ],
+            "hint": "Count the zeros in 10. Multiplying makes the number bigger, so move the point to the right that many places.",
+            "solution": [
+              "10 has 1 zero, so we move the decimal point 1 place.",
+              "Multiplying by a power of 10 moves the decimal point to the right, one place for each zero in the power of 10.",
+              "Move the point in $2.01$ one place to the right. It goes past the 0.",
+              "Writing 2.010 is wrong: a zero at the end of the decimal digits does not change the number.",
+              "Check: $2.01\\times10=20.1$.",
+              "The answer is $20.1$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1153"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Evaluate the following: $23×100$",
+            "mode": "choice",
+            "answerKey": "$2,300$",
+            "choices": [
+              {
+                "text": "$2,300$",
+                "correct": true,
+                "feedback": "Yes. There are 2 zeros in 100, so we add 2 zeros to the whole number."
+              },
+              {
+                "text": "$230$",
+                "correct": false,
+                "feedback": "Good try. You added only 1 zero. There are 2 zeros in 100."
+              },
+              {
+                "text": "$23,000$",
+                "correct": false,
+                "feedback": "Good try. You added 3 zeros. There are only 2 zeros in 100."
+              }
+            ],
+            "hint": "For a whole number, multiplying by 10, 100 or 1,000 is the same as writing that many zeros on the end.",
+            "solution": [
+              "100 has 2 zeros.",
+              "When you multiply a whole number by 100, write 2 zeros at the end of it.",
+              "23 with 2 zeros written after it gives 2300.",
+              "Check: $23\\times100=2,300$.",
+              "The answer is $2,300$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1154"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Evaluate the following: $9.15×1,000$",
+            "mode": "choice",
+            "answerKey": "$9,150$",
+            "choices": [
+              {
+                "text": "$9,150$",
+                "correct": true,
+                "feedback": "Yes. There are 3 zeros in 1,000, so we move the decimal place to the right 3 places, adding a zero to hold the place."
+              },
+              {
+                "text": "$915$",
+                "correct": false,
+                "feedback": "Good try. You moved the point only 2 places. There are 3 zeros in 1,000, so move it 3 places."
+              },
+              {
+                "text": "$0.00915$",
+                "correct": false,
+                "feedback": "Good try. For multiplication, move the point to the right, not to the left."
+              }
+            ],
+            "hint": "Count the zeros in 1,000. If you run out of digits while moving the point, write a zero to hold the place.",
+            "solution": [
+              "1,000 has 3 zeros, so we move the decimal point 3 places.",
+              "Multiplying by a power of 10 moves the decimal point to the right, one place for each zero in the power of 10.",
+              "Move the point in $9.15$ to the right: 1 place gives $91.5$, 2 places gives $915$.",
+              "There are no more digits, so write a 0 to hold the place for the 3rd move: $9150$.",
+              "Check: $9.15\\times1000=9150$.",
+              "The answer is $9,150$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1155"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Evaluate the following: $32,000÷10$",
+            "mode": "choice",
+            "answerKey": "$3,200$",
+            "choices": [
+              {
+                "text": "$3,200$",
+                "correct": true,
+                "feedback": "Yes. There is 1 zero in 10, so we move the decimal place to the left 1 place."
+              },
+              {
+                "text": "$320,000$",
+                "correct": false,
+                "feedback": "Good try. For division, move the point to the left, not to the right."
+              },
+              {
+                "text": "$320$",
+                "correct": false,
+                "feedback": "Good try. You moved the point 2 places. There is only 1 zero in 10."
+              }
+            ],
+            "hint": "Count the zeros in 10. Dividing a whole number that ends in 0 by 10 is the same as taking one 0 off the end.",
+            "solution": [
+              "10 has 1 zero, so we move the decimal point 1 place.",
+              "Dividing by a power of 10 moves the decimal point to the left, one place for each zero in the power of 10.",
+              "In $32,000$ the decimal point is after the last digit. Moving it 1 place to the left takes off one 0.",
+              "This leaves 3200.",
+              "Check: $3200\\times10=32000$.",
+              "The answer is $3,200$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b1156"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Evaluate the following: $25÷10^{3}$",
+            "mode": "choice",
+            "answerKey": "$0.025$",
+            "choices": [
+              {
+                "text": "$0.025$",
+                "correct": true,
+                "feedback": "Yes. The decimal point is to the right of 25. The power on 10 is 3, so we move it to the left 3 places."
+              },
+              {
+                "text": "$0.25$",
+                "correct": false,
+                "feedback": "Good try. You moved the point only 2 places. The power on 10 is 3, so move it 3 places."
+              },
+              {
+                "text": "$25,000$",
+                "correct": false,
+                "feedback": "Good try. For division, move the point to the left, not to the right."
+              }
+            ],
+            "hint": "The power 3 means 3 places. If you run out of digits while moving the point to the left, write zeros to hold the places.",
+            "solution": [
+              "$10^{3}$ means $10\\times10\\times10=1000$. The power 3 tells us to move the point 3 places.",
+              "Dividing by a power of 10 moves the decimal point to the left, one place for each zero in the power of 10.",
+              "In $25$ the decimal point is after the 5. Move it 1 place left: $2.5$. Move it 2 places left: $0.25$.",
+              "There are no more digits, so write a 0 to hold the place for the 3rd move: $0.025$.",
+              "Check: $0.025\\times1000=25$.",
+              "The answer is $0.025$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b1157"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Evaluate the following: $25,055÷100$",
+            "mode": "choice",
+            "answerKey": "$250.55$",
+            "choices": [
+              {
+                "text": "$250.55$",
+                "correct": true,
+                "feedback": "Yes. There are 2 zeros in 100, so we move the decimal place to the left 2 places."
+              },
+              {
+                "text": "$2,505.5$",
+                "correct": false,
+                "feedback": "Good try. You moved the point only 1 place. There are 2 zeros in 100, so move it 2 places."
+              },
+              {
+                "text": "$2,505,500$",
+                "correct": false,
+                "feedback": "Good try. For division, move the point to the left, not to the right."
+              }
+            ],
+            "hint": "Count the zeros in 100. Dividing makes the number smaller, so move the point to the left that many places.",
+            "solution": [
+              "100 has 2 zeros, so we move the decimal point 2 places.",
+              "Dividing by a power of 10 moves the decimal point to the left, one place for each zero in the power of 10.",
+              "In $25,055$ the decimal point is after the last digit: $25055.$",
+              "Move it 1 place left: $2505.5$. Move it 2 places left: $250.55$.",
+              "Check: $250.55\\times100=25055$.",
+              "The answer is $250.55$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-029",
+    "title": "Multiplying and Dividing Whole Numbers and Decimals by Powers of 10",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to multiply and divide whole numbers and decimals by powers of 10."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are decimal numbers? (Example answers: numbers that have a point, numbers that are part of a whole)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of decimal numbers. (Example answers: 0.9, 5.8, 12.72, 1.345)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are whole numbers? (Example answers: numbers without a point; numbers without a decimal or fraction part)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of whole numbers. (Example answers: 15, 38, 45, 93, 112)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Whole numbers have a decimal point after the last number though most of the time it is not shown.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to multiply and divide whole numbers and decimals by powers of 10.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1341",
+          "b1342",
+          "b1343",
+          "b1344",
+          "b1345",
+          "b1346",
+          "b1347"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write $10^{2}$ and $10^{3}$on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read out the numbers. (Example answers: ‘10 raised to the power 2’ and ‘10 raised to the power 3’)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to simplify these on the board. Ask all other pupils to do the task in their exercise books. (Answers: $10^{2}=10×10=100$; $10^{3}=10×10×10=1000$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will multiply and divide numbers by powers of 10. In other words, we will be multiplying and dividing them by 10, 100 or 1000.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$327×10^{2}$",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$835÷10^{3}$",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To multiply or divide decimals and whole numbers by powers of 10, we move the point to the right for multiplication and to the left for division. The power tells us the number of places to move.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To multiply whole numbers by powers of 10, we must add zeros. This is because if we move the decimal place to the right we need to add zeroes to hold the place. Therefore, the power tells us the number of zeros to be added to the number.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the power in the first problem? (Answer: 2)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We therefore add 2 zeros to 327.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $327×10^{2}=32,700$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To divide a whole number by a power of 10, remember that the decimal point is to the right of the whole number and move it to the left.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the power in the second problem? (Answer: 3)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We therefore move the decimal 3 places to the left.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board:   a) $0.0027×1000$   b) $478.6÷100$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We call 1000 and 100 ‘powers of 10’, although they are not written with the power.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To multiply decimal numbers by these powers of 10, move the decimal point to the right according to the number of zeroes. 100 has 2 zeroes, so we move the decimal place 2 places to the right. 1000 has 3 zeroes, so we move the decimal place 3 places to the right.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve problem a on the board:",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To divide decimal numbers by these powers of 10, move the decimal point to the left according to the number of zeroes. 100 has 2 zeroes, so we move the decimal place 2 places to the left. 1000 has 3 zeroes, so we move the decimal place 3 places to the left.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem b on the board:",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1348",
+          "b1349",
+          "b1350",
+          "b1351",
+          "b1352",
+          "b1353",
+          "b1354",
+          "b1355",
+          "b1356",
+          "b1357",
+          "b1358",
+          "b1359",
+          "b1360",
+          "b1361",
+          "b1362",
+          "b1363",
+          "b1364",
+          "b1365",
+          "b1366",
+          "b1367",
+          "b1368",
+          "b1369",
+          "b1370"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: $(a) 32÷10^{2} (b) 14.14÷10$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Discuss and solve each of the problems on the board with your seatmates.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions. For example, you may need to remind pupils that 10 in question b has a power of 1.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for representatives from 2 seats to solve the problems on the board 1 at a time. (Answers: (a)  .32   (b) 1.414)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374",
+          "b1375",
+          "b1376"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board: $(a) 7300÷100 (b) 5.38×1000 (c) 5.6÷10^{2}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually in their books. They may share ideas with their seatmates or neighbours.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and check for understanding and clear misconceptions. For example, you may need to remind pupils that they can rewrite 100 as $10^{2}$, and 1000 as $10^{3}$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to solve the problems on the board. (Answers: (a) 73.00=73  (b) 5,380 (c) .056)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers to the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1377",
+          "b1378",
+          "b1379",
+          "b1380",
+          "b1381",
+          "b1382"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Explain the steps we take to multiply a whole number by 10 or power of 10? (Answer: we add zeros to the number. The power tells us how many zero to add.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Explain the steps we take to divide any number by 10 or power of 10? (Answer: we move the decimal point to the left. The power tells us how many places to move it.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Write 2 problems on the board: (a) $0.0056×10^{3} (b) 25.48÷10^{2}$  (Answers: (a) 5.6  (b) 0.2548)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1383",
+          "b1384",
+          "b1385",
+          "b1386"
+        ]
+      }
+    ]
+  }
+}

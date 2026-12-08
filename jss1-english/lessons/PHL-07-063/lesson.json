@@ -1,0 +1,824 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-063",
+  "code": "PHL-07-063",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 63,
+  "title": "Simple Future Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-063.png",
+    "alt": "An arrow from now to the future above two sentences: He will play football and We shall cook, with will and shall highlighted."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define the simple future tense.",
+      "2. Recognise ‘shall’ and ‘will’ and the general rule for using them.",
+      "3. Use the future tense in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the future tense is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **future simple tense** is used to talk about actions that have not happened yet."
+          },
+          {
+            "kind": "text",
+            "text": "We use two helping verbs, ‘will’ and ‘shall’ to talk about the future."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Saying ‘going to’",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Usually, we say ‘going to’ to talk about events in the future that we know are going to happen."
+          },
+          {
+            "kind": "text",
+            "text": "Example: I am going to go home after class."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "‘Will’ and ‘shall’",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "‘Will’ or ‘shall’ are used to make a prediction about the future."
+          },
+          {
+            "kind": "tip",
+            "text": "‘Shall’ is more formal and can only be used with ‘I’ or ‘we’."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "I will go to university.",
+              "I shall buy her flowers.",
+              "He will play football with his friends.",
+              "She will help me with my homework.",
+              "We shall cook together.",
+              "We will study later.",
+              "They will make a birthday cake."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Making sentences and questions",
+        "source": [
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below shows how to form positive sentences, negative sentences and questions in the simple future tense:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence using ‘will’\nNegative sentence using ‘will’",
+                "subject + will + verb\nsubject + will not + verb",
+                "He will graduate this year.\nThey will not go to Ghana."
+              ],
+              [
+                "Positive sentence using ‘shall’\nNegative sentence using ‘shall’",
+                "subject + shall+ verb\nsubject + shall not + verb",
+                "We shall visit you soon.\nI shall not find my watch."
+              ],
+              [
+                "Question using ‘will’",
+                "will + subject + verb",
+                "Will it rain tonight?"
+              ],
+              [
+                "Question using ‘shall’",
+                "shall + subject + verb",
+                "Shall we share a taxi?"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following sentences to the simple future tense using ‘will’ or ‘shall’."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Change the following sentences to the simple future tense using ‘will’ or ‘shall’: We are going to the school play this weekend.",
+            "mode": "choice",
+            "answerKey": "We shall/will go to the school play this weekend.",
+            "choices": [
+              {
+                "text": "We shall/will go to the school play this weekend.",
+                "correct": true,
+                "feedback": "Yes. ‘Shall’ or ‘will’ + the plain verb: both work with ‘I’ and ‘we’."
+              },
+              {
+                "text": "We will going to the school play this weekend.",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the verb stays in its plain form: ‘go’, not ‘going’."
+              },
+              {
+                "text": "We shall went to the school play this weekend.",
+                "correct": false,
+                "feedback": "Good try. After ‘shall’ the verb stays in its plain form: ‘go’, not ‘went’."
+              }
+            ],
+            "hint": "Find ‘going to’ and the verb after it. Swap ‘am/is/are going to’ for ‘will’ (or ‘shall’ with I or we) and keep the verb in its plain form.",
+            "solution": [
+              "The simple future tense uses the helping verb ‘will’ or ‘shall’ + the main verb.",
+              "In the sentence, ‘We are going to’ tells about the future. Here it means going to go to the play.",
+              "Replace ‘are going’ with ‘will go’ or ‘shall go’. ‘Shall’ works here because the subject is ‘we’.",
+              "So the answer is: We shall/will go to the school play this weekend."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Change the following sentences to the simple future tense using ‘will’ or ‘shall’: I am going to eat so much dessert.",
+            "mode": "choice",
+            "answerKey": "I shall/will eat so much dessert.",
+            "choices": [
+              {
+                "text": "I shall/will eat so much dessert.",
+                "correct": true,
+                "feedback": "Yes. ‘Shall’ or ‘will’ + the plain verb: both work with ‘I’ and ‘we’."
+              },
+              {
+                "text": "I will eating so much dessert.",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the verb stays in its plain form: ‘eat’, not ‘eating’."
+              },
+              {
+                "text": "I will ate so much dessert.",
+                "correct": false,
+                "feedback": "Good try. ‘Ate’ is the past. After ‘will’ the verb stays in its plain form."
+              }
+            ],
+            "hint": "Find ‘going to’ and the verb after it. Swap ‘am/is/are going to’ for ‘will’ (or ‘shall’ with I or we) and keep the verb in its plain form.",
+            "solution": [
+              "The simple future tense uses the helping verb ‘will’ or ‘shall’ + the main verb.",
+              "In the sentence, ‘I am going to eat’ tells about the future.",
+              "Replace ‘am going to’ with ‘will’ or ‘shall’, since the subject is ‘I’ or ‘we’.",
+              "So the answer is: I shall/will eat so much dessert."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Change the following sentences to the simple future tense using ‘will’ or ‘shall’: My mother and sister are going to play a game after dinner.",
+            "mode": "choice",
+            "answerKey": "My mother and sister will play a game after dinner.",
+            "choices": [
+              {
+                "text": "My mother and sister will play a game after dinner.",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb, and ‘will’ works with any subject."
+              },
+              {
+                "text": "My mother and sister shall play a game after dinner.",
+                "correct": false,
+                "feedback": "Good try. ‘Shall’ can only be used with ‘I’ or ‘we’. The subject here is ‘my mother and sister’."
+              },
+              {
+                "text": "My mother and sister will playing a game after dinner.",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the verb stays in its plain form: ‘play’, not ‘playing’."
+              }
+            ],
+            "hint": "Find ‘going to’ and the verb after it. Swap ‘am/is/are going to’ for ‘will’ (or ‘shall’ with I or we) and keep the verb in its plain form.",
+            "solution": [
+              "The simple future tense uses the helping verb ‘will’ or ‘shall’ + the main verb.",
+              "In the sentence, ‘My mother and sister are going to play’ tells about the future.",
+              "Replace ‘are going to’ with ‘will’. ‘Shall’ is only used with ‘I’ or ‘we’, so here it is ‘will’.",
+              "So the answer is: My mother and sister will play a game after dinner."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Change the following sentences to the simple future tense using ‘will’ or ‘shall’: The storm is going to pass.",
+            "mode": "choice",
+            "answerKey": "The storm will pass.",
+            "choices": [
+              {
+                "text": "The storm will pass.",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb, and ‘will’ works with any subject."
+              },
+              {
+                "text": "The storm will passed.",
+                "correct": false,
+                "feedback": "Good try. ‘Passed’ is the past. After ‘will’ the verb stays in its plain form."
+              },
+              {
+                "text": "The storm will going to pass.",
+                "correct": false,
+                "feedback": "Good try. Use ‘will’ instead of ‘is going to’, not together with it."
+              }
+            ],
+            "hint": "Find ‘going to’ and the verb after it. Swap ‘am/is/are going to’ for ‘will’ (or ‘shall’ with I or we) and keep the verb in its plain form.",
+            "solution": [
+              "The simple future tense uses the helping verb ‘will’ or ‘shall’ + the main verb.",
+              "In the sentence, ‘The storm is going to pass’ tells about the future.",
+              "Replace ‘is going to’ with ‘will’. ‘Shall’ is only used with ‘I’ or ‘we’, so here it is ‘will’.",
+              "So the answer is: The storm will pass."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Change the following sentences to the simple future tense using ‘will’ or ‘shall’: Jonathan is going to win the race.",
+            "mode": "choice",
+            "answerKey": "Jonathan will win the race.",
+            "choices": [
+              {
+                "text": "Jonathan will win the race.",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb, and ‘will’ works with any subject."
+              },
+              {
+                "text": "Jonathan will won the race.",
+                "correct": false,
+                "feedback": "Good try. ‘Won’ is the past. After ‘will’ the verb stays in its plain form."
+              },
+              {
+                "text": "Jonathan shall win the race.",
+                "correct": false,
+                "feedback": "Good try. ‘Shall’ can only be used with ‘I’ or ‘we’. The subject here is ‘Jonathan’."
+              }
+            ],
+            "hint": "Find ‘going to’ and the verb after it. Swap ‘am/is/are going to’ for ‘will’ (or ‘shall’ with I or we) and keep the verb in its plain form.",
+            "solution": [
+              "The simple future tense uses the helping verb ‘will’ or ‘shall’ + the main verb.",
+              "In the sentence, ‘Jonathan is going to win’ tells about the future.",
+              "Replace ‘is going to’ with ‘will’. ‘Shall’ is only used with ‘I’ or ‘we’, so here it is ‘will’.",
+              "So the answer is: Jonathan will win the race."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Follow the instructions below to create sentences. Use the table in the overview for help."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Follow the instructions below to create sentences: Write a question using ‘will’.",
+            "mode": "self-check",
+            "answerKey": "Will you go to the park with me?",
+            "hint": "Use the table in the overview: find the row for this kind of sentence and follow its pattern. End it with a question mark.",
+            "solution": [
+              "The simple future tense talks about actions that have not happened yet, with ‘will’ or ‘shall’.",
+              "The pattern from the table is: will + subject + verb.",
+              "Choose a subject and a verb, and put them into the pattern.",
+              "Your sentence will be different. Example: Will you go to the park with me?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Follow the instructions below to create sentences: Write a positive sentence using ‘shall’.",
+            "mode": "self-check",
+            "answerKey": "He will meet you in the morning.",
+            "hint": "Use the table in the overview: find the row for this kind of sentence and follow its pattern. Remember which subjects ‘shall’ can be used with.",
+            "solution": [
+              "The simple future tense talks about actions that have not happened yet, with ‘will’ or ‘shall’.",
+              "The pattern from the table is: subject + shall + verb.",
+              "Choose a subject and a verb, and put them into the pattern.",
+              "Your sentence will be different. Example: We shall meet you in the morning."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Follow the instructions below to create sentences: Write a negative sentence using ‘will’.",
+            "mode": "self-check",
+            "answerKey": "I will not study tonight.",
+            "hint": "Use the table in the overview: find the row for this kind of sentence and follow its pattern. Put ‘not’ straight after ‘will’.",
+            "solution": [
+              "The simple future tense talks about actions that have not happened yet, with ‘will’ or ‘shall’.",
+              "The pattern from the table is: subject + will not + verb.",
+              "Choose a subject and a verb, and put them into the pattern.",
+              "Your sentence will be different. Example: I will not study tonight."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Follow the instructions below to create sentences: Write a question using ‘shall’.",
+            "mode": "self-check",
+            "answerKey": "Shall we walk home?",
+            "hint": "Use the table in the overview: find the row for this kind of sentence and follow its pattern. The subject can only be ‘I’ or ‘we’; end with a question mark.",
+            "solution": [
+              "The simple future tense talks about actions that have not happened yet, with ‘will’ or ‘shall’.",
+              "The pattern from the table is: shall + subject + verb.",
+              "Choose a subject and a verb, and put them into the pattern.",
+              "Your sentence will be different. Example: Shall we walk home?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Follow the instructions below to create sentences: Write a positive sentence using ‘will’.",
+            "mode": "self-check",
+            "answerKey": "You will do well on the exam.",
+            "hint": "Use the table in the overview: find the row for this kind of sentence and follow its pattern. Any subject works with ‘will’.",
+            "solution": [
+              "The simple future tense talks about actions that have not happened yet, with ‘will’ or ‘shall’.",
+              "The pattern from the table is: subject + will + verb.",
+              "Choose a subject and a verb, and put them into the pattern.",
+              "Your sentence will be different. Example: You will do well on the exam."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-063 Activity 2 Q2 (‘Write a positive sentence using ‘shall’’): the answer key’s example ‘He will meet you in the morning.’ is wrong: it uses ‘will’, and ‘shall’ can only be used with ‘I’ or ‘we’. It should be ‘We shall meet you in the morning.’ Corrected in Sensebod.",
+      "PHL-07-063 overview calls it the ‘future simple tense’ while the title and outcomes say ‘simple future tense’. Kept as printed.",
+      "PHL-07-063 overview (‘going to’): the example ‘I am going home after class.’ is the present continuous of ‘go’, not ‘going to’ + a verb; it should be ‘I am going to go home after class.’, the form Activity 1 asks learners to change. Corrected in Sensebod.",
+      "PHL-07-063 overview table: ‘I shall not find my watch.’ is odd as a plan (as if the speaker decides not to find it); a clearer example should be ‘I shall not forget my watch.’ The grammar is correct, so it is kept as printed."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-063",
+    "title": "Simple Future Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define the simple future tense.",
+      "2. Recognise ‘shall’ and ‘will’ and the general rule for using them.",
+      "3. Use the future tense in sentences."
+    ],
+    "teachingAids": "1. Simple Future Tense table at the end of the lesson plan\n2. Predictions",
+    "preparation": "1. Write the Simple Future Tense table at the end of the lesson plan on the board.\n2. Write the list of predictions at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following to pupils:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She will earn a lot of money.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "They will travel far away.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "You will meet many new people.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We shall read interesting stories.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are these sentences talking about the present, the past or the future? (Answer: the future)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about the future. We are going to study the future simple tense.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b358",
+          "b359",
+          "b360",
+          "b361",
+          "b362",
+          "b363",
+          "b364",
+          "b365"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about the future simple tense. We use the future simple tense to talk about things that have not happened yet. We use 2 verbs, ‘will’ and ‘shall’ to talk about the future.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Usually we say ‘going to’ to talk about things in the future that we are sure are going to happen. For example, ‘I am going to teach now.’ This is something that I am sure to do. I use ‘will’ or ‘shall’ to make a prediction about the future. This is something that is not certain.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: What is the difference between ‘will’ and ‘shall’? We use ‘will’ with any subject. For example, ‘He will study French.’ We only use ‘shall’ with ‘I’ and ‘we’. For example, ‘We shall go to Nigeria one day.’",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the table on the board with pupils. Identify how to write sentences and questions using ‘will’ and ‘shall’.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the following examples on the board:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I shall be busy next week.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "You will be busy next week.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "They will not play football tomorrow if it rains.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "We shall not play football tomorrow if it rains.",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which verbs are in the simple future tense in these sentences?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to come to the board and underline the simple future tenses. (Answers: a-I shall be, b-You will be, c-They will not play, d-We shall not play)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the examples into their exercise books and underline the simple future tenses.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b366",
+          "b367",
+          "b368",
+          "b369",
+          "b370",
+          "b371",
+          "b372",
+          "b373",
+          "b374",
+          "b375",
+          "b376",
+          "b377",
+          "b378",
+          "b379"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What will happen to our country in the future? Can you make predictions? Listen to pupils’ answers and make sure they correctly use the simple future tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down pupils’ ideas on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the list of predictions for Sierra Leone and the world on the board (found at the end of the lesson plan).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the predictions to pupils.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to copy the list of predictions into their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: I want you to write 2 more predictions for Sierra Leone and 2 more predictions for the world.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a few pupils to read out their predictions for Sierra Leone and the world.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b380",
+          "b381",
+          "b382",
+          "b383",
+          "b384",
+          "b385",
+          "b386",
+          "b387",
+          "b388"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the first sentence: In Sierra Leone all children will go to school.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we make this into a question? (Answer: Will all children in Sierra Leone go to school?)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and change all of the predictions on the board into questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to write the questions in their exercise books and then discuss whether they think the predictions will come true in the future.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b389",
+          "b390",
+          "b391",
+          "b392",
+          "b393",
+          "b394"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to make predictions about what they will do in JSS 2. Invite pupils to share their ideas with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence using ‘will’\nNegative sentence using ‘will’",
+                "subject + will + verb\nsubject + will not + verb",
+                "He will graduate this year.\nThey will not go to Ghana."
+              ],
+              [
+                "Positive sentence using ‘shall’\nNegative sentence using ‘shall’",
+                "subject + shall + verb\nsubject + shall not + verb",
+                "We shall visit you soon.\nI shall not find my watch."
+              ],
+              [
+                "Question using ‘will’",
+                "Will + subject + verb?",
+                "Will it rain tonight?"
+              ],
+              [
+                "Question using ‘shall’",
+                "Shall + subject + verb?",
+                "Shall we share a taxi?"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT: PREDICTIONS]"
+          },
+          {
+            "kind": "do",
+            "text": "In Sierra Leone…"
+          },
+          {
+            "kind": "do",
+            "text": "…all children will go to school.",
+            "label": "1)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…we shall all drive cars.",
+            "label": "2)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…most energy will come from solar power.",
+            "label": "3)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…",
+            "label": "4)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…",
+            "label": "5)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In the world…"
+          },
+          {
+            "kind": "do",
+            "text": "…people will not be at war.",
+            "label": "1)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…food will be more expensive.",
+            "label": "2)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…scientists will discover life on other planets.",
+            "label": "3)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…",
+            "label": "4)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "…",
+            "label": "5)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b395",
+          "b396",
+          "b397",
+          "b398",
+          "b399",
+          "b400",
+          "b401",
+          "b402",
+          "b403",
+          "b404",
+          "b405",
+          "b406",
+          "b407",
+          "b408",
+          "b409",
+          "b410",
+          "b411"
+        ]
+      }
+    ]
+  }
+}

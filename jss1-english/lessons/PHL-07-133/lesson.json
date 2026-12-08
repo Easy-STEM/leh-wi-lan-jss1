@@ -1,0 +1,819 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-133",
+  "code": "PHL-07-133",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 133,
+  "title": "Oral Descriptive",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-133.png",
+    "alt": "A house in the middle with the five senses around it: see, hear, smell, taste and touch, for describing a place."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express yourself orally by describing your school and your house."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Describing a place",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you describe a place, you want the people listening to you to be able to imagine the place in their mind. There are many different ways that you can give a good oral description."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use all five senses",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "First, use all five senses. You must describe what you see at the place, but it is also important to use the other senses too. Try to talk about what you can see, hear, taste, smell and touch."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use descriptive words",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Second, use lots of interesting descriptive words. Try to include different adjectives that can make your description better."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the questions below to help you describe your house to a family member or friend."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "What is the type of the house?",
+              "Where is it situated?",
+              "What is the physical environment?",
+              "What are the internal features?",
+              "What are the external features of the house?",
+              "What do you admire about the house?"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the questions below to help you describe your school to a family member or friend."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Name of the school?",
+              "Where is it situated?",
+              "How many buildings and classrooms?",
+              "How is the physical environment?",
+              "What is the behaviour of the students and the teachers?",
+              "What do you like about the school?"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33",
+          "b34",
+          "b35",
+          "b36",
+          "b37",
+          "b38",
+          "b39",
+          "b40"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences with the descriptive words from the word bank below."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "beautiful",
+                "bright",
+                "crowded",
+                "large",
+                "dirty"
+              ],
+              [
+                "expensive",
+                "neat",
+                "messy",
+                "empty",
+                "modern"
+              ],
+              [
+                "new",
+                "noisy",
+                "tall",
+                "spacious",
+                "traditional"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): That restaurant must serve really good food. It is really ______. There are so many people there.",
+            "mode": "choice",
+            "answerKey": "That restaurant must serve really good food. It is really **crowded**. There are so many people there.",
+            "choices": [
+              {
+                "text": "crowded",
+                "correct": true,
+                "feedback": "Yes. That restaurant must serve really good food. It is really crowded. There are so many people there."
+              },
+              {
+                "text": "empty",
+                "correct": false,
+                "feedback": "Good try. ‘Empty’ means no one is there, but the sentence says there are so many people."
+              },
+              {
+                "text": "neat",
+                "correct": false,
+                "feedback": "Good try. ‘Neat’ means tidy. The sentence is about how many people are there."
+              }
+            ],
+            "hint": "Read the last sentence: it tells you what the place is like. Find the word in the bank for a place full of people.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The last sentence says there are so many people there.",
+              "So the answer is crowded: That restaurant must serve really good food. It is really crowded. There are so many people there."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): There are lots of clothes and books and toys all over my son’s bedroom. It is very _____.",
+            "mode": "choice",
+            "answerKey": "There are lots of clothes and books and toys all over my son’s bedroom. It is very **messy.**",
+            "choices": [
+              {
+                "text": "messy",
+                "correct": true,
+                "feedback": "Yes. There are lots of clothes and books and toys all over my son’s bedroom. It is very messy."
+              },
+              {
+                "text": "neat",
+                "correct": false,
+                "feedback": "Good try. ‘Neat’ means tidy, but there are things all over the room."
+              },
+              {
+                "text": "modern",
+                "correct": false,
+                "feedback": "Good try. ‘Modern’ means new in style. The sentence is about things all over the room."
+              }
+            ],
+            "hint": "Clothes, books and toys are all over the room. Find the word in the bank for a room that is not tidy.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "Clothes, books and toys are all over the bedroom, so it is not tidy.",
+              "So the answer is messy: There are lots of clothes and books and toys all over my son’s bedroom. It is very messy."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): I really like my apartment. It is not dark. It has large windows, so it is very _____.",
+            "mode": "choice",
+            "answerKey": "I really like my apartment. It is not dark. It has large windows, so it is very **bright.**",
+            "choices": [
+              {
+                "text": "bright",
+                "correct": true,
+                "feedback": "Yes. I really like my apartment. It is not dark. It has large windows, so it is very bright."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. The sentence is about light: ‘It is not dark.’"
+              },
+              {
+                "text": "noisy",
+                "correct": false,
+                "feedback": "Good try. The sentence is about light, not sound."
+              }
+            ],
+            "hint": "‘It is not dark’ and ‘large windows’ tell you about the light. Find the opposite of dark in the bank.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The apartment is not dark and has large windows, so it has a lot of light.",
+              "So the answer is bright: I really like my apartment. It is not dark. It has large windows, so it is very bright."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): After my son cleaned his room, it was _____.",
+            "mode": "choice",
+            "answerKey": "After my son cleaned his room, it was **neat.**",
+            "choices": [
+              {
+                "text": "neat",
+                "correct": true,
+                "feedback": "Yes. After my son cleaned his room, it was neat."
+              },
+              {
+                "text": "messy",
+                "correct": false,
+                "feedback": "Good try. The son cleaned his room, so it is no longer untidy."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. The son cleaned his room, so it is clean now."
+              }
+            ],
+            "hint": "What is a room like after someone cleans it? Find the word in the bank for tidy.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "After cleaning, a room is tidy.",
+              "So the answer is neat: After my son cleaned his room, it was neat."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): No one is in the classroom. It is _____.",
+            "mode": "choice",
+            "answerKey": "No one is in the classroom. It is **empty.**",
+            "choices": [
+              {
+                "text": "empty",
+                "correct": true,
+                "feedback": "Yes. No one is in the classroom. It is empty."
+              },
+              {
+                "text": "crowded",
+                "correct": false,
+                "feedback": "Good try. ‘Crowded’ means full of people, but no one is in the classroom."
+              },
+              {
+                "text": "noisy",
+                "correct": false,
+                "feedback": "Good try. If no one is in the classroom, there is no one to make a noise."
+              }
+            ],
+            "hint": "‘No one is in the classroom.’ Find the word in the bank for a place with nobody in it.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "No one is in the classroom, so there is nobody in it.",
+              "So the answer is empty: No one is in the classroom. It is empty."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q6",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): That house costs a lot of money. It is _____.",
+            "mode": "choice",
+            "answerKey": "That house costs a lot of money. It is **expensive.**",
+            "choices": [
+              {
+                "text": "expensive",
+                "correct": true,
+                "feedback": "Yes. That house costs a lot of money. It is expensive."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. The sentence is about money, not about how clean the house is."
+              },
+              {
+                "text": "messy",
+                "correct": false,
+                "feedback": "Good try. The sentence is about money, not about how tidy the house is."
+              }
+            ],
+            "hint": "The house costs a lot of money. Find the word in the bank that is about cost.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The house costs a lot of money.",
+              "So the answer is expensive: That house costs a lot of money. It is expensive."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q7",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): It is not an ugly building. In fact, it is really quite _____.",
+            "mode": "choice",
+            "answerKey": "It is not any ugly building. In fact, it is really quite **beautiful.**",
+            "choices": [
+              {
+                "text": "beautiful",
+                "correct": true,
+                "feedback": "Yes. It is not an ugly building. In fact, it is really quite beautiful."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. The sentence needs the opposite of ‘ugly’."
+              },
+              {
+                "text": "noisy",
+                "correct": false,
+                "feedback": "Good try. The sentence is about how the building looks, so it needs the opposite of ‘ugly’."
+              }
+            ],
+            "hint": "‘It is not an ugly building.’ Find the opposite of ugly in the bank.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The building is not ugly, so we need the opposite of ugly.",
+              "So the answer is beautiful: It is not an ugly building. In fact, it is really quite beautiful."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q8",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): Sixty thousand people can sit in that football stadium. It is not small – it’s _____.",
+            "mode": "choice",
+            "answerKey": "Sixty thousand people can sit in that football stadium. It is not small – it’s **large.**",
+            "choices": [
+              {
+                "text": "large",
+                "correct": true,
+                "feedback": "Yes. Sixty thousand people can sit in that football stadium. It is not small – it’s large."
+              },
+              {
+                "text": "bright",
+                "correct": false,
+                "feedback": "Good try. The sentence is about size: ‘It is not small’."
+              },
+              {
+                "text": "neat",
+                "correct": false,
+                "feedback": "Good try. The sentence is about size: ‘It is not small’."
+              }
+            ],
+            "hint": "Sixty thousand people can sit there and it is not small. Find the opposite of small in the bank.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The stadium is not small: sixty thousand people can sit in it.",
+              "So the answer is large: Sixty thousand people can sit in that football stadium. It is not small – it’s large."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q9",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): We did not eat at that restaurant because it was not clean. It was _____!",
+            "mode": "choice",
+            "answerKey": "We did not eat at that restaurant because it wasn’t clean. It was **dirty**!",
+            "choices": [
+              {
+                "text": "dirty",
+                "correct": true,
+                "feedback": "Yes. We did not eat at that restaurant because it wasn’t clean. It was dirty!"
+              },
+              {
+                "text": "neat",
+                "correct": false,
+                "feedback": "Good try. They did not eat there because it was not clean, so it was not neat."
+              },
+              {
+                "text": "bright",
+                "correct": false,
+                "feedback": "Good try. The sentence is about being clean, not about light."
+              }
+            ],
+            "hint": "They did not eat there because it was not clean. Find the word in the bank for not clean.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The restaurant was not clean.",
+              "So the answer is dirty: We did not eat at that restaurant because it wasn’t clean. It was dirty!"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q10",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): There is a ____ office building near my home. It was not there last year.",
+            "mode": "choice",
+            "answerKey": "There is a **new** office building near my home. It was not there last year.",
+            "choices": [
+              {
+                "text": "new",
+                "correct": true,
+                "feedback": "Yes. There is a new office building near my home. It was not there last year."
+              },
+              {
+                "text": "traditional",
+                "correct": false,
+                "feedback": "Good try. ‘Traditional’ means the same as long ago, but the building was not there last year."
+              },
+              {
+                "text": "messy",
+                "correct": false,
+                "feedback": "Good try. The sentence is about time: the building was not there last year."
+              }
+            ],
+            "hint": "‘It was not there last year.’ So the building has only just been built. Which word in the bank says that?",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The office building was not there last year, so it has just been built.",
+              "So the answer is new: There is a new office building near my home. It was not there last year."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q11",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): Our home is too small. We want to move to a more ____ apartment.",
+            "mode": "choice",
+            "answerKey": "Our home is too small. We want to move to a more **spacious** apartment.",
+            "choices": [
+              {
+                "text": "spacious",
+                "correct": true,
+                "feedback": "Yes. Our home is too small. We want to move to a more spacious apartment."
+              },
+              {
+                "text": "crowded",
+                "correct": false,
+                "feedback": "Good try. They want a home that is less small, with more room, not more people."
+              },
+              {
+                "text": "messy",
+                "correct": false,
+                "feedback": "Good try. The sentence is about size: their home is too small."
+              }
+            ],
+            "hint": "Their home is too small. Find the word in the bank that means having a lot of room.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "Their home is too small, so they want an apartment with more room.",
+              "So the answer is spacious: Our home is too small. We want to move to a more spacious apartment."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q12",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): There is a small ____ market in our town. It is the same as markets from a hundred years ago.",
+            "mode": "choice",
+            "answerKey": "There is a small **traditional** market in our town. It is the same as markets from a hundred years ago.",
+            "choices": [
+              {
+                "text": "traditional",
+                "correct": true,
+                "feedback": "Yes. There is a small traditional market in our town. It is the same as markets from a hundred years ago."
+              },
+              {
+                "text": "modern",
+                "correct": false,
+                "feedback": "Good try. ‘Modern’ means new in style, but this market is the same as markets from a hundred years ago."
+              },
+              {
+                "text": "new",
+                "correct": false,
+                "feedback": "Good try. The market is the same as markets from a hundred years ago, so it is not new in style."
+              }
+            ],
+            "hint": "The market is the same as markets from a hundred years ago. Find the word in the bank for the old way of doing things.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The market is the same as markets from a hundred years ago.",
+              "So the answer is traditional: There is a small traditional market in our town. It is the same as markets from a hundred years ago."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q13",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): I need a quiet place to study. This place is too ____.",
+            "mode": "choice",
+            "answerKey": "I need a quiet place to study. This place is too **noisy.**",
+            "choices": [
+              {
+                "text": "noisy",
+                "correct": true,
+                "feedback": "Yes. I need a quiet place to study. This place is too noisy."
+              },
+              {
+                "text": "neat",
+                "correct": false,
+                "feedback": "Good try. The speaker needs a quiet place, so the problem is sound, not tidiness."
+              },
+              {
+                "text": "empty",
+                "correct": false,
+                "feedback": "Good try. An empty place is quiet. The speaker needs a quiet place, so this place has too much sound."
+              }
+            ],
+            "hint": "The speaker needs a quiet place. Find the opposite of quiet in the bank.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The speaker needs a quiet place to study, so this place is the opposite of quiet.",
+              "So the answer is noisy: I need a quiet place to study. This place is too noisy."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q14",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): It’s a _______ building. It has 35 floors.",
+            "mode": "choice",
+            "answerKey": "It’s a **tall** building. It has 35 floors.",
+            "choices": [
+              {
+                "text": "tall",
+                "correct": true,
+                "feedback": "Yes. It’s a tall building. It has 35 floors."
+              },
+              {
+                "text": "neat",
+                "correct": false,
+                "feedback": "Good try. The sentence is about how many floors the building has."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. The sentence is about how many floors the building has."
+              }
+            ],
+            "hint": "The building has 35 floors. Find the word in the bank for a building that goes up very high.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The building has 35 floors, so it goes up very high.",
+              "So the answer is tall: It’s a tall building. It has 35 floors."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q15",
+            "prompt": "Complete the sentences with the descriptive words from the word bank. (beautiful, bright, crowded, large, dirty, expensive, neat, messy, empty, modern, new, noisy, tall, spacious, traditional): That supermarket is not a traditional market. It’s very ____.",
+            "mode": "choice",
+            "answerKey": "That supermarket isn’t a traditional market. It’s very **modern.**",
+            "choices": [
+              {
+                "text": "modern",
+                "correct": true,
+                "feedback": "Yes. That supermarket isn’t a traditional market. It’s very modern."
+              },
+              {
+                "text": "traditional",
+                "correct": false,
+                "feedback": "Good try. The sentence says it is not a traditional market."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. The sentence compares the supermarket with a traditional market. Look for the opposite of traditional."
+              }
+            ],
+            "hint": "‘That supermarket is not a traditional market.’ Find the opposite of traditional in the bank.",
+            "solution": [
+              "Descriptive words (adjectives) tell us what a person, place or thing is like.",
+              "The supermarket is not a traditional market, so it is the opposite of traditional.",
+              "So the answer is modern: That supermarket isn’t a traditional market. It’s very modern."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-133 Activities 1 and 2 (describing your house and your school aloud to a family member or friend) have no answer key, so they have no question blocks.",
+      "PHL-07-133 answer key Q7 has ‘It is not any ugly building’; it should be ‘It is not an ugly building’, as the handbook’s sentence has. Left in the key (a one-word slip) so the question stays a choice; the feedback and solution use ‘an’.",
+      "PHL-07-133 answer key Q9 and Q15 write ‘wasn’t’ and ‘isn’t’ where the handbook has ‘was not’ and ‘is not’. Kept as in the key."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-133",
+    "title": "Oral Descriptive",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to express themselves orally by describing their school and their house."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Where do you spend most of your time? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to practise expressing ourselves by describing our school and our houses. I think all of you spend a lot of time in these 2 places.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1137",
+          "b1138",
+          "b1139"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about our house and our school. First let’s think about some of the words that we can use to describe our school.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the word ‘location’ on the board. Ask pupils to describe the location of the school. Write pupils’ ideas on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the word ‘appearance’ on the board. Ask pupils to describe the appearance of the school. Write pupils’ ideas on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the word ‘teachers’ on the board. Ask pupils to describe the teachers at the school. Write pupils’ ideas on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the word ‘pupils’ on the board. Ask pupils to describe the pupils at the school. Write pupils’ ideas on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good work! Now we have many words that we can use to describe our school.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1140",
+          "b1141",
+          "b1142",
+          "b1143",
+          "b1144",
+          "b1145",
+          "b1146"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We use the simple present tense when we describe places.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can give a description of the school? Say: I want to be able to imagine the school with my senses. What does it sound like? What smells are there? What does it look like? What can I touch or taste?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and practise describing their school to each other.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 3-4 pupils to describe the school to the rest of the class.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1147",
+          "b1148",
+          "b1149",
+          "b1150",
+          "b1151"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you to close your eyes. Think about your house. Think about what it looks like. Can you see colours? Can you see people? What are they doing? Think about what it smells like. Can you smell cooking? Think about the sounds. Can you hear music? Can you hear the radio? Can you hear people talking or laughing?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to open their exercise books and write notes about their house. Remind them that they do not have to write full sentences, just ideas.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils a few minutes to write down their thoughts.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs. I want you to describe your house to your partner. Make sure to be very descriptive so your partner can really imagine your place. I want them to be able to see, smell and hear your house. Remember to listen carefully to your partner. You each have 3 minutes to speak.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to speak. Move around the classroom to make sure they understand and are doing the task. After 3 minutes tell them to change and give the other pupil a chance to speak.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1152",
+          "b1153",
+          "b1154",
+          "b1155",
+          "b1156",
+          "b1157"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to describe their house to the class.",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1158",
+          "b1159"
+        ]
+      }
+    ]
+  }
+}

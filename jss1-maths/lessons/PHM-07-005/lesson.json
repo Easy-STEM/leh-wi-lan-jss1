@@ -1,0 +1,863 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-005",
+  "code": "PHM-07-005",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 5,
+  "title": "Highest Common Factors (HCF)",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-005.png",
+    "alt": "A Venn diagram of the prime factors of 36 and 54: 2, 3 and 3 are shared, so the HCF is 2×3×3 = 18."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify highest common factors of given numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the HCF is",
+        "source": [
+          "b185"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The HCF of two (or more) numbers is the largest number that divides evenly into both numbers."
+          },
+          {
+            "kind": "text",
+            "text": "HCF is the largest of all the common factors."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "Factors of 6 are 1, 2, 3, and 6.",
+              "Factors of 9 are 1, 3, and 9.",
+              "Common factors of 6 and 9 are 1 and 3.",
+              "Since 3 is the bigger of the common factors, it is the HCF of 6 and 9"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Big numbers need a tree",
+        "source": [
+          "b186"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is very easy to find the HCF of small numbers like 6 and 9."
+          },
+          {
+            "kind": "text",
+            "text": "To find the HCF of big numbers, we use the factor tree."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Factor tree method steps",
+        "source": [
+          "b187",
+          "b188",
+          "b189",
+          "b190",
+          "b191",
+          "b192"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Follow these steps to use the factor tree method to find the HCF of numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Write down the numbers",
+              "Underneath, multiply any two numbers to get the number at the top.",
+              "Continue multiplying until you don’t have any composite numbers. When you come to a prime number, the branch stops there.",
+              "Circle the prime factors that the two numbers have in common. These are found at the ends of the branches.",
+              "Multiply the common prime factors between the two numbers to get the HCF."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b194",
+          "b195",
+          "b196",
+          "b197",
+          "b198",
+          "b199",
+          "b200",
+          "b201",
+          "b202",
+          "b203",
+          "b204"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the highest common factor (HCF) of the following numbers: a. 6 and 15, b. 24 and 32"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. For small numbers, we can find the HCF by simply listing the factors and finding the highest common factor in the lists.",
+            "lines": [
+              "a. Factors of 6: 1, 2, ③, 6",
+              "Factors of 15: 1, ③, 5, 15",
+              "HCF: 3",
+              "b. Factors of 24: 1, 2, 3, 4, 6, ⑧, 12, 24",
+              "Factors of 32: 1, 2, 4, ⑧, 16, 32",
+              "HCF: 8"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2a: 36 and 54",
+        "source": [
+          "b205",
+          "b206",
+          "b207",
+          "b208",
+          "b209",
+          "b210",
+          "b211",
+          "b212",
+          "b213"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "2. Find the HCF of the following numbers: a. 36 and 54, b. 75 and 90"
+          },
+          {
+            "kind": "text",
+            "text": "Solutions. For larger numbers such as these, solve using a factor tree. Follow the steps given in the overview."
+          },
+          {
+            "kind": "text",
+            "text": "a. 36 and 54: Draw the factor trees and circle the common prime factors."
+          },
+          {
+            "kind": "tip",
+            "text": "Note that there are many ways to draw a factor tree. For example, consider 36. In the tree above, 3 and 12 are multiplied to get 36. Other factors could have been multiplied here (for example, $4×9$)."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image1.png",
+            "alt": "Factor trees for 36 and 54 with the common prime factors circled"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Multiply the common prime factors: $2×3×3=18$",
+              "The HCF of 36 and 54 is 18."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2b: 75 and 90",
+        "source": [
+          "b214",
+          "b215",
+          "b216",
+          "b217"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "b. 75 and 90:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image2.png",
+            "alt": "Factor trees for 75 and 90 with the common prime factors circled"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Multiply the common prime factors: $3×5=15$",
+              "The HCF of 75 and 90 is 15."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3a: 60 and 45",
+        "source": [
+          "b218",
+          "b219",
+          "b220",
+          "b221",
+          "b222",
+          "b223",
+          "b224"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "3. Find the HCF of the following numbers: a. 60 and 45, b. 90 and 72"
+          },
+          {
+            "kind": "text",
+            "text": "Solutions. a. Since 60 and 45 are large numbers, use the factor tree method in example 2 above:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image3.png",
+            "alt": "Factor trees for 60 and 45 with the common prime factors 3 and 5 circled"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Multiply the common prime factor: $3×5=15$",
+              "The HCF of 60 and 45 is 15."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3b: 90 and 72",
+        "source": [
+          "b225",
+          "b226",
+          "b227",
+          "b228"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "b. Use the factor tree method:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image4.png",
+            "alt": "Factor trees for 90 and 72 with the common prime factors 3, 3 and 2 circled"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Multiply the common prime factors: $3×3×2=18$",
+              "The HCF of 90 and 72 is 18."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b229",
+          "b230",
+          "b231",
+          "b232",
+          "b233",
+          "b234"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the HCF of 24,36 and 42"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Use the factor tree as explained in problem 2 above for all the 3 numbers."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image5.png",
+            "alt": "Factor trees for 24, 36 and 42 with the common prime factors circled"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Multiply the common prime factors: $2×3 =6$",
+              "The HCF of 24, 36 and 42 is 6."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b236",
+          "b237",
+          "b238"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the HCF of the following numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the HCF of 8 and 12.",
+            "mode": "choice",
+            "answerKey": "4",
+            "choices": [
+              {
+                "text": "4",
+                "correct": true,
+                "feedback": "Yes. Factors of 8: 1, 2, 4, 8. Factors of 12: 1, 2, 3, 4, 6, 12. The highest common factor is 4."
+              },
+              {
+                "text": "2",
+                "correct": false,
+                "feedback": "Good try. 2 is a common factor, but it is not the highest. List the factors of both numbers and look again."
+              },
+              {
+                "text": "24",
+                "correct": false,
+                "feedback": "Good try. 24 is a multiple of 8 and 12, not a factor. The HCF cannot be bigger than the smaller number."
+              }
+            ],
+            "hint": "List the factors of both numbers. The HCF is the biggest number that is in both lists. It can never be bigger than the smaller number.",
+            "solution": [
+              "HCF means Highest Common Factor: the biggest number that divides every one of the numbers exactly.",
+              "Factors of 8: $1\\times8$ and $2\\times4$. So 1, 2, 4, 8.",
+              "Factors of 12: $1\\times12$, $2\\times6$, $3\\times4$. So 1, 2, 3, 4, 6, 12.",
+              "The common factors are 1, 2, 4. 8 is not a factor of 12.",
+              "The highest common factor is 4. (24 is a multiple of both numbers, not a factor.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the HCF of 5 and 20.",
+            "mode": "choice",
+            "answerKey": "5",
+            "choices": [
+              {
+                "text": "5",
+                "correct": true,
+                "feedback": "Yes. Factors of 5: 1, 5. 5 also divides evenly into 20, so the HCF is 5."
+              },
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. 1 is a common factor, but it is not the highest. Does 5 divide evenly into 20?"
+              },
+              {
+                "text": "20",
+                "correct": false,
+                "feedback": "Good try. 20 is not a factor of 5. The HCF must divide evenly into both numbers."
+              }
+            ],
+            "hint": "When the smaller number divides the bigger one exactly, the smaller number is the HCF. Check if that happens here.",
+            "solution": [
+              "HCF means Highest Common Factor: the biggest number that divides every one of the numbers exactly.",
+              "Factors of 5: 1, 5. The HCF cannot be bigger than 5.",
+              "Does 5 divide 20? Yes: $5\\times4=20$. So 5 is a factor of both.",
+              "The common factors are 1 and 5. 20 is not a factor of 5.",
+              "So the HCF of 5 and 20 is 5."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b239",
+          "b240",
+          "b241",
+          "b242"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the HCF of the following numbers using a factor tree:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Find the HCF of 48 and 60 using a factor tree.",
+            "mode": "choice",
+            "answerKey": "12",
+            "choices": [
+              {
+                "text": "12",
+                "correct": true,
+                "feedback": "Yes. The common prime factors at the ends of the branches are 2, 2 and 3. Multiply them: $2×2×3=12$."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. 6 is a common factor, but you missed one common prime factor. Check how many 2s are in both trees."
+              },
+              {
+                "text": "4",
+                "correct": false,
+                "feedback": "Good try. You may have left out the common prime factor 3. Multiply all the common prime factors."
+              }
+            ],
+            "hint": "Split each number into two factors and keep splitting until every branch ends in a prime. Then find the primes both trees share, as many times as they share them, and multiply.",
+            "solution": [
+              "HCF means Highest Common Factor: the biggest number that divides every one of the numbers exactly. In a factor tree you split a number into two factors, then keep splitting each branch until every branch ends in a prime number.",
+              "48: $48=2\\times24$, $24=2\\times12$, $12=2\\times6$, $6=2\\times3$. So $48=2\\times2\\times2\\times2\\times3$.",
+              "60: $60=2\\times30$, $30=2\\times15$, $15=3\\times5$. So $60=2\\times2\\times3\\times5$.",
+              "Both trees have two 2s and one 3. These are the common prime factors: 2, 2, 3.",
+              "Multiply them: $2\\times2\\times3=12$.",
+              "Check: $12\\times4=48$ and $12\\times5=60$. So the HCF of 48 and 60 is 12."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Find the HCF of 56 and 84 using a factor tree.",
+            "mode": "choice",
+            "answerKey": "28",
+            "choices": [
+              {
+                "text": "28",
+                "correct": true,
+                "feedback": "Yes. The common prime factors at the ends of the branches are 2, 2 and 7. Multiply them: $2×2×7=28$."
+              },
+              {
+                "text": "14",
+                "correct": false,
+                "feedback": "Good try. 14 is a common factor, but you missed one common prime factor. Check how many 2s are in both trees."
+              },
+              {
+                "text": "7",
+                "correct": false,
+                "feedback": "Good try. 7 is a common prime factor, but there are others. Multiply all the common prime factors."
+              }
+            ],
+            "hint": "Make a factor tree for each number until every branch ends in a prime. Count how many 2s both trees have, and look for any other prime they share. Multiply the shared primes.",
+            "solution": [
+              "HCF means Highest Common Factor: the biggest number that divides every one of the numbers exactly. In a factor tree you split a number into two factors, then keep splitting each branch until every branch ends in a prime number.",
+              "56: $56=2\\times28$, $28=2\\times14$, $14=2\\times7$. So $56=2\\times2\\times2\\times7$.",
+              "84: $84=2\\times42$, $42=2\\times21$, $21=3\\times7$. So $84=2\\times2\\times3\\times7$.",
+              "Both trees have two 2s and one 7. These are the common prime factors: 2, 2, 7.",
+              "Multiply them: $2\\times2\\times7=28$.",
+              "Check: $28\\times2=56$ and $28\\times3=84$. So the HCF of 56 and 84 is 28."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Find the HCF of 36 and 54 using a factor tree.",
+            "mode": "choice",
+            "answerKey": "18",
+            "choices": [
+              {
+                "text": "18",
+                "correct": true,
+                "feedback": "Yes. The common prime factors are 2, 3 and 3. Multiply them: $2×3×3=18$."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. You may have used 3 only once. Both trees have two 3s, so multiply both."
+              },
+              {
+                "text": "9",
+                "correct": false,
+                "feedback": "Good try. You may have left out the common prime factor 2. Multiply all the common prime factors."
+              }
+            ],
+            "hint": "Make a factor tree for each number. Both numbers are even, so start by dividing by 2. Then count the 3s in each tree and multiply the primes they share.",
+            "solution": [
+              "HCF means Highest Common Factor: the biggest number that divides every one of the numbers exactly. In a factor tree you split a number into two factors, then keep splitting each branch until every branch ends in a prime number.",
+              "36: $36=2\\times18$, $18=2\\times9$, $9=3\\times3$. So $36=2\\times2\\times3\\times3$.",
+              "54: $54=2\\times27$, $27=3\\times9$, $9=3\\times3$. So $54=2\\times3\\times3\\times3$.",
+              "Both trees have one 2 and two 3s. These are the common prime factors: 2, 3, 3.",
+              "Multiply them: $2\\times3\\times3=18$.",
+              "Check: $18\\times2=36$ and $18\\times3=54$. So the HCF of 36 and 54 is 18."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b243"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the HCF of 54, 72, and 90.",
+            "mode": "choice",
+            "answerKey": "18",
+            "choices": [
+              {
+                "text": "18",
+                "correct": true,
+                "feedback": "Yes. The prime factors common to all 3 trees are 2, 3 and 3. Multiply them: $2×3×3=18$."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. You may have used 3 only once. All three trees have two 3s, so multiply both."
+              },
+              {
+                "text": "9",
+                "correct": false,
+                "feedback": "Good try. You may have left out the common prime factor 2. All three numbers are even."
+              }
+            ],
+            "hint": "Make a factor tree for each of the three numbers. Keep only the primes that appear in all three trees, as many times as they appear in every tree, then multiply.",
+            "solution": [
+              "HCF means Highest Common Factor: the biggest number that divides every one of the numbers exactly. In a factor tree you split a number into two factors, then keep splitting each branch until every branch ends in a prime number.",
+              "54: $54=2\\times27$, $27=3\\times9$, $9=3\\times3$. So $54=2\\times3\\times3\\times3$.",
+              "72: $72=2\\times36$, $36=2\\times18$, $18=2\\times9$, $9=3\\times3$. So $72=2\\times2\\times2\\times3\\times3$.",
+              "90: $90=2\\times45$, $45=5\\times9$, $9=3\\times3$. So $90=2\\times3\\times3\\times5$.",
+              "All three trees have one 2 and two 3s. 5 is only in the tree for 90, so leave it out.",
+              "Multiply the common primes: $2\\times3\\times3=18$.",
+              "Check: $18\\times3=54$, $18\\times4=72$ and $18\\times5=90$. So the HCF of 54, 72 and 90 is 18."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-005 Example 2a: the handbook sentence \"In 3 and 12 are multiplied to get 36\" is garbled; it should be \"In the tree above, 3 and 12 are multiplied to get 36\". Corrected in Sensebod.",
+      "PHM-07-005 Example 2b: the handbook says \"The GCF of 75 and 90 is 15\"; it should be \"HCF\", the only term the lesson teaches (the value 15 is right). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-005",
+    "title": "Highest Common Factor (HCF)",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to identify highest common factors of a given number."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain in his/her own words what are factors. (Example answers: numbers that divide another number exactly, numbers that are multiplied together to get a product)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to explain in his/her own words what are common factors. (Example answer: When two or more numbers have the same factor, that factor is called a common factor.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Find all the common factors of 12 and 18",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the factors of 12, and write them on the board: 12: 1, 2, 3, 4, 6, 12",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the same for 18: 18: 1, 2, 3, 6, 9, 18",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the common factors of 12 and 18?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the common factors on the board as pupils call them out: 1, 2, 3, 6",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to find the highest common factor, or HCF of numbers. This will help us to simplify fractions.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b233",
+          "b234",
+          "b235",
+          "b236",
+          "b237",
+          "b238",
+          "b239",
+          "b240",
+          "b241"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The HCF of two (or more) numbers is the largest number that divides evenly into both numbers. HCF is the largest of all the common factors.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the list of common factors of 12 and 18. Which of these common factors is the biggest? (Answer: 6)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Therefore the HCF of 12 and 18 is 6",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the HCF of 6 and 9?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think about it for a moment and work in their exercise books. Then, ask a pupil to give the answer. (Answer: 3)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is very easy to find the HCF of small numbers like 6 and 9. To find the HCF of big numbers, we use the factor tree.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the HCF of 20 and 30",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use the factor tree method to find the HCF of 20 and 30 on the board (see below). As you work the problem, explain the steps below to the pupils.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain the steps to follow in using the factor tree method to find the HCF of numbers:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down the numbers",
+            "label": "i.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Underneath, multiply any two numbers to get the number at the top.",
+            "label": "ii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Continue multiplying until you don’t have any composite numbers. When you come to a prime number, the branch stops there.",
+            "label": "iii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Circle the prime factors that the two numbers have in common.",
+            "label": "iv.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Multiply the common prime factors between the two numbers to get the HCF.",
+            "label": "v.",
+            "level": 1
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: HCF of 20 and 30:  $2×5=10$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another question on the board: Find the HCF of 36 and 54.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the steps above to get the HCF.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils at each stage of the multiplication to give the two factors we multiply to get the number at the top.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "14. Write on the board: HCF of 36 and 54:  $2×3×3=18$"
+          }
+        ],
+        "source": [
+          "b242",
+          "b243",
+          "b244",
+          "b245",
+          "b246",
+          "b247",
+          "b248",
+          "b249",
+          "b250",
+          "b251",
+          "b252",
+          "b253",
+          "b254",
+          "b255",
+          "b256",
+          "b257",
+          "b258",
+          "b259",
+          "b260",
+          "b261"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this question on the board: Use the factor tree to find the HCF of 45 and 60.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problem on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around and check for any misconception and clarify it.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one to write their answer on the board. (Answer: HCF of 45 and 60 $=3×5=15$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b262",
+          "b263",
+          "b264",
+          "b265",
+          "b266"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two questions on the board: Use a factor tree to find the HCF of:\na.) 14 and 28  b.) 18 and 30",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems on the board in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around and check on pupils work. Assist in case of any difficulties.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange books with the pupil next to them and compare answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come to the board and solve the problems.  (Answers: a.) $2×7=14$ b.) $2×3=6$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$(a).$  $(b).$"
+          }
+        ],
+        "source": [
+          "b267",
+          "b268",
+          "b269",
+          "b270",
+          "b271",
+          "b272",
+          "b273"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain the meaning of HCF in their own words and discuss. (Example answer: HCF is the largest factor among the common factors of the numbers.)",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b274",
+          "b275"
+        ]
+      }
+    ]
+  }
+}

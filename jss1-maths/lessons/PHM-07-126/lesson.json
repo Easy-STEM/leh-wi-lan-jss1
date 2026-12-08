@@ -1,0 +1,921 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-126",
+  "code": "PHM-07-126",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 126,
+  "title": "Data Collection",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-126.png",
+    "alt": "Tally marks grouped in fives: one crossed group of four strokes equals 5, and two groups plus two strokes equal 12."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to collect data from class members and display it with tally marks and pictograms."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What data are",
+        "source": [
+          "b777"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how to collect and display data."
+          },
+          {
+            "kind": "text",
+            "text": "Data are any numerical facts, information, or measurements of something."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Tally marks",
+        "source": [
+          "b778",
+          "b779"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Tally marks are one way to display data. They are strokes which represent the number of times a particular event or item appears. They are grouped in fives."
+          },
+          {
+            "kind": "text",
+            "text": "These are tally marks for the first 10 counting numbers:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "1",
+                "[img:pupil-t3/image19.png]",
+                "2",
+                "[img:pupil-t3/image20.png]",
+                "3",
+                "[img:pupil-t3/image21.png]",
+                "4",
+                "[img:pupil-t3/image22.png]",
+                "5",
+                "[img:pupil-t3/image23.png]"
+              ],
+              [
+                "6",
+                "[img:pupil-t3/image23.png][img:pupil-t3/image19.png]",
+                "7",
+                "[img:pupil-t3/image23.png][img:pupil-t3/image20.png]",
+                "8",
+                "[img:pupil-t3/image23.png][img:pupil-t3/image21.png]",
+                "9",
+                "[img:pupil-t3/image23.png][img:pupil-t3/image22.png]",
+                "10",
+                "[img:pupil-t3/image23.png][img:pupil-t3/image23.png]"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image19.png",
+            "alt": "One tally stroke",
+            "caption": "1"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image20.png",
+            "alt": "Two tally strokes",
+            "caption": "2"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image21.png",
+            "alt": "Three tally strokes",
+            "caption": "3"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image22.png",
+            "alt": "Four tally strokes",
+            "caption": "4"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image23.png",
+            "alt": "Four tally strokes crossed by a fifth stroke",
+            "caption": "5"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Tally marks help counting",
+        "source": [
+          "b780"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Tally marks are useful to keep track of the number of objects while you are counting them."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a pictogram is",
+        "source": [
+          "b781"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Symbols or pictures can also be used to represent a certain number of items."
+          },
+          {
+            "kind": "text",
+            "text": "For example, if you are counting people, you may draw pictures of the people to keep count of them. This is called a pictogram."
+          },
+          {
+            "kind": "text",
+            "text": "See Solved Example 3 for an example of a pictogram."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b783",
+          "b784",
+          "b785",
+          "b786",
+          "b787",
+          "b788",
+          "b789",
+          "b790",
+          "b791",
+          "b792",
+          "b793",
+          "b794"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "All of the pupils in a class are asked to give their favourite fruit. Each pupil comes to the board and writes a tally next to their favourite fruit. The result is given below."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image24.png",
+            "alt": "Tally marks on the board for banana, mango, orange and pawpaw"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. How many pupils responded that mango is their favourite?",
+              "b. How many pupils prefer oranges?",
+              "c. How many pupils prefer bananas?",
+              "d. How many pupils are in the class?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. If you count the tallies for ‘mango’, you will find that there are 7.",
+              "7 pupils responded that mango is their favourite.",
+              "b. Four pupils prefer oranges.",
+              "c. Five pupils prefer bananas.",
+              "d. Add the total number of tallies to find the number of pupils in the class.",
+              "You can either count all of the tallies, or change the tallies to numbers and add them.",
+              "There are 5 + 7 + 4 + 2 = 18 pupils in the class."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b795",
+          "b796",
+          "b797",
+          "b798",
+          "b799",
+          "b800",
+          "b801"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A pupil counted the people living in her neighbourhood. She found 9 boys, 12 girls, 21 men, and 18 women. Write each number with tally marks below:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Boys: ________________    Girls: ________________",
+              "Men: ________________    Women: ________________"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that tally marks are in groups of 5.",
+              "The numbers are shown below:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image25.png",
+            "alt": "Tally marks for 9",
+            "caption": "Boys"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image26.png",
+            "alt": "Tally marks for 12",
+            "caption": "Girls"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image27.png",
+            "alt": "Tally marks for 21",
+            "caption": "Men"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image28.png",
+            "alt": "Tally marks for 18",
+            "caption": "Women"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b802",
+          "b803",
+          "b804",
+          "b805",
+          "b806",
+          "b807",
+          "b808"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sia counted the members of her family. She counted 7 females and 6 males. Help her record the number of family members with symbols. Use the following symbols for male and female:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image29.png",
+            "alt": "A female stick figure in a dress and a male stick figure",
+            "caption": "Male and Female symbols"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There are 7 females, so the female symbol should be drawn 7 times.",
+              "There are 6 males, so the male symbol should be drawn 6 times."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Females:",
+                "[img:pupil-t3/female.png][img:pupil-t3/female.png][img:pupil-t3/female.png][img:pupil-t3/female.png][img:pupil-t3/female.png][img:pupil-t3/female.png][img:pupil-t3/female.png]"
+              ],
+              [
+                "Males:",
+                "[img:pupil-t3/male.png][img:pupil-t3/male.png][img:pupil-t3/male.png][img:pupil-t3/male.png][img:pupil-t3/male.png][img:pupil-t3/male.png]"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "This is a pictogram showing the males and females in Sia’s family."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b810",
+          "b811"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the following symbols for the fruit:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image30.png",
+            "alt": "Orange symbol",
+            "caption": "Orange"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image31.png",
+            "alt": "Banana symbol",
+            "caption": "Banana"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image32.png",
+            "alt": "Mango symbol",
+            "caption": "Mango"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Martin is carrying a basket of fruit home for his family. He has 5 oranges, 8 bananas and 3 mangos. Record the number of each fruit that he has using a pictogram. Use the symbols above for the fruit.",
+            "mode": "self-check",
+            "answerKey": "Pictogram of Martin’s fruit:\nOrange: [img:answers-t3/image13.png][img:answers-t3/image13.png][img:answers-t3/image13.png][img:answers-t3/image13.png][img:answers-t3/image13.png]\nBanana: [img:answers-t3/image14.png] [img:answers-t3/image14.png] [img:answers-t3/image14.png] [img:answers-t3/image14.png] [img:answers-t3/image14.png] [img:answers-t3/image14.png] [img:answers-t3/image14.png] [img:answers-t3/image14.png]\nMango: [img:answers-t3/image15.png] [img:answers-t3/image15.png] [img:answers-t3/image15.png]",
+            "answerPictures": [
+              "answers-t3/image13.png",
+              "answers-t3/image14.png",
+              "answers-t3/image15.png"
+            ],
+            "hint": "A pictogram uses one symbol for each item. Count the fruit of each type, then draw that many symbols in its row.",
+            "solution": [
+              "A pictogram shows data with small pictures. Here, one symbol stands for one fruit.",
+              "Write the three fruit names in a column: Orange, Banana, Mango.",
+              "Martin has 5 oranges. Draw the orange symbol 5 times in the Orange row.",
+              "He has 8 bananas. Draw the banana symbol 8 times in the Banana row.",
+              "He has 3 mangos. Draw the mango symbol 3 times in the Mango row.",
+              "Check: $5+8+3=16$ symbols in all, one for each fruit.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b812",
+          "b813",
+          "b814"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Boys: ________________      Girls: ________________",
+              "Male teachers: ________________    Female teachers: ________________"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "A pupil was sitting in the schoolyard before class. He counted the people he met. He met 12 girls and 16 boys. He met 4 male teachers and 5 female teachers. Help him record these numbers with tally marks.",
+            "mode": "self-check",
+            "answerKey": "Tally marks:\nBoys: [img:answers-t3/image16.png]    Girls: [img:answers-t3/image17.png]\nMale teachers: [img:answers-t3/image18.png]      Female teachers: [img:answers-t3/image19.png]",
+            "answerPictures": [
+              "answers-t3/image16.png",
+              "answers-t3/image17.png",
+              "answers-t3/image18.png",
+              "answers-t3/image19.png"
+            ],
+            "hint": "Tally marks go in groups of 5: four strokes, then a fifth stroke across them. Split each number into fives first, for example $12=5+5+2$.",
+            "solution": [
+              "Tally marks are strokes. Each stroke stands for 1.",
+              "After 4 strokes, the fifth stroke goes across them. So one crossed group stands for 5.",
+              "Boys: $16=5+5+5+1$. Draw 3 crossed groups and 1 single stroke.",
+              "Girls: $12=5+5+2$. Draw 2 crossed groups and 2 single strokes.",
+              "Male teachers: 4 is less than 5. Draw 4 single strokes with no cross.",
+              "Female teachers: 5 is one full group. Draw 4 strokes and 1 stroke across them.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3: class survey",
+        "source": [
+          "b815",
+          "b816",
+          "b817",
+          "b818",
+          "b819",
+          "b820",
+          "b821",
+          "b822"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Take a survey of your classmates. Ask your classmates to tell you their favourite fruit, and record the answers with tally marks below."
+          },
+          {
+            "kind": "text",
+            "text": "You may add other fruit if your classmates prefer different fruits that are not listed. After you complete the survey, answer the questions below."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Banana: _______________________    Mango: _______________________",
+              "Orange: _______________________    Pawpaw: _______________________"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "How many of your classmates prefer banana?",
+            "mode": "self-check",
+            "answerKey": "The answers will depend on the results of your own survey.",
+            "hint": "Look only at the row for banana. Count in fives for each full group, then add the single marks.",
+            "solution": [
+              "A survey means asking people a question and writing down their answers.",
+              "Each time a classmate answers, draw 1 tally mark next to the fruit they chose.",
+              "Draw the fifth mark of each group across the first four. Then every group stands for 5.",
+              "Find the row for banana. Count the groups of 5 first, then add the single marks left over.",
+              "For example, 2 full groups and 3 single marks make $5+5+3=13$.",
+              "Your answer depends on your own survey, so it may be different from a friend's answer."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "How many of your classmates prefer mango?",
+            "mode": "self-check",
+            "answerKey": "The answers will depend on the results of your own survey.",
+            "hint": "Look only at the row for mango. Count in fives for each full group, then add the single marks.",
+            "solution": [
+              "A survey means asking people a question and writing down their answers.",
+              "Each time a classmate answers, draw 1 tally mark next to the fruit they chose.",
+              "Draw the fifth mark of each group across the first four. Then every group stands for 5.",
+              "Find the row for mango. Count the groups of 5 first, then add the single marks left over.",
+              "For example, 2 full groups and 3 single marks make $5+5+3=13$.",
+              "Your answer depends on your own survey, so it may be different from a friend's answer."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "How many of your classmates prefer orange?",
+            "mode": "self-check",
+            "answerKey": "The answers will depend on the results of your own survey.",
+            "hint": "Look only at the row for orange. Count in fives for each full group, then add the single marks.",
+            "solution": [
+              "A survey means asking people a question and writing down their answers.",
+              "Each time a classmate answers, draw 1 tally mark next to the fruit they chose.",
+              "Draw the fifth mark of each group across the first four. Then every group stands for 5.",
+              "Find the row for orange. Count the groups of 5 first, then add the single marks left over.",
+              "For example, 2 full groups and 3 single marks make $5+5+3=13$.",
+              "Your answer depends on your own survey, so it may be different from a friend's answer."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "How many of your classmates prefer pawpaw?",
+            "mode": "self-check",
+            "answerKey": "The answers will depend on the results of your own survey.",
+            "hint": "Look only at the row for pawpaw. Count in fives for each full group, then add the single marks.",
+            "solution": [
+              "A survey means asking people a question and writing down their answers.",
+              "Each time a classmate answers, draw 1 tally mark next to the fruit they chose.",
+              "Draw the fifth mark of each group across the first four. Then every group stands for 5.",
+              "Find the row for pawpaw. Count the groups of 5 first, then add the single marks left over.",
+              "For example, 2 full groups and 3 single marks make $5+5+3=13$.",
+              "Your answer depends on your own survey, so it may be different from a friend's answer."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3e",
+            "prompt": "How many classmates did you ask in total?",
+            "mode": "self-check",
+            "answerKey": "The answers will depend on the results of your own survey.",
+            "hint": "Each classmate gave one answer, so each tally mark is one classmate. Add the counts for all the fruits, including any you added.",
+            "solution": [
+              "Each classmate you asked gave one answer, so they made one tally mark.",
+              "So the total number of classmates is the total number of tally marks.",
+              "Write the number for each fruit row: banana, mango, orange, pawpaw and any others.",
+              "Add all those numbers together.",
+              "For example, if the counts are 6, 9, 4 and 3, the total is $6+9+4+3=22$ classmates.",
+              "Your answer depends on your own survey, so it may be different from a friend's answer."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-126 step 2: the handbook's tally table has the tally pictures inside its cells, kept as [img:...] in the table cells exactly as in the source. The app must draw pictures inside table cells. The five basic tally pictures are also shown below the table because the check needs a picture block for each picture.",
+      "PHM-07-126 Example 3: the male and female symbols all point to the same extracted picture pupil-t3/image29.png, which shows one female and one male stick figure together. The symbols and the pictogram (7 female symbols, 6 male symbols) need redrawing as separate male and female symbols.",
+      "PHM-07-126 Practice 1-2: the answer key answers are pictures, so each answerKey is copied with the pictures as [img:answers-t3/...]. The app must show those pictures when the answer is revealed.",
+      "PHM-07-126 pictogram: each symbol in the Females and Males rows is one picture holding both a female and a male figure, so the Females row shows 14 figures where it should be 7 (and Males 12 instead of 6). Sensebod shows one female figure per symbol in the Females row and one male figure in the Males row."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-126",
+    "title": "Data Collection",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to collect data from class members and display it with tally marks and pictograms."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "1. Write the questions, in Guided Practice and Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions. Allow them to share their ideas before arriving at the answers. Write the answers on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many tables are in your classroom? (use ‘desks’ if there are not tables).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many chairs are in your classroom? (use ‘benches’ if there are not chairs)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many male teachers teach at the school?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many female teachers teach at the school?",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to collect and display data.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1103",
+          "b1104",
+          "b1105",
+          "b1106",
+          "b1107",
+          "b1108",
+          "b1109"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Data are any numerical facts, information, or measurement of something.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain to pupils the meaning of tally marks (strokes which represent the number of time a particular event or appears) They are grouped in fives:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s display our data with tally marks.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the tally marks for ‘tables’ (see answer below).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw the other tally marks for chairs and teachers.\nAnswer:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Tables -",
+                "",
+                "(18)",
+                "Chairs -",
+                "",
+                "(20)"
+              ],
+              [
+                "Males-",
+                "",
+                "(4)",
+                "Females -",
+                "",
+                "(6)"
+              ]
+            ]
+          },
+          {
+            "kind": "say",
+            "text": "Say: Symbols or pictures can also be used to represent a certain number of items.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the following pictures on the board (use desks and benches if your classroom does not have tables and chairs):",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t3/image17.png][img:plan-t3/image18.png]"
+          },
+          {
+            "kind": "say",
+            "text": "Say: these are the pictures that we will use to make a pictogram.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the row for tables (see answer; draw the correct number for your own classroom).",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw each of the other rows for chairs and teachers.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Tables -",
+                "",
+                "(18)"
+              ],
+              [
+                "Chairs",
+                "",
+                "(20)"
+              ],
+              [
+                "Males -",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]",
+                "(4)"
+              ],
+              [
+                "Females -",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]",
+                "(6)"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Do correction where necessary.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1110",
+          "b1111",
+          "b1112",
+          "b1113",
+          "b1114",
+          "b1115",
+          "b1116",
+          "b1117",
+          "b1118",
+          "b1119",
+          "b1120",
+          "b1121",
+          "b1122",
+          "b1123",
+          "b1124",
+          "b1125"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board: 20 pupils are each asked to give the number of sisters they have. The data is collected as follows: Michael (4), Issa (4), Janet (5), Abass (3), Jane (1) Idrissa (2) and Fanta (1).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t3/image17.png]Say: Display the information with tally marks. Then, display the information with a pictogram, using one picture to represent one sister.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a picture for one sister on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils understanding and clear misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from any group to come to the board and present their answer in tally marks.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Example:"
+          },
+          {
+            "kind": "do",
+            "text": "Michael -  Issa -   Janet -  Abass -  Jane -   Idrissa -   Fanta -"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to come to the board and display the information in a pictogram.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Example:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Michael",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]"
+              ],
+              [
+                "Issa",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]"
+              ],
+              [
+                "Janet",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]"
+              ],
+              [
+                "Abass",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]"
+              ],
+              [
+                "Jane",
+                "[img:plan-t3/image17.png]"
+              ],
+              [
+                "Idrissa",
+                "[img:plan-t3/image17.png][img:plan-t3/image18.png]"
+              ],
+              [
+                "Fanta",
+                "[img:plan-t3/image17.png]"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Do correction where necessary.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1126",
+          "b1127",
+          "b1128",
+          "b1129",
+          "b1130",
+          "b1131",
+          "b1132",
+          "b1133",
+          "b1134",
+          "b1135",
+          "b1136",
+          "b1137",
+          "b1138"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:\nOne pupil received the following marks on her examinations: Mathematics 14, English 10, Social Studies 13, French 19, Business Studies 8 and Integrated Science 11.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work independently. Create the correct number of tally marks to show her mark for each subject. Then, display the information on a pictogram using a rectangle to represent 2 marks.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check their work and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come to the board to present their answers. Check their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "For Pictogram:"
+          }
+        ],
+        "source": [
+          "b1139",
+          "b1140",
+          "b1141",
+          "b1142",
+          "b1143",
+          "b1144"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are data? (Answer: Data are any numerical fact or information which can be measure or given a numerical qualification)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are tally marks? (Answer: Tally marks are strokes which represent the number of times a particular event occurs or appears)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please define pictogram. (Answer: symbols or pictures used to represent a certain number of items.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1145",
+          "b1146",
+          "b1147",
+          "b1148"
+        ]
+      }
+    ]
+  }
+}

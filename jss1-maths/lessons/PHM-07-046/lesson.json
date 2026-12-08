@@ -1,0 +1,872 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-046",
+  "code": "PHM-07-046",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 46,
+  "title": "Introduction to Ratio",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-046.png",
+    "alt": "Two oranges and four bananas compared, with the ratio 2 : 4."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that ratio compares two quantities by division.",
+      "2. Use ratio language to compare quantities of things in their surroundings."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a ratio is",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Ratio is a way of comparing two or more quantities. For example, consider the pictures below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image1.png",
+            "alt": "An orange."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image1.png",
+            "alt": "An orange."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image2.jpg",
+            "alt": "A banana."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image2.jpg",
+            "alt": "A banana."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image2.jpg",
+            "alt": "A banana."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image2.jpg",
+            "alt": "A banana."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Saying “is to”",
+        "source": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can compare the oranges and bananas using the words “is to”. In this case, we say “2 oranges is to 4 bananas”."
+          },
+          {
+            "kind": "tip",
+            "text": "The symbol for “is to” is a colon. In ratio form, we write:"
+          },
+          {
+            "kind": "text",
+            "text": "2 oranges : 4 bananas"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading a ratio",
+        "source": [
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This is a ratio, and is read “2 oranges is to 4 bananas”."
+          },
+          {
+            "kind": "text",
+            "text": "We can also compare the oranges and bananas by saying “for every 2 oranges, we have 4 bananas”."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Ratios with only numbers",
+        "source": [
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Ratios are often just written with the numbers. For example, 2 : 4."
+          },
+          {
+            "kind": "text",
+            "text": "The ratio of oranges to bananas is 2 : 4, and the ratio of bananas to oranges is 4 : 2."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 25 girls and 26 boys in a classroom."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. What is the ratio of girls to boys?",
+              "b. What is the ratio of boys to girls?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. The ratio of girls to boys is 25 : 26.",
+              "b. The ratio of boys to girls is 26 : 25."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a certain school, there are 35 JSS 1 pupils, 32 JSS 2 pupils, and 27 JSS 3 pupils. Write the following ratios:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. JSS 3 pupils to JSS 2 pupils.",
+              "b. JSS 2 pupils to JSS 1 pupils.",
+              "c. JSS 1 pupils to JSS 2 pupils."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Note that order matters. The ratios are:",
+            "lines": [
+              "a. 27 : 32",
+              "b. 32 : 35",
+              "c. 35 : 32"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33",
+          "b34",
+          "b35",
+          "b36"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following statements as ratios with only numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. For every 3 teachers we have 30 pupils.",
+              "b. 5 mangoes is to 2 pawpaws.",
+              "c. For every 5 goats we have 3 sheep.",
+              "d. 17 pens is to 20 exercise books."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that there are 2 ways to write ratios with words. For example, “For every 3 teachers, we have 30 pupils” is the same as “3 teachers is to 30 pupils” and both statements can be written 3 : 30."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. 3 : 30",
+              "b. 5 : 2",
+              "c. 5 : 3",
+              "d. 17 : 20"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b38",
+          "b39",
+          "b40",
+          "b41",
+          "b42"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mrs. Bangura is a farmer. Today she harvested 45 eggplants, 23 cabbages, and 30 cassava. Write the following as ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Write the following as a ratio: Eggplants to cabbages.",
+            "mode": "choice",
+            "answerKey": "45 : 23",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is eggplants. There are 45 eggplants.",
+              "The second thing is cabbages. There are 23 cabbages.",
+              "So the ratio is 45 : 23. Do not write 23 : 45, because that is cabbages to eggplants."
+            ],
+            "choices": [
+              {
+                "text": "45 : 23",
+                "correct": true,
+                "feedback": "Yes. Eggplants come first, then cabbages."
+              },
+              {
+                "text": "23 : 45",
+                "correct": false,
+                "feedback": "Good try. Order matters. The ratio asks for eggplants first, then cabbages."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Write the following as a ratio: Cabbages to cassava.",
+            "mode": "choice",
+            "answerKey": "23 : 30",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is cabbages. There are 23 cabbages.",
+              "The second thing is cassava. There are 30 cassava.",
+              "So the ratio is 23 : 30. The number 45 is for eggplants, so it is not used here."
+            ],
+            "choices": [
+              {
+                "text": "23 : 30",
+                "correct": true,
+                "feedback": "Yes. Cabbages come first, then cassava."
+              },
+              {
+                "text": "30 : 23",
+                "correct": false,
+                "feedback": "Good try. Order matters. The ratio asks for cabbages first, then cassava."
+              },
+              {
+                "text": "23 : 45",
+                "correct": false,
+                "feedback": "Good try. 45 is the number of eggplants. Use the number of cassava for the second part."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Write the following as a ratio: Cassava to eggplants.",
+            "mode": "choice",
+            "answerKey": "30 : 45",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is cassava. There are 30 cassava.",
+              "The second thing is eggplants. There are 45 eggplants.",
+              "So the ratio is 30 : 45. Do not write 45 : 30, because that is eggplants to cassava."
+            ],
+            "choices": [
+              {
+                "text": "30 : 45",
+                "correct": true,
+                "feedback": "Yes. Cassava comes first, then eggplants."
+              },
+              {
+                "text": "45 : 30",
+                "correct": false,
+                "feedback": "Good try. Order matters. The ratio asks for cassava first, then eggplants."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Write the following as a ratio: Eggplants to cassava.",
+            "mode": "choice",
+            "answerKey": "45 : 30",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is eggplants. There are 45 eggplants.",
+              "The second thing is cassava. There are 30 cassava.",
+              "So the ratio is 45 : 30. Do not write 30 : 45, because that is cassava to eggplants."
+            ],
+            "choices": [
+              {
+                "text": "45 : 30",
+                "correct": true,
+                "feedback": "Yes. Eggplants come first, then cassava."
+              },
+              {
+                "text": "30 : 45",
+                "correct": false,
+                "feedback": "Good try. Order matters. The ratio asks for eggplants first, then cassava."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b43",
+          "b44",
+          "b45",
+          "b46",
+          "b47"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following statements as ratios with only numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Write as a ratio with only numbers: For every 5 cups of rice, we have 2 cups of garri.",
+            "mode": "choice",
+            "answerKey": "5 : 2",
+            "hint": "“For every A, we have B” means the same as “A is to B”. Keep the numbers in the order they appear in the sentence.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "“For every 5 cups of rice, we have 2 cups of garri” means the same as “5 cups of rice is to 2 cups of garri”.",
+              "Rice comes first in the sentence, so its number, 5, comes first.",
+              "Garri comes second, so its number, 2, comes second.",
+              "Leave out the words and keep only the numbers. The ratio is 5 : 2."
+            ],
+            "choices": [
+              {
+                "text": "5 : 2",
+                "correct": true,
+                "feedback": "Yes. “For every 5 cups of rice, we have 2 cups of garri” is the same as “5 is to 2”."
+              },
+              {
+                "text": "2 : 5",
+                "correct": false,
+                "feedback": "Good try. Order matters. Rice comes first in the statement, so its number comes first."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Write as a ratio with only numbers: Seven pupils is to 1 teacher.",
+            "mode": "choice",
+            "answerKey": "7 : 1",
+            "hint": "Change the number word into digits first. Then keep the numbers in the order they appear in the sentence.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "“Seven” written in digits is 7.",
+              "Pupils come first in the sentence, so 7 comes first.",
+              "The teacher comes second, so 1 comes second.",
+              "Leave out the words and keep only the numbers. The ratio is 7 : 1."
+            ],
+            "choices": [
+              {
+                "text": "7 : 1",
+                "correct": true,
+                "feedback": "Yes. “Seven pupils is to 1 teacher” is written 7 : 1."
+              },
+              {
+                "text": "1 : 7",
+                "correct": false,
+                "feedback": "Good try. Order matters. Pupils come first in the statement, so their number comes first."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Write as a ratio with only numbers: For every doctor, we have 35 sick people.",
+            "mode": "choice",
+            "answerKey": "1 : 35",
+            "hint": "When no number is written, ask yourself how many doctors “every doctor” means. Keep the numbers in the order of the sentence.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "“For every doctor” means for every one doctor. One doctor is the number 1.",
+              "“For every 1 doctor, we have 35 sick people” is the same as “1 doctor is to 35 sick people”.",
+              "The doctor comes first in the sentence, so 1 comes first. The sick people come second, so 35 comes second.",
+              "The ratio is 1 : 35. Do not write 35 : 1, because that puts the sick people first."
+            ],
+            "choices": [
+              {
+                "text": "1 : 35",
+                "correct": true,
+                "feedback": "Yes. “For every doctor” means for every 1 doctor, so the ratio is 1 : 35."
+              },
+              {
+                "text": "35 : 1",
+                "correct": false,
+                "feedback": "Good try. Order matters. The doctor comes first in the statement, so 1 comes first."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Write as a ratio with only numbers: Ten exercise books is to 3 pupils.",
+            "mode": "choice",
+            "answerKey": "10 : 3",
+            "hint": "Change the number word into digits first. Then keep the numbers in the order they appear in the sentence.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "“Ten” written in digits is 10.",
+              "Exercise books come first in the sentence, so 10 comes first.",
+              "Pupils come second, so 3 comes second.",
+              "Leave out the words and keep only the numbers. The ratio is 10 : 3."
+            ],
+            "choices": [
+              {
+                "text": "10 : 3",
+                "correct": true,
+                "feedback": "Yes. “Ten exercise books is to 3 pupils” is written 10 : 3."
+              },
+              {
+                "text": "3 : 10",
+                "correct": false,
+                "feedback": "Good try. Order matters. Exercise books come first in the statement, so their number comes first."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-046",
+    "title": "Introduction to Ratio",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify that ratio compares two quantities.",
+      "2. Use ratio language to compare quantities of things in their surroundings."
+    ],
+    "teachingAids": "Diagram",
+    "preparation": "Draw the orange and banana diagram, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Count the number of chairs and tables (or benches and desks) in the classroom.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the number of each on the board. (For example: 40 chairs and 10 tables)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many girls and how many boys are present today?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the number of each on the board. (For example: 25 girls and 15 boys).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to compare quantities in a ratio format. The quantities on the board will be compared later in the lesson as a ratio.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b78",
+          "b79",
+          "b80",
+          "b81",
+          "b82",
+          "b83"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Ratio help us to compare two or more quantities.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw 2 oranges and 4 bananas on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image16.png][img:plan-t2/image16.png][img:plan-t2/image17.jpg][img:plan-t2/image17.jpg][img:plan-t2/image17.jpg][img:plan-t2/image17.jpg]"
+          },
+          {
+            "kind": "say",
+            "text": "Say: to compare oranges and bananas we should use the words ‘is to’.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: is to",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 2 oranges is to 4 bananas.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to say ‘2 oranges is to 4 bananas’ twice.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell the pupils that the symbol for ‘is to’ is a colon (:). Write it on the board:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can now write 2 oranges is to 4 bananas as a ratio.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:    2 oranges : 4 bananas",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can also compare oranges and bananas on the board by saying ‘for every 2 oranges we have 4 bananas.’",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to repeat: For every 2 oranges we have 4 bananas.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 2:4, 2 is to 4, for every 2 oranges we have 4 bananas.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are three ways to compare the oranges and bananas in a ratio format.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The order of a ratio is very important. The ratio of bananas to oranges is 4:2 and the ratio of oranges to bananas is 2:4.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Refer pupils to the number of chairs and tables on the board.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write the ratio of tables to chairs. (Answer: 10:40)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Refer pupils to the number of boys and girls on the board.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to say the ratio of boys to girls (Answer: ‘15 boys to 25 girls’, or ‘15 to 25’, or ‘for every 15 boys we have 25 girls’)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to write the ratio of boys to girls on the board (Answer: 15:25)",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b84",
+          "b85",
+          "b86",
+          "b87",
+          "b88",
+          "b89",
+          "b90",
+          "b91",
+          "b92",
+          "b93",
+          "b94",
+          "b95",
+          "b96",
+          "b97",
+          "b98",
+          "b99",
+          "b100",
+          "b101",
+          "b102",
+          "b103",
+          "b104"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Allow the pupils to work in pairs",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mr Kabba is a farmer. He has 15 sheep, 20 goats, 10 pigs and 12 cows on his farm."
+          },
+          {
+            "kind": "do",
+            "text": "What is the ratio of:"
+          },
+          {
+            "kind": "do",
+            "text": "Goats to sheep?",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Pigs to cows?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Cows to sheep?",
+            "label": "iii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Pigs to goats?",
+            "label": "iv.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the answers to each question in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make corrections where necessary. (Answers: i. 20:15, ii. 10:12, iii. 12:15, iv. 10:20)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b105",
+          "b106",
+          "b107",
+          "b108",
+          "b109",
+          "b110",
+          "b111",
+          "b112",
+          "b113",
+          "b114",
+          "b115",
+          "b116"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Amadu has 5 pencils and 3 markers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to solve the following in their exercise books:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of pencils to markers in three forms.",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of markers to pencils in three forms.",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to discuss their answers with the next pupil.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask some pupils to call out their answers. (Answers: (i) 5 is to 3, 5:3, for every 5 pencils we have 3 markers. (ii) 3 is to 5, 3:5, for every 3 markers we have 5 pencils.)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b117",
+          "b118",
+          "b119",
+          "b120",
+          "b121",
+          "b122",
+          "b123",
+          "b124"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask three pupils each to compare quantities in their immediate environment in ratio format. They should say the ratio out loud. (Examples:  ratio of teachers to pupils, ratio of male teachers to female teachers in the school, ratio of windows to doors).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow other pupils to discuss their answers.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b125",
+          "b126",
+          "b127"
+        ]
+      }
+    ]
+  }
+}

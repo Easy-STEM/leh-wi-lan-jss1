@@ -1,0 +1,718 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-068",
+  "code": "PHL-07-068",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 68,
+  "title": "Future Tense (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-068.png",
+    "alt": "Three rows showing short forms: will becomes ’ll, will not becomes won’t, and shall not becomes shan’t."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Recognise the contracted forms of ‘shall’ and ‘will’.",
+      "2. Use the contracted negative forms of ‘shall’ and ‘will’ in sentences; e.g. I shan’t, she won’t."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The future simple tense",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **future simple tense** is formed by the helping verb ‘will’ or ‘shall’ + main verb. It is used to discuss actions that have not yet happened."
+          },
+          {
+            "kind": "text",
+            "text": "‘Shall’ is more formal than ‘will’. ‘Shall’ is mostly used with the subject ‘I’ or ‘we’. ‘Will’ can be used with all subjects."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Short forms of will",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Revise the steps to make the contracted or short form of ‘will’ and ‘shall’:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "To make the short form of will in a positive sentence, add ‘ll to the subject. For example, ‘She’ll go to university’.",
+              "To make the short form of will in a negative sentence, write the subject and then add ‘won’t’. For example, ‘She won’t go to university’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Short forms of shall",
+        "source": [
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "There is no short form of shall in a positive sentence. You always use the subject and the word shall. For example, ‘We shall go to Lagos’. (But in everyday English, ‘I’ll’ and ‘we’ll’ are also used in place of ‘I shall’ and ‘we shall’.)",
+              "To make the short form of shall in a negative sentence, write the subject and then add ‘shan’t’. For example, ‘I shan’t go to Lagos’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Table of short forms",
+        "source": [
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive Sentence: long form",
+                "Positive Sentence: contracted form",
+                "Negative Sentence: long form",
+                "Negative Sentence: contracted form"
+              ],
+              [
+                "I + will",
+                "I’ll",
+                "I + will not",
+                "I + won’t"
+              ],
+              [
+                "he + will",
+                "he’ll",
+                "he + will not",
+                "he + won’t"
+              ],
+              [
+                "she + will",
+                "she’ll",
+                "she + will not",
+                "she + won’t"
+              ],
+              [
+                "it + will",
+                "it’ll",
+                "it + will not",
+                "it + won’t"
+              ],
+              [
+                "we + will",
+                "we’ll",
+                "we + will not",
+                "we + won’t"
+              ],
+              [
+                "they + will",
+                "they’ll",
+                "they + will not",
+                "they + won’t"
+              ],
+              [
+                "I shall",
+                "",
+                "I shall not",
+                "I shan’t"
+              ],
+              [
+                "we shall",
+                "",
+                "we shall not",
+                "we shan’t"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 3)",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following sentences so that they use the contracted form (short form) of ‘will’ or ‘shall’."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Change the following sentence so that it uses the contracted form (short form) of ‘will’ or ‘shall’: Sara will not play with us after school.",
+            "mode": "choice",
+            "answerKey": "Sara **won’t** play with us after school.",
+            "choices": [
+              {
+                "text": "Sara won’t play with us after school.",
+                "correct": true,
+                "feedback": "Yes. In a negative sentence, ‘will not’ becomes ‘won’t’."
+              },
+              {
+                "text": "Sara willn’t play with us after school.",
+                "correct": false,
+                "feedback": "Good try. ‘Willn’t’ is not a word. The short form of ‘will not’ is special: look at the table again."
+              },
+              {
+                "text": "Sara will’nt play with us after school.",
+                "correct": false,
+                "feedback": "Good try. ‘Will’nt’ is not a word. The short form of ‘will not’ changes the spelling: look at the table again."
+              }
+            ],
+            "hint": "This is a negative sentence with ‘will not’. Find ‘will not’ in the table and look across to its contracted form.",
+            "solution": [
+              "A contracted (short) form joins two words into one with an apostrophe (’).",
+              "The sentence has ‘will not’, so it is a negative sentence with will.",
+              "The rule: write the subject and then add ‘won’t’ in place of ‘will not’. The subject is Sara.",
+              "So the answer is: Sara won’t play with us after school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Change the following sentence so that it uses the contracted form (short form) of ‘will’ or ‘shall’: I shall visit my grandmother tomorrow.",
+            "mode": "self-check",
+            "answerKey": "**I’ll** visit my grandmother tomorrow.",
+            "hint": "This is a positive sentence with ‘I’, and ‘I shall’ means the same as ‘I will’ here. In the table, find the row ‘I + will’ and look across to the contracted form.",
+            "solution": [
+              "A contracted (short) form joins two words into one with an apostrophe (’).",
+              "‘I shall visit’ is a positive sentence. ‘Shall’ itself has no short form in a positive sentence.",
+              "But ‘I shall’ and ‘I will’ mean the same here, and the short form of ‘I will’ is ‘I’ll’ (add ’ll to the subject). As the lesson says, ‘I’ll’ is also used for ‘I shall’.",
+              "The answer key uses this short form: I’ll visit my grandmother tomorrow."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Change the following sentence so that it uses the contracted form (short form) of ‘will’ or ‘shall’: My friends and I will not see a movie tonight.",
+            "mode": "choice",
+            "answerKey": "My friends and I **won’t** see a movie tonight.",
+            "choices": [
+              {
+                "text": "My friends and I won’t see a movie tonight.",
+                "correct": true,
+                "feedback": "Yes. In a negative sentence, ‘will not’ becomes ‘won’t’."
+              },
+              {
+                "text": "My friends and I will’nt see a movie tonight.",
+                "correct": false,
+                "feedback": "Good try. ‘Will’nt’ is not a word. The short form of ‘will not’ changes the spelling: look at the table again."
+              },
+              {
+                "text": "My friends and I wont see a movie tonight.",
+                "correct": false,
+                "feedback": "Nearly. The short form needs an apostrophe (’) where letters are left out."
+              }
+            ],
+            "hint": "The subject is ‘My friends and I’. Keep it as it is, and change only ‘will not’ using the table.",
+            "solution": [
+              "A contracted (short) form joins two words into one with an apostrophe (’).",
+              "The sentence has ‘will not’, so it is a negative sentence with will.",
+              "The rule: write the subject and then add ‘won’t’. The subject is ‘My friends and I’.",
+              "So the answer is: My friends and I won’t see a movie tonight."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (4 and 5)",
+        "source": [
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Change the following sentence so that it uses the contracted form (short form) of ‘will’ or ‘shall’: We shall not go to the party tomorrow.",
+            "mode": "choice",
+            "answerKey": "We **shan’t** go to the party tomorrow.",
+            "choices": [
+              {
+                "text": "We shan’t go to the party tomorrow.",
+                "correct": true,
+                "feedback": "Yes. In a negative sentence, ‘shall not’ becomes ‘shan’t’."
+              },
+              {
+                "text": "We shalln’t go to the party tomorrow.",
+                "correct": false,
+                "feedback": "Good try. ‘Shalln’t’ is not a word. Some letters of ‘shall’ are left out too: look at the table again."
+              },
+              {
+                "text": "We sha’nt go to the party tomorrow.",
+                "correct": false,
+                "feedback": "Nearly. The apostrophe (’) goes where the ‘o’ of ‘not’ is left out, before the ‘t’."
+              }
+            ],
+            "hint": "This is a negative sentence with ‘shall not’. Look at the last rows of the table.",
+            "solution": [
+              "A contracted (short) form joins two words into one with an apostrophe (’).",
+              "The sentence has ‘shall not’, so it is a negative sentence with shall.",
+              "The rule: write the subject and then add ‘shan’t’. The subject is ‘We’.",
+              "So the answer is: We shan’t go to the party tomorrow."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Change the following sentence so that it uses the contracted form (short form) of ‘will’ or ‘shall’: He will help us with our homework after school.",
+            "mode": "choice",
+            "answerKey": "**He’ll** help us with our homework after school.",
+            "choices": [
+              {
+                "text": "He’ll help us with our homework after school.",
+                "correct": true,
+                "feedback": "Yes. In a positive sentence, add ’ll to the subject: he will becomes he’ll."
+              },
+              {
+                "text": "He won’t help us with our homework after school.",
+                "correct": false,
+                "feedback": "Good try. ‘Won’t’ means ‘will not’, so it changes the meaning. This sentence is positive."
+              },
+              {
+                "text": "He’l help us with our homework after school.",
+                "correct": false,
+                "feedback": "Nearly. The short form keeps both letters l: ’ll."
+              }
+            ],
+            "hint": "There is no ‘not’, so this is a positive sentence. Find ‘he + will’ in the table.",
+            "solution": [
+              "A contracted (short) form joins two words into one with an apostrophe (’).",
+              "The sentence has ‘will’ and no ‘not’, so it is a positive sentence with will.",
+              "The rule: add ’ll to the subject. The subject is ‘He’, so ‘He will’ becomes ‘He’ll’.",
+              "So the answer is: He’ll help us with our homework after school."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following text to simple future tense. Use the contracted form as much as possible."
+          },
+          {
+            "kind": "text",
+            "text": "I am walking home from school today. My friends and I stop to play in the field. Then, they go home and I walk to the store. It is busy in there. I quickly grab my things and go."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Change the following text to simple future tense. Use the contracted form as much as possible: I am walking home from school today. My friends and I stop to play in the field. Then, they go home and I walk to the store. It is busy in there. I quickly grab my things and go.",
+            "mode": "self-check",
+            "answerKey": "**I’ll** be walking home from school today. **We’ll** stop to play in the field. Then, **they’ll** go home and **I’ll** walk to the store. **It’ll** be busy in there. **I’ll** quickly grab my things and go.",
+            "hint": "Go one sentence at a time. Put ‘will’ before each main verb, then join ‘will’ to the subject with ’ll. ‘Am walking’ becomes ‘will walk’, and ‘is’ becomes ‘will be’. ‘My friends and I’ can be said as ‘we’.",
+            "solution": [
+              "The future simple tense is ‘will’ + main verb. The short form adds ’ll to the subject.",
+              "‘I am walking’ becomes ‘I will walk’ (will + main verb), so: I’ll walk home from school today. (‘I’ll be walking’ would be the future continuous tense.)",
+              "‘My friends and I’ is ‘we’, so: We’ll stop to play in the field.",
+              "‘They go’ becomes ‘they’ll go’ and ‘I walk’ becomes ‘I’ll walk’.",
+              "‘It is’ becomes ‘it will be’, so: It’ll be busy in there. ‘I quickly grab’ becomes ‘I’ll quickly grab’.",
+              "The answer: I’ll walk home from school today. We’ll stop to play in the field. Then, they’ll go home and I’ll walk to the store. It’ll be busy in there. I’ll quickly grab my things and go."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-068 table: in the Word file the ‘+ will’, ‘+ will not’ and ‘+ won’t’ are written once in the middle of each column for all the subjects; here they are written on every row so the table reads on a phone. No words are changed.",
+      "PHL-07-068 overview: the handbook says ‘‘Shall’ is only used with the subject ‘I’ or ‘we’’; it should be ‘mostly used’, as ‘shall’ is also used with other subjects in rules and promises (‘Pupils shall wear uniform’). Corrected in Sensebod.",
+      "PHL-07-068 Activity 1 Q2: the key changes ‘I shall visit’ to ‘I’ll visit’, but the overview says ‘There is no short form of shall in a positive sentence’, so the lesson and key disagree. The rule should say that ‘I’ll’ and ‘we’ll’ are also used for ‘I shall’ and ‘we shall’. Corrected in Sensebod: that sentence is added to the rule, and the key is kept.",
+      "PHL-07-068 Activity 2: the key’s first sentence ‘I’ll be walking home from school today’ is the future continuous, not the simple future the task asks for; it should be ‘I’ll walk home from school today’. Corrected in Sensebod (answer-key correction)."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-068",
+    "title": "Future Tense (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Recognise the contracted forms of ‘shall’ and ‘will’.",
+      "2. Use the contracted negative forms of ‘shall’ and ‘will’ in sentences; e.g. I shan’t, she won’t."
+    ],
+    "teachingAids": "1. Contracted words tables at the end of the lesson plan\n2. Texts at the end of the lesson plan",
+    "preparation": "1. Write the Contracted words tables at the end of the lesson plan on the board.\n2. Write the texts at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How will you celebrate your birthday this year?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Shall we go to Freetown for a class trip?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What tense did I use in these questions? (Answer: simple future)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to continue using ‘will’ and ‘shall’ and the simple future tense.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b605",
+          "b606",
+          "b607",
+          "b608",
+          "b609",
+          "b610"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to practise using the simple future tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the tables on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make the contracted form of ‘will’ in a positive sentence? (Answer: add ‘ll to the subject)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make the contracted form of ‘will’ in a negative sentence? (Answer: subject + won’t)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make the contracted form of ‘shall’ in a positive sentence? (Answer: no contracted form of shall in a positive sentence)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make the contracted form of ‘shall’ in a negative sentence? (Answer: subject + shan’t)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "On the left-hand side of the board write: I will, she will, I shall not, we shall not, he will not.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "On the right-hand side of the board write: he won’t, I shan’t, I’ll, she’ll, we shan’t.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to match the long form with the contracted form. (Answers: I will = I’ll/she will = she’ll/I shall not = I shan’t/we shall not = we shan’t/he will not = he won’t)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b611",
+          "b612",
+          "b613",
+          "b614",
+          "b615",
+          "b616",
+          "b617",
+          "b618",
+          "b619",
+          "b620"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the text on the board (found at the end of the lesson). Read the text aloud to pupils.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is this text in the present, past or future tense? (Answer: present)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the text in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils work in pairs. Say: I want you to change the text to the simple future tense. Use the contracted form as much as possible.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s do the first sentence together.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the sentence: It is a long day.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the sentence on the board in the simple future tense. (It’ll be a long day.)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to change the rest of the text to the simple future tense. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1-2 to read the new text. Write the new text on the board correctly (found at the end of the lesson plan).",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b621",
+          "b622",
+          "b623",
+          "b624",
+          "b625",
+          "b626",
+          "b627",
+          "b628",
+          "b629",
+          "b630",
+          "b631"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these phrases on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She’ll… + verb"
+          },
+          {
+            "kind": "do",
+            "text": "He’ll… + verb"
+          },
+          {
+            "kind": "do",
+            "text": "He won’t + verb"
+          },
+          {
+            "kind": "do",
+            "text": "They won’t… + verb"
+          },
+          {
+            "kind": "do",
+            "text": "We shan’t… + verb"
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want to tell you about something that is happening today. They are opening a new supermarket in the centre of town. Many people will come to see it. Can you make predictions about what will happen in town today?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write sentences about the future. I want you to make predictions about what different people will do in town today at the new supermarket. Use the phrases on the board to help you.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to share their predictions with the rest of the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b632",
+          "b633",
+          "b634",
+          "b635",
+          "b636",
+          "b637",
+          "b638",
+          "b639",
+          "b640",
+          "b641",
+          "b642"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "1. Ask: What will you do this weekend? Listen to pupils’ answers."
+          },
+          {
+            "kind": "do",
+            "text": "[TABLES]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive Sentence",
+                "Negative Sentence"
+              ],
+              [
+                "long form",
+                "contracted form",
+                "long form",
+                "contracted form"
+              ],
+              [
+                "I\nhe\nshe        + will\nit\nwe\nthey",
+                "I’ll\nshe’ll\nhe’ll\nit’ll\nwe’ll\nthey’ll",
+                "I\nhe\nshe        + will not\nit\nwe\nthey",
+                "I\nhe\nshe        + won’t\nit\nwe\nthey"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive Sentence",
+                "Negative Sentence"
+              ],
+              [
+                "long form",
+                "contracted form",
+                "long form",
+                "contracted form"
+              ],
+              [
+                "I shall\nwe shall",
+                "-",
+                "I shall not\nwe shall not",
+                "I shan’t\nwe shan’t"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "It is a long day. The pupils have to study for their exams. They have exams in English and maths. The exams are difficult. Do you remember all of the material? What are you studying? Are you ready?"
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT: FUTURE TENSE]"
+          },
+          {
+            "kind": "do",
+            "text": "It’ll be a long day. The pupils will study for their exams. They’ll have exams in English and maths. The exams will be difficult. Will you remember all of the material? What will you study? Will you be ready?"
+          }
+        ],
+        "source": [
+          "b643",
+          "b644",
+          "b645",
+          "b646",
+          "b647",
+          "b648",
+          "b649",
+          "b650",
+          "b651"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,716 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-045",
+  "code": "PHL-07-045",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 45,
+  "title": "Creative Writing (Continuation)",
+  "theme": "Writing",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-045.png",
+    "alt": "Five numbered story-planning steps in two rows: start, change, new, found and moral."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Write short stories.",
+      "2. Make use of the simple past tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Five steps for a story",
+        "source": [
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Creative writing** is writing that comes from the writer’s imagination. It should be interesting and original."
+          },
+          {
+            "kind": "text",
+            "text": "The following are five steps to help you plan and write a short story in the simple past tense:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Describe the situation at the beginning.",
+              "Explain how or why a change came about.",
+              "Describe the new situation.",
+              "Explain what the character discovered.",
+              "Include the moral of the story."
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Steps two and three",
+        "source": [
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you are planning steps two and three, it is important to think about something that happens to your character."
+          },
+          {
+            "kind": "text",
+            "text": "This could be an event that takes place that makes things change. Example:"
+          },
+          {
+            "kind": "text",
+            "text": "In the beginning, the old man could not read because he never went to school. Then a change happened. His granddaughter taught him how to read."
+          },
+          {
+            "kind": "text",
+            "text": "The new situation is that she brought books home from school and they studied together."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Step four",
+        "source": [
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In step four, explain what the character has discovered because of the change."
+          },
+          {
+            "kind": "text",
+            "text": "Example: The grandfather discovered that you should always try new things, no matter what your age."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Step five",
+        "source": [
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In step five, include the **moral** of the story. Usually, the moral is very similar or related to what happened in step four."
+          },
+          {
+            "kind": "text",
+            "text": "Example: You are never too old to learn something new."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Infinitive",
+                "Past simple",
+                "Infinitive",
+                "Past simple",
+                "Infinitive",
+                "Past simple"
+              ],
+              [
+                "be",
+                "was/were",
+                "beat",
+                "beat",
+                "become",
+                "became"
+              ],
+              [
+                "spring",
+                "sprang",
+                "eat",
+                "ate",
+                "come",
+                "5."
+              ],
+              [
+                "ring",
+                "1.",
+                "break",
+                "broke",
+                "sweep",
+                "6."
+              ],
+              [
+                "forgive",
+                "forgave",
+                "fall",
+                "3.",
+                "set",
+                "set"
+              ],
+              [
+                "bring",
+                "brought",
+                "spend",
+                "spent",
+                "sell",
+                "sold"
+              ],
+              [
+                "have",
+                "had",
+                "stick",
+                "stuck",
+                "speak",
+                "7."
+              ],
+              [
+                "know",
+                "2.",
+                "tell",
+                "4.",
+                "take",
+                "took"
+              ],
+              [
+                "begin",
+                "began",
+                "understand",
+                "understood",
+                "wear",
+                "wore"
+              ],
+              [
+                "buy",
+                "bought",
+                "win",
+                "won",
+                "write",
+                "8."
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 1 (ring)",
+            "mode": "choice",
+            "answerKey": "1. rang",
+            "choices": [
+              {
+                "text": "rang",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘ring’ is ‘rang’: Yesterday I rang."
+              },
+              {
+                "text": "ringed",
+                "correct": false,
+                "feedback": "Good try. ‘Ring’ is irregular, so we do not add ‘ed’."
+              },
+              {
+                "text": "rung",
+                "correct": false,
+                "feedback": "Good try. We say ‘the bell has rung’, but the past simple on its own is different. Think of ‘spring, sprang’ just above."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 1 is next to the infinitive ‘ring’. It changes like ‘spring, sprang’ in the row above: the ‘i’ becomes ‘a’.",
+              "So the answer is rang: box 1 is rang."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 2 (know)",
+            "mode": "choice",
+            "answerKey": "2. knew",
+            "choices": [
+              {
+                "text": "knew",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘know’ is ‘knew’: Yesterday I knew."
+              },
+              {
+                "text": "knowed",
+                "correct": false,
+                "feedback": "Good try. ‘Know’ is irregular, so we do not add ‘ed’."
+              },
+              {
+                "text": "known",
+                "correct": false,
+                "feedback": "Good try. We say ‘I have known’, but the past simple on its own is different: ‘Yesterday I …’."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 2 is next to the infinitive ‘know’. The ‘ow’ changes to ‘ew’.",
+              "So the answer is knew: box 2 is knew."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 3 (fall)",
+            "mode": "choice",
+            "answerKey": "3. fell",
+            "choices": [
+              {
+                "text": "fell",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘fall’ is ‘fell’: Yesterday I fell."
+              },
+              {
+                "text": "falled",
+                "correct": false,
+                "feedback": "Good try. ‘Fall’ is irregular, so we do not add ‘ed’."
+              },
+              {
+                "text": "fallen",
+                "correct": false,
+                "feedback": "Good try. We say ‘it has fallen’, but the past simple on its own is different: ‘Yesterday I …’."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 3 is next to the infinitive ‘fall’. The ‘a’ changes to ‘e’.",
+              "So the answer is fell: box 3 is fell."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 4 (tell)",
+            "mode": "choice",
+            "answerKey": "4. told",
+            "choices": [
+              {
+                "text": "told",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘tell’ is ‘told’: Yesterday I told."
+              },
+              {
+                "text": "telled",
+                "correct": false,
+                "feedback": "Good try. ‘Tell’ is irregular, so we do not add ‘ed’."
+              },
+              {
+                "text": "tells",
+                "correct": false,
+                "feedback": "Good try. ‘Tells’ is the present tense (‘She tells’). We need the past."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 4 is next to the infinitive ‘tell’. It changes like ‘sell, sold’ in the last column: the ‘e’ becomes ‘o’.",
+              "So the answer is told: box 4 is told."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 5 (come)",
+            "mode": "choice",
+            "answerKey": "5. came",
+            "choices": [
+              {
+                "text": "came",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘come’ is ‘came’: Yesterday I came."
+              },
+              {
+                "text": "comed",
+                "correct": false,
+                "feedback": "Good try. ‘Come’ is irregular, so we do not add ‘d’."
+              },
+              {
+                "text": "comes",
+                "correct": false,
+                "feedback": "Good try. ‘Comes’ is the present tense (‘He comes’). We need the past."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 5 is next to the infinitive ‘come’. It changes like ‘become, became’ just above it: the ‘o’ becomes ‘a’.",
+              "So the answer is came: box 5 is came."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 6 (sweep)",
+            "mode": "choice",
+            "answerKey": "6. swept",
+            "choices": [
+              {
+                "text": "swept",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘sweep’ is ‘swept’: Yesterday I swept."
+              },
+              {
+                "text": "sweeped",
+                "correct": false,
+                "feedback": "Good try. ‘Sweep’ is irregular, so we do not add ‘ed’."
+              },
+              {
+                "text": "sweeps",
+                "correct": false,
+                "feedback": "Good try. ‘Sweeps’ is the present tense. We need the past."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 6 is next to the infinitive ‘sweep’. The ‘ee’ becomes ‘e’ and it ends in ‘t’, like ‘spend, spent’.",
+              "So the answer is swept: box 6 is swept."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 7 (speak)",
+            "mode": "choice",
+            "answerKey": "7. spoke",
+            "choices": [
+              {
+                "text": "spoke",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘speak’ is ‘spoke’: Yesterday I spoke."
+              },
+              {
+                "text": "speaked",
+                "correct": false,
+                "feedback": "Good try. ‘Speak’ is irregular, so we do not add ‘ed’."
+              },
+              {
+                "text": "spoken",
+                "correct": false,
+                "feedback": "Good try. We say ‘I have spoken’, but the past simple on its own is different. Think of ‘break, broke’."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 7 is next to the infinitive ‘speak’. It changes like ‘break, broke’: the ‘ea’ becomes ‘o’.",
+              "So the answer is spoke: box 7 is spoke."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "There are many irregular simple past tense verbs. Fill in the numbered boxes in the table below with the missing verbs: box 8 (write)",
+            "mode": "choice",
+            "answerKey": "8. wrote",
+            "choices": [
+              {
+                "text": "wrote",
+                "correct": true,
+                "feedback": "Yes. The past simple of ‘write’ is ‘wrote’: Yesterday I wrote."
+              },
+              {
+                "text": "writed",
+                "correct": false,
+                "feedback": "Good try. ‘Write’ is irregular, so we do not add ‘d’."
+              },
+              {
+                "text": "written",
+                "correct": false,
+                "feedback": "Good try. We say ‘I have written’, but the past simple on its own is different. Think of ‘wear, wore’ just above."
+              }
+            ],
+            "hint": "Find the infinitive just to the left of the box and say ‘Yesterday I …’ with it. These verbs are irregular, so the past does not end in ‘ed’.",
+            "solution": [
+              "The past simple tells about something that already happened: ‘Yesterday I …’.",
+              "Irregular verbs do not add ‘ed’ in the past. You have to learn each one.",
+              "Box 8 is next to the infinitive ‘write’. The ‘i’ becomes ‘o’.",
+              "So the answer is wrote: box 8 is wrote."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the story that you completed in class. If you have not completed the story in class, complete it now. Make sure that your story has the following:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "An appropriate title",
+              "Proper spelling and grammar."
+            ],
+            "ordered": true
+          },
+          {
+            "kind": "text",
+            "text": "Have a friend or relative read your story. Ask for their feedback. Then revise your story based on feedback, trying to make it even better."
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-045 Activity 1: the Word file's table has empty cells where the printed handbook (page 83) has the numbered boxes ‘3.’ (fall) and ‘4.’ (tell); the box numbers are put back so the key's answers 3 and 4 have a place.",
+      "PHL-07-045 Activity 2: the answer key has nothing for revising the story with a friend's feedback, so the step has the task and no question block.",
+      "PHL-07-045 overview: the printed handbook (page 82) says ‘steps one, two and three’, ‘because he did not go to school’ and ‘an event that makes things change’; the Word file says ‘steps two and three’, ‘because he never went to school’ and ‘an event that takes place that makes things change’. Kept as in the Word file.",
+      "PHL-07-045 Activity 2: the printed handbook says ‘revise your story based on this feedback’; the Word file has ‘based on feedback’. Kept as in the Word file."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-045",
+    "title": "Creative Writing (Continuation)",
+    "theme": "Writing",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Write short stories.",
+      "2. Make use of the simple past tense."
+    ],
+    "teachingAids": "Five Steps for Writing a Story at the end of the lesson plan",
+    "preparation": "Write the Five Steps for Writing a Story, at the end of the lesson plan, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these verbs on the board: listen, walk, look, see, know, become, lift, can, give, become, make.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to each verb on the board. Ask: What is the simple past tense of the verb? (Answer: listened, walked, looked, saw, knew, became, lifted, could, became, made)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the simple past tense of the verbs on the board correctly.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will continue writing and finish our short stories using the simple past tense.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1892",
+          "b1893",
+          "b1894",
+          "b1895",
+          "b1896"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let’s start by hearing the first paragraph of your stories from yesterday.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite one or two pupils to read their paragraphs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that yesterday they decided the lesson of the story - the moral of the story.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to tell you what the moral of their stories is going to be.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils of the 5 steps for writing a short story. Point to the steps on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1897",
+          "b1898",
+          "b1899",
+          "b1900",
+          "b1901",
+          "b1902"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now write the second and third paragraphs of your story. Say how or why the change came about. Describe the new situation. For example, at the beginning the old man could not read because he never went to school. Then a change happened. His granddaughter taught him how to read. She brought books home from school and they studied together.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check pupils understand and are doing the task. Help pupils who need it.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 8 minutes, invite one or two pupils to read their second and third paragraphs.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1903",
+          "b1904",
+          "b1905",
+          "b1906"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now, complete your stories. Say what the character or characters discovered. Do not forget to include the moral of the story. Say: Remember the peacock. He discovered that beauty is not everything. He looked beautiful but he could not fly.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check pupils understand and are doing the task. Help pupils who need it.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, tell pupils to think of a title for their story.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1907",
+          "b1908",
+          "b1909",
+          "b1910"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite a pupil to read his/her complete story. Tell pupils to start by telling the class the title of their story.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done! Now you can write a short story using the simple past.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[Steps]"
+          },
+          {
+            "kind": "do",
+            "text": "Five Steps for Writing a Story"
+          },
+          {
+            "kind": "do",
+            "text": "Step 1: Describe the situation at the beginning."
+          },
+          {
+            "kind": "do",
+            "text": "Step 2: Say how or why a change came about."
+          },
+          {
+            "kind": "do",
+            "text": "Step 3: Describe the new situation."
+          },
+          {
+            "kind": "do",
+            "text": "Step 4: Say what the character discovered."
+          },
+          {
+            "kind": "do",
+            "text": "Step 5: Include the moral of the story."
+          }
+        ],
+        "source": [
+          "b1911",
+          "b1912",
+          "b1913",
+          "b1914",
+          "b1915",
+          "b1916",
+          "b1917",
+          "b1918",
+          "b1919",
+          "b1920"
+        ]
+      }
+    ]
+  }
+}

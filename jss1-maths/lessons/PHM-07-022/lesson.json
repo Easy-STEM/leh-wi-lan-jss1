@@ -1,0 +1,771 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-022",
+  "code": "PHM-07-022",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 22,
+  "title": "Story Problems on the Basic Operations on Fractions",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-022.png",
+    "alt": "A half-full cup plus a quarter-full cup equals a cup that is three quarters full: 1/2 + 1/4 = 3/4 cup of rice."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems on addition, subtraction, multiplication and division of fractions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What story problems are",
+        "source": [
+          "b847"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Story problems are maths problems that are expressed as stories."
+          },
+          {
+            "kind": "text",
+            "text": "Take your time to read the story problems. Find the numbers, and decide which operation to use."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Key words to look for",
+        "source": [
+          "b848",
+          "b849",
+          "b850",
+          "b851",
+          "b852"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Here are some key words to look for in story problems. These will help you decide which operation to use:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Addition words: sum, total, more than, all together",
+              "Subtraction words: difference, less than, left",
+              "Multiplication words: times, each, total, all together",
+              "Division words: share, each"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Write answers with units",
+        "source": [
+          "b853"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Make sure to write your answer with units."
+          },
+          {
+            "kind": "text",
+            "text": "For example, in Solved Example 1, the unit is cups. This must be included with the answer."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b855",
+          "b856",
+          "b857",
+          "b858",
+          "b859"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sia had $\\frac{1}{2}$ cup of rice, and her sister gave her $\\frac{1}{4}$ cup more. How much rice did she have in total?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Words like ‘more’ and ‘total’ tell us to add.",
+              "Identify the 2 numbers to be added: $\\frac{1}{2}$ and $\\frac{1}{4}$. Write the problem and carry out the addition:",
+              "$\\frac{1}{2}+\\frac{1}{4}$ $=\\frac{2}{4}+\\frac{1}{4}$ (Change the denominator)",
+              "$=\\frac{2+1}{4}$ (Add)",
+              "$=\\frac{3}{4}$ cups",
+              "Sia had $\\frac{3}{4}$ cups of rice in total."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b860",
+          "b861",
+          "b862",
+          "b863"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Martin uses $\\frac{1}{4}$ of his money to buy rice, and $\\frac{1}{8}$ to buy bananas. What fraction of his money is left?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Words like ‘left’ tell us to subtract. We want to subtract the money that Martin spent from 1 whole.",
+              "Subtract $1-\\frac{1}{4}-\\frac{1}{8}$ or $1-(\\frac{1}{4}+\\frac{1}{8})$.",
+              "$1-(\\frac{1}{4}+\\frac{1}{8})$ $=1-(\\frac{2}{8}+\\frac{1}{8})$ (Change the denominator)",
+              "$=1-(\\frac{2+1}{8})$ (Add)",
+              "$=1-\\frac{3}{8}$",
+              "$=\\frac{8}{8}-\\frac{3}{8}$ (Substitute $\\frac{8}{8}=1$)",
+              "$=\\frac{8-3}{8}$ (Subtract)",
+              "$=\\frac{5}{8}$ of his money"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b864",
+          "b865",
+          "b866",
+          "b867"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Bendu wants to buy enough rice for her family’s dinner. Each member of her family eats $\\frac{1}{2}$ cup of rice, and there are 7 members of her family. How many cups should she buy?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "We need to multiply the number of people in the family (7) by the amount of rice each one of them eats ($\\frac{1}{2}$ cup). This will tell Bendu how much to buy.",
+              "$7×\\frac{1}{2}$ $=\\frac{7}{1}×\\frac{1}{2}$ (Substitute $7=\\frac{7}{1}$)",
+              "$=\\frac{7×1}{1×2}$ (Multiply)",
+              "$=\\frac{7}{2}$",
+              "Convert to a mixed fraction: $=3\\frac{1}{2}$ cups"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b868",
+          "b869",
+          "b870",
+          "b871",
+          "b872"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Three farmers harvested crops together. They harvested $\\frac{3}{4}$ kilogrammes pepper, which they will share equally among themselves. How much does each farmer get?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Divide the amount they harvested ($\\frac{3}{4}$) by the number of farmers (3) to find how much each person gets:",
+              "$\\frac{3}{4}÷3$ $=\\frac{3}{4}÷\\frac{3}{1}$ (Write 3 as a fraction)",
+              "$=\\frac{3}{4}×\\frac{1}{3}$ (Change to multiplication)",
+              "$=\\frac{1}{4}×\\frac{1}{1}$ (Cancel 3)",
+              "$=\\frac{1×1}{4×1}$",
+              "$=\\frac{1}{4}$ kilogrammes",
+              "Each farmer gets $\\frac{1}{4}$ kilogrammes of pepper."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b874"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "There are 20 books in a stack. The weight of each book is $1\\frac{3}{4}$ kg. Find the total weight of the books.",
+            "mode": "choice",
+            "answerKey": "35 kg.",
+            "choices": [
+              {
+                "text": "35 kg",
+                "correct": true,
+                "feedback": "Yes. ‘Each’ and ‘total’ tell us to multiply: $20×\\frac{7}{4}$. Cancel 4 to get 35 kg."
+              },
+              {
+                "text": "$21\\frac{3}{4}$ kg",
+                "correct": false,
+                "feedback": "Good try. You added 20 and $1\\frac{3}{4}$. The weight of each book is the same, so multiply the number of books by the weight of each book."
+              },
+              {
+                "text": "15 kg",
+                "correct": false,
+                "feedback": "Good try. You multiplied 20 by $\\frac{3}{4}$ only. Change $1\\frac{3}{4}$ to an improper fraction first."
+              }
+            ],
+            "hint": "The word \"each\" tells you to multiply. Change the mixed number to an improper fraction, then multiply it by the number of books.",
+            "solution": [
+              "Each book weighs the same, so the total weight is the number of books times the weight of one book.",
+              "Change $1\\frac{3}{4}$ to an improper fraction: $1×4=4$, and $4+3=7$, so $1\\frac{3}{4}=\\frac{7}{4}$.",
+              "Multiply: $20×\\frac{7}{4}=\\frac{20×7}{4}=\\frac{140}{4}$.",
+              "$140÷4=35$.",
+              "The total weight is 35 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b875"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "You go out for a long walk. You walk $\\frac{3}{4}$ mile and then sit down to take rest. Then you walk another $\\frac{3}{8}$ mile. How far did you walk altogether?",
+            "mode": "choice",
+            "answerKey": "$1\\frac{1}{8}$ mile",
+            "choices": [
+              {
+                "text": "$1\\frac{1}{8}$ mile",
+                "correct": true,
+                "feedback": "Yes. ‘Altogether’ tells us to add: $\\frac{6}{8}+\\frac{3}{8}=\\frac{9}{8}$, which is $1\\frac{1}{8}$ mile."
+              },
+              {
+                "text": "$\\frac{6}{12}$ mile",
+                "correct": false,
+                "feedback": "Good try. Do not add the denominators. Change $\\frac{3}{4}$ to eighths first, then add the numerators."
+              },
+              {
+                "text": "$\\frac{3}{8}$ mile",
+                "correct": false,
+                "feedback": "Good try. You subtracted. ‘Altogether’ tells us to add the two distances."
+              }
+            ],
+            "hint": "\"Altogether\" means add. Change both fractions so they have the same bottom number before you add.",
+            "solution": [
+              "\"Altogether\" tells you to add the two distances: $\\frac{3}{4}+\\frac{3}{8}$.",
+              "To add fractions, the bottom numbers must be the same. 8 is a multiple of 4, so use 8.",
+              "$\\frac{3}{4}=\\frac{3×2}{4×2}=\\frac{6}{8}$.",
+              "Now add the tops: $\\frac{6}{8}+\\frac{3}{8}=\\frac{9}{8}$.",
+              "8 goes into 9 one time, and $9-8=1$ is left over. So $\\frac{9}{8}=1\\frac{1}{8}$.",
+              "You walked $1\\frac{1}{8}$ mile. (Do not add the bottom numbers: that gives the wrong choice.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b876"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "A school wants to make a new playground in an empty field. They give the job of planning the playground to a group of pupils. The pupils decide to use $\\frac{1}{4}$ of the playground for a basketball court and $\\frac{3}{8}$ for a football field. How much of the playground is left?",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{8}$ of the field",
+            "choices": [
+              {
+                "text": "$\\frac{3}{8}$ of the field",
+                "correct": true,
+                "feedback": "Yes. ‘Left’ tells us to subtract from 1 whole: $1-(\\frac{2}{8}+\\frac{3}{8})$, which is $\\frac{8}{8}-\\frac{5}{8}=\\frac{3}{8}$."
+              },
+              {
+                "text": "$\\frac{5}{8}$ of the field",
+                "correct": false,
+                "feedback": "Good try. $\\frac{5}{8}$ is the part used. Subtract it from 1 whole to find the part that is left."
+              },
+              {
+                "text": "$\\frac{1}{8}$ of the field",
+                "correct": false,
+                "feedback": "Good try. You subtracted one part from the other. Subtract both parts from 1 whole."
+              }
+            ],
+            "hint": "The whole playground is 1. Add the parts that are used, then take that away from 1.",
+            "solution": [
+              "The whole playground is 1 whole, which is $\\frac{8}{8}$.",
+              "Add the parts that are used. Change $\\frac{1}{4}$ to eighths: $\\frac{1×2}{4×2}=\\frac{2}{8}$.",
+              "$\\frac{2}{8}+\\frac{3}{8}=\\frac{5}{8}$ is used.",
+              "Take this away from the whole: $\\frac{8}{8}-\\frac{5}{8}=\\frac{3}{8}$.",
+              "The part left is $\\frac{3}{8}$ of the field. ($\\frac{5}{8}$ is the part that is used, not the part left.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b877"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Juliet is a baker. It takes her $\\frac{1}{8}$ of a working day to make one cake. How many cakes can she bake in $2\\frac{1}{2}$ working days?",
+            "mode": "choice",
+            "answerKey": "20 cakes",
+            "choices": [
+              {
+                "text": "20 cakes",
+                "correct": true,
+                "feedback": "Yes. Divide $2\\frac{1}{2}$ by $\\frac{1}{8}$: $\\frac{5}{2}×\\frac{8}{1}$. Cancel 2 to get 20 cakes."
+              },
+              {
+                "text": "$\\frac{5}{16}$ cakes",
+                "correct": false,
+                "feedback": "Good try. You multiplied by $\\frac{1}{8}$. To find how many cakes fit in the days, divide by $\\frac{1}{8}$."
+              },
+              {
+                "text": "16 cakes",
+                "correct": false,
+                "feedback": "Good try. You left out the half day. Change $2\\frac{1}{2}$ to an improper fraction first."
+              }
+            ],
+            "hint": "To find how many small parts fit into a bigger amount, divide. Change the mixed number to an improper fraction first.",
+            "solution": [
+              "\"How many cakes\" asks how many times $\\frac{1}{8}$ fits into $2\\frac{1}{2}$, so divide: $2\\frac{1}{2}÷\\frac{1}{8}$.",
+              "Change $2\\frac{1}{2}$ to an improper fraction: $2×2=4$, and $4+1=5$, so $2\\frac{1}{2}=\\frac{5}{2}$.",
+              "Change $÷$ to $×$ and turn $\\frac{1}{8}$ upside down: $\\frac{5}{2}×\\frac{8}{1}$.",
+              "Multiply the tops: $5×8=40$. Multiply the bottoms: $2×1=2$. This gives $\\frac{40}{2}$.",
+              "$40÷2=20$.",
+              "She can bake 20 cakes."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b878"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "A boy plays football for $1\\frac{3}{4}$ hours, watches TV for $\\frac{3}{4}$ hours and then spends $1\\frac{1}{4}$ hours doing his homework. How much time does he spend altogether?",
+            "mode": "choice",
+            "answerKey": "$3\\frac{3}{4}$ hours",
+            "choices": [
+              {
+                "text": "$3\\frac{3}{4}$ hours",
+                "correct": true,
+                "feedback": "Yes. ‘Altogether’ tells us to add: $\\frac{7}{4}+\\frac{3}{4}+\\frac{5}{4}$. Add the numerators, then change to a mixed fraction: $3\\frac{3}{4}$ hours."
+              },
+              {
+                "text": "$2\\frac{3}{4}$ hours",
+                "correct": false,
+                "feedback": "Good try. Check the whole numbers. Change each mixed fraction to an improper fraction before adding."
+              },
+              {
+                "text": "$2\\frac{7}{12}$ hours",
+                "correct": false,
+                "feedback": "Good try. Do not add the denominators. The fractions already have the same denominator, so add only the numerators."
+              }
+            ],
+            "hint": "Add the whole numbers first, then add the fractions. All the fractions are quarters, so you can add their tops straight away.",
+            "solution": [
+              "\"Altogether\" means add: $1\\frac{3}{4}+\\frac{3}{4}+1\\frac{1}{4}$.",
+              "Add the whole numbers: $1+1=2$.",
+              "All the fractions have 4 at the bottom, so add the tops: $3+3+1=7$. This gives $\\frac{7}{4}$.",
+              "4 goes into 7 one time, and $7-4=3$ is left over. So $\\frac{7}{4}=1\\frac{3}{4}$.",
+              "Add this to the whole numbers: $2+1\\frac{3}{4}=3\\frac{3}{4}$.",
+              "He spends $3\\frac{3}{4}$ hours altogether."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b879"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Joseph walks $\\frac{7}{8}$ mile to school. Paul walks $\\frac{1}{2}$ mile to school. How much farther does Joseph walk than Paul?",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{8}$ of a mile",
+            "choices": [
+              {
+                "text": "$\\frac{3}{8}$ of a mile",
+                "correct": true,
+                "feedback": "Yes. ‘How much farther’ tells us to find the difference: $\\frac{7}{8}-\\frac{4}{8}=\\frac{3}{8}$ of a mile."
+              },
+              {
+                "text": "$1\\frac{3}{8}$ miles",
+                "correct": false,
+                "feedback": "Good try. You added. To find how much farther, subtract to find the difference."
+              },
+              {
+                "text": "$\\frac{6}{8}$ of a mile",
+                "correct": false,
+                "feedback": "Good try. Change $\\frac{1}{2}$ to eighths before subtracting: $\\frac{1}{2}=\\frac{4}{8}$."
+              }
+            ],
+            "hint": "\"How much farther\" means take away the smaller distance from the bigger one. Give both fractions the same bottom number first.",
+            "solution": [
+              "\"How much farther\" asks for the difference, so subtract: $\\frac{7}{8}-\\frac{1}{2}$.",
+              "To subtract fractions, the bottom numbers must be the same. Use 8.",
+              "$\\frac{1}{2}=\\frac{1×4}{2×4}=\\frac{4}{8}$.",
+              "Subtract the tops: $\\frac{7}{8}-\\frac{4}{8}=\\frac{3}{8}$.",
+              "Joseph walks $\\frac{3}{8}$ of a mile farther. ($1\\frac{3}{8}$ miles comes from adding instead of subtracting.)"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-022",
+    "title": "Story Problems on the Basic Operations on Fractions",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to solve story problems on addition, subtraction, multiplication and division of fractions."
+    ],
+    "teachingAids": "Story problems",
+    "preparation": "Write the story problems, in the Introduction to the New Material and Guided Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Solve $\\frac{2}{3}+ \\frac{7}{12}- \\frac{3}{4}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils 1 minute to solve it on their own.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1 pupil to solve the problem on the board. (Answer: $\\frac{2}{3}+ \\frac{7}{12}- \\frac{3}{4}= \\frac{8}{12}+ \\frac{7}{12}- \\frac{9}{12} = \\frac{8+7-9}{12}= \\frac{15-9}{12}= \\frac{6}{12}= \\frac{1}{2}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils of the rules for adding and subtracting fractions with different denominators if needed (find the LCM of the denominators, and change the fractions to equivalent fractions with the LCM in the denominators)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will solve story problems on addition, subtraction multiplication and division of fractions.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1007",
+          "b1008",
+          "b1009",
+          "b1010",
+          "b1011",
+          "b1012"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the story problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sia had $\\frac{1}{2}$ cup of rice, and her sister gave her $\\frac{1}{4}$ cup more. How much rice did she have in total?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil from the back of the class to read the problem out loud.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: To solve this problem, should we add, subtract, multiply, or divide?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will use addition to solve this problem. Words like more and total tell us to use addition.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the addition for this story problem on the board: $\\frac{1}{2}+\\frac{1}{4}$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain each step and solve the problem on the board as they do so. (Answer:$\\frac{1}{2}+\\frac{1}{4}= \\frac{2}{4}+\\frac{1}{4}=\\frac{2+1}{4}=\\frac{3}{4}$).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Sia has $\\frac{3}{4}$ cups of rice in total.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at another problem on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If it takes $1\\frac{3}{4}$ minutes to fry a cake, how many cakes can be fried in $10\\frac{1}{2}$ minutes?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils what this problem involves?",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share ideas for 1 minute. (Answer: This involves division of fractions; the total number of minutes ($10\\frac{1}{2}$) will be divided by the minutes required to fry one cake ($1\\frac{3}{4}$))",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write the division problem on the board: $10\\frac{1}{2}÷1\\frac{3}{4}$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the steps in solving this problem (Answers: convert the mixed numbers to improper fractions; multiply the first fraction by the reciprocal of the second fraction)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the steps the pupils describe to solve the problem on the board. (Answer: $10 \\frac{1}{2} ÷1\\frac{3}{4}= \\frac{21}{2} ÷ \\frac{7}{4}= \\frac{21}{2} × \\frac{4}{7}= \\frac{3}{1} × \\frac{2}{1}=6$ cakes)",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1013",
+          "b1014",
+          "b1015",
+          "b1016",
+          "b1017",
+          "b1018",
+          "b1019",
+          "b1020",
+          "b1021",
+          "b1022",
+          "b1023",
+          "b1024",
+          "b1025",
+          "b1026",
+          "b1027",
+          "b1028",
+          "b1029"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the 2 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Marie uses $\\frac{1}{4}$ of her money to buy rice, and $\\frac{3}{8}$ to buy palm oil. What fraction of her money is left?",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Bendu wants to buy enough rice for her family’s dinner. Each member of her family eats $\\frac{3}{4}$ cup of rice, and there are 8 members of her family. How many cups should she buy?",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions. If needed, remind them of the operation needed to solve each problem (For question (i) both fractions should be subtracted from the whole, 1. For question (ii) the fraction each family member eats should be multiplied by the 8 family members.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pairs to write their answers on the board. (Answers: (i)  1 – ($\\frac{1}{4}+ \\frac{3}{8})=1-(\\frac{2}{8}+ \\frac{3}{8})=1- \\frac{5}{8}= \\frac{8}{8}- \\frac{5}{8}= \\frac{3}{8}$;  (ii) $\\frac{3}{4}×8=\\frac{3}{4}×\\frac{8}{1}=\\frac{3×8}{4×1}=\\frac{24}{4}=6$ cups)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For question (i), Marie has $\\frac{3}{8}$ of her money left. For question (ii), Bendu should buy 6 cups of rice.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1030",
+          "b1031",
+          "b1032",
+          "b1033",
+          "b1034",
+          "b1035",
+          "b1036",
+          "b1037"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve these problems in their exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the following problems on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abu spent $\\frac{1}{3}$ of his time in bed, $\\frac{5}{24}$ of his time reading and $\\frac{1}{8}$ of his time doing research. What fraction of his time has he spent doing these 3 things?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Juliet is a tailor. It takes her $\\frac{1}{3}$ of a working day to make one school uniform. If there are $6\\frac{2}{3}$ working days left before school starts, how many school uniforms can she make?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around to supervise pupils as they work. If needed, remind them of the operation needed to solve the problem (addition is used for a, and division is used for question b).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare answers with a neighbour when they’re done.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to write the answers on the board. Other pupils should compare their answers to those on the board and make corrections where needed. (Answers: (a)  $\\frac{1}{3}+ \\frac{5}{24}+ \\frac{1}{8}= \\frac{8}{24}+ \\frac{5}{24}+ \\frac{3}{24}= \\frac{8+5+3}{24}= \\frac{16}{24}= \\frac{2}{3}$; (b) First, convert the mixed number to an improper fraction: $6\\frac{2}{3}=\\frac{6×3+2}{3}=\\frac{20}{3}$. Then solve: $\\frac{20}{3}÷\\frac{1}{3}=\\frac{20}{3}×\\frac{3}{1}=20$ school uniforms).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For question (a), Abu spent two-thirds of his time on the 3 activities. For question (b), Juliet is able to make 20 school uniforms.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1038",
+          "b1039",
+          "b1040",
+          "b1041",
+          "b1042",
+          "b1043",
+          "b1044",
+          "b1045",
+          "b1046"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we need to study about fractions?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas about the answer for 1 minute. (Example answer: It is not always possible to use whole numbers to describe quantities. It is at times necessary to use fractions. For example, I will eat $\\frac{1}{3}$of my food now and reserve the rest)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1047",
+          "b1048",
+          "b1049"
+        ]
+      }
+    ]
+  }
+}

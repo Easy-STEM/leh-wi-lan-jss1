@@ -1,0 +1,1082 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-123",
+  "code": "PHL-07-123",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 123,
+  "title": "Simple Past Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-123.png",
+    "alt": "Two verbs changed into the simple past: talk becomes talked, and the irregular go becomes went."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of this lesson, you will be able to use the simple past tense in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the simple past is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **simple past tense** is used to talk about actions that were completed at a specific time in the past."
+          },
+          {
+            "kind": "text",
+            "text": "It can be used to talk about things that happened many years ago. It can also be used to talk about something that was finished one hour ago."
+          },
+          {
+            "kind": "tip",
+            "text": "The important thing to remember when using the simple past tense is that the action must be completed."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Regular verbs: add ‘ed’",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To form the simple past add ‘ed’ to regular verbs:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "talk – talked",
+              "like – liked",
+              "work – worked"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "If the verb ends in ‘e’ just add ‘d’:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "smile – smiled",
+              "love – loved",
+              "die – died"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Irregular verbs",
+        "source": [
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are many irregular verbs in the simple past tense. These verbs do not follow the rules. You have to learn them."
+          },
+          {
+            "kind": "text",
+            "text": "Here are some examples of irregular verbs in the simple past tense:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "have – had",
+                "read – read",
+                "think – thought",
+                "make – made"
+              ],
+              [
+                "come – came",
+                "write – wrote",
+                "say – said",
+                "go – went"
+              ],
+              [
+                "take – took",
+                "see – saw",
+                "get – got",
+                "give – gave"
+              ],
+              [
+                "be (am/is) – was; (are) – were",
+                "tell – told",
+                "keep – kept",
+                "run – ran"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blank spaces with the simple past tense of the verb in brackets."
+          },
+          {
+            "kind": "text",
+            "text": "Example: He (drink) __________ milk at school.   Answer: He **drank** milk at school."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: Last year, I (go) _________ to Kenema.",
+            "mode": "choice",
+            "answerKey": "Last year, I **went** to Kenema.",
+            "choices": [
+              {
+                "text": "goed",
+                "correct": false,
+                "feedback": "Good try. ‘Go’ is an irregular verb, so it does not take ‘ed’. Look for it in the table of irregular verbs."
+              },
+              {
+                "text": "went",
+                "correct": true,
+                "feedback": "Yes. Last year, I went to Kenema."
+              },
+              {
+                "text": "gone",
+                "correct": false,
+                "feedback": "Good try. ‘Gone’ needs a helping verb (‘I have gone’). The simple past of ‘go’ is one word on its own."
+              }
+            ],
+            "hint": "‘Last year’ tells you this is the past. ‘Go’ is irregular: find it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Last year’ tells us the action was completed in the past.",
+              "‘Go’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The table gives: go – went.",
+              "So the answer is ‘went’: Last year, I went to Kenema."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: It (be) _____________ fantastic.",
+            "mode": "choice",
+            "answerKey": "It **was** fantastic.",
+            "choices": [
+              {
+                "text": "were",
+                "correct": false,
+                "feedback": "Good try. ‘Were’ goes with ‘you’, ‘we’ and ‘they’. With ‘it’ we use the other past form of ‘be’."
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ is the present. The task asks for the simple past."
+              },
+              {
+                "text": "was",
+                "correct": true,
+                "feedback": "Yes. It was fantastic."
+              }
+            ],
+            "hint": "Look for ‘be’ in the table of irregular verbs. Which of its past forms goes with ‘It’?",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The task asks for the simple past tense.",
+              "‘Be’ is an irregular verb. The table gives: be (am/is) – was.",
+              "With ‘it’, the simple past of ‘be’ is ‘was’.",
+              "So the answer is ‘was’: It was fantastic."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: John (visit) __________ lots of interesting places.",
+            "mode": "choice",
+            "answerKey": "John **visited** lots of interesting places.",
+            "choices": [
+              {
+                "text": "visited",
+                "correct": true,
+                "feedback": "Yes. John visited lots of interesting places."
+              },
+              {
+                "text": "visits",
+                "correct": false,
+                "feedback": "Good try. ‘Visits’ is the present. The task asks for the simple past, so add ‘ed’."
+              },
+              {
+                "text": "visitd",
+                "correct": false,
+                "feedback": "Good try. ‘Visit’ does not end in ‘e’, so add ‘ed’, not just ‘d’."
+              }
+            ],
+            "hint": "‘Visit’ is a regular verb. Use the rule for regular verbs from the lesson.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Visit’ is a regular verb. To form the simple past add ‘ed’ to regular verbs. If the verb ends in ‘e’ just add ‘d’.",
+              "‘Visit’ does not end in ‘e’, so add ‘ed’: visit + ed.",
+              "So the answer is ‘visited’: John visited lots of interesting places."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: In the morning we (walk)___________ in the streets of Freetown.",
+            "mode": "choice",
+            "answerKey": "In the morning we **walked** in the streets of Freetown.",
+            "choices": [
+              {
+                "text": "walks",
+                "correct": false,
+                "feedback": "Good try. ‘Walks’ is the present. The task asks for the simple past, so add ‘ed’."
+              },
+              {
+                "text": "walked",
+                "correct": true,
+                "feedback": "Yes. In the morning we walked in the streets of Freetown."
+              },
+              {
+                "text": "walk",
+                "correct": false,
+                "feedback": "Good try. ‘Walk’ is the verb as it is. Change it to the simple past."
+              }
+            ],
+            "hint": "‘Walk’ is a regular verb, like ‘talk’ in the lesson.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Walk’ is a regular verb. To form the simple past add ‘ed’ to regular verbs. If the verb ends in ‘e’ just add ‘d’.",
+              "‘Walk’ does not end in ‘e’, so add ‘ed’: walk + ed, like talk – talked.",
+              "So the answer is ‘walked’: In the morning we walked in the streets of Freetown."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: In the evening we (go) ___________ to movies.",
+            "mode": "choice",
+            "answerKey": "In the evening we **went** to movies.",
+            "choices": [
+              {
+                "text": "goed",
+                "correct": false,
+                "feedback": "Good try. ‘Go’ is an irregular verb, so it does not take ‘ed’. Look for it in the table of irregular verbs."
+              },
+              {
+                "text": "go",
+                "correct": false,
+                "feedback": "Good try. ‘Go’ is the present. The task asks for the simple past."
+              },
+              {
+                "text": "went",
+                "correct": true,
+                "feedback": "Yes. In the evening we went to movies."
+              }
+            ],
+            "hint": "‘Go’ is irregular: find it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The task asks for the simple past tense.",
+              "‘Go’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The table gives: go – went.",
+              "So the answer is ‘went’: In the evening we went to movies."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: The weather (be) ____________ strangely fine.",
+            "mode": "choice",
+            "answerKey": "The weather **was** strangely fine.",
+            "choices": [
+              {
+                "text": "was",
+                "correct": true,
+                "feedback": "Yes. The weather was strangely fine."
+              },
+              {
+                "text": "were",
+                "correct": false,
+                "feedback": "Good try. ‘Were’ goes with ‘you’, ‘we’ and ‘they’. ‘The weather’ is one thing, like ‘it’."
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ is the present. The task asks for the simple past."
+              }
+            ],
+            "hint": "‘The weather’ is one thing, like ‘it’. Which past form of ‘be’ goes with it?",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The task asks for the simple past tense.",
+              "‘Be’ is an irregular verb. The table gives: be (am/is) – was.",
+              "‘The weather’ is one thing (like ‘it’), so the simple past of ‘be’ is ‘was’.",
+              "So the answer is ‘was’: The weather was strangely fine."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: It (not rain) ____________ a lot.",
+            "mode": "choice",
+            "answerKey": "It **did not** rain a lot.",
+            "choices": [
+              {
+                "text": "not rained",
+                "correct": false,
+                "feedback": "Good try. In English we do not put ‘not’ straight before a verb. We use the helping verb ‘did’ with ‘not’."
+              },
+              {
+                "text": "did not rain",
+                "correct": true,
+                "feedback": "Yes. It did not rain a lot."
+              },
+              {
+                "text": "do not rain",
+                "correct": false,
+                "feedback": "Good try. ‘Do not’ is the present. For the past, use the past form of ‘do’."
+              }
+            ],
+            "hint": "To say ‘not’ in the simple past, use the past of the helping verb ‘do’ before ‘not’, and keep ‘rain’ as it is.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "To make a past sentence negative, we use the helping verb ‘do’ in the past, which is ‘did’, then ‘not’.",
+              "After ‘did not’, the main verb stays in its plain form: ‘rain’, not ‘rained’.",
+              "So it is ‘did not rain’: It did not rain a lot."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: We (see) _______________ some beautiful rainbows.",
+            "mode": "choice",
+            "answerKey": "We **saw** some beautiful rainbows.",
+            "choices": [
+              {
+                "text": "seed",
+                "correct": false,
+                "feedback": "Good try. ‘See’ is an irregular verb, so it does not take ‘ed’. Look for it in the table of irregular verbs."
+              },
+              {
+                "text": "seen",
+                "correct": false,
+                "feedback": "Good try. ‘Seen’ needs a helping verb (‘we have seen’). The simple past of ‘see’ is one word on its own."
+              },
+              {
+                "text": "saw",
+                "correct": true,
+                "feedback": "Yes. We saw some beautiful rainbows."
+              }
+            ],
+            "hint": "‘See’ is irregular: find it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The task asks for the simple past tense.",
+              "‘See’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The table gives: see – saw.",
+              "So the answer is ‘saw’: We saw some beautiful rainbows."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q9",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: Where (spend/ you) ___________ your last holiday?",
+            "mode": "choice",
+            "answerKey": "Where **did you spend** your last holiday?",
+            "choices": [
+              {
+                "text": "did you spend",
+                "correct": true,
+                "feedback": "Yes. Where did you spend your last holiday?"
+              },
+              {
+                "text": "you spent",
+                "correct": false,
+                "feedback": "Good try. This is a question. A past question puts the helping verb ‘did’ before ‘you’."
+              },
+              {
+                "text": "did you spent",
+                "correct": false,
+                "feedback": "Good try. After ‘did’, the verb stays in its plain form: ‘spend’, not ‘spent’."
+              }
+            ],
+            "hint": "This is a question about the past. Past questions use the helping verb ‘do’ in the past, before ‘you’. Keep the main verb plain.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "This sentence is a question. In the simple past, a question uses the helping verb ‘did’ before the subject ‘you’.",
+              "After ‘did’, the main verb stays in its plain form: ‘spend’.",
+              "So it is ‘did you spend’: Where did you spend your last holiday?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q10",
+            "prompt": "Fill in the blank spaces with the simple past tense of the verb in brackets: I (do)_______ my Mathematics homework yesterday.",
+            "mode": "choice",
+            "answerKey": "I **did** my Mathematics homework yesterday.",
+            "choices": [
+              {
+                "text": "done",
+                "correct": false,
+                "feedback": "Good try. ‘Done’ needs a helping verb (‘I have done’). The simple past of ‘do’ is one word on its own."
+              },
+              {
+                "text": "did",
+                "correct": true,
+                "feedback": "Yes. I did my Mathematics homework yesterday."
+              },
+              {
+                "text": "doed",
+                "correct": false,
+                "feedback": "Good try. ‘Do’ is an irregular verb, so it does not take ‘ed’."
+              }
+            ],
+            "hint": "‘Yesterday’ tells you this is the past. ‘Do’ is an irregular verb, so it does not add ‘ed’.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Yesterday’ tells us the action was completed in the past.",
+              "‘Do’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The simple past of ‘do’ is ‘did’.",
+              "So the answer is ‘did’: I did my Mathematics homework yesterday."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33",
+          "b34",
+          "b35",
+          "b36",
+          "b37",
+          "b38",
+          "b39"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following sentences into the past by changing the verbs into the simple past tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: She buys a book.",
+            "mode": "choice",
+            "answerKey": "She **bought** a book.",
+            "choices": [
+              {
+                "text": "She buyed a book.",
+                "correct": false,
+                "feedback": "Good try. ‘Buy’ is an irregular verb, so it does not take ‘ed’."
+              },
+              {
+                "text": "She brought a book.",
+                "correct": false,
+                "feedback": "Good try. ‘Brought’ is the past of ‘bring’. The past of ‘buy’ looks similar but has no ‘r’."
+              },
+              {
+                "text": "She bought a book.",
+                "correct": true,
+                "feedback": "Yes. She bought a book."
+              }
+            ],
+            "hint": "‘Buys’ comes from ‘buy’, an irregular verb. It does not take ‘ed’.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Buys’ comes from the verb ‘buy’.",
+              "‘Buy’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The simple past of ‘buy’ is ‘bought’ (not ‘brought’, which is the past of ‘bring’).",
+              "So the sentence is: She bought a book."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: The teacher punishes the boy.",
+            "mode": "choice",
+            "answerKey": "The teacher **punished** the boy.",
+            "choices": [
+              {
+                "text": "The teacher punished the boy.",
+                "correct": true,
+                "feedback": "Yes. The teacher punished the boy."
+              },
+              {
+                "text": "The teacher punish the boy.",
+                "correct": false,
+                "feedback": "Good try. ‘Punish’ is the plain verb, not the past. Add ‘ed’."
+              },
+              {
+                "text": "The teacher punishes the boy.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it is now (present). Change the verb into the past."
+              }
+            ],
+            "hint": "‘Punishes’ comes from ‘punish’, a regular verb. Use the rule for regular verbs.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Punishes’ comes from the verb ‘punish’.",
+              "‘Punish’ is a regular verb. To form the simple past add ‘ed’ to regular verbs. If the verb ends in ‘e’ just add ‘d’.",
+              "‘Punish’ does not end in ‘e’, so add ‘ed’: punish + ed.",
+              "So the sentence is: The teacher punished the boy."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: They know it.",
+            "mode": "choice",
+            "answerKey": "They **knew** it.",
+            "choices": [
+              {
+                "text": "They knowed it.",
+                "correct": false,
+                "feedback": "Good try. ‘Know’ is an irregular verb, so it does not take ‘ed’."
+              },
+              {
+                "text": "They knew it.",
+                "correct": true,
+                "feedback": "Yes. They knew it."
+              },
+              {
+                "text": "They known it.",
+                "correct": false,
+                "feedback": "Good try. ‘Known’ needs a helping verb (‘they have known’). The simple past is one word."
+              }
+            ],
+            "hint": "‘Know’ is irregular. Think of ‘grow’: its past is ‘grew’. ‘Know’ changes in the same way.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The verb is ‘know’.",
+              "‘Know’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The simple past of ‘know’ is ‘knew’.",
+              "So the sentence is: They knew it."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: He does not tell lies.",
+            "mode": "choice",
+            "answerKey": "He **did not tell** lies.",
+            "choices": [
+              {
+                "text": "He did not told lies.",
+                "correct": false,
+                "feedback": "Good try. After ‘did not’, the verb stays plain: ‘tell’, not ‘told’."
+              },
+              {
+                "text": "He does not told lies.",
+                "correct": false,
+                "feedback": "Good try. ‘Does’ is the present. Change ‘does’ to its past form and keep ‘tell’ plain."
+              },
+              {
+                "text": "He did not tell lies.",
+                "correct": true,
+                "feedback": "Yes. He did not tell lies."
+              }
+            ],
+            "hint": "Only the helping verb ‘does’ changes to the past. The main verb ‘tell’ stays as it is.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The verbs are ‘does not tell’. ‘Does’ is the helping verb.",
+              "In a negative sentence, only the helping verb changes to the past: ‘does’ becomes ‘did’.",
+              "After ‘did not’, the main verb stays in its plain form: ‘tell’.",
+              "So the sentence is: He did not tell lies."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: They do not wait for anybody.",
+            "mode": "choice",
+            "answerKey": "They **did not wait** for anybody.",
+            "choices": [
+              {
+                "text": "They did not wait for anybody.",
+                "correct": true,
+                "feedback": "Yes. They did not wait for anybody."
+              },
+              {
+                "text": "They did not waited for anybody.",
+                "correct": false,
+                "feedback": "Good try. After ‘did not’, the verb stays plain: ‘wait’, not ‘waited’."
+              },
+              {
+                "text": "They do not waited for anybody.",
+                "correct": false,
+                "feedback": "Good try. ‘Do’ is the present. Change ‘do’ to its past form and keep ‘wait’ plain."
+              }
+            ],
+            "hint": "Only the helping verb ‘do’ changes to the past. The main verb ‘wait’ stays as it is.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The verbs are ‘do not wait’. ‘Do’ is the helping verb.",
+              "In a negative sentence, only the helping verb changes to the past: ‘do’ becomes ‘did’.",
+              "After ‘did not’, the main verb stays in its plain form: ‘wait’.",
+              "So the sentence is: They did not wait for anybody."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: Who teaches you English?",
+            "mode": "choice",
+            "answerKey": "Who **taught** you English?",
+            "choices": [
+              {
+                "text": "Who teached you English?",
+                "correct": false,
+                "feedback": "Good try. ‘Teach’ is an irregular verb, so it does not take ‘ed’."
+              },
+              {
+                "text": "Who taught you English?",
+                "correct": true,
+                "feedback": "Yes. Who taught you English?"
+              },
+              {
+                "text": "Who thought you English?",
+                "correct": false,
+                "feedback": "Good try. ‘Thought’ is the past of ‘think’. The past of ‘teach’ sounds similar but is spelt differently."
+              }
+            ],
+            "hint": "‘Teaches’ comes from ‘teach’, an irregular verb. Its past rhymes with ‘caught’.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Teaches’ comes from the verb ‘teach’.",
+              "‘Teach’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The simple past of ‘teach’ is ‘taught’ (not ‘thought’, the past of ‘think’).",
+              "So the sentence is: Who taught you English?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: They invite us to their party.",
+            "mode": "choice",
+            "answerKey": "They **invited** us to their party.",
+            "choices": [
+              {
+                "text": "They invite us to their party.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it is now (present). Change the verb into the past."
+              },
+              {
+                "text": "They inviteed us to their party.",
+                "correct": false,
+                "feedback": "Good try. ‘Invite’ ends in ‘e’, so just add ‘d’."
+              },
+              {
+                "text": "They invited us to their party.",
+                "correct": true,
+                "feedback": "Yes. They invited us to their party."
+              }
+            ],
+            "hint": "‘Invite’ is a regular verb that ends in ‘e’. Look at how the lesson changes ‘smile’ and ‘love’.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The verb is ‘invite’.",
+              "‘Invite’ is a regular verb. To form the simple past add ‘ed’ to regular verbs. If the verb ends in ‘e’ just add ‘d’.",
+              "‘Invite’ ends in ‘e’, so just add ‘d’: invite + d, like smile – smiled.",
+              "So the sentence is: They invited us to their party."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q8",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: His manners disgust me.",
+            "mode": "choice",
+            "answerKey": "His manners **disgusted** me.",
+            "choices": [
+              {
+                "text": "His manners disgusted me.",
+                "correct": true,
+                "feedback": "Yes. His manners disgusted me."
+              },
+              {
+                "text": "His manners disgust me.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it is now (present). Change the verb into the past."
+              },
+              {
+                "text": "His manners disgustted me.",
+                "correct": false,
+                "feedback": "Good try. Just add ‘ed’ to ‘disgust’; do not double the ‘t’."
+              }
+            ],
+            "hint": "‘Disgust’ is a regular verb. Use the rule for regular verbs.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "The verb is ‘disgust’.",
+              "‘Disgust’ is a regular verb. To form the simple past add ‘ed’ to regular verbs. If the verb ends in ‘e’ just add ‘d’.",
+              "‘Disgust’ does not end in ‘e’, so add ‘ed’: disgust + ed.",
+              "So the sentence is: His manners disgusted me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q9",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: She sings a lovely song .",
+            "mode": "choice",
+            "answerKey": "She **sang** a lovely song.",
+            "choices": [
+              {
+                "text": "She singed a lovely song.",
+                "correct": false,
+                "feedback": "Good try. ‘Sing’ is an irregular verb, so it does not take ‘ed’."
+              },
+              {
+                "text": "She sang a lovely song.",
+                "correct": true,
+                "feedback": "Yes. She sang a lovely song."
+              },
+              {
+                "text": "She sung a lovely song.",
+                "correct": false,
+                "feedback": "Good try. ‘Sung’ needs a helping verb (‘she has sung’). The simple past is different."
+              }
+            ],
+            "hint": "‘Sings’ comes from ‘sing’, an irregular verb. Its past form changes just one vowel letter.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Sings’ comes from the verb ‘sing’.",
+              "‘Sing’ is an irregular verb. Irregular verbs do not follow the rules: you have to learn them.",
+              "The simple past of ‘sing’ is ‘sang’ (‘sung’ is used after ‘has’ or ‘have’).",
+              "So the sentence is: She sang a lovely song."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q10",
+            "prompt": "Change the following sentences into the past by changing the verbs into the simple past tense: It is time to start.",
+            "mode": "choice",
+            "answerKey": "It **was** time to start.",
+            "choices": [
+              {
+                "text": "It were time to start.",
+                "correct": false,
+                "feedback": "Good try. ‘Were’ goes with ‘you’, ‘we’ and ‘they’. With ‘it’ we use the other past form."
+              },
+              {
+                "text": "It is time to start.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it is now (present). Change the verb into the past."
+              },
+              {
+                "text": "It was time to start.",
+                "correct": true,
+                "feedback": "Yes. It was time to start."
+              }
+            ],
+            "hint": "‘Is’ is a form of ‘be’. Look for ‘be’ in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "‘Is’ is a form of the verb ‘be’.",
+              "‘Be’ is an irregular verb. The table gives: be (am/is) – was.",
+              "With ‘it’, the simple past of ‘be’ is ‘was’.",
+              "So the sentence is: It was time to start."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b41"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Write five of your own questions using the simple past tense.",
+            "mode": "self-check",
+            "answerKey": "1. **Did** Susan **go** to England by plane?\n2. **Were** the children at home last weekend?\n3. When **did** you **design** this wonderful skirt?\n4. **Did** mother **crash** into the car?\n5. **Did** you **phone** your aunt last week?",
+            "hint": "Start each question with ‘Did’ or ‘Were’ and add a time in the past, such as ‘last week’ or ‘yesterday’.",
+            "solution": [
+              "The simple past tense is used to talk about actions that were completed at a specific time in the past.",
+              "To ask a question in the simple past, put ‘Did’ before the subject and keep the main verb plain: ‘Did you go …?’",
+              "With the verb ‘be’, put ‘Was’ or ‘Were’ first: ‘Were the children …?’",
+              "Add a time in the past (yesterday, last week) and end with a question mark.",
+              "Write five questions. Yours will be different. The key’s examples include: ‘Did Susan go to England by plane?’ ‘Were the children at home last weekend?’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-123 Activity 1 Q1: ‘Last year, I go _____ to Kenema.’ should be ‘Last year, I (go) _____ to Kenema.’: the brackets round the verb are missing. Corrected in Sensebod.",
+      "PHL-07-123 Activity 1 Q7 and Q9 and Activity 2 Q4 and Q5 need ‘did’ (did not rain, did you spend, did not tell), which the lesson does not teach; the solutions explain it.",
+      "PHL-07-123 Activity 2 Q9: the source has a space before the full stop (‘a lovely song .’). Kept as in the Word file.",
+      "PHL-07-123 Activity 3 asks for questions; the key's examples are questions, so the activity matches, though the lesson does not show how to make past questions.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars.",
+      "PHL-07-123 irregular verbs table: the handbook says ‘be (am/are) – was’, which is wrong for ‘are’ (‘are’ becomes ‘were’); it should be ‘be (am/is) – was; (are) – were’. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-123",
+    "title": "Simple Past Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to use the simple past tense in sentences."
+    ],
+    "teachingAids": "Table at the end of the lesson plan",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: When was the last time you went to a wedding? Did you have a good time? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we are talking about a wedding that happened in the past, we use the simple past tense. Today we are going to learn more about the simple past tense.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b738",
+          "b739",
+          "b740"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: If you want to tell your friend about a wedding you went to, what topics will you talk about? What is important information about a wedding? (Example answers: people, clothes, food, entertainment, church/mosque) Write some pupils’ answers on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use pupils’ answers as headings in a table. For example:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "people",
+                "clothes",
+                "food",
+                "entertainment",
+                "church/mosque"
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What verbs can we use to talk about these topics? How can we talk about these topics? Listen to pupils’ answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to give you different verbs for each topic. (Example answers can be found in the table at the end of the lesson plan.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember, we are talking about an event that happened at a specific time in the past so we will use the simple past tense.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you help me put these verbs into the simple past? Listen to pupils’ answers and write them in the table correctly. (Example answers can be found in the table at the end of the lesson plan.)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table in their exercise books.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b741",
+          "b742",
+          "b743",
+          "b744",
+          "b745",
+          "b746",
+          "b747",
+          "b748",
+          "b749"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to discuss a wedding that they went to in the past. Have pupils ask each other questions about the wedding.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils how to ask and answer questions using the simple past tense. Say: If I want to ask about clothing I can say, ‘Did you wear something nice? What did you wear?’ Say: The answer could be, ‘Yes, I did. I wore a red dress.’",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to ask and answer questions about a wedding using the verbs on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b750",
+          "b751",
+          "b752",
+          "b753",
+          "b754"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now, I want you to write 5 sentences about the wedding you went to.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write using the simple past tense and the verbs in the list.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to check that pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their sentences.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b755",
+          "b756",
+          "b757",
+          "b758",
+          "b759"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to read out their sentences to the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which tense should we use to talk about an event that happened in the past? (Answer: simple past tense)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "people",
+                "clothes",
+                "food",
+                "entertainment",
+                "church/mosque"
+              ],
+              [
+                "come - came\nenjoy - enjoyed\ntalk - talked\ngreet - greeted\nleave - left",
+                "wear - wore\nput on – put on\nhave - had\nlook - looked",
+                "cook - cooked\neat - ate\nserve - served\nchop - chopped\nboil - boiled\nroast - roasted",
+                "play - played\nsing - sang\ndance - danced",
+                "sing - sang\nlisten - listened\nspeak - spoke\npraise - praised\npray -prayed"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b760",
+          "b761",
+          "b762",
+          "b763",
+          "b764"
+        ]
+      }
+    ]
+  }
+}

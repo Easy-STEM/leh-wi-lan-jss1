@@ -1,0 +1,678 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-130",
+  "code": "PHM-07-130",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 130,
+  "title": "Creating Line Graphs",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-130.png",
+    "alt": "A line graph of temperature over 6 days, with points at 17, 19, 18, 16, 21 and 23 °C joined by straight lines."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to display collected data in a line graph."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a line graph is",
+        "source": [
+          "b945"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn to display collected data in another type of chart, called a line graph."
+          },
+          {
+            "kind": "text",
+            "text": "To draw a line graph, you need a collection of data that has changed over time."
+          },
+          {
+            "kind": "text",
+            "text": "A line graph is a graph that uses points connected by a line to show how something changes in value as time goes by."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The axes of a line graph",
+        "source": [
+          "b946"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a line graph, the $x$-axis is time. It can be measured in any unit of time, including minutes, hours, days, weeks, months, or years."
+          },
+          {
+            "kind": "text",
+            "text": "The $y$-axis shows the quantity of something that changes over time."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b948",
+          "b949",
+          "b950",
+          "b951",
+          "b952",
+          "b953",
+          "b954",
+          "b955"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mariama wants to show how much weight her dog Billy has gained from when he was a puppy to when he was fully grown. Here is the data she collected on her notepad:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Months",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7",
+                "8",
+                "9"
+              ],
+              [
+                "Weight in lbs",
+                "10",
+                "15",
+                "20",
+                "25",
+                "30",
+                "35",
+                "40",
+                "45",
+                "50"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Display the data in a line graph."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Like other graphs, line graphs need two axes, one vertical ($y$-axis), and one horizontal ($x$-axis).",
+              "In this case, the $x$-axis is the time in months. Each number in the “Months” row of the table should be on the $x$-axis.",
+              "The $y$-axis represents the range of Billy’s weight in pounds.",
+              "The dog’s lowest weight was 10 lbs and his highest weight was 50 lbs.",
+              "We will make our $y$-axis range from 0 to 60 lbs to cover all of its weight. You may count by 5s or 10s on the $y$-axis.",
+              "Plot each point from the table. Connect each point to the next one with a straight line. You may use a ruler or straight edge.",
+              "Make sure your line graph has a title, and each axis is labeled."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-130-billys-weight.png",
+            "alt": "Line graph titled Billy's Weight: months 1 to 9 across the bottom, weight in pounds 0 to 60 up the side, points from 10 to 50 joined by a straight line, with dashed lines down to the x-axis"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b956",
+          "b957",
+          "b958",
+          "b959",
+          "b960"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa’s parents measured her height each year on her birthday. Her height for 7 years is given in the table below, in centimetres. Draw a line graph for the data."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Age (years)",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              [
+                "Height (cm)",
+                "70",
+                "85",
+                "95",
+                "100",
+                "110",
+                "115",
+                "120"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Draw the two axes. The $x$-axis is age in years, and the $y$-axis is height in centimetres.",
+              "Plot each point from the table. Connect each point to the next with a straight line."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-130-hawas-height.png",
+            "alt": "Line graph titled Hawa's Height: age 1 to 7 years across the bottom, height 60 to 130 cm up the side, points 70, 85, 95, 100, 110, 115, 120 joined by a line"
+          },
+          {
+            "kind": "tip",
+            "text": "Note that it is not necessary to draw lines from the axes to each point. However, you may draw the lines (as in Solved Example 1) with a straight edge. This can help you plot the points accurately."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b962",
+          "b963"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Day",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6"
+              ],
+              [
+                "Temperature (C)",
+                "17",
+                "19",
+                "18",
+                "16",
+                "21",
+                "23"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "The table above shows daily temperatures for London, recorded for 6 days in degrees Celsius. Display the data in a line graph with a $y$-axis ranging from 15 to 25 degrees.",
+            "mode": "self-check",
+            "answerKey": "Temperatures in London:",
+            "hint": "Put the days along the bottom and the temperature up the side, starting at 15. Plot one point for each day, then join the points in order with a ruler.",
+            "solution": [
+              "A line graph shows how something changes over time. Time goes on the $x$-axis, across the bottom.",
+              "Draw the $x$-axis and label it 'Day'. Mark the days 1, 2, 3, 4, 5 and 6.",
+              "Draw the $y$-axis and label it 'Temperature (C)'. Number it from 15 to 25, counting by 1s.",
+              "Plot one point for each day: day 1 at 17, day 2 at 19, day 3 at 18, day 4 at 16, day 5 at 21, day 6 at 23.",
+              "Join each point to the next one with a straight line, using a ruler.",
+              "Write the title “Temperatures in London” above your line graph."
+            ],
+            "answerPictures": [
+              "answers-t3/phm07-130-london-temperatures.png"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b964",
+          "b965"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mustapha sells rice in his shop. He keeps track of the amount of rice he sells each day, in kilogrammes. This helps him to know when to buy more rice for his shop."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Day",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5",
+                "6",
+                "7"
+              ],
+              [
+                "Rice sold (kg)",
+                "3",
+                "4",
+                "2.5",
+                "3.5",
+                "5",
+                "5.5",
+                "3"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The amount of rice he sold each day for one week is in the table above. Display the data in a line graph.",
+            "mode": "self-check",
+            "answerKey": "Rice sold by Mustapha:",
+            "hint": "Days go on the bottom axis and kilogrammes up the side. Some amounts are halves, like 2.5, so count up the side in steps of 0.5 or put each half way between two whole numbers.",
+            "solution": [
+              "A line graph shows how something changes over time. Time goes on the $x$-axis, across the bottom.",
+              "Draw the $x$-axis and label it 'Day'. Mark the days 1 to 7.",
+              "Draw the $y$-axis and label it 'Rice sold (kg)'. The largest amount is 5.5, so number it from 0 to 6.",
+              "Count by 0.5 on the $y$-axis, or put 2.5, 3.5 and 5.5 half way between the whole numbers.",
+              "Plot the points: day 1 at 3, day 2 at 4, day 3 at 2.5, day 4 at 3.5, day 5 at 5, day 6 at 5.5, day 7 at 3.",
+              "Join each point to the next one with a straight line, using a ruler.",
+              "Write the title “Rice sold by Mustapha” above your line graph."
+            ],
+            "answerPictures": [
+              "answers-t3/phm07-130-rice-sold.png"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b966",
+          "b967"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Day",
+                "1",
+                "2",
+                "3",
+                "4",
+                "5"
+              ],
+              [
+                "Leones (Le)",
+                "4,000.00",
+                "2,000.00",
+                "1,000.00",
+                "6,000.00",
+                "5,000.00"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Fatu travels each day for her job. She kept track of the money she spent on transportation this week. Display the data above in a line graph.",
+            "mode": "self-check",
+            "answerKey": "Money spent by Fatu on transportation:",
+            "hint": "Put the days along the bottom and the money up the side. The amounts are whole thousands of leones, so count up the side in steps of Le 1,000.00.",
+            "solution": [
+              "A line graph shows how something changes over time. Time goes on the $x$-axis, across the bottom.",
+              "Draw the $x$-axis and label it 'Day'. Mark the days 1 to 5.",
+              "Draw the $y$-axis and label it 'Leones (Le)'. The largest amount is Le 6,000.00, so number it from 0 to 6,000 in steps of 1,000.",
+              "Plot the points: day 1 at Le 4,000.00, day 2 at Le 2,000.00, day 3 at Le 1,000.00, day 4 at Le 6,000.00, day 5 at Le 5,000.00.",
+              "Join each point to the next one with a straight line, using a ruler.",
+              "Write the title “Money spent by Fatu on transportation” above your line graph."
+            ],
+            "answerPictures": [
+              "answers-t3/phm07-130-fatu-transport.png"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-130 Examples 1-2: the handbook's line graphs \"Billy's Weight\" and \"Hawa's Height\" were Word charts missing from the source; redrawn from the printed page (pupil-t3 page 71) as redraws/pupil-t3/phm07-130-billys-weight and phm07-130-hawas-height.",
+      "PHM-07-130 Practice 1-3: the answer key gives only the graph titles (\"Temperatures in London:\", \"Rice sold by Mustapha:\", \"Money spent by Fatu on transportation:\"); the answer graphs were Word charts missing from answers.json, so they were drawn from the lesson tables (redraws/answers-t3/phm07-130-*) and shown as answerPictures. The answerKey keeps the handbook's title."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-130",
+    "title": "Creating Line Graphs",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to display collected data in a line graph."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Graphs",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they can name some types of graphs.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to discuss and come out with their answers. (Example: bar graph, line graph, circle graph).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is a graph?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to come with their definitions. (Example answer: A graph is a picture that shows information.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A graph can make information easy to understand without using words.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to learn how to display collected data in a line graph.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1284",
+          "b1285",
+          "b1286",
+          "b1287",
+          "b1288",
+          "b1289",
+          "b1290",
+          "b1291"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: To draw a line graph, you need a collection of data that has changed over time.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A line graph is a graph that uses points connected by a line to show how something changes in value as time goes.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the question on the board: Mariama wants to know how much weight her dog Billy has gained from when he was a puppy to when he was fully grown.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Here is the data she collected on her notepad:"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Together, we are going to display this data in a line graph.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the lines for the $x$- and $y$-axis.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which values should we put on the $x$-axis? (Answer: Months)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil which values should be on the $y$-axis? (Answer: Weight in lbs)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Like other graphs, line graphs need two axes, one vertical ($y$-axis), and one horizontal",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "($x$-axis)."
+          },
+          {
+            "kind": "say",
+            "text": "Say: The vertical axis represents the range of weight in pounds. The dog’s lowest weight was 10 lbs. and his highest weight was 50 lbs. We will make our $y$-axis range from 0 to 60 lbs. to cover all of his weight.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The horizontal axis represents the months when weight in pounds was calculated.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Plot the line graph on the board with the participation of pupils:",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Clear any misconceptions. For example, you may need to explain why some of the points are plotted between the lines for weight. Explain that 15 lbs. is halfway between 10 and 20 lbs. That is why we plot the point for month 2 between the 10 line and 20 line.",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1292",
+          "b1293",
+          "b1294",
+          "b1295",
+          "b1296",
+          "b1297",
+          "b1298",
+          "b1299",
+          "b1300",
+          "b1301",
+          "b1302",
+          "b1303",
+          "b1304",
+          "b1305",
+          "b1306"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the question on the board: When Muriel was born, her parents planted a tree in the back yard. Here is how tall the tree was in each of the next 8 years.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work with your partner to display the data on a line graph.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions. If they find it difficult, draw the axes on the board and help them find a good scale (tell them they can count in 2s on the",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "y-axis)."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a few different groups to come to the board. Give them each a different task on the same graph until it is complete. For example: draw the $x$ and $y$-axis, label the axes, plot the points, and draw the line.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1307",
+          "b1308",
+          "b1309",
+          "b1310",
+          "b1311",
+          "b1312",
+          "b1313"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board:\nThe table below shows daily temperatures for Freetown City, recorded for 6 days in degrees Celsius. Display the data in a line graph with a $y$-axis ranging from 24 to 33",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Temperature in Freetown City"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work independently to display the data on a line graph.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they do not need to start the $y$-axis at 0. They can start it at any convenient number, as long as the number they start from is less than the lowest $y$-axis value to be plotted.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils’ understanding as they work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Turn to your neighbour and share for 2 minutes.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come to the board to present their answers (1 to draw the axis and scale and the other to plot and draw the line).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          }
+        ],
+        "source": [
+          "b1314",
+          "b1315",
+          "b1316",
+          "b1317",
+          "b1318",
+          "b1319",
+          "b1320",
+          "b1321",
+          "b1322"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a graph? (Example answer: A picture that shows information).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is a line graph? (Example answer: A graph that uses points connected to lines to show how something changes over time).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each state 1 important purpose of line graphs (Example answers: (a) it makes information easy to understand without using words. (b) It allows a person to visually see how something changes).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is a line graph the same as a bar graph? (Answer: ‘No’: Bar graph shows bars and line graph shows lines).",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1323",
+          "b1324",
+          "b1325",
+          "b1326",
+          "b1327"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,706 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-128",
+  "code": "PHM-07-128",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 128,
+  "title": "Creating Bar Charts",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-128.png",
+    "alt": "A bar chart of pupils on the football team: JSS 1 has 8, JSS 2 has 6 and JSS 3 has 9."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to display collected data in a bar chart."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The frequency table",
+        "source": [
+          "b868"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on drawing bar charts based on data."
+          },
+          {
+            "kind": "text",
+            "text": "The data is given in a table similar to the tables you created in the previous lesson. This is called a frequency table."
+          },
+          {
+            "kind": "text",
+            "text": "The numbers in the table give the frequency, or quantity, of each item."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a bar chart shows",
+        "source": [
+          "b869"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a bar chart, the height of each bar tells the frequency."
+          },
+          {
+            "kind": "text",
+            "text": "Bar charts are used to compare different quantities."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b871",
+          "b872",
+          "b873",
+          "b874",
+          "b875",
+          "b876"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A teacher surveyed a class to learn the favourite fruits of the class members. The result of the survey is shown in the frequency table below. Draw a bar chart for the data."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Favourite Fruits"
+              ],
+              [
+                "Fruit",
+                "Frequency"
+              ],
+              [
+                "Mango",
+                "10"
+              ],
+              [
+                "Pawpaw",
+                "12"
+              ],
+              [
+                "Orange",
+                "3"
+              ],
+              [
+                "Banana",
+                "16"
+              ],
+              [
+                "Pineapple",
+                "8"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Each row on the table is 1 bar on the chart.",
+              "Draw the axes. The ‘Frequency’ axis should extend to at least 16. The ‘Fruit’ axis should have the 5 fruits.",
+              "Draw the bars. The height of each bar is given in the frequency table."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image44.png",
+            "alt": "Bar chart titled Pupils' Favourite Fruits: Mango 10, Pawpaw 12, Orange 3, Banana 16, Pineapple 8"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b877",
+          "b878",
+          "b879",
+          "b880",
+          "b881",
+          "b882",
+          "b883"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below shows the number of JSS pupils that play football on the school team. Using the grid below, draw a bar chart to present the data."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Level",
+                "JSS 1",
+                "JSS 2",
+                "JSS 3"
+              ],
+              [
+                "No. of Pupils",
+                "8",
+                "6",
+                "9"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image45.png",
+            "alt": "An empty square grid"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "This frequency table is drawn horizontally. It is the same as a frequency table drawn vertically.",
+              "In this case, each column gives information for a bar on the chart.",
+              "In this case, you are given a grid for the bar chart.",
+              "Draw the axes on it, and label each bar with the correct JSS level."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image46.png",
+            "alt": "Bar chart on the grid with bars for JSS 1, JSS 2 and JSS 3"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b885",
+          "b886"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Job",
+                "No."
+              ],
+              [
+                "Farmers",
+                "8"
+              ],
+              [
+                "Traders",
+                "2"
+              ],
+              [
+                "Health workers",
+                "3"
+              ],
+              [
+                "Teachers",
+                "5"
+              ],
+              [
+                "Other",
+                "4"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "The table above is the result of a survey conducted by an NGO on the jobs worked by adults in a community in Kailahun district. Draw a bar chart to show the information.",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image25.png]",
+            "answerPictures": [
+              "answers-t3/image25.png"
+            ],
+            "hint": "Make one bar for each job. The biggest number in the table tells you how high the Frequency axis must go. Leave a gap between the bars.",
+            "solution": [
+              "In a bar chart, each row of the table becomes one bar. The height of the bar is the frequency, the number in the table.",
+              "Draw two axes. Label the side axis 'Frequency' and the bottom axis 'Job'.",
+              "The largest number is 8, so number the Frequency axis from 0 to at least 8, counting by 1s.",
+              "Write the 5 jobs along the bottom with a gap between them: Farmers, Traders, Health workers, Teachers, Other.",
+              "Draw the bars: Farmers up to 8, Traders up to 2, Health workers up to 3, Teachers up to 5, Other up to 4.",
+              "Give the chart a title, such as 'Jobs of Adults'.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b887",
+          "b888",
+          "b889"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Marks (%)",
+                "40",
+                "45",
+                "50",
+                "55",
+                "60",
+                "65",
+                "70",
+                "75",
+                "80",
+                "85"
+              ],
+              [
+                "No. of Pupils",
+                "1",
+                "2",
+                "4",
+                "3",
+                "0",
+                "2",
+                "5",
+                "8",
+                "1",
+                "2"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image47.png",
+            "alt": "An empty grid for the bar chart"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The table above shows the marks of pupils who took a test. No pupil scored lower than 40% or higher than 85%. Draw a bar chart for the information using the grid above.",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image26.png]",
+            "answerPictures": [
+              "answers-t3/image26.png"
+            ],
+            "hint": "Put the marks along the bottom, from 40% to 85%, and the number of pupils up the side. A frequency of 0 means no bar at that mark.",
+            "solution": [
+              "In a bar chart, each column of the table becomes one bar. Its height is the number of pupils.",
+              "Draw two axes on the grid. Label the side axis 'Frequency' and the bottom axis 'Marks'.",
+              "The largest number of pupils is 8, so number the Frequency axis from 0 to at least 8.",
+              "Write the marks along the bottom in order: 40%, 45%, 50% and so on up to 85%.",
+              "Draw the bars: 40% to 1, 45% to 2, 50% to 4, 55% to 3, 65% to 2, 70% to 5, 75% to 8, 80% to 1, 85% to 2.",
+              "At 60% the frequency is 0, so leave a space with no bar there.",
+              "Give the chart a title, such as 'Marks of Pupils on a Test'.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-128 Example 1: the source has the picture pupil-t3/image44.png (the finished bar chart) joined to the word \"Solution\"; it is shown after the solution steps.",
+      "PHM-07-128 Practice 1-2: the answer key answers are pictures, so each answerKey is copied as \"See below:\" followed by the picture as [img:answers-t3/...]. The app must show that picture when the answer is revealed.",
+      "PHM-07-128 Example 1: the handbook says \"The result of the survey is show in the frequency table\"; it should be \"is shown in\". Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-128",
+    "title": "Creating Bar Charts",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to display collected data in a bar chart."
+    ],
+    "teachingAids": "Tally table",
+    "preparation": "1. Draw the table, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils open-ended questions.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to share their ideas before arriving at the answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What did we learn yesterday? (Example: How to organise collected data in a table).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the statistical term for information that we collect in numbers? (Data).",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many column we treated in the table from our last lesson? (Three)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What are some examples of the columns we had in our tables? (Examples: scores, tally marks, total number of pupils).",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to display collected data in a bar chart.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1199",
+          "b1200",
+          "b1201",
+          "b1202",
+          "b1203",
+          "b1204",
+          "b1205",
+          "b1206"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 11,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The grades of pupils in an exam are: B, C, A, B, A, D, F, E, C, C, A, B, B, E, B."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write all the grades in a list by alphabetic order.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: A, A, A, B, B, B, B, B, C, C, C, D, E, E, F)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The grades are in a list even though most of them appear more than once.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can put the result in a table. Another term for this type of table is ‘frequency table.’ Frequency here means the number of times a grade appears (or something happens).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the table on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Grade",
+                "Tally",
+                "Total"
+              ],
+              [
+                "A",
+                "",
+                ""
+              ],
+              [
+                "B",
+                "",
+                ""
+              ],
+              [
+                "C",
+                "",
+                ""
+              ],
+              [
+                "D",
+                "",
+                ""
+              ],
+              [
+                "E",
+                "",
+                ""
+              ],
+              [
+                "F",
+                "",
+                ""
+              ],
+              [
+                "TOTAL",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come to the board to help tally each letter grade. Ask different pupils to count the tally marks for each letter grade and write the total number for each in the third column. Ask another pupil to find the total number of all pupils (15) and write this number in the last row.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The number of tally marks gives the total, which is what we call frequency. We are now going to put the frequency table into a bar chart.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A bar chart has rectangular bars of equal width. The height of the bars are equal to the number of items beings represented.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the empty bar chart on the board, label and show pupils the x-axis, y-axis, title, and labels:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say:  Now we will draw a bar to show the number of pupils who received each grade. The bars are separated by equal gaps.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the bar chart for pupils:",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1207",
+          "b1208",
+          "b1209",
+          "b1210",
+          "b1211",
+          "b1212",
+          "b1213",
+          "b1214",
+          "b1215",
+          "b1216",
+          "b1217",
+          "b1218",
+          "b1219",
+          "b1220",
+          "b1221"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: The following are the goals scored by a football team in one season:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "3, 2, 0, 1, 5, 3, 2, 1, 2."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to sit in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Organise and display the scores in a frequency table. Then draw a bar chart for the frequency table.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check pupils as they work. Clear any misconceptions. For example, draw the empty frequency table and bar chart if needed.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and present their answer.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Goals",
+                "Frequency"
+              ],
+              [
+                "0",
+                "1"
+              ],
+              [
+                "1",
+                "2"
+              ],
+              [
+                "2",
+                "3"
+              ],
+              [
+                "3",
+                "2"
+              ],
+              [
+                "4",
+                "0"
+              ],
+              [
+                "5",
+                "1"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1222",
+          "b1223",
+          "b1224",
+          "b1225",
+          "b1226",
+          "b1227",
+          "b1228",
+          "b1229",
+          "b1230"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: The following are sizes of shoes worn by 20 pupils: 7, 9, 6, 10, 8, 8, 9, 11, 8, 7, 9, 6, 8, 10, 9, 8, 7, 7, 8, 9.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw this table on the board →",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Copy and complete the table. Work independently to draw a bar chart showing the frequency of shoe size.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are working.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to stand and read out the values for the frequency column. Ask another pupil to present on the board his/her bar chart.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          }
+        ],
+        "source": [
+          "b1231",
+          "b1232",
+          "b1233",
+          "b1234",
+          "b1235",
+          "b1236",
+          "b1237"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answers of the following questions in their own words:",
+            "label": "1.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "What is the meaning of frequency?",
+            "label": "a.",
+            "level": 4
+          },
+          {
+            "kind": "do",
+            "text": "(Example answer: The number of times an item or something appears or happens)."
+          },
+          {
+            "kind": "do",
+            "text": "What is a bar chart? (Example answer: A chart with rectangular bars of equal width that holds statistical information)",
+            "label": "b.",
+            "level": 4
+          },
+          {
+            "kind": "do",
+            "text": "What are the parts of a bar chart? (Example answers: $x$-axis, y-axis, title, labels and bars.)",
+            "label": "c.",
+            "level": 4
+          }
+        ],
+        "source": [
+          "b1238",
+          "b1239",
+          "b1240",
+          "b1241",
+          "b1242",
+          "b1243"
+        ]
+      }
+    ]
+  }
+}

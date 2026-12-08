@@ -1,0 +1,1268 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-108",
+  "code": "PHL-07-108",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 108,
+  "title": "Present Perfect Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-108.png",
+    "alt": "The pattern have or has plus past participle, with arrows to the example We have lived in Bo."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define the present perfect tense.",
+      "2. Identify the present perfect tense in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The present perfect tense",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **present perfect tense** is used to talk about actions that were done in the past and are still connected to the present."
+          },
+          {
+            "kind": "text",
+            "text": "The present perfect tense uses the present tense of the helping verb ‘to have’ with a past participle (have/has + past participle)."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Examples: I have washed, you have washed, he has washed, she has washed, we have washed, they have washed"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Uses (1 and 2)",
+        "source": [
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Here are some of the different uses of the present perfect tense:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "To talk about actions that began in the past and continue to the present"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Example: We have lived in Bo since 2009. (and we still do)"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "To talk about past actions where the time is not specific or important"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Example: I have been to Liberia three times."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Uses (3 and 4)",
+        "source": [
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "To talk about repeated past actions where the time is not specific or important"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Example: I have walked to school every day this year."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "To talk about an action that has recently been completed (usually with the word ‘just’)"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Example: We have just left the house."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 5)",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the verb in brackets in present perfect tense."
+          },
+          {
+            "kind": "text",
+            "text": "Example: Michael (not/work) ________ today. Answer: Michael **has not worked** today."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: We (buy) ________ a new watch.",
+            "mode": "choice",
+            "answerKey": "We **have bought** a new watch.",
+            "choices": [
+              {
+                "text": "have bought",
+                "correct": true,
+                "feedback": "Yes. ‘We’ goes with ‘have’, and ‘bought’ is the past participle of ‘buy’."
+              },
+              {
+                "text": "has bought",
+                "correct": false,
+                "feedback": "Good try. ‘Has’ goes with he, she or one person. ‘We’ goes with ‘have’."
+              },
+              {
+                "text": "have buyed",
+                "correct": false,
+                "feedback": "Good try. ‘Have’ is right, but ‘buyed’ is not a word. The past participle of ‘buy’ is ‘bought’."
+              }
+            ],
+            "hint": "Who is it about? ‘We’. Decide if ‘We’ goes with have or has, then use the past participle of ‘buy’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘We’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘buy’ is ‘bought’.",
+              "So: We have bought a new watch."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: Where (be/you) ________?",
+            "mode": "choice",
+            "answerKey": "Where **have** you **been**?",
+            "choices": [
+              {
+                "text": "have you been",
+                "correct": true,
+                "feedback": "Yes. ‘You’ goes with ‘have’, and ‘been’ is the past participle of ‘be’."
+              },
+              {
+                "text": "has you been",
+                "correct": false,
+                "feedback": "Good try. ‘You’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "have you be",
+                "correct": false,
+                "feedback": "Good try. ‘Be’ is the base verb. The past participle of ‘be’ is ‘been’."
+              }
+            ],
+            "hint": "This is a question, so have or has comes before the subject. Decide if ‘you’ goes with have or has, then use the past participle of ‘be’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘You’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "In a question, have or has comes before the subject.",
+              "The past participle of ‘be’ is ‘been’.",
+              "So: Where have you been?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: Lucia and I (not/plan) ________  our holiday yet.",
+            "mode": "choice",
+            "answerKey": "Lucia and I **have not planned** our holiday yet.",
+            "choices": [
+              {
+                "text": "have not planned",
+                "correct": true,
+                "feedback": "Yes. ‘Lucia and I’ goes with ‘have’, and ‘planned’ is the past participle of ‘plan’."
+              },
+              {
+                "text": "has not planned",
+                "correct": false,
+                "feedback": "Good try. ‘Lucia and I’ is more than one person, so it goes with ‘have’."
+              },
+              {
+                "text": "have not plan",
+                "correct": false,
+                "feedback": "Good try. After ‘have not’ you need the past participle, ‘planned’, not ‘plan’."
+              }
+            ],
+            "hint": "Who is it about? ‘Lucia and I’. Decide if ‘Lucia and I’ goes with have or has, put ‘not’ after it, then use the past participle of ‘plan’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘Lucia and I’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "To make it negative, put ‘not’ after ‘have’.",
+              "The past participle of ‘plan’ is ‘planned’.",
+              "So: Lucia and I have not planned our holiday yet."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: He (write) ________ five letters.",
+            "mode": "choice",
+            "answerKey": "He **has written** five letters.",
+            "choices": [
+              {
+                "text": "has written",
+                "correct": true,
+                "feedback": "Yes. ‘He’ goes with ‘has’, and ‘written’ is the past participle of ‘write’."
+              },
+              {
+                "text": "have written",
+                "correct": false,
+                "feedback": "Good try. ‘He’ goes with ‘has’, not ‘have’."
+              },
+              {
+                "text": "has wrote",
+                "correct": false,
+                "feedback": "Good try. ‘Wrote’ is the simple past. The past participle of ‘write’ is ‘written’."
+              }
+            ],
+            "hint": "Who is it about? ‘He’. Decide if ‘He’ goes with have or has, then use the past participle of ‘write’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘He’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘write’ is ‘written’.",
+              "So: He has written five letters."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: Jattu (not/ see) ________ him for a long time.",
+            "mode": "choice",
+            "answerKey": "Jattu **has not seen** him for a long time.",
+            "choices": [
+              {
+                "text": "has not seen",
+                "correct": true,
+                "feedback": "Yes. ‘Jattu’ goes with ‘has’, and ‘seen’ is the past participle of ‘see’."
+              },
+              {
+                "text": "has not saw",
+                "correct": false,
+                "feedback": "Good try. ‘Saw’ is the simple past. The past participle of ‘see’ is ‘seen’."
+              },
+              {
+                "text": "have not seen",
+                "correct": false,
+                "feedback": "Good try. Jattu is one person, like ‘she’, so it goes with ‘has’."
+              }
+            ],
+            "hint": "Who is it about? ‘Jattu’. Decide if ‘Jattu’ goes with have or has, put ‘not’ after it, then use the past participle of ‘see’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘Jattu’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "To make it negative, put ‘not’ after ‘has’.",
+              "The past participle of ‘see’ is ‘seen’.",
+              "So: Jattu has not seen him for a long time."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (6 to 10)",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: (be/you) ________ at school?",
+            "mode": "choice",
+            "answerKey": "**Have** you **been** at school?",
+            "choices": [
+              {
+                "text": "Have you been",
+                "correct": true,
+                "feedback": "Yes. ‘You’ goes with ‘have’, and ‘been’ is the past participle of ‘be’."
+              },
+              {
+                "text": "Has you been",
+                "correct": false,
+                "feedback": "Good try. ‘You’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "Have you be",
+                "correct": false,
+                "feedback": "Good try. The past participle of ‘be’ is ‘been’, not ‘be’."
+              }
+            ],
+            "hint": "This is a question, so have or has comes before the subject. Decide if ‘you’ goes with have or has, then use the past participle of ‘be’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘You’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "In a question, have or has comes before the subject.",
+              "The past participle of ‘be’ is ‘been’.",
+              "So: Have you been at school?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: School (not/start) ________ yet?",
+            "mode": "choice",
+            "answerKey": "**Has** school **not started** yet?",
+            "choices": [
+              {
+                "text": "Has school not started",
+                "correct": true,
+                "feedback": "Yes. ‘School’ goes with ‘has’, and ‘started’ is the past participle of ‘start’."
+              },
+              {
+                "text": "Have school not started",
+                "correct": false,
+                "feedback": "Good try. ‘School’ is one thing, like ‘it’, so it goes with ‘has’."
+              },
+              {
+                "text": "Has school not start",
+                "correct": false,
+                "feedback": "Good try. You need the past participle, ‘started’, not ‘start’."
+              }
+            ],
+            "hint": "This is a question, so have or has comes before the subject. Decide if ‘School’ goes with have or has, add ‘not’ after the subject, then use the past participle of ‘start’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘School’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "In a question, have or has comes before the subject.",
+              "To make it negative, put ‘not’ after the subject.",
+              "The past participle of ‘start’ is ‘started’.",
+              "So: Has school not started yet?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: (speak/he) ________ to his friend?",
+            "mode": "choice",
+            "answerKey": "Has **he spoken** to his friend?",
+            "choices": [
+              {
+                "text": "Has he spoken",
+                "correct": true,
+                "feedback": "Yes. ‘He’ goes with ‘has’, and ‘spoken’ is the past participle of ‘speak’."
+              },
+              {
+                "text": "Has he spoke",
+                "correct": false,
+                "feedback": "Good try. ‘Spoke’ is the simple past. The past participle of ‘speak’ is ‘spoken’."
+              },
+              {
+                "text": "Have he spoken",
+                "correct": false,
+                "feedback": "Good try. ‘He’ goes with ‘has’, not ‘have’."
+              }
+            ],
+            "hint": "This is a question, so have or has comes before the subject. Decide if ‘he’ goes with have or has, then use the past participle of ‘speak’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘He’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "In a question, have or has comes before the subject.",
+              "The past participle of ‘speak’ is ‘spoken’.",
+              "So: Has he spoken to his friend?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q9",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: No, he (have /not) ________ the time yet.",
+            "mode": "choice",
+            "answerKey": "No, he **has not had** the time yet.",
+            "choices": [
+              {
+                "text": "has not had",
+                "correct": true,
+                "feedback": "Yes. ‘He’ goes with ‘has’, and ‘had’ is the past participle of ‘have’."
+              },
+              {
+                "text": "has not have",
+                "correct": false,
+                "feedback": "Good try. ‘Has not’ is right, but you need the past participle of ‘have’, which is ‘had’."
+              },
+              {
+                "text": "have not had",
+                "correct": false,
+                "feedback": "Good try. ‘He’ goes with ‘has’, not ‘have’."
+              }
+            ],
+            "hint": "Who is it about? ‘he’. Decide if ‘he’ goes with have or has, put ‘not’ after it, then use the past participle of ‘have’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘He’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "To make it negative, put ‘not’ after ‘has’.",
+              "The past participle of ‘have’ is ‘had’.",
+              "So: No, he has not had the time yet."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q10",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: They ________ Moyamba. (leave)",
+            "mode": "choice",
+            "answerKey": "They **have left** for Moyamba.",
+            "choices": [
+              {
+                "text": "have left",
+                "correct": true,
+                "feedback": "Yes. ‘They’ goes with ‘have’, and ‘left’ is the past participle of ‘leave’."
+              },
+              {
+                "text": "has left",
+                "correct": false,
+                "feedback": "Good try. ‘They’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "have leaved",
+                "correct": false,
+                "feedback": "Good try. ‘Leaved’ is not a word. The past participle of ‘leave’ is ‘left’."
+              }
+            ],
+            "hint": "Who is it about? ‘They’. Decide if ‘They’ goes with have or has, then use the past participle of ‘leave’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘They’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘leave’ is ‘left’.",
+              "So: They have left Moyamba."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (11 to 15)",
+        "source": [
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q11",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: He ________  a lot of English papers. (bring)",
+            "mode": "choice",
+            "answerKey": "He **has brought** a lot of English papers.",
+            "choices": [
+              {
+                "text": "has brought",
+                "correct": true,
+                "feedback": "Yes. ‘He’ goes with ‘has’, and ‘brought’ is the past participle of ‘bring’."
+              },
+              {
+                "text": "has bringed",
+                "correct": false,
+                "feedback": "Good try. ‘Bringed’ is not a word. The past participle of ‘bring’ is ‘brought’."
+              },
+              {
+                "text": "have brought",
+                "correct": false,
+                "feedback": "Good try. ‘He’ goes with ‘has’, not ‘have’."
+              }
+            ],
+            "hint": "Who is it about? ‘He’. Decide if ‘He’ goes with have or has, then use the past participle of ‘bring’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘He’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘bring’ is ‘brought’.",
+              "So: He has brought a lot of English papers."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q12",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: She ________ me about it. (tell)",
+            "mode": "choice",
+            "answerKey": "She **has told** me about it.",
+            "choices": [
+              {
+                "text": "has told",
+                "correct": true,
+                "feedback": "Yes. ‘She’ goes with ‘has’, and ‘told’ is the past participle of ‘tell’."
+              },
+              {
+                "text": "has telled",
+                "correct": false,
+                "feedback": "Good try. ‘Telled’ is not a word. The past participle of ‘tell’ is ‘told’."
+              },
+              {
+                "text": "have told",
+                "correct": false,
+                "feedback": "Good try. ‘She’ goes with ‘has’, not ‘have’."
+              }
+            ],
+            "hint": "Who is it about? ‘She’. Decide if ‘She’ goes with have or has, then use the past participle of ‘tell’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘She’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘tell’ is ‘told’.",
+              "So: She has told me about it."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q13",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: I ________ a long letter from mother this week. (receive)",
+            "mode": "choice",
+            "answerKey": "I **have received** a long letter from mother this week.",
+            "choices": [
+              {
+                "text": "have received",
+                "correct": true,
+                "feedback": "Yes. ‘I’ goes with ‘have’, and ‘received’ is the past participle of ‘receive’."
+              },
+              {
+                "text": "has received",
+                "correct": false,
+                "feedback": "Good try. ‘I’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "have receive",
+                "correct": false,
+                "feedback": "Good try. After ‘have’ you need the past participle, ‘received’."
+              }
+            ],
+            "hint": "Who is it about? ‘I’. Decide if ‘I’ goes with have or has, then use the past participle of ‘receive’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘I’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘receive’ is ‘received’.",
+              "So: I have received a long letter from mother this week."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q14",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: Mary (just come) ________; she will talk to you in a minute.",
+            "mode": "choice",
+            "answerKey": "Mary **has just come**; she will talk to you in a minute.",
+            "choices": [
+              {
+                "text": "has just come",
+                "correct": true,
+                "feedback": "Yes. ‘Mary’ goes with ‘has’, and ‘come’ is the past participle of ‘come’."
+              },
+              {
+                "text": "has just came",
+                "correct": false,
+                "feedback": "Good try. ‘Came’ is the simple past. The past participle of ‘come’ is ‘come’."
+              },
+              {
+                "text": "have just come",
+                "correct": false,
+                "feedback": "Good try. Mary is one person, like ‘she’, so it goes with ‘has’."
+              }
+            ],
+            "hint": "Who is it about? ‘Mary’. Decide if ‘Mary’ goes with have or has, then use the past participle of ‘come’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘Mary’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "‘Just’ goes between ‘has’ and the past participle.",
+              "The past participle of ‘come’ is ‘come’.",
+              "So: Mary has just come; she will talk to you in a minute."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q15",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: I ________ to Kono town. (be)",
+            "mode": "choice",
+            "answerKey": "I **have been** to Kono town.",
+            "choices": [
+              {
+                "text": "have been",
+                "correct": true,
+                "feedback": "Yes. ‘I’ goes with ‘have’, and ‘been’ is the past participle of ‘be’."
+              },
+              {
+                "text": "has been",
+                "correct": false,
+                "feedback": "Good try. ‘I’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "have be",
+                "correct": false,
+                "feedback": "Good try. The past participle of ‘be’ is ‘been’."
+              }
+            ],
+            "hint": "Who is it about? ‘I’. Decide if ‘I’ goes with have or has, then use the past participle of ‘be’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘I’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘be’ is ‘been’.",
+              "So: I have been to Kono town."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (16 to 20)",
+        "source": [
+          "b34",
+          "b35",
+          "b36",
+          "b37",
+          "b38"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q16",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: I think the teacher ________ the school. (leave)",
+            "mode": "choice",
+            "answerKey": "I think the teacher **has left** the school.",
+            "choices": [
+              {
+                "text": "has left",
+                "correct": true,
+                "feedback": "Yes. ‘The teacher’ goes with ‘has’, and ‘left’ is the past participle of ‘leave’."
+              },
+              {
+                "text": "have left",
+                "correct": false,
+                "feedback": "Good try. ‘The teacher’ is one person, like ‘he’ or ‘she’, so it goes with ‘has’."
+              },
+              {
+                "text": "has leave",
+                "correct": false,
+                "feedback": "Good try. After ‘has’ you need the past participle of ‘leave’."
+              }
+            ],
+            "hint": "Who is it about? ‘the teacher’. Decide if ‘the teacher’ goes with have or has, then use the past participle of ‘leave’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘The teacher’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘leave’ is ‘left’.",
+              "So: I think the teacher has left the school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q17",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: I________ my room. (paint)",
+            "mode": "choice",
+            "answerKey": "I **have painted** my room.",
+            "choices": [
+              {
+                "text": "have painted",
+                "correct": true,
+                "feedback": "Yes. ‘I’ goes with ‘have’, and ‘painted’ is the past participle of ‘paint’."
+              },
+              {
+                "text": "has painted",
+                "correct": false,
+                "feedback": "Good try. ‘I’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "have paint",
+                "correct": false,
+                "feedback": "Good try. After ‘have’ you need the past participle, ‘painted’."
+              }
+            ],
+            "hint": "Who is it about? ‘I’. Decide if ‘I’ goes with have or has, then use the past participle of ‘paint’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘I’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘paint’ is ‘painted’.",
+              "So: I have painted my room."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q18",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: We ________ her since she was a baby. (know)",
+            "mode": "choice",
+            "answerKey": "We **have known** her since she was a baby.",
+            "choices": [
+              {
+                "text": "have known",
+                "correct": true,
+                "feedback": "Yes. ‘We’ goes with ‘have’, and ‘known’ is the past participle of ‘know’."
+              },
+              {
+                "text": "have knew",
+                "correct": false,
+                "feedback": "Good try. ‘Knew’ is the simple past. The past participle of ‘know’ is ‘known’."
+              },
+              {
+                "text": "has known",
+                "correct": false,
+                "feedback": "Good try. ‘We’ goes with ‘have’, not ‘has’."
+              }
+            ],
+            "hint": "Who is it about? ‘We’. Decide if ‘We’ goes with have or has, then use the past participle of ‘know’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘We’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘know’ is ‘known’.",
+              "So: We have known her since she was a baby."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q19",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: I ________ your name. (forget)",
+            "mode": "choice",
+            "answerKey": "I **have forgotten** your name.",
+            "choices": [
+              {
+                "text": "have forgotten",
+                "correct": true,
+                "feedback": "Yes. ‘I’ goes with ‘have’, and ‘forgotten’ is the past participle of ‘forget’."
+              },
+              {
+                "text": "has forgotten",
+                "correct": false,
+                "feedback": "Good try. ‘I’ goes with ‘have’, not ‘has’."
+              },
+              {
+                "text": "have forget",
+                "correct": false,
+                "feedback": "Good try. After ‘have’ you need the past participle of ‘forget’, which is ‘forgotten’."
+              }
+            ],
+            "hint": "Who is it about? ‘I’. Decide if ‘I’ goes with have or has, then use the past participle of ‘forget’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘I’ goes with ‘have’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘forget’ is ‘forgotten’.",
+              "So: I have forgotten your name."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q20",
+            "prompt": "Fill in the blanks with the verb in brackets in present perfect tense: He ________ the door. (close)",
+            "mode": "choice",
+            "answerKey": "He **has closed** the door.",
+            "choices": [
+              {
+                "text": "has closed",
+                "correct": true,
+                "feedback": "Yes. ‘He’ goes with ‘has’, and ‘closed’ is the past participle of ‘close’."
+              },
+              {
+                "text": "have closed",
+                "correct": false,
+                "feedback": "Good try. ‘He’ goes with ‘has’, not ‘have’."
+              },
+              {
+                "text": "has close",
+                "correct": false,
+                "feedback": "Good try. After ‘has’ you need the past participle, ‘closed’."
+              }
+            ],
+            "hint": "Who is it about? ‘He’. Decide if ‘He’ goes with have or has, then use the past participle of ‘close’.",
+            "solution": [
+              "The present perfect tense uses have/has + past participle.",
+              "‘He’ goes with ‘has’: I, you, we, they and more than one person take ‘have’; he, she, it and one person or thing take ‘has’.",
+              "The past participle of ‘close’ is ‘closed’.",
+              "So: He has closed the door."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b40"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write 10 of your own sentences using the present perfect tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write 10 of your own sentences using the present perfect tense.",
+            "mode": "self-check",
+            "answerKey": "1. Adama **has studied** since we left him.\n2. I **have given** him my last penny.\n3. Joseph **has written** his name on my book.\n4. She **has bought** a new umbrella.\n5. Brima **has read** that book.\n6. Mohamed **has worked** for two months.\n7. She **has found a** new job.\n8. She **has worn** that shirt many times.\n9. I **have eaten** already.\n10. Martha **has finished** her homework.",
+            "hint": "Start each sentence with someone (I, she, my friend…). Add have or has, then the past participle of a verb, such as ‘eaten’ or ‘finished’.",
+            "solution": [
+              "The task asks for 10 sentences in the present perfect tense.",
+              "The rule: have/has + past participle.",
+              "Use ‘have’ with I, you, we and they; use ‘has’ with he, she, it and one person.",
+              "Then add the past participle of a verb and finish the sentence, for example with a place or a time.",
+              "Your sentences will be different. Examples from the key: ‘Brima has read that book.’ ‘I have eaten already.’ ‘Martha has finished her homework.’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-108 Activity 1 Q10: the question is ‘They ________ Moyamba. (leave)’ but the answer key adds a word: ‘They **have left** for Moyamba.’ It should be ‘They **have left** Moyamba.’ Corrected in Sensebod.",
+      "PHL-07-108 Activity 1 Q8 answer key bolds ‘he spoken’; it should bold ‘Has … spoken’. Kept as printed: changing the key would turn this tap question into a self-check, and the words are right.",
+      "PHL-07-108 Activity 1 Q13 gives the verb as ‘(received)’; it should be the base form ‘(receive)’, like the other questions. Corrected in Sensebod.",
+      "PHL-07-108 Activity 2 answer key item 7: the bold covers ‘has found a’; it should be ‘has found’. Corrected in Sensebod.",
+      "PHL-07-108 Overview: ‘used to talk about actions that were done in the past’ describes the simple past; it should say the actions are still connected to the present, as the lesson’s own uses show. Corrected in Sensebod (‘… done in the past and are still connected to the present’).",
+      "PHL-07-108 Activity 1 Q7: ‘School (not/start) ________ yet?’ puts the blank after ‘School’, though the answer ‘Has school not started yet?’ moves ‘School’. Kept as printed: the question is odd but can be answered.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-108",
+    "title": "Present Perfect Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define the present perfect tense.",
+      "2. Identify present perfect tense in sentences."
+    ],
+    "teachingAids": "1. Timelines and tables in the lesson plan\n2. Sentences at the end of the lesson plan",
+    "preparation": "1. Draw two boys on the board.\n2. Write the sentences at the end of the lesson on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the picture of the boys on the board. Say: This is Sowa and Mohamed. Sowa and Mohamed are going to help us today.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about things that were started in the past but continue to the present. We are going to learn about the present perfect tense.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b133",
+          "b134",
+          "b135"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw this timeline on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "_____________________________________________"
+          },
+          {
+            "kind": "do",
+            "text": "past      now      future"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The boys are in the village now.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw an ‘x’ over ‘now’ on the timeline.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "_____________________X_______________________"
+          },
+          {
+            "kind": "do",
+            "text": "past      now      future"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Sowa wants to talk to Mohamed about his life experiences. He wants to find out if Mohamed has done the same things as him. He asks, ‘Have you ever eaten fish?’",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is Sowa asking about now? (Answer: No) Is Sowa asking about the future? (Answer: No) Is Sowa asking about the past? (Answer: Yes) Do we know exactly when in the past? (Answer: No) Is Sowa asking about anytime in Mohamed’s life until now? (Answer: Yes)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "On the board draw question marks from now until the past like this.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "?????????????????????X_______________________"
+          },
+          {
+            "kind": "do",
+            "text": "past      now      future"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Have you ever eaten fish? What does Mohamed say?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Nod your head. Say: Yes, I have eaten fish.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now, Mohamed asks Sowa the same question, ‘Have you ever eaten fish?’",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: What does Sowa say?",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Shake your head. Say: No, I have not. I have not eaten fish.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the question and the 2 possible answers on the board. (Question: Have you ever eaten fish? Answers: Yes, I have eaten fish. No, I have not eaten fish.)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class the same question. Say: Have you ever eaten fish? Tell pupils to raise their hands if they have eaten fish.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pupil to say the answer. (Answer: I have eaten fish.)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class the question again. Say: Have you ever eaten fish? Tell pupils to raise their hands if they have never eaten fish.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pupil to say the answer. (Answer: I have never eaten fish.)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the table on the board:",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Have\nHas",
+                "I\nyou\nhe/she/it\nwe\nthey",
+                "ever",
+                "eaten\n(past participle)",
+                "fish?\n(noun)",
+                "",
+                "No,",
+                "I\nyou\nhe/she/it\nwe\nthey",
+                "haven’t.\nhave not."
+              ],
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "",
+                "Yes,",
+                "",
+                "have."
+              ]
+            ]
+          },
+          {
+            "kind": "say",
+            "text": "Say: This tense is called the present perfect. Write ‘present perfect’ on the board.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The present perfect tense uses the verb ‘have’ and the past participle form of verbs.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table in their exercise books.",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b136",
+          "b137",
+          "b138",
+          "b139",
+          "b140",
+          "b141",
+          "b142",
+          "b143",
+          "b144",
+          "b145",
+          "b146",
+          "b147",
+          "b148",
+          "b149",
+          "b150",
+          "b151",
+          "b152",
+          "b153",
+          "b154",
+          "b155",
+          "b156",
+          "b157",
+          "b158",
+          "b159",
+          "b160",
+          "b161",
+          "b162",
+          "b163"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils 3-4 other questions using the present perfect tense. (Example: Have you ever played football? Yes, I have played football. No, I have not played football. Have you ever picked mangoes? Yes, I have picked mangoes. No, I have not picked mangoes. Have you ever been to Freetown? Yes, I have been to Freetown. No, I have not been to Freetown).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and practise asking and answering questions using the present perfect tense. Remind pupils to use the table to help them form the questions and answers correctly.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board (found at the end of the lesson plan). Ask: Is the first sentence is present perfect? (Answer: Yes, it is) Ask: How do we know it is in present perfect tense? (Answer: Because it says ‘Have you ever…’ It uses the verb have and the past participle, It talks about something in the past, but not a specific time in the past)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs. With your partner decide which of the sentences are in the present perfect tense.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, check the answers as a class. (Answer: sentences 1, 4 and 5 are present perfect tense).",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b164",
+          "b165",
+          "b166",
+          "b167",
+          "b168",
+          "b169",
+          "b170"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now you are going to think of 3 more questions to ask someone about their life experiences. You can use any verbs and nouns you like. Write them in your exercise book.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils a few minutes to write their questions. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell pupils to ask each other the questions they wrote. They should answer each other’s questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to ask and answer. Then invite a few pairs to ask and answer a question in front of the class.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b171",
+          "b172",
+          "b173",
+          "b174",
+          "b175"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Do we use the present perfect to talk about now? (Answer: No)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do we use the present perfect to ask about the future? (Answer: No)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use the present perfect tense: (Answer: to talk about anytime in the past until now)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "Have you ever been to Nigeria?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I went to the market last week.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I picked mangoes from the tree last Sunday.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "No, she has not played football.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Have you ever studied the present perfect tense?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We studied the past simple tense last term.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b176",
+          "b177",
+          "b178",
+          "b179",
+          "b180",
+          "b181",
+          "b182",
+          "b183",
+          "b184",
+          "b185",
+          "b186"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,489 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-139",
+  "code": "PHL-07-139",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 139,
+  "title": "Prose",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-139.png",
+    "alt": "Three chapter cards numbered 1 to 3 with chapter 3 highlighted, beside a thought bubble with a question mark and the words What next?"
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Continue reading prose text.",
+      "2. Answer questions from different chapters."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What chapters are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Chapters** are sections of a text. When you get to the end of a chapter you should stop reading. This is a good time to think about what you have read and ask yourself questions like:"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Questions to ask yourself",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "Did you understand the chapter?",
+              "Can you summarise what happened in the chapter in a few sentences?",
+              "Were there any new words in the chapter? What do they mean?",
+              "What do you think will happen in the next chapter?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following chapter and answer the comprehension questions."
+          },
+          {
+            "kind": "text",
+            "text": "Chapter Three: Surprises at Eid"
+          },
+          {
+            "kind": "text",
+            "text": "On the first morning of Eid after Ahmad came back from the mosque, Mariama told him she had a surprise for him. She gave him the present and he opened it. When he saw the beautiful watch strap he looked shocked and sad. “What’s wrong?” asked Mariama. “Don’t you like it? I sold my vase to get it for you.” “I love it,” said Ahmad, “but there is a big problem”. He went to get his shopping bag and took out a big bunch of colourful flowers from the best florist in the city. “I sold my watch to buy these for you and now there is nowhere to put them.” Mariama started laughing and after some time Ahmad laughed too. “Never mind,” he said, “I also bought some special food for today. We can eat that and celebrate and when I get a good job I’ll buy you more flowers, a nice new vase and I’ll get myself a new watch too.”"
+          },
+          {
+            "kind": "text",
+            "text": "Comprehension questions"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Read the following chapter and answer the comprehension questions: What is Eid?",
+            "mode": "choice",
+            "answerKey": "Eid is the festival marking the end of Ramadan.",
+            "choices": [
+              {
+                "text": "Eid is the festival marking the end of Ramadan.",
+                "correct": true,
+                "feedback": "Yes. Eid is the Muslim festival at the end of Ramadan, the month of fasting."
+              },
+              {
+                "text": "Eid is the day Ahmad gets a new job.",
+                "correct": false,
+                "feedback": "Good try. Ahmad does not have a good job yet; he hopes to get one later. Eid is a festival."
+              },
+              {
+                "text": "Eid is a shop that sells flowers.",
+                "correct": false,
+                "feedback": "Good try. The flowers came from the best florist in the city. Eid is a festival that they celebrate."
+              }
+            ],
+            "hint": "The chapter does not explain it. Think about the Muslim celebration the story is about, and which month of fasting comes just before it.",
+            "solution": [
+              "The chapter tells us what happened ‘on the first morning of Eid’, but it does not say what Eid is.",
+              "Ahmad came back from the mosque, and they had special food to celebrate: Eid is a Muslim festival.",
+              "Eid comes when the month of fasting, Ramadan, ends.",
+              "So the answer is: Eid is the festival marking the end of Ramadan."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Read the following chapter and answer the comprehension questions: What surprise did Mariama have for Ahmad?",
+            "mode": "self-check",
+            "answerKey": "She bought a watch for him.",
+            "hint": "Find the sentence where Ahmad opens the present. What did he see?",
+            "solution": [
+              "A surprise here is the present Mariama gave Ahmad on the first morning of Eid.",
+              "The chapter says: ‘When he saw the beautiful watch strap he looked shocked and sad.’",
+              "So the surprise was a present: She bought a watch strap for him."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Read the following chapter and answer the comprehension questions: What did Mariama do to buy the gift for Ahmad?",
+            "mode": "self-check",
+            "answerKey": "She sold her vase to buy him a watch.",
+            "hint": "Find what Mariama says when Ahmad looks sad: ‘Don’t you like it?…’",
+            "solution": [
+              "Mariama asks Ahmad: ‘Don’t you like it? I sold my vase to get it for you.’",
+              "‘It’ is the present: the watch strap.",
+              "So the answer is: She sold her vase to buy him a watch strap."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Read the following chapter and answer the comprehension questions: What did Ahmad do to buy the flowers for Mariama?",
+            "mode": "choice",
+            "answerKey": "Ahmad sold his watch to buy her flowers.",
+            "choices": [
+              {
+                "text": "Ahmad sold his watch to buy her flowers.",
+                "correct": true,
+                "feedback": "Yes. He says, ‘I sold my watch to buy these for you.’"
+              },
+              {
+                "text": "Ahmad sold his watch strap to buy her flowers.",
+                "correct": false,
+                "feedback": "Good try. The watch strap was Mariama’s present to him. Ahmad sold his watch."
+              },
+              {
+                "text": "Ahmad sold her vase to buy her flowers.",
+                "correct": false,
+                "feedback": "Good try. Mariama sold the vase. Ahmad sold something of his own."
+              }
+            ],
+            "hint": "Find what Ahmad says after he takes the flowers out of his shopping bag.",
+            "solution": [
+              "Ahmad takes a big bunch of flowers out of his shopping bag.",
+              "He says: ‘I sold my watch to buy these for you and now there is nowhere to put them.’",
+              "So the answer is: Ahmad sold his watch to buy her flowers."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Read the following chapter and answer the comprehension questions: What does the chapter tell us about the two characters?",
+            "mode": "self-check",
+            "answerKey": "Answers will vary. Example answer: They love each other very much.",
+            "hint": "Think about what each of them gave up so the other one could have a present.",
+            "solution": [
+              "A character is a person in a story. Here the two characters are Mariama and Ahmad.",
+              "Mariama sold her favourite vase to buy Ahmad a present.",
+              "Ahmad sold his watch to buy Mariama flowers.",
+              "They laughed together and planned to celebrate.",
+              "Your answer may be different. The handbook’s example answer: They love each other very much."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Summarise the chapter in one or two sentences.",
+            "mode": "self-check",
+            "answerKey": "Miriam sold her vase to buy a watch strap for Ahmad, but when she gave it to him she discovered that he had sold his watch to buy her flowers. It was funny because now they both had presents that they could not really use.",
+            "hint": "A summary gives only the main events. Say what each of them sold, what each bought, and why that was a problem.",
+            "solution": [
+              "To summarise is to say what happened in a few sentences, with only the main events.",
+              "Main event 1: Mariama sold her vase to buy Ahmad a watch strap.",
+              "Main event 2: Ahmad sold his watch to buy her flowers.",
+              "Why it matters: now he has a strap but no watch, and she has flowers but no vase.",
+              "Your summary will be in your own words. The handbook’s example: Mariama sold her vase to buy a watch strap for Ahmad, but when she gave it to him she discovered that he had sold his watch to buy her flowers.",
+              "It was funny because now they both had presents that they could not really use."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-139 Chapter Three: the wife is called both ‘Miriam’ and ‘Mariama’; it should be ‘Mariama’ throughout, as in Chapter One (PHL-07-138). Corrected in Sensebod in the chapter, the questions and the Activity 2 answer.",
+      "PHL-07-139 Activity 1 Q1 (‘What is Eid?’): the chapter does not say, and there are two Eids; the key (‘the festival marking the end of Ramadan’, Eid al-Fitr) is right for this story, so it is not a mistake and is kept as printed. The answer comes from the learner’s own knowledge."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-139",
+    "title": "Prose",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Continue reading prose text.",
+      "2. Answer questions from different chapters."
+    ],
+    "teachingAids": "Text at the end of the lesson plan",
+    "preparation": "Write the text at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Do you remember the story about Ahmad and Mariama? What was the story about? Listen to pupils’ answers. (Example answer: Ahmad and Mariama have been married for a long time. They do not have much money but they want to buy each other a gift for Eid. Mariama decides to sell her vase so that she can buy Ahmad a new watch strap.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to hear the end of the story.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1358",
+          "b1359",
+          "b1360"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Before we read the rest of the story I want you to answer some questions about chapters 1 and 2.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why was Mariama worried in the first chapter of the story? (Answer: because she wanted to buy Ahmad a present but did not have money)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What did she want to buy Ahmad? (Answer: a watch strap)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why did she want to buy him a watch strap? (Answer: because it broken and she wanted him to look smart at job interviews)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we know he needed a new watch strap? (Answer: because it was broken and tied with material)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How did she get the money? (Answer: she sold her vase)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In chapter two why was Ahmad worried? (Answer: because he wanted to buy Mariama a present but did not have money)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why didn’t he have money? (Answer: he did not have a good job)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1361",
+          "b1362",
+          "b1363",
+          "b1364",
+          "b1365",
+          "b1366",
+          "b1367",
+          "b1368",
+          "b1369"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I’m going to read the third chapter to you. This is the last chapter.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the story slowly, clearly and with expression.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why were Mariama and Ahmad laughing? (Answer: because Mariama sold her vase and had nowhere to put the flowers Ahmad bought and Ahmad sold his watch and had nothing to put on the strap)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How did Ahmad feel when he saw the watch strap? (Answer: shocked and sad)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to read the story again by yourselves. I want you to read silently and think of the answer to this question: What is Ahmad going to do in the future?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to read the story independently.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is Ahmad going to do in the future? (Answer: get a good job, buy flowers and a new vase, buy a new watch)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1370",
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374",
+          "b1375",
+          "b1376",
+          "b1377"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to think about a new chapter for this story. This chapter happens two years later.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Is it a happy chapter or a sad chapter?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What happened to Mariama and Ahmad?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Did Ahmad get a good job? Did he buy the vase, the watch and more flowers?",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Did anything else happen?",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 10 minutes to discuss the new chapter with a partner and write their ideas in their exercise books. Move around the classroom to check they understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to tell you about their chapter of the story.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1378",
+          "b1379",
+          "b1380",
+          "b1381",
+          "b1382",
+          "b1383",
+          "b1384",
+          "b1385",
+          "b1386",
+          "b1387"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think about Mariama and Ahmad? What kind of people are they? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Chapter Three: Surprises at Eid"
+          },
+          {
+            "kind": "do",
+            "text": "On the first morning of Eid, after Ahmad came back from the mosque Miriam told him she had a surprise for him. She gave him the present and he opened it. When he saw the beautiful watch strap he looked shocked and sad. “What’s wrong?” asked Mariama. “Don’t you like it? I sold my vase to get it for you.” “I love it,” said Ahmad, “but there is a big problem”. He went to get his shopping bag and took out a big bunch of colourful flowers from the best florist in the city. “I sold my watch to buy these for you and now there is nowhere to put them.” Miriam started laughing and after some time Ahmad laughed too. “Never mind,” he said, “I also bought some special food for today. We can eat that and celebrate and when I get a good job I’ll buy you more flowers, a nice new vase and I’ll get myself a new watch too.”"
+          }
+        ],
+        "source": [
+          "b1388",
+          "b1389",
+          "b1390",
+          "b1391",
+          "b1392"
+        ]
+      }
+    ]
+  }
+}

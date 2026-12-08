@@ -1,0 +1,851 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-019",
+  "code": "PHM-07-019",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 19,
+  "title": "Subtracting Fractions with Different Denominators",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-019.png",
+    "alt": "A grid of 15 squares: one row of 5 is 1/3, three of them (1/5) are crossed out, leaving 2/15, so 1/3 - 1/5 = 2/15."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to subtract fractions with different denominators."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What this lesson is about",
+        "source": [
+          "b734",
+          "b735"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on subtraction of fractions with different denominators, such as $\\frac{3}{4}-\\frac{1}{8}$."
+          },
+          {
+            "kind": "text",
+            "text": "We will follow the same process that we followed for the addition of fractions with different denominators (Lesson PHM-07-017)."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Steps for subtracting",
+        "source": [
+          "b736",
+          "b737",
+          "b738",
+          "b739",
+          "b740"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fractions should have the same denominator to be subtracted. To subtract fractions with different denominators, follow these steps:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Find a common denominator, or a denominator that is the same (the LCM).",
+              "Write each fraction as an equivalent fraction with the LCM denominator.",
+              "Subtract the fractions."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember to simplify your answer if needed."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b742",
+          "b743",
+          "b744",
+          "b745",
+          "b746",
+          "b747"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $\\frac{3}{4}-\\frac{1}{8}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find a common denominator. The LCM of 4 and 8 is 8.",
+              "Step 2. Make the denominators the same.",
+              "To change $\\frac{3}{4}$ to a fraction with 8 in the denominator, multiply the numerator and denominator by the same number. In this case, we multiply by 2:",
+              "$\\frac{3}{4}=\\frac{3×2}{4×2}=\\frac{6}{8}$",
+              "Step 3. Subtract the like fractions:",
+              "$\\frac{3}{4}-\\frac{1}{8}=\\frac{6}{8}-\\frac{1}{8}=\\frac{6-1}{8}=\\frac{5}{8}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b748",
+          "b749",
+          "b750",
+          "b751",
+          "b752",
+          "b753",
+          "b754",
+          "b755"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $1\\frac{1}{3}-\\frac{5}{12}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Recall that mixed fractions should be changed to improper fractions before adding or subtracting.",
+              "Convert $1\\frac{1}{3}$: $1\\frac{1}{3}=\\frac{1×3+1}{3}=\\frac{4}{3}$",
+              "We now have the problem $\\frac{4}{3}-\\frac{5}{12}$.",
+              "Step 1. Find a common denominator. The LCM of 3 and 12 is 12.",
+              "Step 2. Make the denominators the same.",
+              "Change the denominator 3 to 12: $\\frac{4}{3}=\\frac{4×4}{3×4}=\\frac{16}{12}$",
+              "Step 3. Subtract the like fractions:",
+              "$1\\frac{1}{3}-\\frac{5}{12}=$ $\\frac{16}{12}-\\frac{5}{12}=\\frac{16-5}{12}=\\frac{11}{12}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b756",
+          "b757",
+          "b758",
+          "b759",
+          "b760",
+          "b761",
+          "b762"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $\\frac{1}{3}-\\frac{1}{5}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find a common denominator. The LCM of 3 and 5 is 15.",
+              "Step 2. Make the denominators the same.",
+              "Change both denominators to 15:",
+              "$\\frac{1}{3}=\\frac{1×5}{3×5}=\\frac{5}{15}$ and $\\frac{1}{5}=\\frac{1×3}{5×3}=\\frac{3}{15}$",
+              "Step 3. Subtract the like fractions:",
+              "$\\frac{1}{3}-\\frac{1}{5}=\\frac{5}{15}-\\frac{3}{15}=\\frac{5-3}{15}=\\frac{2}{15}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b763",
+          "b764",
+          "b765",
+          "b766",
+          "b767",
+          "b768",
+          "b769",
+          "b770",
+          "b771"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A farmer used $\\frac{3}{5}$ of his land to plant rice and maize. If $\\frac{1}{4}$ of his total land was used to plant maize, what fraction of his land remained for rice?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The word ‘remain’ tells us to subtract.",
+              "Subtract the part used for maize from the total amount used for rice and maize. Write the problem: $\\frac{3}{5}-\\frac{1}{4}$.",
+              "Follow the steps to solve the problem:",
+              "Step 1. Find a common denominator. The LCM of 5 and 4 is 20.",
+              "Step 2. Make the denominators the same.",
+              "Change both denominators to 20:",
+              "$\\frac{3}{5}=\\frac{3×4}{5×4}=\\frac{12}{20}$ and $\\frac{1}{4}=\\frac{1×5}{4×5}=\\frac{5}{20}$",
+              "Step 3. Subtract the like fractions:",
+              "$\\frac{3}{5}-\\frac{1}{4}=\\frac{12}{20}-\\frac{5}{20}=\\frac{12-5}{20}=\\frac{7}{20}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b773",
+          "b774"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Subtract the fractions: $\\frac{1}{3}-\\frac{1}{6}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{6}$",
+            "hint": "One denominator divides exactly into the other. Use the bigger one as the common denominator, change the other fraction, then subtract the top numbers.",
+            "solution": [
+              "The denominators are 3 and 6. They are different, so we must make them the same first.",
+              "The LCM (lowest common multiple) is the smallest number that both denominators divide into exactly. 6 divides by 3, so the LCM is 6.",
+              "Change $\\frac{1}{3}$: $6\\div3=2$. $1\\times2=2$ and $3\\times2=6$. So $\\frac{1}{3}=\\frac{2}{6}$.",
+              "Now subtract: $\\frac{2}{6}-\\frac{1}{6}$. Subtract the numerators: $2-1=1$.",
+              "Keep the denominator 6. The answer is $\\frac{1}{6}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{6}$",
+                "correct": true,
+                "feedback": "Yes. The LCM of 3 and 6 is 6: $\\frac{2}{6}-\\frac{1}{6}=\\frac{1}{6}$."
+              },
+              {
+                "text": "$\\frac{0}{3}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Make the denominators the same, then subtract the numerators."
+              },
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, not an addition. Take $\\frac{1}{6}$ away from $\\frac{2}{6}$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b775"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Subtract the fractions: $\\frac{4}{5}-\\frac{1}{3}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{7}{15}$",
+            "hint": "First find the LCM of the denominators. Change each fraction to have that denominator by multiplying its top and bottom by the same number. Then subtract the top numbers.",
+            "solution": [
+              "The denominators are 5 and 3. They are different, so we must make them the same first.",
+              "The LCM (lowest common multiple) is the smallest number that both denominators divide into exactly. Multiples of 5 are 5, 10, 15. 15 divides by 3. So the LCM is 15.",
+              "Change $\\frac{4}{5}$: $15\\div5=3$. $4\\times3=12$, so $\\frac{4}{5}=\\frac{12}{15}$.",
+              "Change $\\frac{1}{3}$: $15\\div3=5$. $1\\times5=5$, so $\\frac{1}{3}=\\frac{5}{15}$.",
+              "Subtract the numerators: $12-5=7$.",
+              "7 and 15 have no common factor except 1. The answer is $\\frac{7}{15}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{7}{15}$",
+                "correct": true,
+                "feedback": "Yes. The LCM of 5 and 3 is 15: $\\frac{12}{15}-\\frac{5}{15}=\\frac{7}{15}$."
+              },
+              {
+                "text": "$\\frac{3}{2}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Change both fractions to have the LCM denominator first."
+              },
+              {
+                "text": "$\\frac{3}{15}$",
+                "correct": false,
+                "feedback": "Good try. When you change the denominators, multiply each numerator by the same number as its denominator."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b776"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Subtract the fractions: $1\\frac{4}{15}-\\frac{2}{3}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{5}$",
+            "hint": "Change the mixed fraction to an improper fraction first. Then make the denominators the same, subtract, and check if you can simplify.",
+            "solution": [
+              "$1\\frac{4}{15}$ is a mixed fraction. Change it to an improper fraction: $1\\times15=15$, and $15+4=19$. So $1\\frac{4}{15}=\\frac{19}{15}$.",
+              "The denominators are 15 and 3. 15 divides by 3, so the LCM is 15.",
+              "Change $\\frac{2}{3}$: $15\\div3=5$. $2\\times5=10$, so $\\frac{2}{3}=\\frac{10}{15}$.",
+              "Subtract: $\\frac{19}{15}-\\frac{10}{15}$. Subtract the numerators: $19-10=9$. This gives $\\frac{9}{15}$.",
+              "Simplify: 9 and 15 both divide by 3. $9\\div3=3$ and $15\\div3=5$.",
+              "The answer is $\\frac{3}{5}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{3}{5}$",
+                "correct": true,
+                "feedback": "Yes. Change $1\\frac{4}{15}$ to an improper fraction, and $\\frac{2}{3}$ to $\\frac{10}{15}$. Subtract to get $\\frac{9}{15}$, which simplifies to $\\frac{3}{5}$."
+              },
+              {
+                "text": "$1\\frac{2}{15}$",
+                "correct": false,
+                "feedback": "Good try. When you changed $\\frac{2}{3}$ to fifteenths, you changed only the denominator. Multiply the numerator by 5 as well: $\\frac{2}{3}=\\frac{10}{15}$."
+              },
+              {
+                "text": "$1\\frac{2}{12}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Change the mixed fraction to an improper fraction, then make the denominators the same."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b777"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Subtract the fractions: $\\frac{1}{2}-\\frac{1}{4}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{4}$",
+            "hint": "One denominator divides exactly into the other. Use the bigger one as the common denominator, change the other fraction, then subtract the top numbers.",
+            "solution": [
+              "The denominators are 2 and 4. They are different, so we must make them the same first.",
+              "The LCM (lowest common multiple) is the smallest number that both denominators divide into exactly. 4 divides by 2, so the LCM is 4.",
+              "Change $\\frac{1}{2}$: $4\\div2=2$. $1\\times2=2$ and $2\\times2=4$. So $\\frac{1}{2}=\\frac{2}{4}$.",
+              "Subtract: $\\frac{2}{4}-\\frac{1}{4}$. Subtract the numerators: $2-1=1$.",
+              "Keep the denominator 4. The answer is $\\frac{1}{4}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": true,
+                "feedback": "Yes. The LCM of 2 and 4 is 4: $\\frac{2}{4}-\\frac{1}{4}=\\frac{1}{4}$."
+              },
+              {
+                "text": "$\\frac{0}{2}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Make the denominators the same first."
+              },
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, not an addition. Take $\\frac{1}{4}$ away from $\\frac{2}{4}$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b778"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Subtract the fractions: $2\\frac{1}{4}-\\frac{1}{2}$",
+            "mode": "choice",
+            "answerKey": "$1\\frac{3}{4}$",
+            "hint": "Change the mixed fraction to an improper fraction, and give both fractions the same denominator. After subtracting, change your answer back to a mixed fraction if the top is bigger than the bottom.",
+            "solution": [
+              "$2\\frac{1}{4}$ is a mixed fraction. Change it to an improper fraction: $2\\times4=8$, and $8+1=9$. So $2\\frac{1}{4}=\\frac{9}{4}$.",
+              "The denominators are 4 and 2. 4 divides by 2, so the LCM is 4.",
+              "Change $\\frac{1}{2}$: $4\\div2=2$. $1\\times2=2$, so $\\frac{1}{2}=\\frac{2}{4}$.",
+              "Subtract: $\\frac{9}{4}-\\frac{2}{4}$. Subtract the numerators: $9-2=7$. This gives $\\frac{7}{4}$.",
+              "7 is bigger than 4, so make a mixed fraction. 4 goes into 7 one time, and $7-4=3$ remains.",
+              "The answer is $1\\frac{3}{4}$."
+            ],
+            "choices": [
+              {
+                "text": "$1\\frac{3}{4}$",
+                "correct": true,
+                "feedback": "Yes. Change $2\\frac{1}{4}$ to $\\frac{9}{4}$, and $\\frac{1}{2}$ to $\\frac{2}{4}$. Then $\\frac{9-2}{4}=\\frac{7}{4}$, which is $1\\frac{3}{4}$."
+              },
+              {
+                "text": "$2$",
+                "correct": false,
+                "feedback": "Good try. You changed $\\frac{1}{2}$ to quarters but kept the numerator 1. Multiply the numerator by 2 as well: $\\frac{1}{2}=\\frac{2}{4}$."
+              },
+              {
+                "text": "$2\\frac{3}{4}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, not an addition. Take $\\frac{2}{4}$ away from $\\frac{9}{4}$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b779"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Sia and Hawa shared $\\frac{1}{2}$ of a watermelon. Sia received $\\frac{1}{3}$ of the watermelon. How much did Hawa receive?",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{6}$ of the watermelon",
+            "hint": "Hawa got what was left of the shared part after Sia took hers. So take Sia's part away from the shared part. Make the denominators the same first.",
+            "solution": [
+              "They shared $\\frac{1}{2}$ of the watermelon. Sia took $\\frac{1}{3}$. Hawa got the rest, so we subtract: $\\frac{1}{2}-\\frac{1}{3}$.",
+              "The denominators are 2 and 3. The LCM (lowest common multiple) is the smallest number that both denominators divide into exactly. Multiples of 3 are 3, 6. 6 divides by 2. So the LCM is 6.",
+              "Change $\\frac{1}{2}$: $6\\div2=3$. $1\\times3=3$, so $\\frac{1}{2}=\\frac{3}{6}$.",
+              "Change $\\frac{1}{3}$: $6\\div3=2$. $1\\times2=2$, so $\\frac{1}{3}=\\frac{2}{6}$.",
+              "Subtract the numerators: $3-2=1$.",
+              "Hawa received $\\frac{1}{6}$ of the watermelon."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{6}$ of the watermelon",
+                "correct": true,
+                "feedback": "Yes. Subtract Sia's part from the part they shared: $\\frac{3}{6}-\\frac{2}{6}=\\frac{1}{6}$."
+              },
+              {
+                "text": "$\\frac{5}{6}$ of the watermelon",
+                "correct": false,
+                "feedback": "Good try. Hawa received what remained after Sia's part, so subtract instead of adding."
+              },
+              {
+                "text": "$\\frac{0}{1}$ of the watermelon",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the numerators and denominators straight away. Make the denominators the same first."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-019 Learn: the handbook refers to \"Lesson M-07-017\"; it should be PHM-07-017 to match the lesson codes. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-019",
+    "title": "Subtracting Fractions with Different Denominators",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to subtract fractions with different denominators."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 1 problem on the board: $\\frac{2}{3}-\\frac{1}{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to find the answer.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil at random to come to the board to solve the problem. (Answer: $\\frac{2}{3}-\\frac{1}{3}=\\frac{2-1}{3}=\\frac{1}{3}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you are going to learn how to subtract fraction with different denominators.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b872",
+          "b873",
+          "b874",
+          "b875",
+          "b876"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: $\\frac{3}{4}-\\frac{2}{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to read the problem on the board (3 over 4 minus 2 over 3).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are the denominators the same? (Answer: No)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To subtract fractions with different denominators we need to find a common denominator. Since the denominators are different we use the LCM of the two denominators to find one common denominator.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is the same process we followed to add fractions with different denominators.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: What is the LCM of 3 and 4? (Answer: 12).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the steps required to change the first fraction ($\\frac{3}{4}$):",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to tell the denominator of the first fraction. (Answer : 4)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many times can 4 go into 12? (Answer: 3)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Multiply the answer (3) by the numerator and denominator.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{3}{4}=\\frac{3×3}{4×3}=\\frac{9}{12}$",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $\\frac{3}{4}$ and $\\frac{9}{12}$ are equivalent fractions.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Repeat the same with the next fraction ($\\frac{2}{3}$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many times can 3 go into 12? (answer: 4)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Multiply the answer (4) by the numerator and denominator.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  $\\frac{2}{3}=\\frac{2×4}{3×4}=\\frac{8}{12}$",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board: $\\frac{3}{4}-\\frac{2}{3}=\\frac{9}{12}-\\frac{8}{12}=\\frac{9-8}{12}=\\frac{1}{12}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A farmer used $\\frac{3}{4}$ of his land to plant rice and maize. If $\\frac{1}{3}$ of his total land was used to plant maize, what fraction was used for rice?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil at the middle of the class to read the question on the board while others listen carefully.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss with pupils key word that leads to subtraction – ‘remaining’.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils to say the subtraction problem for this story problem ($\\frac{3}{4}-\\frac{1}{3}$).",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the subtraction problem on the board: $\\frac{3}{4}-\\frac{1}{3}$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the LCM of 4 and 3? (Answer: 12).",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the steps required, and write the solution on the board:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Multiply the numerator and denominator of the first fraction by 3 to give a fraction with denominator 12: $\\frac{3}{4}=\\frac{3×3}{4×3}=\\frac{9}{12}$",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Multiply the numerator and denominator of the second fraction by 4 to give a fraction with denominator 12: $\\frac{1}{3}=\\frac{1×4}{3×4}=\\frac{4}{12}$",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Subtract the two fractions: $\\frac{3}{4}-\\frac{1}{3}=\\frac{9}{12}-\\frac{4}{12}=\\frac{9-4}{12}=\\frac{5}{12}$",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $\\frac{5}{12}$ of the farmer’s land was used for rice.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Math can help farmers to be successful. It can help them decide how many seeds are needed, how much fertilizer to buy, how much their farm will produce, and many other things.",
+            "label": "18.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b877",
+          "b878",
+          "b879",
+          "b880",
+          "b881",
+          "b882",
+          "b883",
+          "b884",
+          "b885",
+          "b886",
+          "b887",
+          "b888",
+          "b889",
+          "b890",
+          "b891",
+          "b892",
+          "b893",
+          "b894",
+          "b895",
+          "b896",
+          "b897",
+          "b898",
+          "b899",
+          "b900",
+          "b901",
+          "b902",
+          "b903",
+          "b904",
+          "b905",
+          "b906",
+          "b907"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "John and Mary shared $\\frac{2}{3}$ kg. of rice. John received $\\frac{1}{5}$ kg. How much did Mary receive?"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Discuss and solve the problem on the board in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class and check for understanding and misconceptions. Write the subtraction problem on the board if needed ($\\frac{2}{3}-\\frac{1}{5}$).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from any pair to come to the board and solve the problem.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the class to discuss the answer on the board until they arrive at the correct answer:$\\frac{2}{3}-\\frac{1}{5}=\\frac{10}{15}-\\frac{3}{15}=\\frac{10-3}{15}=\\frac{7}{15}$ kg.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Mary received $\\frac{7}{15}$ kg. of rice.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b908",
+          "b909",
+          "b910",
+          "b911",
+          "b912",
+          "b913",
+          "b914",
+          "b915"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 questions on the board: (i) $\\frac{8}{9}-\\frac{2}{3}$\n(ii) A man shared $\\frac{5}{6}$ of his money between his 2 sons. If the first son received $\\frac{3}{4}$ of his total money, what fraction of his money did his second son receive?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to work independently in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check on their work and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with their seatmates to check answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two pupils to come to the board and solve the questions. (Answer: (i) $\\frac{8}{9}-\\frac{2}{3}=\\frac{8}{9}-\\frac{6}{9}=\\frac{8-6}{9}=\\frac{2}{9}$, (ii) $\\frac{5}{6}-\\frac{3}{4}=\\frac{10}{12}-\\frac{9}{12}=\\frac{10-9}{12}=\\frac{1}{12}$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b916",
+          "b917",
+          "b918",
+          "b919",
+          "b920",
+          "b921"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Why is it necessary to determine the LCM of the denominators? (Answer: To get a common denominator).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: pupils at random to give LCM of the following verbally: (i) 7 and 3 (Answer: 21)    (ii) 4 and 6 (Answer: 12)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b922",
+          "b923",
+          "b924"
+        ]
+      }
+    ]
+  }
+}

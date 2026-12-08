@@ -1,0 +1,728 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-053",
+  "code": "PHL-07-053",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 53,
+  "title": "Past Continuous Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-053.png",
+    "alt": "A timeline with a long green bar saying Claudetta was eating, cut by a lightning bolt labelled storm came."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define the past continuous tense.",
+      "2. Make sentences in the past continuous tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the tense is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **past continuous tense** is used to talk about actions in the past."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "A continuing action",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It tells us about a continuing action that was happening at some point in the past."
+          },
+          {
+            "kind": "text",
+            "text": "I **was studying** for the final exam every day last month."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "A long action interrupted",
+        "source": [
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It can tell us about a long action that was happening when something else happened."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Claudetta **was eating** when the storm came last night.",
+              "Hussein **was doing** homework during the storm last night."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "How it is formed",
+        "source": [
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The past continuous tense is formed in the same way as the present continuous tense. The difference is the tense of the verb ‘be’."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "In the present continuous tense, the verb ‘be’ is in the present tense (I am, you are, he is/she is/it is, we are, they are).",
+              "In the past continuous tense the verb ‘be’ is in the past tense (I was, you were, he was/she was/it was, we were, they were)"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Three kinds of sentences",
+        "source": [
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can use the past continuous tense to make statements, negative statements and ask questions. The table below gives some examples:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence",
+                "I was teaching the pupils.",
+                "subject + verb ‘be’ in the past tense + verb + -ing"
+              ],
+              [
+                "Negative sentence",
+                "They were not studying.",
+                "subject + verb ‘be’ in the past tense + ‘not’ + verb + -ing"
+              ],
+              [
+                "Question",
+                "Was she playing football?",
+                "verb ‘be’ in the past tense + subject + verb + -ing"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the past continuous tense in the following sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the past continuous tense in the following sentences. Juke was helping my grandmother last night when the power went out.",
+            "mode": "choice",
+            "answerKey": "was helping",
+            "choices": [
+              {
+                "text": "was helping",
+                "correct": true,
+                "feedback": "Yes. ‘Was’ is followed by the -ing verb ‘helping’: was helping."
+              },
+              {
+                "text": "went out",
+                "correct": false,
+                "feedback": "Good try. ‘Went out’ is in the simple past: it is the action that happened. Look for was/were + -ing."
+              },
+              {
+                "text": "helping",
+                "correct": false,
+                "feedback": "Good try. ‘Helping’ is part of it, but the past continuous also needs the verb ‘be’ in the past tense before it."
+              }
+            ],
+            "hint": "Look for ‘was’ or ‘were’ and a verb ending in ‘-ing’. Include any word that comes between them, such as ‘not’ or the subject in a question.",
+            "solution": [
+              "The past continuous tense is the verb ‘be’ in the past tense (was or were) + verb + -ing. A negative adds ‘not’; a question puts was/were before the subject.",
+              "Find ‘was’ or ‘were’: the sentence has ‘was’.",
+              "It is followed by the -ing verb ‘helping’: was helping.",
+              "So the past continuous tense is ‘was helping’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the past continuous tense in the following sentences. I was not playing football last night with the rest of my friends.",
+            "mode": "choice",
+            "answerKey": "was not playing",
+            "choices": [
+              {
+                "text": "was not playing",
+                "correct": true,
+                "feedback": "Yes. ‘Was’ is followed by ‘not’, which makes it negative, and the -ing verb ‘playing’: was not playing."
+              },
+              {
+                "text": "was playing",
+                "correct": false,
+                "feedback": "Good try. This is a negative sentence: the word ‘not’ is part of the tense here."
+              },
+              {
+                "text": "not playing",
+                "correct": false,
+                "feedback": "Good try. The verb ‘be’ in the past tense, ‘was’, is part of the tense too."
+              }
+            ],
+            "hint": "Look for ‘was’ or ‘were’ and a verb ending in ‘-ing’. Include any word that comes between them, such as ‘not’ or the subject in a question.",
+            "solution": [
+              "The past continuous tense is the verb ‘be’ in the past tense (was or were) + verb + -ing. A negative adds ‘not’; a question puts was/were before the subject.",
+              "Find ‘was’ or ‘were’: the sentence has ‘was’.",
+              "Then comes ‘not’, which makes it negative, and the -ing verb ‘playing’: was not playing.",
+              "So the past continuous tense is ‘was not playing’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the past continuous tense in the following sentences. Were they watching the play last weekend?",
+            "mode": "choice",
+            "answerKey": "were they watching",
+            "choices": [
+              {
+                "text": "were they watching",
+                "correct": true,
+                "feedback": "Yes. In a question ‘Were’ comes before the subject ‘they’, then the -ing verb ‘watching’: were they watching."
+              },
+              {
+                "text": "they watching",
+                "correct": false,
+                "feedback": "Good try. In a question the verb ‘be’ comes first: ‘Were’ is part of the tense."
+              },
+              {
+                "text": "watching the play",
+                "correct": false,
+                "feedback": "Good try. ‘The play’ is what they were watching. Look for was/were + subject + -ing."
+              }
+            ],
+            "hint": "Look for ‘was’ or ‘were’ and a verb ending in ‘-ing’. Include any word that comes between them, such as ‘not’ or the subject in a question.",
+            "solution": [
+              "The past continuous tense is the verb ‘be’ in the past tense (was or were) + verb + -ing. A negative adds ‘not’; a question puts was/were before the subject.",
+              "This is a question, so ‘Were’ comes before the subject ‘they’.",
+              "Then comes the -ing verb ‘watching’: were they watching.",
+              "So the past continuous tense is ‘were they watching’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the past continuous tense in the following sentences. We were walking home when the rain started.",
+            "mode": "choice",
+            "answerKey": "were walking",
+            "choices": [
+              {
+                "text": "were walking",
+                "correct": true,
+                "feedback": "Yes. ‘Were’ is followed by the -ing verb ‘walking’: were walking."
+              },
+              {
+                "text": "started",
+                "correct": false,
+                "feedback": "Good try. ‘Started’ is in the simple past: it is the action that interrupted. Look for was/were + -ing."
+              },
+              {
+                "text": "walking home",
+                "correct": false,
+                "feedback": "Good try. ‘Home’ tells where. The tense needs ‘were’ before ‘walking’."
+              }
+            ],
+            "hint": "Look for ‘was’ or ‘were’ and a verb ending in ‘-ing’. Include any word that comes between them, such as ‘not’ or the subject in a question.",
+            "solution": [
+              "The past continuous tense is the verb ‘be’ in the past tense (was or were) + verb + -ing. A negative adds ‘not’; a question puts was/were before the subject.",
+              "Find ‘was’ or ‘were’: the sentence has ‘were’.",
+              "It is followed by the -ing verb ‘walking’: were walking.",
+              "So the past continuous tense is ‘were walking’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the past continuous tense in the following sentences. Was she going to the store when the accident happened?",
+            "mode": "choice",
+            "answerKey": "was she going",
+            "choices": [
+              {
+                "text": "was she going",
+                "correct": true,
+                "feedback": "Yes. In a question ‘Was’ comes before the subject ‘she’, then the -ing verb ‘going’: was she going."
+              },
+              {
+                "text": "happened",
+                "correct": false,
+                "feedback": "Good try. ‘Happened’ is in the simple past. Look for was/were + subject + -ing."
+              },
+              {
+                "text": "she going",
+                "correct": false,
+                "feedback": "Good try. In a question the verb ‘be’ comes first: ‘Was’ is part of the tense."
+              }
+            ],
+            "hint": "Look for ‘was’ or ‘were’ and a verb ending in ‘-ing’. Include any word that comes between them, such as ‘not’ or the subject in a question.",
+            "solution": [
+              "The past continuous tense is the verb ‘be’ in the past tense (was or were) + verb + -ing. A negative adds ‘not’; a question puts was/were before the subject.",
+              "This is a question, so ‘Was’ comes before the subject ‘she’.",
+              "Then comes the -ing verb ‘going’: was she going.",
+              "So the past continuous tense is ‘was she going’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify the past continuous tense in the following sentences. We were not studying last week because of our holidays.",
+            "mode": "choice",
+            "answerKey": "were not studying",
+            "choices": [
+              {
+                "text": "were not studying",
+                "correct": true,
+                "feedback": "Yes. ‘Were’ is followed by ‘not’, which makes it negative, and the -ing verb ‘studying’: were not studying."
+              },
+              {
+                "text": "were studying",
+                "correct": false,
+                "feedback": "Good try. This is a negative sentence: the word ‘not’ is part of the tense here."
+              },
+              {
+                "text": "studying last week",
+                "correct": false,
+                "feedback": "Good try. ‘Last week’ tells when. The tense is was/were (+ not) + -ing."
+              }
+            ],
+            "hint": "Look for ‘was’ or ‘were’ and a verb ending in ‘-ing’. Include any word that comes between them, such as ‘not’ or the subject in a question.",
+            "solution": [
+              "The past continuous tense is the verb ‘be’ in the past tense (was or were) + verb + -ing. A negative adds ‘not’; a question puts was/were before the subject.",
+              "Find ‘was’ or ‘were’: the sentence has ‘were’.",
+              "Then comes ‘not’, which makes it negative, and the -ing verb ‘studying’: were not studying.",
+              "So the past continuous tense is ‘were not studying’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following questions using the past continuous tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following questions using the past continuous tense. What were you doing last weekend?",
+            "mode": "self-check",
+            "answerKey": "I was doing my chores last weekend.",
+            "hint": "Think of one thing you were doing at that time. With ‘I’, use ‘was’ and a verb + -ing.",
+            "solution": [
+              "The past continuous tells about a continuing action that was happening at some point in the past.",
+              "You are answering about yourself, so the subject is ‘I’. With ‘I’ the past tense of ‘be’ is ‘was’.",
+              "Write: I was + verb + -ing + what you were doing, then the time from the question.",
+              "Your answer will be different. The handbook’s example: I was doing my chores last weekend."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following questions using the past continuous tense. What were you doing last night?",
+            "mode": "self-check",
+            "answerKey": "I was studying with my brother last night.",
+            "hint": "Think of one thing you were doing at that time. With ‘I’, use ‘was’ and a verb + -ing.",
+            "solution": [
+              "The past continuous tells about a continuing action that was happening at some point in the past.",
+              "You are answering about yourself, so the subject is ‘I’. With ‘I’ the past tense of ‘be’ is ‘was’.",
+              "Write: I was + verb + -ing + what you were doing, then the time from the question.",
+              "Your answer will be different. The handbook’s example: I was studying with my brother last night."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following questions using the past continuous tense. What were you doing last December?",
+            "mode": "self-check",
+            "answerKey": "I was celebrating the holidays with my family last December.",
+            "hint": "Think of one thing you were doing at that time. With ‘I’, use ‘was’ and a verb + -ing.",
+            "solution": [
+              "The past continuous tells about a continuing action that was happening at some point in the past.",
+              "You are answering about yourself, so the subject is ‘I’. With ‘I’ the past tense of ‘be’ is ‘was’.",
+              "Write: I was + verb + -ing + what you were doing, then the time from the question.",
+              "Your answer will be different. The handbook’s example: I was celebrating the holidays with my family last December."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following questions using the past continuous tense. What game were you playing last week?",
+            "mode": "self-check",
+            "answerKey": "I was training for the football match last week.",
+            "hint": "Think of one thing you were doing at that time. With ‘I’, use ‘was’ and a verb + -ing.",
+            "solution": [
+              "The past continuous tells about a continuing action that was happening at some point in the past.",
+              "You are answering about yourself, so the subject is ‘I’. With ‘I’ the past tense of ‘be’ is ‘was’.",
+              "Write: I was + verb + -ing + what you were doing, then the time from the question.",
+              "Your answer will be different. A model answer: I was playing football last week."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-053 table, positive sentence: the handbook writes ‘subject + verb ‘be’ in the past tense + -verb + ing’; it should be ‘verb + -ing’, as in the other rows. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-053",
+    "title": "Past Continuous Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "At the end of the lesson, pupils will be able to:",
+      "1. Define the past continuous tense.",
+      "2. Make sentences in the past continuous tense."
+    ],
+    "teachingAids": "Past Continuous Tense table",
+    "preparation": "Write the Past Continuous Tense table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell me some action verbs? (Example answers: watch, read, play, run, listen, work, do, eat)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about actions in the past. We have already learned about the past simple tense. Today we are going to learn about the past continuous tense.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2217",
+          "b2218",
+          "b2219"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Claudetta, Hussein, Doris and Omar.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Last night at 8pm there was a big storm. There was lots of rain and it was very windy. I am going to tell you about what these people were doing at 8pm last night.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are we talking about the present? (Answer: no) Are we talking about the past? (Answer: yes)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are talking about what different people were doing when an event happened in the past. The event was the storm.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Claudetta was eating. Hussein was doing homework. Doris and Omar were playing football.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: She was eating. He was doing homework. They were playing football.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This tense is called the past continuous tense. The past continuous tense tells us about an action that started in the past and is still happening now, or a long action that was happening when something else happened. For example, the storm is an event that happened at 8pm. Claudetta was eating at 8pm and probably continued eating after 8pm.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline the verbs: was eating, was doing, were playing.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We form the past continuous tense the same way we form the present continuous tense. The difference is the verb ‘be’.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the present continuous tense the verb ‘be’ is in the present tense (I am, you are, he is/she is/it is, we are, they are). In the past continuous tense the verb ‘be’ is in the past tense (I was, you were, he was/she was/it was, we were, they were).",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We form the past continuous tense like this. Write on the board: person + was/were + …ing",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make a sentence for ‘I’? (Answer: I was …ing) How do we make a sentence for ‘you’? (Answer: You were …ing)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: I was cooking. You were reading.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We also ask questions in the past continuous tense the same way we do in the present continuous tense. First we say the verb ‘be’ in the past then we say the person and finally the verb + ing.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Was/were + person + verb +ing? What/where/how/when + was/were + person + verb + ing?",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (found at the end of the lesson plan). Review the table with pupils and ask them to copy it in their exercise books.",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2220",
+          "b2221",
+          "b2222",
+          "b2223",
+          "b2224",
+          "b2225",
+          "b2226",
+          "b2227",
+          "b2228",
+          "b2229",
+          "b2230",
+          "b2231",
+          "b2232",
+          "b2233",
+          "b2234",
+          "b2235",
+          "b2236"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I wonder what other people were doing during the big storm.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Daniel – sleep. Marie – read. Wenish and Momka – listen radio, Lucy and Aminata – cook.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: What was Daniel doing? He was sleeping. Write the question and answer on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What was Marie doing? Listen to pupils’ answers. (Answer: She was reading.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What were Wenish and Momka doing? Listen to pupils’ answers. (Answer: They were listening to the radio.)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What were Lucy and Aminata doing? Listen to pupils’ answers. (Answer: They were cooking.)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2237",
+          "b2238",
+          "b2239",
+          "b2240",
+          "b2241",
+          "b2242",
+          "b2243"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to write a sentence about yourself. What were you doing last night at 8pm? Remember to use the past continuous tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Then invite some pupils to tell you what they were doing.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write 5 action verbs in your exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give the pupils time to write their 5 action verbs. Move around the classroom to make sure they understand the task and are doing it.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to write questions and answers with your 5 verbs. Tell me what different people were doing last night. Use any names you like. For example: ‘What was Marai doing? She was walking home from town.’ Write the question and answer on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give the pupils time to discuss and write. Move around the classroom to make sure they understand the task and are doing it.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and change exercise books to share and compare their questions and answers.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2244",
+          "b2245",
+          "b2246",
+          "b2247",
+          "b2248",
+          "b2249",
+          "b2250",
+          "b2251"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their sentences with the class. They should read the question and the answer. Remind them that they should be using the past continuous tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "What was happening",
+                "I was teaching the pupils.",
+                "subject + verb ‘be’ in the past tense +- ing form"
+              ],
+              [
+                "What was not happening",
+                "They were not studying.",
+                "subject + verb ‘be’ in the past tense + ‘not’ + -ing form"
+              ],
+              [
+                "Asking a question",
+                "Was she playing football?",
+                "verb ‘be’ in the past tense + subject + -ing form"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b2252",
+          "b2253",
+          "b2254",
+          "b2255"
+        ]
+      }
+    ]
+  }
+}

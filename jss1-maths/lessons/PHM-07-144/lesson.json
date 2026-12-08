@@ -1,0 +1,868 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-144",
+  "code": "PHM-07-144",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 144,
+  "title": "Likely and Unlikely Events",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-144.png",
+    "alt": "Five papers numbered 1 to 5: choosing 1 is 1 of 5 and unlikely, while choosing 2 to 5 is 4 of 5 and likely."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to compare how likely different events are and rank them from unlikely to likely."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Likely and unlikely events",
+        "source": [
+          "b1427"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn to identify whether events are likely or unlikely."
+          },
+          {
+            "kind": "text",
+            "text": "A likely event has a greater chance of occurring. It will probably happen but we are not certain that it will happen."
+          },
+          {
+            "kind": "text",
+            "text": "An unlikely event has less chance of occurring. It is not impossible, but it will probably not happen."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use the possible outcomes",
+        "source": [
+          "b1428",
+          "b1429"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can determine whether an event is likely based on the total possible outcomes. For example, consider 5 pieces of paper labelled 1-5:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image73.png",
+            "alt": "Five pieces of paper labelled 1, 2, 3, 4 and 5."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Choosing a paper",
+        "source": [
+          "b1430",
+          "b1431"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you choose a paper at random, is it likely that you will choose 1?"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "No. It is unlikely that you will choose 1 on the first try, because it is just 1 out of 5 possible outcomes."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "If you choose a paper at random, is it likely that you will choose a number from 2 to 5?"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Yes. It is likely that you will choose a number from 2 to 5.",
+              "The range 2-5 covers 4 of the 5 possible outcomes."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "More or less than half",
+        "source": [
+          "b1432"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "If more than half of the possible outcomes make the event true, then it is a likely event."
+          },
+          {
+            "kind": "tip",
+            "text": "If less than half of the possible outcomes make the event true, then it is an unlikely event."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1434",
+          "b1435",
+          "b1436",
+          "b1437"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The numbers 6 to 10 are written on pieces of paper and placed in a box. If a number is selected at random, is it more likely to be even or odd?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Write down the numbers from 6 to 10: 6, 7, 8, 9, 10.",
+              "There are 2 possible events to consider: selecting an even number, and selecting and odd number.",
+              "There are 3 even numbers in the list (6, 8, 10) and only 2 odd numbers in the list (7, 9).",
+              "It is more likely that an even number will be selected."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1438",
+          "b1439",
+          "b1440",
+          "b1441",
+          "b1442",
+          "b1443"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The football coach has a box of jerseys. There are 4 red jerseys, 3 green jerseys, and 5 blue jerseys. A football player randomly selects a jersey from the box. Rank the following events from most likely to least likely:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The player will select a red jersey.",
+              "b. The player will select a green jersey.",
+              "c. The player will select a blue jersey.",
+              "d. The player will select a red or green jersey.",
+              "e. The player will select a green or blue jersey."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2 solutions",
+        "source": [
+          "b1444",
+          "b1445",
+          "b1446",
+          "b1447",
+          "b1448",
+          "b1449",
+          "b1450",
+          "b1451",
+          "b1452",
+          "b1453",
+          "b1454"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the event describes a greater number of jerseys from the box, it is a more likely event. If the event describes fewer jerseys, it is more unlikely."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. It can be helpful to list how many possible outcomes are in each event. Then, rank the events from most outcomes to least outcomes. The outcomes in each event are:",
+            "lines": [
+              "a. 4",
+              "b. 3",
+              "c. 5",
+              "d. 4 + 3 = 7",
+              "e. 3 + 5 = 8",
+              "List the events from most outcomes to least outcomes: e., d., c., a., b."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Note that if you see the word “or”, you are considering 2 groups together. For example, in example d. you are considering the group of red and green jerseys. The football player could select any jersey from this larger group, and the event would be true."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1455",
+          "b1456",
+          "b1457",
+          "b1458",
+          "b1459",
+          "b1460",
+          "b1461",
+          "b1462",
+          "b1463",
+          "b1464",
+          "b1465",
+          "b1466"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 10 pupils in a group. Five of them are 11 years old, 2 of them are 12 years old, and the rest are 13 years old. The teacher will select one pupil at random. Rank the following events from least likely to most likely:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The teacher selects an 11-year-old pupil.",
+              "b. The teacher selects a 12-year-old pupil.",
+              "c. The teacher selects a 13-year-old pupil.",
+              "d. The teacher selects either an 11-year-old or a 12-year-old pupil."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. First, list the number of outcomes in each event:",
+            "lines": [
+              "a. 5",
+              "b. 2",
+              "c. 10 – 5 – 2 = 3",
+              "d. 5 + 2 = 7",
+              "In this problem, we want to list the events from least likely to most likely.",
+              "List the events from fewest number of outcomes to most outcomes: b, c, a, d."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1468"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "There are 6 red hats and 8 green hats in a box. If a hat is selected at random, is it more likely to be red or green?",
+            "mode": "choice",
+            "answerKey": "It’s more likely to be green.",
+            "choices": [
+              {
+                "text": "Red",
+                "correct": false,
+                "feedback": "Good try. There are 6 red hats but 8 green hats. Which colour has more hats?"
+              },
+              {
+                "text": "Green",
+                "correct": true,
+                "feedback": "Yes. There are more green hats (8) than red hats (6), so it is more likely to be green."
+              }
+            ],
+            "hint": "Compare the two numbers of hats. The colour with more hats in the box has a better chance.",
+            "solution": [
+              "When something is picked at random, each item has the same chance. So the kind with more items is more likely to be picked.",
+              "There are 6 red hats and 8 green hats.",
+              "Compare: 8 is more than 6, because $8-6=2$.",
+              "There are more green hats, so green is more likely. 'Red' is wrong because there are fewer red hats.",
+              "Answer: It’s more likely to be green."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1469"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The numbers 1-5 are written on pieces of paper and placed in a box. If a number is selected at random, is it more likely to be even or odd?",
+            "mode": "choice",
+            "answerKey": "It’s more likely to be odd.",
+            "choices": [
+              {
+                "text": "Even",
+                "correct": false,
+                "feedback": "Good try. The even numbers are only 2 and 4. Count the odd numbers too."
+              },
+              {
+                "text": "Odd",
+                "correct": true,
+                "feedback": "Yes. There are 3 odd numbers (1, 3, 5) and only 2 even numbers (2, 4), so it is more likely to be odd."
+              }
+            ],
+            "hint": "Write the numbers in the box and sort them into two groups: those you can share into 2 equal parts, and those you cannot. Count each group.",
+            "solution": [
+              "When something is picked at random, each item has the same chance. So the kind with more items is more likely to be picked.",
+              "The numbers in the box are 1, 2, 3, 4 and 5.",
+              "Even numbers can be divided by 2 exactly: 2 and 4. That is 2 numbers.",
+              "Odd numbers cannot be divided by 2 exactly: 1, 3 and 5. That is 3 numbers.",
+              "3 is more than 2, so odd is more likely.",
+              "Answer: It’s more likely to be odd."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1470"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "There are 6 boys and 5 girls in a group. If a child is selected at random, is it more likely to be a boy or a girl?",
+            "mode": "choice",
+            "answerKey": "It’s more likely to be a boy.",
+            "choices": [
+              {
+                "text": "A boy",
+                "correct": true,
+                "feedback": "Yes. There are more boys (6) than girls (5), so it is more likely to be a boy."
+              },
+              {
+                "text": "A girl",
+                "correct": false,
+                "feedback": "Good try. There are 5 girls but 6 boys. Which group is bigger?"
+              }
+            ],
+            "hint": "Compare how many boys and how many girls there are. The bigger group has the better chance.",
+            "solution": [
+              "When something is picked at random, each item has the same chance. So the kind with more items is more likely to be picked.",
+              "There are 6 boys and 5 girls.",
+              "Compare: 6 is more than 5, because $6-5=1$.",
+              "There are more boys, so a boy is more likely.",
+              "Answer: It’s more likely to be a boy."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1471",
+          "b1472",
+          "b1473",
+          "b1474",
+          "b1475",
+          "b1476"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A dog gave birth to 8 puppies. There was 1 white puppy, 4 brown puppies, and the rest were black. Sam selected a puppy at random to keep as his pet. Rank the following events from most likely to least likely:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Sam selected a white puppy.",
+              "b. Sam selected a brown puppy.",
+              "c. Sam selected a black puppy.",
+              "d. Sam selected a white or brown puppy.",
+              "e. Sam selected a brown or black puppy."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Rank the following events from most likely to least likely: a. Sam selected a white puppy. b. Sam selected a brown puppy. c. Sam selected a black puppy. d. Sam selected a white or brown puppy. e. Sam selected a brown or black puppy.",
+            "mode": "choice",
+            "answerKey": "e, d, b, c, a",
+            "choices": [
+              {
+                "text": "e, d, b, c, a",
+                "correct": true,
+                "feedback": "Yes. The outcomes in each event are: a. 1, b. 4, c. 3, d. 5, e. 7. List them from most outcomes to least outcomes."
+              },
+              {
+                "text": "a, c, b, d, e",
+                "correct": false,
+                "feedback": "Good try. This is from least likely to most likely. The question asks from most likely to least likely."
+              },
+              {
+                "text": "e, d, c, b, a",
+                "correct": false,
+                "feedback": "Good try. Find the number of black puppies first: 8 − 1 − 4 = 3. That is fewer than the 4 brown puppies."
+              }
+            ],
+            "hint": "First find how many black puppies there are. Then count the puppies for each event: for 'or', add the two colours together. Put the biggest count first.",
+            "solution": [
+              "When something is picked at random, each item has the same chance. So the kind with more items is more likely to be picked.",
+              "There are 8 puppies: 1 white and 4 brown. The rest are black: $8-1-4=3$ black puppies.",
+              "Count each event: a. white is 1; b. brown is 4; c. black is 3.",
+              "For 'or', add the two colours: d. white or brown is $1+4=5$; e. brown or black is $4+3=7$.",
+              "Order the counts from biggest to smallest: 7 (e), 5 (d), 4 (b), 3 (c), 1 (a).",
+              "Answer: e, d, b, c, a. The choice 'e, d, c, b, a' is wrong because there are more brown puppies than black ones."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-144",
+    "title": "Likely and Unlikely Events",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to compare how likely different events are and rank them from unlikely to likely."
+    ],
+    "teachingAids": "5 small pieces of paper",
+    "preparation": "1. Write the number 1, 2, 3, 4, 5 on the pieces of paper.\n2. Write the questions, in the Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review certain and impossible events:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that I will draw a number greater than 10 from a pile of papers labelled 1 to 5? (Answer: 0)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that I will draw a number less than 10 from a pile of papers labelled 1 to 5? (Answer: 1)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that it will rain next year during rainy season? (Answer: 1)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that a snake has legs? (Answer: 0)",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will continue to discuss probability. The topic today is likely or unlikely events.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2016",
+          "b2017",
+          "b2018",
+          "b2019",
+          "b2020",
+          "b2021",
+          "b2022"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What does it mean if an event is likely to happen?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss. (For example: A likely event has a greater chance of occurring, it will probably happen but we are not certain that it will happen.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does it mean if an event is unlikely to happen?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss. (For example: An unlikely event is an event that is not sure of occurring; it is not impossible but it will probably not happen)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: (a) A cat to chase a mouse (b) A cat to chase a dog",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: which of the event is likely and unlikely?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share ideas in pairs.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Get responses from the pupils and guide them with the answer by saying: (a) is a likely event and (b) is an unlikely event.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Place the pieces of paper numbered 1 to 5 in a pile on a desk.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will draw a piece of paper from this pile. Is it likely that I will draw 1?",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example: It is unlikely to draw a 1 the first try, because there are 5 different numbers)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it likely that I will draw a number between 2 and 5?",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example: It is likely to draw a number between 2 and 5, because 4 of the numbers are between 2 and 5 [2, 3, 4, and 5])",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If I choose a number randomly from this pile, it is more likely that it will be between 2 and 5. I might choose a 1, but it is less likely than choosing any number between 2 and 5.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw some papers from the pile one at a time (replace them after you draw them). Write the outcomes on the board. (For example: Outcomes: 2, 4, 1, 3, 5, 1)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is possible to draw a 1. If we keep drawing numbers from the pile, it will happen sometimes. However, it is more likely that we will get a number between 2 and 5.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the situations below out loud. Allow pupils to respond and discuss their ideas.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are 6 girls and 2 boys standing in a group.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If I randomly select one, is it likely that I will select a girl? (Answer: Yes, likely)",
+            "label": "i.",
+            "level": 2
+          },
+          {
+            "kind": "do",
+            "text": "If I randomly select one, is it likely that I will select a boy? (Answer: No, unlikely)",
+            "label": "ii.",
+            "level": 2
+          },
+          {
+            "kind": "do",
+            "text": "I have 2 red pens and 10 blue pens in a cup at my house. I will randomly select a pen to mark exams. Is it likely that I will select a red pen? (Answer: No, unlikely)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I have eight 10,000 Leone bills and one 2,000 Leone bill in my wallet. I will randomly select one and give it to my son. Is it likely that I will give him 10,000 Leones? (Answer: Yes, likely)",
+            "label": "c.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2023",
+          "b2024",
+          "b2025",
+          "b2026",
+          "b2027",
+          "b2028",
+          "b2029",
+          "b2030",
+          "b2031",
+          "b2032",
+          "b2033",
+          "b2034",
+          "b2035",
+          "b2036",
+          "b2037",
+          "b2038",
+          "b2039",
+          "b2040",
+          "b2041",
+          "b2042",
+          "b2043",
+          "b2044",
+          "b2045",
+          "b2046"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are 10 pens in a cup. 3 of them are black and 7 of them are green. I will randomly select one. Rank the following events from most likely (or certain) to least likely (or impossible):"
+          },
+          {
+            "kind": "do",
+            "text": "I will select a green pen.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I will select a red pen.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I will select a black pen.",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The pen I select will be either black or green.",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to list statements a, b, c, and d in the correct order. Allow them to discuss.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask and allow different pairs to respond:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which event was most likely or certain? (Answer: d. there are only black or green pens, so if I select one it will definitely be black or green)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which even is next most likely? (Answer: a. There are more green pens, so I am likely to select a green one)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which event is next most likely? (Answer: c. I might select a black pen, but it is less likely than selecting a green pen because there are fewer of them)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which event is least likely or impossible? (Answer: b.; I cannot select a red pen because there aren’t any)",
+            "label": "•",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2047",
+          "b2048",
+          "b2049",
+          "b2050",
+          "b2051",
+          "b2052",
+          "b2053",
+          "b2054",
+          "b2055",
+          "b2056",
+          "b2057",
+          "b2058",
+          "b2059",
+          "b2060"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are 25 football jerseys in a box. 8 of them are yellow, 2 are orange, and the rest are black. I will randomly select one to wear. Rank the following events from most likely (or certain) to least likely (or impossible):"
+          },
+          {
+            "kind": "do",
+            "text": "I will select a yellow jersey",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I will select a green jersey",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I will select an orange jersey",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I will select a black jersey",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "I will select a jersey that is yellow, orange, or black.",
+            "label": "e.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually to list statements a, b, c, d, and e in the correct order.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If they finish, ask them to compare answers and discuss with a partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask different pupils to give the answers in order from mostly likely to least likely and explain. (Answers: e, d, a, c, b)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2061",
+          "b2062",
+          "b2063",
+          "b2064",
+          "b2065",
+          "b2066",
+          "b2067",
+          "b2068",
+          "b2069",
+          "b2070",
+          "b2071"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions and allow them to explain in their own words:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a likely event? (Example answer: An event that will probably occur, but it is not certain)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is an unlikely event? (Example answer: An even that will probably not occur, but it is not impossible)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If there is more time, ask pupils to give their own examples of likely and unlikely statements.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2072",
+          "b2073",
+          "b2074",
+          "b2075",
+          "b2076"
+        ]
+      }
+    ]
+  }
+}

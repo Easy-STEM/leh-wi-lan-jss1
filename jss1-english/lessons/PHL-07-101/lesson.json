@@ -1,0 +1,811 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-101",
+  "code": "PHL-07-101",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 101,
+  "title": "A Comprehension Passage",
+  "theme": "Reading and Listening",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-101.png",
+    "alt": "A word card for dawn beside a sun rising over the horizon, with the meaning first sunlight."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read the selected passage.",
+      "2. Learn new words.",
+      "3. Use the words in a sentence."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Questions before reading",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Before you read a text, try to think of some questions you have about it. Then, after you have read the text, see if your questions have been answered."
+          },
+          {
+            "kind": "text",
+            "text": "It is important to think of some questions you might have before you read any text. This helps you develop reading comprehension skills."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Comprehending a text",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Comprehending a text means that you understand it. When you understand something, you will be better able to answer questions about it."
+          },
+          {
+            "kind": "text",
+            "text": "You will also be more likely to remember what you read."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "New words",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you read a text, you will find words that you do not know."
+          },
+          {
+            "kind": "text",
+            "text": "In order to understand a new word, look for context clues around it. These are words that help you determine the meaning."
+          },
+          {
+            "kind": "text",
+            "text": "If you have a dictionary, look up unfamiliar words to learn more about them. It is also a good idea to practise using new words in a sentence."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Vocabulary for the text",
+        "source": [
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Here are some important vocabulary words that will help you when reading the text below:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "reside: to live somewhere",
+              "warrior: a brave soldier",
+              "renowned: famous or known for something",
+              "plenty: lots of",
+              "declining: going down",
+              "hunt: to kill animals for food",
+              "skills: the ability to do something",
+              "dawn: when sunlight first begins to appear"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: read aloud",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following text aloud. Pay attention to new and unfamiliar words."
+          },
+          {
+            "kind": "text",
+            "text": "The Maasai"
+          },
+          {
+            "kind": "text",
+            "text": "The Maasai people of East Africa reside in Kenya and northern Tanzania. They are renowned for being tall and fierce warriors. This savanna region is also home to plenty of lions, but unfortunately their numbers are declining. In the past, the Maasai hunted lions individually, but now a new rule in the Maasai tribe encourages group hunting, called olamayio. There are many rules the Maasai follow, as they understand the importance of the lion to protect the ecology and culture of the savanna. For the Maasai, hunting lions is a sign of bravery, and warriors can demonstrate their skills when they track and hunt lions."
+          },
+          {
+            "kind": "text",
+            "text": "Planning the lion hunt takes a few days and is carried out by a warrior delegation called Empikas. On the day of the hunt, which starts at dawn when the elders, women and children are still sleeping, about twenty-five young Maasai track and find a lion and then come up to it from all sides. They move closer and closer until the lion leaps at the nearest warrior. He throws his spear and uses a shield to protect himself from the lion. When this happens, the others throw their spears at the lion too and it is usually killed."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 3)",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the text."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the text. What are the Maasai people known for?",
+            "mode": "choice",
+            "answerKey": "The Maasai are known for being tall and fierce warriors.",
+            "choices": [
+              {
+                "text": "The Maasai are known for being tall and fierce warriors.",
+                "correct": true,
+                "feedback": "Yes. The text says they are ‘renowned for being tall and fierce warriors’."
+              },
+              {
+                "text": "The Maasai are known for living in Sierra Leone.",
+                "correct": false,
+                "feedback": "Good try. The text says they reside in Kenya and northern Tanzania. Look for the word ‘renowned’."
+              },
+              {
+                "text": "The Maasai are known for hunting lions individually.",
+                "correct": false,
+                "feedback": "Good try. That is how they hunted in the past. Look for the word ‘renowned’."
+              }
+            ],
+            "hint": "Look in the vocabulary list: ‘renowned’ means famous or known for something. Find that word in the first paragraph.",
+            "solution": [
+              "‘Renowned’ means famous or known for something.",
+              "The text says: ‘They are renowned for being tall and fierce warriors.’",
+              "So the answer is: The Maasai are known for being tall and fierce warriors."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the text. What is the new rule in the Maasai tribe?",
+            "mode": "self-check",
+            "answerKey": "The new rule is that the tribe encourages group hunting, called olamayio.",
+            "hint": "Find the words ‘new rule’ in the first paragraph and read to the end of that sentence.",
+            "solution": [
+              "Find the words ‘new rule’ in the first paragraph.",
+              "The text says: ‘now a new rule in the Maasai tribe encourages group hunting, called olamayio.’",
+              "So the answer is: The new rule is that the tribe encourages group hunting, called olamayio."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the text. Why do they have this rule?",
+            "mode": "self-check",
+            "answerKey": "They have this rule because they understand the importance of protecting the lion.",
+            "hint": "Read the sentence after the new rule. It begins ‘There are many rules the Maasai follow, as…’",
+            "solution": [
+              "Find the sentence after the new rule: ‘There are many rules the Maasai follow, as they understand the importance of the lion…’",
+              "‘As’ here means ‘because’. The lion is important: it helps to protect the ecology and culture of the savanna.",
+              "The text also says lion numbers are declining (going down), so fewer lions should be killed.",
+              "So the answer is: They have this rule because lion numbers are declining, and the Maasai understand how important the lion is to the ecology and culture of the savanna."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (4 to 6)",
+        "source": [
+          "b26",
+          "b27",
+          "b28"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the text. When does the Maasai group leave on the hunt?",
+            "mode": "choice",
+            "answerKey": "They leave at dawn when all the other tribe members are still asleep.",
+            "choices": [
+              {
+                "text": "They leave at dawn when all the other tribe members are still asleep.",
+                "correct": true,
+                "feedback": "Yes. The hunt ‘starts at dawn when the elders, women and children are still sleeping’."
+              },
+              {
+                "text": "They leave at night when all the other tribe members are still awake.",
+                "correct": false,
+                "feedback": "Good try. Read the second paragraph again: the hunt starts when sunlight first appears."
+              },
+              {
+                "text": "They leave in the evening after a few days of planning.",
+                "correct": false,
+                "feedback": "Good try. Planning takes a few days, but read when the hunt itself starts."
+              }
+            ],
+            "hint": "Find the words ‘On the day of the hunt’ in the second paragraph. ‘Dawn’ is in the vocabulary list.",
+            "solution": [
+              "Find ‘On the day of the hunt’ in the second paragraph.",
+              "It says the hunt ‘starts at dawn when the elders, women and children are still sleeping’.",
+              "Dawn is when sunlight first begins to appear. The elders, women and children are all the other tribe members.",
+              "So the answer is: They leave at dawn when all the other tribe members are still asleep."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the text. How do the Maasai kill the lion?",
+            "mode": "self-check",
+            "answerKey": "The group will move closer and closer until the lion leaps at a warrior. Then that warrior throws his spear and the others throw their spears too.",
+            "hint": "Read the second paragraph from ‘They move closer and closer’ to the end. Tell it in order.",
+            "solution": [
+              "Read the end of the second paragraph and put the events in order.",
+              "First, the warriors come up to the lion from all sides and move closer and closer.",
+              "Next, the lion leaps at the nearest warrior, who throws his spear.",
+              "Last, the others throw their spears too, and the lion is usually killed.",
+              "So the answer is: The group will move closer and closer until the lion leaps at a warrior. Then that warrior throws his spear and the others throw their spears too."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions about the text. Why was it clever for the Maasai to encourage group hunting?",
+            "mode": "self-check",
+            "answerKey": "Answers will vary. Example: The number of lions is decreasing so if all the warriors hunted their own lions they would kill too many.",
+            "hint": "Think about what the text says is happening to the number of lions. What would happen if every warrior hunted his own lion?",
+            "solution": [
+              "This question asks what you think, so answers will vary.",
+              "The text says the number of lions is ‘declining’, which means going down.",
+              "In the past each warrior hunted alone (individually). Now the group hunts one lion together.",
+              "Think about how many lions are killed each way, and write your reason in a full sentence.",
+              "Answers will vary. The handbook’s example: The number of lions is decreasing so if all the warriors hunted their own lions they would kill too many."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b30",
+          "b31",
+          "b32",
+          "b33",
+          "b34",
+          "b35"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the vocabulary from the overview to fill in the blanks below."
+          },
+          {
+            "kind": "text",
+            "text": "Vocabulary: reside, warrior, renowned, plenty, declining, hunt, skills, dawn."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Use the vocabulary from the overview to fill in the blanks below. (reside, warrior, renowned, plenty, declining, hunt, skills, dawn) I need to go to university to learn the ________ I will need in order to be a manager.",
+            "mode": "choice",
+            "answerKey": "skills",
+            "choices": [
+              {
+                "text": "skills",
+                "correct": true,
+                "feedback": "Yes. ‘skills’ means the ability to do something, so it fits the sentence."
+              },
+              {
+                "text": "plenty",
+                "correct": false,
+                "feedback": "Good try. ‘Plenty’ means lots of. You need a word for the abilities you learn."
+              },
+              {
+                "text": "warriors",
+                "correct": false,
+                "feedback": "Good try. A warrior is a brave soldier. You learn abilities at university, not soldiers."
+              }
+            ],
+            "hint": "Which word in the list means the ability to do something? You go to university to learn it.",
+            "solution": [
+              "Read the sentence and think about what kind of word is missing.",
+              "Look at the meanings in the vocabulary list: ‘skills’ means the ability to do something.",
+              "Put it in the blank and read the sentence again to check it makes sense.",
+              "So the answer is ‘skills’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Use the vocabulary from the overview to fill in the blanks below. (reside, warrior, renowned, plenty, declining, hunt, skills, dawn) Do you want to share my food with me? I have _________.",
+            "mode": "choice",
+            "answerKey": "plenty",
+            "choices": [
+              {
+                "text": "plenty",
+                "correct": true,
+                "feedback": "Yes. ‘plenty’ means lots of, so it fits the sentence."
+              },
+              {
+                "text": "dawn",
+                "correct": false,
+                "feedback": "Good try. Dawn is when sunlight first begins to appear. You need a word for having lots of food."
+              },
+              {
+                "text": "skills",
+                "correct": false,
+                "feedback": "Good try. Skills are abilities. You need a word for having lots of food."
+              }
+            ],
+            "hint": "You can share your food because you have a lot of it. Which word in the list means lots of?",
+            "solution": [
+              "Read the sentence and think about what kind of word is missing.",
+              "Look at the meanings in the vocabulary list: ‘plenty’ means lots of.",
+              "Put it in the blank and read the sentence again to check it makes sense.",
+              "So the answer is ‘plenty’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Use the vocabulary from the overview to fill in the blanks below. (reside, warrior, renowned, plenty, declining, hunt, skills, dawn) I am always up before ________ to help my mother clean.",
+            "mode": "choice",
+            "answerKey": "dawn",
+            "choices": [
+              {
+                "text": "dawn",
+                "correct": true,
+                "feedback": "Yes. ‘dawn’ is when sunlight first begins to appear, early in the morning, so it fits the sentence."
+              },
+              {
+                "text": "plenty",
+                "correct": false,
+                "feedback": "Good try. ‘Plenty’ means lots of. After ‘up before’ we need a time of day."
+              },
+              {
+                "text": "warriors",
+                "correct": false,
+                "feedback": "Good try. A warrior is a brave soldier. After ‘up before’ we need a time of day."
+              }
+            ],
+            "hint": "This is about the time you get up. Which word in the list is a time of day?",
+            "solution": [
+              "Read the sentence and think about what kind of word is missing.",
+              "Look at the meanings in the vocabulary list: ‘dawn’ is when sunlight first begins to appear, early in the morning.",
+              "Put it in the blank and read the sentence again to check it makes sense.",
+              "So the answer is ‘dawn’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Use the vocabulary from the overview to fill in the blanks below. (reside, warrior, renowned, plenty, declining, hunt, skills, dawn) I like to watch movies about brave ___________.",
+            "mode": "choice",
+            "answerKey": "warriors",
+            "choices": [
+              {
+                "text": "warriors",
+                "correct": true,
+                "feedback": "Yes. ‘warrior’ means a brave soldier; for more than one we add ‘s’, so it fits the sentence."
+              },
+              {
+                "text": "skills",
+                "correct": false,
+                "feedback": "Good try. Skills are abilities. The movies are about brave people."
+              },
+              {
+                "text": "dawn",
+                "correct": false,
+                "feedback": "Good try. Dawn is a time of day. The movies are about brave people."
+              }
+            ],
+            "hint": "Which word in the list is a person who is brave? There is more than one, so add ‘s’.",
+            "solution": [
+              "Read the sentence and think about what kind of word is missing.",
+              "Look at the meanings in the vocabulary list: ‘warrior’ means a brave soldier; for more than one we add ‘s’.",
+              "Put it in the blank and read the sentence again to check it makes sense.",
+              "So the answer is ‘warriors’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Use the vocabulary from the overview to fill in the blanks below. (reside, warrior, renowned, plenty, declining, hunt, skills, dawn) Tanzania is __________ for Mt. Kilimanjaro and also the Serengeti.",
+            "mode": "choice",
+            "answerKey": "renowned",
+            "choices": [
+              {
+                "text": "renowned",
+                "correct": true,
+                "feedback": "Yes. ‘renowned’ means famous or known for something, so it fits the sentence."
+              },
+              {
+                "text": "declining",
+                "correct": false,
+                "feedback": "Good try. ‘Declining’ means going down. Tanzania is famous for these places."
+              },
+              {
+                "text": "reside",
+                "correct": false,
+                "feedback": "Good try. ‘Reside’ means to live somewhere. It does not fit ‘is ___ for’."
+              }
+            ],
+            "hint": "Tanzania is famous for these places. Which word in the list means famous or known for something?",
+            "solution": [
+              "Read the sentence and think about what kind of word is missing.",
+              "Look at the meanings in the vocabulary list: ‘renowned’ means famous or known for something.",
+              "Put it in the blank and read the sentence again to check it makes sense.",
+              "So the answer is ‘renowned’."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-101 Activity 1 (read the text aloud) has no answer key, so it has no question block.",
+      "PHL-07-101 Activity 3: the vocabulary from the overview is shown as a word bank in each prompt (the handbook points back to the overview list).",
+      "PHL-07-101 Activity 3 Q4: the answer key uses ‘warriors’ (plural); the vocabulary list has ‘warrior’.",
+      "PHL-07-101 Activity 2 Q3: the answer key says ‘because they understand the importance of protecting the lion’, which is wrong: the text says the lion protects the ecology and culture of the savanna. It should be ‘because lion numbers are declining, and the Maasai understand how important the lion is to the ecology and culture of the savanna’. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-101",
+    "title": "A Comprehension Passage",
+    "theme": "Reading and Listening",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read the selected passage.",
+      "2. Learn new words.",
+      "3. Use the words in a sentence."
+    ],
+    "teachingAids": "1. Text at the end of the lesson plan\n2. True or false statements at the end of the lesson plan\n3. Vocabulary exercise at the end of the lesson plan",
+    "preparation": "1. Draw a picture of a lion on the board.\n2. Write the text at the end of the lesson plan on the board.\n3. Write the true or false statements at the end of the lesson plan on the board.\n4. Write the vocabulary exercise at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Show pupils the picture of the lion on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Have you seen a lion? Where do they live? What do they eat?  Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read a text about the Maasai men in East Africa and how they kill a lion.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2035",
+          "b2036",
+          "b2037",
+          "b2038"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the text on the board (found at the end of the lesson plan). Say: This text is about the Maasai men in East Africa and how they kill a lion.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: What do you want to find out about this topic? Before we read, I want you to write down 2 questions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to think of questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2-3 pupils to share their questions with the class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will read the text. Listen and see if you can find the answers to your questions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text slowly, clearly and with expression. If necessary read the text a second time.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When you finish, ask pupils if they found answers to their questions.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2039",
+          "b2040",
+          "b2041",
+          "b2042",
+          "b2043",
+          "b2044",
+          "b2045",
+          "b2046"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Look at the true or false statements on the board (found at the end of the lesson plan). Copy the sentences into your exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to copy the sentences.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: I want you to decide if these sentences are true or false. For example, the first sentence is true because the Maasi people do live in Kenya and northern Tanzania.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers with the class. (Answers: 1. True. They reside in Kenya and northern Tanzania.; 2. False. They hunted individually in the past and now they hunt in groups.; 3. True. Planning for the hunt takes a few days.; 4. True. The lion hunt starts at dawn.; 5. False. All the warriors move close to the lion.)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2047",
+          "b2048",
+          "b2049",
+          "b2050",
+          "b2051",
+          "b2052"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these new words from the text on the board: reside, plenty of, renowned, warrior, declining, hunt, skills, dawn.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Read the sentences on the board. Fill in the gaps with these new words and phrases.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to complete the activity. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers as a whole class. (Answers: 1. reside, 2. warrior, 3. plenty of, 4. hunt, 5. dawn, 6. renowned, 7. skills, 8. declining)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the correct sentences into their exercise books.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2053",
+          "b2054",
+          "b2055",
+          "b2056",
+          "b2057",
+          "b2058",
+          "b2059"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What would you do if you met a lion? Invite different pupils to share their ideas with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good job today pupils for sharing your answers with the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "The Maasai people of East Africa reside in Kenya and northern Tanzania. They are renowned for being tall and fierce warriors. This savanna region is also home to plenty of lions but unfortunately their numbers are declining. In the past the Maasai hunted lions individually, but now a new rule in the Maasai tribe encourages group hunting, called olamayio.  There are many rules the Maasai follow as they understand the importance of the lion to protect the ecology and culture of the savanna. For the Maasai, hunting lions is a sign of bravery and warriors can demonstrate their skills when they track and hunt lions."
+          },
+          {
+            "kind": "do",
+            "text": "Planning the lion hunt takes a few days and is carried out by a warrior delegation called Empikas. On the day of the hunt, which starts at dawn when the elders, women and children are still sleeping, about twenty-five young Maasai track and find a lion and then come up to it from all sides. They move closer and closer until the lion leaps at the nearest warrior. He throws his spear and uses a shield to protect himself from the lion. When this happens the others throw their spears at the lion too and it is usually killed."
+          },
+          {
+            "kind": "do",
+            "text": "[TRUE/FALSE]"
+          },
+          {
+            "kind": "do",
+            "text": "People of the Maasai tribe live in two different countries in Africa.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The Maasai have always hunted lions in groups.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The Maasai prepare for the hunt.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The lion hunt starts very early in the morning.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Only one warrior moves close to the lion.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[VOCABULARY EXERCISE]"
+          },
+          {
+            "kind": "do",
+            "text": "Many people __________ in cities and towns.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A brave soldier is called a __________.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There was ___________cake at my birthday party.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We watched the lions ________  ___ the deer.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We got up at __________ and left before everyone woke up.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Africa is __________ for its wildlife.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Communication __________ are important to get a job.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The number of elephants is __________.  There were many more before.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2060",
+          "b2061",
+          "b2062",
+          "b2063",
+          "b2064",
+          "b2065",
+          "b2066",
+          "b2067",
+          "b2068",
+          "b2069",
+          "b2070",
+          "b2071",
+          "b2072",
+          "b2073",
+          "b2074",
+          "b2075",
+          "b2076",
+          "b2077",
+          "b2078",
+          "b2079",
+          "b2080"
+        ]
+      }
+    ]
+  }
+}

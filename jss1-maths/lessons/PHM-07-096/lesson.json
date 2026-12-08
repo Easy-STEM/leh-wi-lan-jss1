@@ -1,0 +1,894 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-096",
+  "code": "PHM-07-096",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 96,
+  "title": "Introduction to Complementary and Supplementary Angles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-096.png",
+    "alt": "On the left, a right angle split into 60 and 30 degrees which add to 90 degrees; on the right, a straight line split into 130 and 50 degrees which add to 180 degrees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify and compare complementary and supplementary angles."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Complementary angles",
+        "source": [
+          "b2150",
+          "b2151"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Two angles are complementary when they add up to $90°$."
+          },
+          {
+            "kind": "text",
+            "text": "For example, in the diagram below, $x$ and $y$ are complementary angles:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image178.png",
+            "alt": "A right angle split into two adjacent angles x and y"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Not always adjacent",
+        "source": [
+          "b2152",
+          "b2153"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complementary angles are not necessarily adjacent. For example, the following angles are complementary because their sum is $90°$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image179.jpg",
+            "alt": "The first of two separate angles that are complementary"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image180.jpg",
+            "alt": "The second of two separate angles that are complementary"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Supplementary angles",
+        "source": [
+          "b2154",
+          "b2155"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Two angles are supplementary when they add up to $180°$."
+          },
+          {
+            "kind": "text",
+            "text": "For example, in the diagram below, $a$ and $b$ are supplementary."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image181.png",
+            "alt": "A straight line split into two adjacent angles a and b"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Separate supplementary angles",
+        "source": [
+          "b2156",
+          "b2157"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Supplementary angles are not necessarily adjacent. For example, the following angles are supplementary because their sum is $180°$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image182.jpg",
+            "alt": "The first of two separate angles that are supplementary"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image183.jpg",
+            "alt": "The second of two separate angles that are supplementary"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "An easy way to remember",
+        "source": [
+          "b2158",
+          "b2159",
+          "b2160"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The easy way to remember complementary and supplementary angles are:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "C of complementary stands for “corner” ∟ (a right angle, 90)",
+              "S of Supplementary stands for “straight” ― (a straight angle, 180)."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2162",
+          "b2163",
+          "b2164",
+          "b2165",
+          "b2166",
+          "b2167",
+          "b2168",
+          "b2169",
+          "b2170",
+          "b2171",
+          "b2172",
+          "b2173",
+          "b2174",
+          "b2175",
+          "b2176"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each of the following sets of angles are complementary or supplementary:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. $45°+135°$",
+              "b. $3°+177°$",
+              "c. $80°+10°$",
+              "d. $36°+54°$",
+              "e. $61°+119°$",
+              "f. $98°+82°$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. If the angles sum to 90, they are complementary. If they sum to 180, they are supplementary. The answers are:",
+            "lines": [
+              "a. Supplementary",
+              "b. Supplementary",
+              "c. Complementary",
+              "d. Complementary",
+              "e. Supplementary",
+              "f. Supplementary"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2177",
+          "b2178",
+          "b2179",
+          "b2180",
+          "b2181",
+          "b2182",
+          "b2183",
+          "b2184",
+          "b2185"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine which of the angles below are:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Supplementary",
+              "b. Complementary"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image184.png",
+            "alt": "Several separate angles, each labelled with three letters and its measure"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $∠ABC$ and $∠XYZ$ are supplementary, because they sum to $180°$:",
+              "$85°+95°=180°$",
+              "b. $∠DEF$ and $∠JKL$ are complementary, because they sum to $90°$:",
+              "$30°+60°=90°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2187",
+          "b2188",
+          "b2189",
+          "b2190",
+          "b2191",
+          "b2192",
+          "b2193"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each of the following sets of angles are complementary or supplementary:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Determine whether the following set of angles is complementary or supplementary: $2°+88°$",
+            "mode": "choice",
+            "answerKey": "Complementary",
+            "hint": "Add the two angles first. Then compare the total with $90°$ (a right angle) and $180°$ (a straight line).",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Add the two angles: $2°+88°=90°$.",
+              "The total is $90°$, not $180°$.",
+              "So the angles are complementary. Answer: Complementary."
+            ],
+            "choices": [
+              {
+                "text": "Complementary",
+                "correct": true,
+                "feedback": "Yes. $2°+88°=90°$. If the angles sum to 90, they are complementary."
+              },
+              {
+                "text": "Supplementary",
+                "correct": false,
+                "feedback": "Good try. Add the angles first. Supplementary angles sum to 180, but these do not."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Determine whether the following set of angles is complementary or supplementary: $140°+40°$",
+            "mode": "choice",
+            "answerKey": "Supplementary",
+            "hint": "Add the two angles first. Then compare the total with $90°$ (a right angle) and $180°$ (a straight line).",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Add the two angles: $140°+40°=180°$.",
+              "The total is $180°$, not $90°$.",
+              "So the angles are supplementary. Answer: Supplementary."
+            ],
+            "choices": [
+              {
+                "text": "Complementary",
+                "correct": false,
+                "feedback": "Good try. Add the angles first. Complementary angles sum to 90, but these do not."
+              },
+              {
+                "text": "Supplementary",
+                "correct": true,
+                "feedback": "Yes. $140°+40°=180°$. If they sum to 180, they are supplementary."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Determine whether the following set of angles is complementary or supplementary: $72°+18°$",
+            "mode": "choice",
+            "answerKey": "Complementary",
+            "hint": "Add the two angles first. Then compare the total with $90°$ (a right angle) and $180°$ (a straight line).",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Add the two angles: $72°+18°=90°$.",
+              "The total is $90°$, not $180°$.",
+              "So the angles are complementary. Answer: Complementary."
+            ],
+            "choices": [
+              {
+                "text": "Complementary",
+                "correct": true,
+                "feedback": "Yes. $72°+18°=90°$. If the angles sum to 90, they are complementary."
+              },
+              {
+                "text": "Supplementary",
+                "correct": false,
+                "feedback": "Good try. Add the angles first. Supplementary angles sum to 180, but these do not."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Determine whether the following set of angles is complementary or supplementary: $102°+78°$",
+            "mode": "choice",
+            "answerKey": "Supplementary",
+            "hint": "Add the two angles first. Then compare the total with $90°$ (a right angle) and $180°$ (a straight line).",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Add the two angles: $102°+78°=180°$.",
+              "The total is $180°$, not $90°$.",
+              "So the angles are supplementary. Answer: Supplementary."
+            ],
+            "choices": [
+              {
+                "text": "Complementary",
+                "correct": false,
+                "feedback": "Good try. Add the angles first. Complementary angles sum to 90, but these do not."
+              },
+              {
+                "text": "Supplementary",
+                "correct": true,
+                "feedback": "Yes. $102°+78°=180°$. If they sum to 180, they are supplementary."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "Determine whether the following set of angles is complementary or supplementary: $61°+29°$",
+            "mode": "choice",
+            "answerKey": "Complementary",
+            "hint": "Add the two angles first. Then compare the total with $90°$ (a right angle) and $180°$ (a straight line).",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Add the two angles: $61°+29°=90°$.",
+              "The total is $90°$, not $180°$.",
+              "So the angles are complementary. Answer: Complementary."
+            ],
+            "choices": [
+              {
+                "text": "Complementary",
+                "correct": true,
+                "feedback": "Yes. $61°+29°=90°$. If the angles sum to 90, they are complementary."
+              },
+              {
+                "text": "Supplementary",
+                "correct": false,
+                "feedback": "Good try. Add the angles first. Supplementary angles sum to 180, but these do not."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1f",
+            "prompt": "Determine whether the following set of angles is complementary or supplementary: $15°+75°$",
+            "mode": "choice",
+            "answerKey": "Complementary",
+            "hint": "Add the two angles first. Then compare the total with $90°$ (a right angle) and $180°$ (a straight line).",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Add the two angles: $15°+75°=90°$.",
+              "The total is $90°$, not $180°$.",
+              "So the angles are complementary. Answer: Complementary."
+            ],
+            "choices": [
+              {
+                "text": "Complementary",
+                "correct": true,
+                "feedback": "Yes. $15°+75°=90°$. If the angles sum to 90, they are complementary."
+              },
+              {
+                "text": "Supplementary",
+                "correct": false,
+                "feedback": "Good try. Add the angles first. Supplementary angles sum to 180, but these do not."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2194",
+          "b2195",
+          "b2196",
+          "b2197"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine which of the angles below are:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image185.png",
+            "alt": "Six separate angles: XYZ, DEF, RST, ABC, MNO and TUV, each with its measure"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Determine which of the angles below are supplementary.",
+            "mode": "choice",
+            "answerKey": "$∠ABC$ and $∠TUV$",
+            "hint": "Write down the size of each of the six angles. Look for two that make a straight line together. A large angle (more than $90°$) needs a small partner.",
+            "solution": [
+              "Supplementary angles are two angles that add up to $180°$, a straight line.",
+              "Read the six angles from the picture: $∠XYZ=77°$, $∠DEF=112°$, $∠RST=35°$, $∠ABC=47°$, $∠MNO=13°$, $∠TUV=133°$.",
+              "Test pairs by adding. $112°+35°=147°$, so $∠DEF$ and $∠RST$ do not work.",
+              "$77°+133°=210°$, so $∠XYZ$ and $∠TUV$ do not work.",
+              "$47°+133°=180°$. This pair makes a straight line.",
+              "Answer: $∠ABC$ and $∠TUV$ are supplementary."
+            ],
+            "choices": [
+              {
+                "text": "$∠ABC$ and $∠TUV$",
+                "correct": true,
+                "feedback": "Yes. Add the two measures: they sum to $180°$, so they are supplementary."
+              },
+              {
+                "text": "$∠DEF$ and $∠RST$",
+                "correct": false,
+                "feedback": "Good try. $112°+35°=147°$, not $180°$. Look for two angles that sum to $180°$."
+              },
+              {
+                "text": "$∠XYZ$ and $∠TUV$",
+                "correct": false,
+                "feedback": "Good try. $77°+133°=210°$, not $180°$. Look for two angles that sum to $180°$."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Determine which of the angles below are complementary.",
+            "mode": "choice",
+            "answerKey": "$∠XYZ$ and $∠MNO$",
+            "hint": "Write down the size of each angle. Only angles smaller than $90°$ can be in the pair. Add pairs of small angles until the total is a right angle.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "Read the angles smaller than $90°$ from the picture: $∠XYZ=77°$, $∠RST=35°$, $∠ABC=47°$, $∠MNO=13°$.",
+              "Test pairs by adding. $47°+35°=82°$, so $∠ABC$ and $∠RST$ do not work.",
+              "$47°+13°=60°$, so $∠ABC$ and $∠MNO$ do not work.",
+              "$77°+13°=90°$. This pair makes a right angle.",
+              "Answer: $∠XYZ$ and $∠MNO$ are complementary."
+            ],
+            "choices": [
+              {
+                "text": "$∠ABC$ and $∠RST$",
+                "correct": false,
+                "feedback": "Good try. $47°+35°=82°$, not $90°$. Look for two angles that sum to $90°$."
+              },
+              {
+                "text": "$∠XYZ$ and $∠MNO$",
+                "correct": true,
+                "feedback": "Yes. Add the two measures: they sum to $90°$, so they are complementary."
+              },
+              {
+                "text": "$∠ABC$ and $∠MNO$",
+                "correct": false,
+                "feedback": "Good try. $47°+13°=60°$, not $90°$. Look for two angles that sum to $90°$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-096",
+    "title": "Introduction to Complementary and Supplementary Angles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify and compare complementary and supplementary angles."
+    ],
+    "teachingAids": "Protractor",
+    "preparation": "Write the first pupil activity, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board: Find the missing angles in the triangle:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work independently for 2 minutes. If they have difficulty, remind them that this is an isosceles triangle, so $x=y$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out their answers. (Answers: $x=y=45°$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board:\n$180°-90°=90°$$\\frac{90°}{2}=45°$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to identify and compare complementary and supplementary angles.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2645",
+          "b2646",
+          "b2647",
+          "b2648",
+          "b2649",
+          "b2650"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a right angle ABC on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the measure of this angle? (Answer: 90°)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw line BD bisecting angle ABC.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they notice about the diagram. Allow them to share their ideas. (Example answers: Angle ABC is divided into two angles; the two angles add up to 90°)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We now have two angles, ABD and DBC. The measures of these two angles add up to 90 degrees because together they make a right angle.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $∠ABD+∠DBC=90°$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the two angles as x and y.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $x+y=90°$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These two addition expressions are the same. These are two different ways to write the same angles.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Angles that add up to 90 degrees are called complementary angles. Angles x and y are complementary. This is the same as saying angles ABD and DBC are complementary.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a horizontal line on the board, and label it PR.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many degrees are in this straight line?",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answers: zero degrees, 180 degrees)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are 180 degrees in a straight line. We can see this on the protractor. If you look at the straight line on the bottom, there are 180 degrees from one side to the other.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img-missing:media/image41.emf][img-missing:media/image42.emf][img-missing:media/image45.emf][img-missing:media/image46.emf]Show pupils a protractor or the diagram in this book. Make sure they understand.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw line QS, with Q on line PR.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they notice about the diagram. Allow them to share their ideas. (Example answers: The line PR is divided into two angles; the two angles add up to 180°)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We now have two angles, PQS and SQR. The measures of these two angles add up to 180 degrees because together they make a straight line.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $∠PQS+∠SQR=90°$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the two angles as $a$ and $b$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $a+b=180°$",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These two addition expressions are the same.",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Angles that add up to 180 degrees are called supplementary angles. Angles $a$ and $b$ are supplementary. This is the same as saying angles ABD and DBC are supplementary.",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have an easy way of remembering which is complementary and which is supplementary.",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "‘C’ for Complementary → Corner"
+          },
+          {
+            "kind": "do",
+            "text": "‘S’ of Supplementary → Straight"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Complementary angles form a corner, and supplementary angles form a straight line.",
+            "label": "26.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2651",
+          "b2652",
+          "b2653",
+          "b2654",
+          "b2655",
+          "b2656",
+          "b2657",
+          "b2658",
+          "b2659",
+          "b2660",
+          "b2661",
+          "b2662",
+          "b2663",
+          "b2664",
+          "b2665",
+          "b2666",
+          "b2667",
+          "b2668",
+          "b2669",
+          "b2670",
+          "b2671",
+          "b2672",
+          "b2673",
+          "b2674",
+          "b2675",
+          "b2676",
+          "b2677",
+          "b2678",
+          "b2679"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write instructions on the board: Draw 2 supplementary angles and 2 complementary angles. Label them with any letters.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to ensure that pupils are in pairs and clear some misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pairs to come to the board. Ask one pair to draw their supplementary angles, and the other pair to draw their complementary angles. They should explain their answer.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example: angles $a$ and $b$ are supplementary because their measures add up to 180°)\nExample diagrams:"
+          }
+        ],
+        "source": [
+          "b2680",
+          "b2681",
+          "b2682",
+          "b2683",
+          "b2684",
+          "b2685"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Classify the following set of angles as complementary angles or supplementary angles",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(i.) $1°+ 89°$      (ii).  $60°+120°$   (iii.) $79 °+11°$\n(iv.)  $45° + 45°$  (v.) $171°+9°$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to find whether each set of angles is complementary or supplementary.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their understanding and clear any misconceptions. For example, you may need to tell them to add the two numbers together to find whether the sum is 90 or 180.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 5 pupils to stand and give an answer to one of the problems. They should explain their reason. (Example verbal answer: i. angles 1 and 89 are complementary because they add up to 90 degrees, Answers: i. Complementary ii. Supplementary iii. Complementary iv. Complementary iv. Supplementary)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2686",
+          "b2687",
+          "b2688",
+          "b2689",
+          "b2690",
+          "b2691"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review complementary and supplementary angles. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the difference between complementary and supplementary angles? (Example answer: complementary angles add up to 90, and supplementary angles add up to 180)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If two angles measure 80 and 10, are they complementary or supplementary?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: complementary)"
+          },
+          {
+            "kind": "do",
+            "text": "If two angles measure 130 and 50, are they complementary or supplementary?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: supplementary)"
+          }
+        ],
+        "source": [
+          "b2692",
+          "b2693",
+          "b2694",
+          "b2695",
+          "b2696",
+          "b2697",
+          "b2698"
+        ]
+      }
+    ]
+  }
+}

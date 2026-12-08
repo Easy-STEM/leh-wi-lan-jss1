@@ -1,0 +1,573 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-103",
+  "code": "PHM-07-103",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 103,
+  "title": "Construction of Parallel Lines",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-103.png",
+    "alt": "Line PQ drawn parallel to line AB using three equal compass arcs from points X, Y and Z."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use a pair of compasses to construct parallel lines."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What parallel lines are",
+        "source": [
+          "b2412",
+          "b2413",
+          "b2414"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Parallel lines are two lines that are always the same distance apart and never touch."
+          },
+          {
+            "kind": "text",
+            "text": "In order for two lines to be parallel, they must be drawn in the same plane, a perfectly flat surface like a wall or sheet of paper."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image226.jpg",
+            "alt": "Two parallel line segments PQ and RS with small arrow marks"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Showing lines are parallel",
+        "source": [
+          "b2415",
+          "b2416"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To show that lines are parallel, we draw small arrow marks on them."
+          },
+          {
+            "kind": "text",
+            "text": "The line segments above are parallel. In symbols, we write $\\overline{PQ}||\\overline{RS}$."
+          },
+          {
+            "kind": "tip",
+            "text": "The symbol $||$ means ‘is parallel to.’ Recall that the horizontal bar over the letters indicates it is a line segment."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Constructing parallel lines",
+        "source": [
+          "b2417",
+          "b2418",
+          "b2419",
+          "b2420",
+          "b2421",
+          "b2422",
+          "b2423",
+          "b2424",
+          "b2425",
+          "b2426"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Parallel lines can be constructed using a pair of compasses and any straight edge. Step-by-step instructions for drawing this construction are below."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image227.png",
+            "alt": "Line AB with points X, Y and Z, three equal arcs above, and line PQ touching the tops of the arcs"
+          },
+          {
+            "kind": "reveal",
+            "intro": "To construct parallel lines PQ and AB, follow these steps:",
+            "lines": [
+              "1. Draw a horizontal line and label the ends with A and B",
+              "2. Mark 3 points anywhere on the line. Let’s call these X, Y and Z.",
+              "3. Place the point of the pair of compasses at X. Using any convenient radius, draw an arc above the line AB.",
+              "4. Do the same thing for points Y and Z. Use exactly the same radius for all 3 points.",
+              "5. Place a straight edge above the 3 arcs, touching each of them at the highest point.",
+              "6. Draw a line along the straight edge and label the ends of the line with P and Q.",
+              "We now have $\\overline{PQ}||\\overline{AB}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2428",
+          "b2429",
+          "b2430",
+          "b2431"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Construct two parallel lines, $\\overline{MN}$ and $\\overline{XY}$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Follow the steps given above, but label the ends of the lines MN and XY, as shown:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image228.png",
+            "alt": "A line with three equal arcs above it and a parallel line touching the tops of the arcs"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image229.png",
+            "alt": "The same construction of parallel lines again"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2432",
+          "b2433",
+          "b2434"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a vertical line $\\overline{AM}$. Construct line $\\overline{JN}$ parallel to it."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image228.png",
+            "alt": "A line with three equal arcs and a parallel line touching the tops of the arcs"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image229.png",
+            "alt": "The same construction of parallel lines again"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Follow the same steps as given above.",
+              "The only difference is that you will start with a vertical line $\\overline{AM}$, instead of starting with a horizontal line."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b2435",
+          "b2436",
+          "b2437",
+          "b2438"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a horizontal line $\\overline{WX}$. Construct parallel line $\\overline{YZ}$ at a distance of 3 cm from $\\overline{WX}.$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Follow the same steps as in the above problems.",
+            "lines": [
+              "The difference is that you will open your pair of compasses to 3 cm.",
+              "Keep it open to exactly 3 cm to make each of the 3 arcs.",
+              "This will give you a parallel line 3 cm away from the first line."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image230.png",
+            "alt": "Line WX with three arcs of 3 cm and parallel line YZ 3 cm above it"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2440"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Draw a horizontal line $\\overline{MB}$. Construct line $\\overline{DZ}$ parallel to it.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagram below is not drawn the correct size. Use a ruler to draw your construction to the correct size.",
+            "answerPictures": [
+              "answers-t2/image25.png"
+            ],
+            "hint": "Draw arcs of the same radius from 3 points on your first line. A ruler that touches the top of all 3 arcs gives a line the same distance away all along.",
+            "solution": [
+              "Parallel lines are two lines that are always the same distance apart and never meet.",
+              "Draw a horizontal line with a ruler and label its ends $M$ and $B$.",
+              "Mark 3 points anywhere along this line, spread out. Call them X, Y and Z.",
+              "Open your pair of compasses to any convenient radius. Do not change it for the rest of the construction.",
+              "Put the point of the compasses on X and draw an arc above the line. Do the same at Y and at Z.",
+              "Place your ruler so it just touches the far edge of all 3 arcs (the point of each arc farthest from the first line). Draw a line along it.",
+              "Label the ends of the new line $D$ and $Z$. Draw small arrow marks on both lines to show they are parallel.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2441"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Construct parallel lines $\\overline{DE}$ and $\\overline{FG}$.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagram below is not drawn the correct size. Use a ruler to draw your construction to the correct size.",
+            "answerPictures": [
+              "answers-t2/image26.png"
+            ],
+            "hint": "Draw arcs of the same radius from 3 points on your first line. A ruler that touches the top of all 3 arcs gives a line the same distance away all along.",
+            "solution": [
+              "Parallel lines are two lines that are always the same distance apart and never meet.",
+              "Draw a straight line with a ruler and label its ends $D$ and $E$.",
+              "Mark 3 points anywhere along this line, spread out. Call them X, Y and Z.",
+              "Open your pair of compasses to any convenient radius. Do not change it for the rest of the construction.",
+              "Put the point of the compasses on X and draw an arc above the line. Do the same at Y and at Z.",
+              "Place your ruler so it just touches the far edge of all 3 arcs (the point of each arc farthest from the first line). Draw a line along it.",
+              "Label the ends of the new line $F$ and $G$. Draw small arrow marks on both lines to show they are parallel.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2442"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Draw a vertical line $\\overline{AB}$. Construct parallel line $\\overline{CD}$ at a distance of 5 cm from $\\overline{AB}$.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagram below is not drawn the correct size. Use a ruler to draw your construction to the correct size.",
+            "answerPictures": [
+              "answers-t2/image27.png"
+            ],
+            "hint": "The distance between the lines is the radius of your arcs. Set the compasses to that distance with a ruler and keep it fixed for all 3 arcs.",
+            "solution": [
+              "Parallel lines are two lines that are always the same distance apart and never meet.",
+              "Draw a vertical line with a ruler and label its ends $A$ and $B$.",
+              "Mark 3 points anywhere along this line, spread out. Call them X, Y and Z.",
+              "Open your pair of compasses to exactly 5 cm with a ruler. Keep it at 5 cm for every arc.",
+              "Put the point of the compasses on X and draw an arc on one side of the line. Do the same at Y and at Z.",
+              "Place your ruler so it just touches the far edge of all 3 arcs (the point of each arc farthest from the first line). Draw a line along it.",
+              "Label the ends of the new line $C$ and $D$. Draw small arrow marks on both lines to show they are parallel.",
+              "Check: measure the gap between the lines in 2 places. Both should be 5 cm.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-103 Practice 1-3: the answer key is only drawings (answers-t2/image25.png to image27.png); its one text line ('Note that the diagram below is not drawn the correct size...') sits before the Practice 3 drawing. That note is used as answerKey for all three, and each drawing is shown under its question with the caption 'Answer key drawing'. Ideally the app should show the drawing only after the learner taps to check.",
+      "PHM-07-103 Examples 1 and 2: the source puts the same two pictures (pupil-t2/image228.png and image229.png, identical: a horizontal line with 3 arcs and an unlabelled parallel line) in both Example 1 and Example 2. Example 1 says the lines should be labelled MN and XY, and Example 2 is about a vertical line AM with JN parallel to it, so the right pictures look missing. Needs redrawing: Example 1 with labels M, N, X, Y; Example 2 with vertical line AM and parallel line JN.",
+      "PHM-07-103: the handbook writes line segments such as PQ and RS with a hat (^), the angle mark; it should be a bar over the letters ($\\overline{AB}$), as the lesson itself says. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-103",
+    "title": "Construction of Parallel Lines",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to construct a line parallel to a given line"
+    ],
+    "teachingAids": "Ruler and compass",
+    "preparation": "1. Find a ruler and a compass.\n2. Ask pupils to bring a mathematics set to class. If they do not have a mathematics set, see lesson M-07-101.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are parallel lines?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas and explain in their own words. (Example answer: two lines that never cross, two lines that are the same distance apart)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find parallel lines in the classroom. (Examples: the top and bottom of the board, the sides of an exercise book; the lines between concrete blocks in the walls)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to construct a line parallel to a given line.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2996",
+          "b2997",
+          "b2998",
+          "b2999",
+          "b3000"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a horizontal line on the board. Label the ends with letters A and B.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mark 3 points anywhere on the line AB: X, Y, and Z.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will use points X, Y and Z as centres for our compasses.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Place the point of the compass at X.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Using any convenient radius, draw an arc above the line AB, with centre at X.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the same thing for points Y and Z. Use exactly the same radius for all 3 points.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Place a straight edge (a ruler or anything straight such as a book or piece of wood) above the 3 arcs, touching each of them at the highest point.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a line along the straight edge. Label the ends of the line P and Q.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In this diagram, $\\overline{PQ}$ is parallel to $\\overline{AB}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image49.png]"
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\overline{PQ}∥\\overline{AB}$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use this symbol to show that two lines are parallel. The symbol is two small parallel lines.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe in their own words how to construct a line parallel to a given line.",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b3001",
+          "b3002",
+          "b3003",
+          "b3004",
+          "b3005",
+          "b3006",
+          "b3007",
+          "b3008",
+          "b3009",
+          "b3010",
+          "b3011",
+          "b3012",
+          "b3013",
+          "b3014"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image51.png][img:plan-t2/image56.png]Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Construct two parallel lines, $\\overline{MN}$ and $\\overline{XY}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide pupils to use a pair of compasses to construct the parallel lines. If they do not have compasses, guide them to use a string or piece of paper.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class guiding pupils and clearing misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair or group to stand and show their paper with the construction to their classmates. They should explain how they drew it.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image51.png][img:plan-t2/image56.png]"
+          }
+        ],
+        "source": [
+          "b3015",
+          "b3016",
+          "b3017",
+          "b3018",
+          "b3019",
+          "b3020",
+          "b3021"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write down the following construction exercise on the board: Draw a vertical line $\\overline{AB}$ Construct line $\\overline{CD}$ parallel to it.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently if there are enough materials. If not, they may continue to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class guiding pupils and clearing misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange their work for correction.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil or a pair of pupils to stand and explain their work to the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b3022",
+          "b3023",
+          "b3024",
+          "b3025",
+          "b3026",
+          "b3027"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a rectangle on the board with angles ABCD (see below).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which sides are parallel? (Answers: Sides AB and CD; Sides AC and BD)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come to the board and write this using the symbol for parallel lines. Ask all other pupils to do the task in their exercise books. (Answers: $\\overline{AB}∥\\overline{CD}$ and $\\overline{AC}∥\\overline{BD}$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b3028",
+          "b3029",
+          "b3030",
+          "b3031"
+        ]
+      }
+    ]
+  }
+}

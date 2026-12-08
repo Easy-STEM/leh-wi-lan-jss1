@@ -1,0 +1,910 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-028",
+  "code": "PHM-07-028",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 28,
+  "title": "Rounding Off Whole Numbers and Decimals to the Nearest 10, 100 and 1,000",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-028.png",
+    "alt": "The number 2,527 rounded three ways: to the nearest 10 is 2,530, to the nearest 100 is 2,500 and to the nearest 1,000 is 3,000."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to round whole numbers and decimals to the nearest 10, 100 and 1,000."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Rounding whole numbers",
+        "source": [
+          "b1082"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To round whole numbers, look at the digit to the right of the digit to be rounded."
+          },
+          {
+            "kind": "tip",
+            "text": "If it is 5 or greater, round up. Otherwise round down if it is 4 or less."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Replacing digits with zero",
+        "source": [
+          "b1083"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When rounding to the nearest 10, 100 or 1,000, the numbers after the number to be rounded are replaced with zero (0)."
+          },
+          {
+            "kind": "text",
+            "text": "For example, 2,527 rounded to the nearest hundred is 2,500. The digits in the tens and ones place become 0."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Dropping decimal digits",
+        "source": [
+          "b1084"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If there are decimal digits in the number you are rounding, they are dropped."
+          },
+          {
+            "kind": "text",
+            "text": "For example, 457.9 rounded to the nearest ten is 460. There are no decimal digits in the answer."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The approximately equal sign",
+        "source": [
+          "b1085"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The symbol $≈$ means is approximately equal to and we use it when rounding, because numbers are not exactly equal."
+          },
+          {
+            "kind": "text",
+            "text": "For example, $457.9≈460$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1087",
+          "b1088",
+          "b1089",
+          "b1090",
+          "b1091",
+          "b1092",
+          "b1093",
+          "b1094",
+          "b1095",
+          "b1096"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round the following numbers to the nearest 10: a. 58, b. 412, c. 31.98, d. 498"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $58≈60$",
+              "b. $412≈410$",
+              "c. $31.98≈30$",
+              "d. Note that in this example, 9 rounds up to 10. This carries over to the 100s place, and 4 becomes 5. We have $498≈500$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1097",
+          "b1098",
+          "b1099",
+          "b1100",
+          "b1101",
+          "b1102",
+          "b1103",
+          "b1104",
+          "b1105",
+          "b1106"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round the following numbers to the nearest hundred: a. 3,402, b. 251, c. 32,789, d. 319.99"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $3,402≈3,400$",
+              "b. $251≈300$",
+              "c. $32,789≈32,800$",
+              "d. $319.99≈ 300$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1107",
+          "b1108",
+          "b1109",
+          "b1110",
+          "b1111"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below gives the distances between cities in Sierra Leone, in kilometres. Round each distance to the nearest 10."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "CITIES",
+                "DISTANCE (KM)",
+                "DISTANCE (KM) TO THE NEAREST 10"
+              ],
+              [
+                "Makeni to Freetown",
+                "187",
+                ""
+              ],
+              [
+                "Makeni to Bo",
+                "133",
+                ""
+              ],
+              [
+                "Bo to Kenema",
+                "68.5",
+                ""
+              ],
+              [
+                "Bo to Freetown",
+                "241",
+                ""
+              ],
+              [
+                "Kambia to Freetown",
+                "126",
+                ""
+              ],
+              [
+                "Kailahun to Makeni",
+                "256",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Round each number in the table to the nearest 10 (CITIES | DISTANCE (KM) | DISTANCE (KM) TO THE NEAREST 10):",
+            "lines": [
+              "Makeni to Freetown | 187 | 190",
+              "Makeni to Bo | 133 | 130",
+              "Bo to Kenema | 68.5 | 70",
+              "Bo to Freetown | 241 | 240",
+              "Kambia to Freetown | 126 | 130",
+              "Kailahun to Makeni | 256 | 260"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1112",
+          "b1113",
+          "b1114",
+          "b1115"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the table by rounding the numbers in the first column to each of the given place values."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Number",
+                "To the nearest ten",
+                "To the nearest hundred",
+                "To the nearest thousand"
+              ],
+              [
+                "67",
+                "",
+                "X",
+                "X"
+              ],
+              [
+                "416",
+                "",
+                "",
+                "X"
+              ],
+              [
+                "6,785",
+                "",
+                "",
+                ""
+              ],
+              [
+                "458,262",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution (Number | To the nearest ten | To the nearest hundred | To the nearest thousand)",
+            "lines": [
+              "67 | 70 | X | X",
+              "416 | 420 | 400 | X",
+              "6,785 | 6,790 | 6,800 | 7,000",
+              "458,262 | 458,260 | 458,300 | 458,000"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1117",
+          "b1118",
+          "b1119",
+          "b1120"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Approximate 52,587 to:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Approximate 52,587 to the nearest ten.",
+            "mode": "choice",
+            "answerKey": "52,590",
+            "choices": [
+              {
+                "text": "52,590",
+                "correct": true,
+                "feedback": "Yes. The digit to the right of the tens digit is 7. It is 5 or greater, so round up, and the ones digit becomes 0."
+              },
+              {
+                "text": "52,580",
+                "correct": false,
+                "feedback": "Good try. The ones digit is 7. It is 5 or greater, so round up."
+              },
+              {
+                "text": "52,600",
+                "correct": false,
+                "feedback": "Good try. That is the nearest hundred. For the nearest ten, look at the ones digit and replace only it with 0."
+              }
+            ],
+            "hint": "The nearest ten always ends in 0. Find the tens digit, then look at the digit just to its right.",
+            "solution": [
+              "Rounding to the nearest ten means finding the multiple of 10 (a number ending in 0) that is closest.",
+              "The rule: find the digit in the place you are rounding to, then look at the digit just to its right. If it is 5 or more, add 1 to the place digit. If it is less than 5, keep it. All digits to the right become 0.",
+              "In $52,587$ the tens digit is 8. The digit just to its right is the ones digit, 7.",
+              "7 is 5 or more, so we round up. Add 1 to the tens digit: $8+1=9$.",
+              "The ones digit becomes 0. The digits on the left stay the same.",
+              "The answer is 52,590."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Approximate 52,587 to the nearest hundred.",
+            "mode": "choice",
+            "answerKey": "52,600",
+            "choices": [
+              {
+                "text": "52,600",
+                "correct": true,
+                "feedback": "Yes. The digit to the right of the hundreds digit is 8. It is 5 or greater, so round up, and the tens and ones digits become 0."
+              },
+              {
+                "text": "52,500",
+                "correct": false,
+                "feedback": "Good try. The tens digit is 8. It is 5 or greater, so round up."
+              },
+              {
+                "text": "53,000",
+                "correct": false,
+                "feedback": "Good try. That is the nearest thousand. For the nearest hundred, look at the tens digit."
+              }
+            ],
+            "hint": "The nearest hundred ends in 00. Find the hundreds digit, then look at the tens digit just to its right.",
+            "solution": [
+              "Rounding to the nearest hundred means finding the multiple of 100 (a number ending in 00) that is closest.",
+              "The rule: find the digit in the place you are rounding to, then look at the digit just to its right. If it is 5 or more, add 1 to the place digit. If it is less than 5, keep it. All digits to the right become 0.",
+              "In $52,587$ the hundreds digit is 5. The digit just to its right is the tens digit, 8.",
+              "8 is 5 or more, so we round up. Add 1 to the hundreds digit: $5+1=6$.",
+              "The tens and ones digits become 0. The digits on the left stay the same.",
+              "The answer is 52,600."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Approximate 52,587 to the nearest thousand.",
+            "mode": "choice",
+            "answerKey": "53,000",
+            "choices": [
+              {
+                "text": "53,000",
+                "correct": true,
+                "feedback": "Yes. The digit to the right of the thousands digit is 5. It is 5 or greater, so round up, and the digits after it become 0."
+              },
+              {
+                "text": "52,000",
+                "correct": false,
+                "feedback": "Good try. The hundreds digit is 5. If it is 5 or greater, round up."
+              },
+              {
+                "text": "52,600",
+                "correct": false,
+                "feedback": "Good try. That is the nearest hundred. For the nearest thousand, look at the hundreds digit."
+              }
+            ],
+            "hint": "The nearest thousand ends in 000. Find the thousands digit, then look at the hundreds digit just to its right. Remember that exactly 5 means round up.",
+            "solution": [
+              "Rounding to the nearest thousand means finding the multiple of 1,000 (a number ending in 000) that is closest.",
+              "The rule: find the digit in the place you are rounding to, then look at the digit just to its right. If it is 5 or more, add 1 to the place digit. If it is less than 5, keep it. All digits to the right become 0.",
+              "In $52,587$ the thousands digit is 2. The digit just to its right is the hundreds digit, 5.",
+              "5 counts as \"5 or more\", so we round up. Add 1 to the thousands digit: $2+1=3$.",
+              "The hundreds, tens and ones digits become 0. The tens of thousands digit 5 stays the same.",
+              "The answer is 53,000."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1121",
+          "b1122"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "CITY",
+                "POPULATION",
+                "POPULATION TO THE NEAREST 1,000"
+              ],
+              [
+                "Freetown",
+                "1,055,964",
+                ""
+              ],
+              [
+                "Makeni",
+                "112,428",
+                ""
+              ],
+              [
+                "Bo",
+                "149,957",
+                ""
+              ],
+              [
+                "Kenema",
+                "200,354",
+                ""
+              ],
+              [
+                "Kambia",
+                "41,200",
+                ""
+              ],
+              [
+                "Kailahun",
+                "525,372",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The table below gives the populations of 6 cities in Sierra Leone. Round each number to the nearest 1,000.",
+            "mode": "self-check",
+            "answerKey": "Completed table: CITY | POPULATION | POPULATION TO THE NEAREST 1000\nFreetown | 1,055,964 | 1,056,000\nMakeni | 112,428 | 112,000\nBo | 149,957 | 150,000\nKenema | 200,354 | 200,000\nKambia | 41,200 | 41,000\nKailahun | 525,372 | 525,000",
+            "hint": "Do one city at a time. Find the thousands digit, then look only at the hundreds digit to its right. The last three digits always become 000.",
+            "solution": [
+              "Rounding to the nearest 1,000: look at the hundreds digit. 5 or more means add 1 to the thousands digit; less than 5 means keep it. The last three digits become 000.",
+              "Freetown: $1,055,964$. Thousands digit 5, hundreds digit 9, so round up: $5+1=6$. This gives 1,056,000.",
+              "Makeni: $112,428$. Thousands digit 2, hundreds digit 4, so round down. This gives 112,000.",
+              "Bo: $149,957$. Thousands digit 9, hundreds digit 9, so round up: $9+1=10$. Write 0 and carry 1 to the 4: $4+1=5$. This gives 150,000.",
+              "Kenema: $200,354$. Thousands digit 0, hundreds digit 3, so round down. This gives 200,000.",
+              "Kambia: $41,200$. Thousands digit 1, hundreds digit 2, so round down. This gives 41,000.",
+              "Kailahun: $525,372$. Thousands digit 5, hundreds digit 3, so round down. This gives 525,000.",
+              "The last column reads: 1,056,000; 112,000; 150,000; 200,000; 41,000; 525,000."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1123",
+          "b1124"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Number",
+                "To the nearest ten",
+                "To the nearest hundred",
+                "To the nearest thousand"
+              ],
+              [
+                "98.6",
+                "",
+                "X",
+                "X"
+              ],
+              [
+                "568.19",
+                "",
+                "",
+                "X"
+              ],
+              [
+                "1,115",
+                "",
+                "",
+                ""
+              ],
+              [
+                "56,235",
+                "",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Complete the table by rounding the numbers in the first column to each of the given place values.",
+            "mode": "self-check",
+            "answerKey": "Completed table: Number | To the nearest ten | To the nearest hundred | To the nearest thousand\n98.6 | 100 | X | X\n568.19 | 570 | 600 | X\n1,115 | 1,120 | 1,100 | 1,000\n56,235 | 56,240 | 56,200 | 56,000",
+            "hint": "For each place, find that digit and look only at the digit just to its right. For a decimal, the digits after the point are dropped. Cells marked X do not need an answer.",
+            "solution": [
+              "The rule: find the digit in the place you are rounding to, then look at the digit just to its right. If it is 5 or more, add 1 to the place digit. If it is less than 5, keep it. All digits to the right become 0.",
+              "Digits after a decimal point are dropped. Cells marked X are left empty.",
+              "$98.6$ to the nearest ten: tens digit 9, ones digit 8, so round up: $9+1=10$. This carries into the hundreds, giving 100.",
+              "$568.19$: to the nearest ten, ones digit 8, so $6+1=7$, giving 570. To the nearest hundred, tens digit 6, so $5+1=6$, giving 600.",
+              "$1,115$ to the nearest ten: ones digit 5, so $1+1=2$ in the tens, giving 1,120.",
+              "$1,115$ to the nearest hundred: tens digit 1, so keep, giving 1,100. To the nearest thousand: hundreds digit 1, so keep, giving 1,000.",
+              "$56,235$ to the nearest ten: ones digit 5, so $3+1=4$ in the tens, giving 56,240.",
+              "$56,235$ to the nearest hundred: tens digit 3, so keep, giving 56,200. To the nearest thousand: hundreds digit 2, so keep, giving 56,000.",
+              "The rows read: 98.6 gives 100; 568.19 gives 570 and 600; 1,115 gives 1,120, 1,100 and 1,000; 56,235 gives 56,240, 56,200 and 56,000."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-028",
+    "title": "Rounding Off Whole Numbers and Decimals to the Nearest 10, 100 and 1000",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to round whole numbers and decimals to the nearest 10, 100 and 1000."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Round off to 2 decimal places: 6.4753",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we round off 6.4753 to 2 decimal places?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think for a moment, then share their answers with the class. (Example answer: To round up to 2 decimal places, look the digit in the third place. If it is 5 or greater, round up, or add 1 to the number in the second decimal place. If it is less than 5, round down, or keep the same number in the second decimal place)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to solve the problem on the board. Ask all other pupils to complete the task in their exercise books. (Answer: 6.47⑤3 = drop 5 and add 1 to the 7. We get 6.48.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to round whole numbers and decimals to the nearest 10, 100 or 1000.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1289",
+          "b1290",
+          "b1291",
+          "b1292",
+          "b1293",
+          "b1294"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: To round whole numbers, look at the digit to the right of the digit to be rounded. If it is 5 or greater, round up.  Otherwise round down if it is 4 or less.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 2163",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to round off 2163 to the nearest Tens, Hundreds and Thousands.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: First we are rounding to the nearest Tens.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the number in the Tens column. (Answer: 6)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to identify the number to the right of 6 (in the ones column) and say whether it is greater or less than 5. (Answer: 3, less than 5).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Because 3 is less than 5, we round down. Therefore 2163 becomes 2160.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2163≈2160$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that $≈$ means ‘is approximately equal to’ and we use it because these numbers are not exactly equal.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: When rounding to the nearest 10, 100 or 1000, the numbers after the number to be rounded are replaced with zero (0).",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to identify the number in the Hundreds column in 2163. (Answer: 1)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which number is on the right of 1 in 2163? (Answer: 6)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What should we do when the number right of the number to be rounded is greater than 5? (Answer: We round up)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board. (Answer: $2163≈2200$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to try rounding 2163 to the nearest Thousands in their exercise books.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to call out their answers and discuss. (Answer: $2163≈2000,$ because the number in the Hundreds column is 1, we round the number in the thousands column down to 2.)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Round 276.43 to the nearest 10.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we will round 276.43 to the nearest Tens?",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We do not even need to consider the decimal. We follow the same rules that we have been following. If we want to round to the nearest Tens, we look at the number to the right, in the ones column.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the number in the Tens column. (Answer: 7)",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the number on the right of 7. (Answer: 6)",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: To round to the nearest Tens, will we round up or down? (Answer: Up)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write the answer. Ask all other pupils to do the task in their exercise books. (Answer: $276.43≈280.00 or 280$)",
+            "label": "23.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1295",
+          "b1296",
+          "b1297",
+          "b1298",
+          "b1299",
+          "b1300",
+          "b1301",
+          "b1302",
+          "b1303",
+          "b1304",
+          "b1305",
+          "b1306",
+          "b1307",
+          "b1308",
+          "b1309",
+          "b1310",
+          "b1311",
+          "b1312",
+          "b1313",
+          "b1314",
+          "b1315",
+          "b1316",
+          "b1317",
+          "b1318",
+          "b1319"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: (a) Round 7852 to the nearest 100 (b) Round 53.24 to the nearest 10.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round the class to check for understanding and clear misconceptions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each solve a problem on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) 7⑧52$≈$7900"
+          },
+          {
+            "kind": "do",
+            "text": "(b) ⑤3.25$≈$50.00."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1320",
+          "b1321",
+          "b1322",
+          "b1323",
+          "b1324",
+          "b1325",
+          "b1326"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board: (a) Round 6309 to nearest 10; (b) Round 9672.64 to nearest 100; (c) Round 5085.12 to nearest 1000.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems in their exercise books individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round the class and help where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to each solve the problem on the board. (Answer: (a) 63⓪9 = 6310 (b) 9⑥72.64 = 9700.00 or 9700 (c) ⑤085.12 = 5000.00 or 5000.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1327",
+          "b1328",
+          "b1329",
+          "b1330",
+          "b1331",
+          "b1332"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the story problem below and ask pupils to listen carefully.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Yusuf took transport to the hospital. His driver said it cost 1700 Leones, but asked him to pay in Thousands. Yusuf needs to round 1700 to the nearest Thousands. How much will he pay?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about it and write their answer in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their answers and make sure they understand.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to stand and give the answer. (Answer: $2000$ Leones)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it better for Yusuf to pay the original amount or the rounded amount? (Answer: It’s better to pay the original amount, because it was rounded up and cost Yusuf more money.)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1333",
+          "b1334",
+          "b1335",
+          "b1336",
+          "b1337",
+          "b1338",
+          "b1339"
+        ]
+      }
+    ]
+  }
+}

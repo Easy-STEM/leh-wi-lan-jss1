@@ -1,0 +1,899 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-087",
+  "code": "PHL-07-087",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 87,
+  "title": "Adjectives: Demonstrative Adjectives",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-087.png",
+    "alt": "A table with near and far rows and one and many columns: this pencil, these three pencils, that tree and those three trees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to explain the differences between singular and plural forms of demonstrative adjectives."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What demonstrative adjectives are",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Demonstrative adjectives** are used to identify specific nouns or pronouns. The demonstrative adjectives are: this, that, these, those."
+          },
+          {
+            "kind": "text",
+            "text": "We use demonstrative adjectives to point to something or identify something, especially if you are speaking to someone who can see what you are talking about."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Singular or plural, near or far",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you use demonstrative adjectives, you need to pay attention to whether the noun is singular or plural."
+          },
+          {
+            "kind": "text",
+            "text": "You also need to know if it is near or far so that you use the correct demonstrative adjective."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "When to use each one",
+        "source": [
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below shows you when to use the different demonstrative adjectives:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Singular",
+                "Example",
+                "Plural",
+                "Example"
+              ],
+              [
+                "this (near)",
+                "This pencil is mine.",
+                "these (near)",
+                "These pencils are mine."
+              ],
+              [
+                "that (far)",
+                "That tree is tall.",
+                "those (far)",
+                "Those trees are tall."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether the following nouns are singular or plural."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify whether the following nouns are singular or plural: road",
+            "mode": "choice",
+            "answerKey": "1. singular",
+            "choices": [
+              {
+                "text": "singular",
+                "correct": true,
+                "feedback": "Yes. ‘Road’ is one road. More than one would be ‘roads’."
+              },
+              {
+                "text": "plural",
+                "correct": false,
+                "feedback": "Good try. ‘Road’ is one road. More than one would be ‘roads’."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Road’ is one road. More than one would be ‘roads’.",
+              "So ‘road’ is singular."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify whether the following nouns are singular or plural: animals",
+            "mode": "choice",
+            "answerKey": "2. plural",
+            "choices": [
+              {
+                "text": "plural",
+                "correct": true,
+                "feedback": "Yes. ‘Animals’ ends in -s and means more than one animal."
+              },
+              {
+                "text": "singular",
+                "correct": false,
+                "feedback": "Good try. ‘Animals’ ends in -s and means more than one animal."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Animals’ ends in -s and means more than one animal.",
+              "So ‘animals’ is plural."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify whether the following nouns are singular or plural: bus",
+            "mode": "choice",
+            "answerKey": "3. singular",
+            "choices": [
+              {
+                "text": "singular",
+                "correct": true,
+                "feedback": "Yes. ‘Bus’ is one bus, even though it ends in -s. More than one would be ‘buses’."
+              },
+              {
+                "text": "plural",
+                "correct": false,
+                "feedback": "Good try. ‘Bus’ is one bus, even though it ends in -s. More than one would be ‘buses’."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Bus’ is one bus, even though it ends in -s. More than one would be ‘buses’.",
+              "So ‘bus’ is singular."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify whether the following nouns are singular or plural: people",
+            "mode": "choice",
+            "answerKey": "4. plural",
+            "choices": [
+              {
+                "text": "plural",
+                "correct": true,
+                "feedback": "Yes. ‘People’ means more than one person. It does not end in -s, but it is the plural of ‘person’."
+              },
+              {
+                "text": "singular",
+                "correct": false,
+                "feedback": "Good try. ‘People’ means more than one person. It does not end in -s, but it is the plural of ‘person’."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘People’ means more than one person. It does not end in -s, but it is the plural of ‘person’.",
+              "So ‘people’ is plural."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify whether the following nouns are singular or plural: eggs",
+            "mode": "choice",
+            "answerKey": "5. plural",
+            "choices": [
+              {
+                "text": "plural",
+                "correct": true,
+                "feedback": "Yes. ‘Eggs’ ends in -s and means more than one egg."
+              },
+              {
+                "text": "singular",
+                "correct": false,
+                "feedback": "Good try. ‘Eggs’ ends in -s and means more than one egg."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Eggs’ ends in -s and means more than one egg.",
+              "So ‘eggs’ is plural."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify whether the following nouns are singular or plural: market",
+            "mode": "choice",
+            "answerKey": "6. singular",
+            "choices": [
+              {
+                "text": "singular",
+                "correct": true,
+                "feedback": "Yes. ‘Market’ is one market. More than one would be ‘markets’."
+              },
+              {
+                "text": "plural",
+                "correct": false,
+                "feedback": "Good try. ‘Market’ is one market. More than one would be ‘markets’."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Market’ is one market. More than one would be ‘markets’.",
+              "So ‘market’ is singular."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Identify whether the following nouns are singular or plural: man",
+            "mode": "choice",
+            "answerKey": "7. singular",
+            "choices": [
+              {
+                "text": "singular",
+                "correct": true,
+                "feedback": "Yes. ‘Man’ is one man. More than one would be ‘men’."
+              },
+              {
+                "text": "plural",
+                "correct": false,
+                "feedback": "Good try. ‘Man’ is one man. More than one would be ‘men’."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Man’ is one man. More than one would be ‘men’.",
+              "So ‘man’ is singular."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Identify whether the following nouns are singular or plural: women",
+            "mode": "choice",
+            "answerKey": "8. plural",
+            "choices": [
+              {
+                "text": "plural",
+                "correct": true,
+                "feedback": "Yes. ‘Women’ means more than one woman. It is the plural of ‘woman’."
+              },
+              {
+                "text": "singular",
+                "correct": false,
+                "feedback": "Good try. ‘Women’ means more than one woman. It is the plural of ‘woman’."
+              }
+            ],
+            "hint": "Ask yourself: is this one, or more than one? Try putting ‘one’ or ‘many’ in front of the word and see which sounds right.",
+            "solution": [
+              "A singular noun names one person, place or thing. A plural noun names more than one.",
+              "‘Women’ means more than one woman. It is the plural of ‘woman’.",
+              "So ‘women’ is plural."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Make a sentence for each of the nouns from Activity 1 using demonstrative adjectives.",
+            "mode": "self-check",
+            "answerKey": "Example sentences:\n1. That road is very long.\n2. Those animals look hungry.\n3. This bus is going to Bo.\n4. Those people are marching in a parade.\n5. I bought these eggs from my neighbour.\n6. This market has everything we need.\n7. That man is my father.\n8. Those women are related to me.",
+            "hint": "Use your answers to Activity 1. A singular noun takes this or that; a plural noun takes these or those.",
+            "solution": [
+              "The nouns are: road, animals, bus, people, eggs, market, man, women.",
+              "Singular nouns (road, bus, market, man) take ‘this’ (near) or ‘that’ (far).",
+              "Plural nouns (animals, people, eggs, women) take ‘these’ (near) or ‘those’ (far).",
+              "Write one sentence for each noun, with the demonstrative adjective just before it.",
+              "Your sentences will be different. Example sentences: That road is very long. Those animals look hungry. This bus is going to Bo. Those people are marching in a parade.",
+              "I bought these eggs from my neighbour. This market has everything we need. That man is my father. Those women are related to me."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blank with the correct demonstrative adjective."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Fill in the blank with the correct demonstrative adjective: Where are _________ spices I bought in the market?",
+            "mode": "choice",
+            "answerKey": "1. Where are **those** spices I bought in the market?",
+            "choices": [
+              {
+                "text": "those",
+                "correct": true,
+                "feedback": "Yes. ‘Spices’ is plural, and the sentence says ‘are’, so we need ‘these’ or ‘those’. The spices were bought at the market and the speaker cannot see them, so they are not near: ‘those’."
+              },
+              {
+                "text": "this",
+                "correct": false,
+                "feedback": "Good try. ‘This’ is singular, but ‘spices’ is plural (and the sentence says ‘are’)."
+              },
+              {
+                "text": "that",
+                "correct": false,
+                "feedback": "Good try. ‘That’ is singular, but ‘spices’ is plural."
+              }
+            ],
+            "hint": "First decide: is the noun after the blank one thing or more than one? Then think: is it near you or far away?",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Spices’ is plural, and the sentence says ‘are’, so we need ‘these’ or ‘those’.",
+              "The spices were bought at the market and the speaker cannot see them, so they are not near: ‘those’.",
+              "So the answer is those: ‘Where are those spices I bought in the market?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Fill in the blank with the correct demonstrative adjective: Can we get __________ new shoes?",
+            "mode": "choice",
+            "answerKey": "2. Can we get **these** new shoes?",
+            "choices": [
+              {
+                "text": "these",
+                "correct": true,
+                "feedback": "Yes. ‘Shoes’ is plural, so we need ‘these’ or ‘those’. The speaker is asking about shoes they can see near them: ‘these’."
+              },
+              {
+                "text": "this",
+                "correct": false,
+                "feedback": "Good try. ‘This’ is singular, but ‘shoes’ is plural."
+              },
+              {
+                "text": "that",
+                "correct": false,
+                "feedback": "Good try. ‘That’ is singular, but ‘shoes’ is plural."
+              }
+            ],
+            "hint": "First decide: is the noun after the blank one thing or more than one? Then think: is it near you or far away?",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Shoes’ is plural, so we need ‘these’ or ‘those’.",
+              "The speaker is asking about shoes they can see near them: ‘these’.",
+              "So the answer is these: ‘Can we get these new shoes?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Fill in the blank with the correct demonstrative adjective: Can we share _________ bottle of water on the table?",
+            "mode": "choice",
+            "answerKey": "3. Can we share **that** bottle of water on the table?",
+            "choices": [
+              {
+                "text": "that",
+                "correct": true,
+                "feedback": "Yes. ‘Bottle’ is singular (one bottle), so we need ‘this’ or ‘that’. The bottle is over on the table, away from the speaker: ‘that’."
+              },
+              {
+                "text": "these",
+                "correct": false,
+                "feedback": "Good try. ‘These’ is plural, but there is only one bottle."
+              },
+              {
+                "text": "those",
+                "correct": false,
+                "feedback": "Good try. ‘Those’ is plural, but there is only one bottle."
+              }
+            ],
+            "hint": "First decide: is the noun after the blank one thing or more than one? Then think: is it near you or far away?",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Bottle’ is singular (one bottle), so we need ‘this’ or ‘that’.",
+              "The bottle is over on the table, away from the speaker: ‘that’.",
+              "So the answer is that: ‘Can we share that bottle of water on the table?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Fill in the blank with the correct demonstrative adjective: ________ book I have is new.",
+            "mode": "choice",
+            "answerKey": "4. **This** book I have is new.",
+            "choices": [
+              {
+                "text": "This",
+                "correct": true,
+                "feedback": "Yes. ‘Book’ is singular, and the sentence says ‘is’, so we need ‘this’ or ‘that’. The speaker has the book, so it is near them: ‘this’. It starts the sentence, so it has a capital letter."
+              },
+              {
+                "text": "These",
+                "correct": false,
+                "feedback": "Good try. ‘These’ is plural, but ‘book’ is one book (and the sentence says ‘is’)."
+              },
+              {
+                "text": "Those",
+                "correct": false,
+                "feedback": "Good try. ‘Those’ is plural, but ‘book’ is one book."
+              }
+            ],
+            "hint": "First decide: is the noun after the blank one thing or more than one? Then think: is it near you or far away?",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Book’ is singular, and the sentence says ‘is’, so we need ‘this’ or ‘that’.",
+              "The speaker has the book, so it is near them: ‘this’. It starts the sentence, so it has a capital letter.",
+              "So the answer is This: ‘This book I have is new.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Fill in the blank with the correct demonstrative adjective: I have to do _________ chores before I can play.",
+            "mode": "choice",
+            "answerKey": "5. I have to do **these** chores before I can play.",
+            "choices": [
+              {
+                "text": "these",
+                "correct": true,
+                "feedback": "Yes. ‘Chores’ is plural, so we need ‘these’ or ‘those’. The chores are the speaker’s own, here and now, so they are near: ‘these’."
+              },
+              {
+                "text": "this",
+                "correct": false,
+                "feedback": "Good try. ‘This’ is singular, but ‘chores’ is plural."
+              },
+              {
+                "text": "that",
+                "correct": false,
+                "feedback": "Good try. ‘That’ is singular, but ‘chores’ is plural."
+              }
+            ],
+            "hint": "First decide: is the noun after the blank one thing or more than one? Then think: is it near you or far away?",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Chores’ is plural, so we need ‘these’ or ‘those’.",
+              "The chores are the speaker’s own, here and now, so they are near: ‘these’.",
+              "So the answer is these: ‘I have to do these chores before I can play.’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-087 table: the handbook’s examples ‘This is a pencil.’, ‘These are pencils.’, ‘That is a tree.’ and ‘Those are trees.’ have no noun after the word, so they show demonstrative pronouns, not demonstrative adjectives; they should be ‘This pencil is mine.’, ‘These pencils are mine.’, ‘That tree is tall.’ and ‘Those trees are tall.’ Corrected in Sensebod. The two-cell header is given four cells.",
+      "PHL-07-087 Activity 3: only the singular/plural mistake is offered as a wrong choice, since near/far could sometimes be argued either way (e.g. ‘these spices’ in Q1, ‘this bottle’ in Q3).",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-087",
+    "title": "Adjectives: Demonstrative Adjectives",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to explain the differences between singular and plural forms of demonstrative adjectives."
+    ],
+    "teachingAids": "1. Dialogue and questions at the end of the lesson plan\n2. Questions at the end of the lesson plan",
+    "preparation": "1. Write the dialogue at the end of the lesson plan on the board.\n2. Write the questions at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is the difference between plural and singular nouns? (Answer: singular is one, plural is more than one)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify different plural and singular nouns in the classroom. (Example answers: desks, pupils, exercise books, teacher, board)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we learned about demonstrative adjectives. Today we are going to practise using demonstrative adjectives to talk about things in our homes and in our classroom.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1495",
+          "b1496",
+          "b1497",
+          "b1498"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘this’ and ‘these’? (Answer: to talk about things that are near us)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘that’ and ‘those’? (Answer: to talk about things that are far from us)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘this’ and ‘that’? (Answer: with singular nouns)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘these’ and ‘those’? (Answer: with plural nouns)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What kind of words are they? (Answer: demonstrative adjectives)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to listen to Kumba and Hawanatu talking about Kumba’s kitchen.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the questions on the board (found at the end of the lesson plan). Ask pupils to answer the questions as they listen to the dialogue (found at the end of the lesson plan).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the dialogue slowly and clearly. Try to use different voices for Kumba and Hawanatu.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their answers in pairs. Read the dialogue one more time.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: 1. yes; 2. small; 3. pots, cups and saucers; 4. She has brought a cake to share)",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1499",
+          "b1500",
+          "b1501",
+          "b1502",
+          "b1503",
+          "b1504",
+          "b1505",
+          "b1506",
+          "b1507",
+          "b1508",
+          "b1509"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board:",
+            "label": "1.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "…… shirt I am wearing is new.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Are …… pineapples in Bintu’s garden ready yet?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Where did I put …… newspaper?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I have …… maths questions to answer before I can go home.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to fill in the blanks with the correct answer.",
+            "label": "2.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: a. this; b. those; c. that; d. these)",
+            "label": "3.",
+            "level": 3
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am going to read the dialogue again. I want you to listen and write down any demonstrative adjectives you here – this, that, these, those and the nouns they describe.",
+            "label": "4.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Read the dialogue again. Try to use different voices for Kumba and Hawanatu.",
+            "label": "5.",
+            "level": 3
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Did you hear any demonstrative adjectives?",
+            "label": "6.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: these cupboards, those plates, this cake)",
+            "label": "7.",
+            "level": 3
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the dialogue in their exercise book. Ask them to underline the demonstrative adjectives in the dialogue.",
+            "label": "8.",
+            "level": 3
+          }
+        ],
+        "source": [
+          "b1510",
+          "b1511",
+          "b1512",
+          "b1513",
+          "b1514",
+          "b1515",
+          "b1516",
+          "b1517",
+          "b1518",
+          "b1519",
+          "b1520",
+          "b1521",
+          "b1522"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to discuss the things they have in their classroom.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Talk about things in your classroom. Remember to use demonstrative adjectives - this, that, these, those. Point to the things or hold them. For example, ‘This is my favourite pencil. Those windows are dirty.’",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Next, ask pupils to discuss things they have in their home.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Pretend you are in your house. Talk about things in your home. Remember to use demonstrative adjectives - this, that, these, those. For example, ‘That shelf has many books. These dishes need to be washed.’",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a few pupils to share their descriptions with the rest of the class.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1523",
+          "b1524",
+          "b1525",
+          "b1526",
+          "b1527",
+          "b1528",
+          "b1529",
+          "b1530"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we have studied demonstrative adjectives. Ask: What are the singular demonstrative adjectives we have studied? (Answer: this and that)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the plural demonstrative adjectives we have studied? (Answer: these and those)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[DIALOGUE]"
+          },
+          {
+            "kind": "do",
+            "text": "What’s in the kitchen?"
+          },
+          {
+            "kind": "do",
+            "text": "Kumba:    And this is the kitchen."
+          },
+          {
+            "kind": "do",
+            "text": "Hawanatu:  Mmmm. It’s very nice."
+          },
+          {
+            "kind": "do",
+            "text": "Kumba:    Well, it’s not very large, but there are some cupboards and a cooker."
+          },
+          {
+            "kind": "do",
+            "text": "Hawanatu:  But what’s in all these cupboards?"
+          },
+          {
+            "kind": "do",
+            "text": "Kumba:    Not that much! A few pots, some cups and saucers…"
+          },
+          {
+            "kind": "do",
+            "text": "Hawanatu:  What about plates?"
+          },
+          {
+            "kind": "do",
+            "text": "Kumba:    Yes, I think we’ve got some in there."
+          },
+          {
+            "kind": "do",
+            "text": "Hawanatu:  Good. We can use those plates for this cake that I’ve brought!"
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTIONS]"
+          },
+          {
+            "kind": "do",
+            "text": "Does Hawanatu like Kumba’s kitchen?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Is the kitchen big or small?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is in the cupboards?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why does Hawanatu need a plate?",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1531",
+          "b1532",
+          "b1533",
+          "b1534",
+          "b1535",
+          "b1536",
+          "b1537",
+          "b1538",
+          "b1539",
+          "b1540",
+          "b1541",
+          "b1542",
+          "b1543",
+          "b1544",
+          "b1545",
+          "b1546",
+          "b1547",
+          "b1548"
+        ]
+      }
+    ]
+  }
+}

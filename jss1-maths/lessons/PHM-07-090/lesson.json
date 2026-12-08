@@ -1,0 +1,883 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-090",
+  "code": "PHM-07-090",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 90,
+  "title": "Volume Story Problems",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-090.png",
+    "alt": "An open tank 4 m long and 2.5 m wide holding water 30 cm deep, with the water volume V = 3 m³."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems involving the volumes of cubes and cuboids."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Volume in everyday life",
+        "source": [
+          "b1921"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve story problems involving the volume of cuboids. There are many applications of volume to everyday life."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Volume and capacity",
+        "source": [
+          "b1922"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Volume and capacity problems are solved using the same steps."
+          },
+          {
+            "kind": "tip",
+            "text": "Volume is the space that a substance takes up, and capacity refers to the amount of space inside a container."
+          },
+          {
+            "kind": "text",
+            "text": "For example, a tank might have the capacity to hold 200 m3, but be only half filled with water. There would be 100 m3 of water inside."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Volume in litres",
+        "source": [
+          "b1923"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Some problems may ask you to find the number of litres in a certain volume of water."
+          },
+          {
+            "kind": "tip",
+            "text": "Use the fact that there are 1,000 cubic centimetres in 1 litre (1,000 cm3 = 1 litre). Divide the volume by 1,000 cm3 to find how many litres there are."
+          },
+          {
+            "kind": "text",
+            "text": "See Solved Example 3 for an example."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1925",
+          "b1926",
+          "b1927",
+          "b1928",
+          "b1929",
+          "b1930",
+          "b1931",
+          "b1932",
+          "b1933",
+          "b1934"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu has a tin container of palm oil. The base has area 30 cm2, and the height of the container is 10 cm."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. If the container is full, calculate the volume of oil.",
+              "b. If Fatu used half of the oil, calculate the volume that remains."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Solutions. First, draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image120.png",
+            "alt": "A tin container with base area 30 cm2 and height 10 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "a. Calculate the volume of the container using the formula $V=A×h$.",
+            "lines": [
+              "$V$ $=$ $A×h$ Formula",
+              "$=$ $30 cm^{2}×10 cm$ Substitute values",
+              "$=$ $300 cm^{3}$ Multiply"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "b. Find half of the volume by multiplying by $\\frac{1}{2}$:",
+            "lines": [
+              "Oil remaining $=$ $\\frac{1}{2}V$ Formula",
+              "$=$ $\\frac{1}{2}(300 cm^{3})$ Substitute values",
+              "$=$ $150 cm^{3}$ Multiply",
+              "The volume of the remaining oil is $150 cm^{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1935",
+          "b1936",
+          "b1937",
+          "b1938",
+          "b1939",
+          "b1940",
+          "b1941",
+          "b1942"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A water tank is 4 metres long and 2.5 metres wide. The depth of the water inside is 30 cm. What is the volume of water in the tank?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image121.png",
+            "alt": "A water tank 4 m long and 2.5 m wide, with water 30 cm deep"
+          },
+          {
+            "kind": "text",
+            "text": "All of the measurements should be in the same units before calculating volume. Convert 30 cm to metres: $30 cm=30÷100=0.3 m$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Use the formula for volume:",
+            "lines": [
+              "$V$ $=$ $l×w×h$ Formula",
+              "$=$ $4 m×2.5 m×0.3 m$ Substitute values",
+              "$=$ $10 m^{2}×0.3 m$ Multiply",
+              "$=$ $3 m^{3}$",
+              "The volume of the water is $3 m^{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1943",
+          "b1944",
+          "b1945",
+          "b1946",
+          "b1947",
+          "b1948",
+          "b1949",
+          "b1950",
+          "b1951",
+          "b1952"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A water tank is in the shape of a cuboid. Its base has area 400 cm2, and its height is 1 metre."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Find the capacity of the tank.",
+              "b. What is the capacity in litres? (1,000 cm3 = 1 litre)"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. a. Remember that capacity is the total volume that the tank can hold. Find the volume of the tank. All measurements must be the same units. Use h = 100 cm.",
+            "lines": [
+              "$V$ $=$ $A×h$ Formula",
+              "$=$ $400 cm^{2}×100 cm$ Substitute values",
+              "$=$ $40,000 cm^{3}$ Multiply",
+              "The tank has capacity of $40,000 cm^{3}$."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "b. Convert the capacity of the tank from cm3 to litres. Use 1,000 cm3 = 1 litre.",
+            "lines": [
+              "$V=40,000 cm^{3}=40,000 ÷1,000=40 litres$",
+              "The capacity of the tank is 40 litres."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1953",
+          "b1954",
+          "b1955",
+          "b1956",
+          "b1957",
+          "b1958",
+          "b1959",
+          "b1960"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A room measures 10 m by 6 m by 3 m. The volume of airspace needed for one person is 5 m3. Find the maximum number of people who may use the room at the same time."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Find the volume of the room. Then, divide by the airspace needed for 1 person."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 1. Volume of the room:",
+            "lines": [
+              "$V$ $=$ $l×w×h$ Formula",
+              "$=$ $10 m×6 m×3 m$ Substitute values",
+              "$=$ $180 m^{3}$ Multiply"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Divide total volume by the volume needed for each person:",
+            "lines": [
+              "Number of people $=$ $\\frac{180 m^{3}}{5 m^{3}}$",
+              "$=$ $36$ people",
+              "A maximum of 36 people can use the room at one time."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1962"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "A rectangular tank has dimensions of 4.5 m by 6 m by 8 m. It is filled with water to the brim. If 100 m3 of the water is used, how much water is left in the tank?",
+            "mode": "choice",
+            "answerKey": "116 m3",
+            "choices": [
+              {
+                "text": "116 m3",
+                "correct": true,
+                "feedback": "Yes. Find the volume of the full tank with $V=l×w×h$, then subtract the 100 m3 that was used."
+              },
+              {
+                "text": "216 m3",
+                "correct": false,
+                "feedback": "Good try. 216 m3 is the volume of the full tank. Now subtract the 100 m3 that was used."
+              },
+              {
+                "text": "316 m3",
+                "correct": false,
+                "feedback": "Good try. The water was used, so it leaves the tank. Subtract 100 m3 instead of adding it."
+              }
+            ],
+            "hint": "Brim means the very top, so the tank starts full. Find the full volume with $V=l×w×h$, then take away the water that was used.",
+            "solution": [
+              "Filled to the brim means the tank is completely full.",
+              "The volume of the full tank is $V=l×w×h$.",
+              "First, $4.5×6=27$.",
+              "Then $27×8=216$. The full tank holds 216 $m^{3}$.",
+              "100 $m^{3}$ is used, so take it away: $216-100=116$.",
+              "The water left in the tank is 116 m3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1963"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "A rectangular tank has a length of 4 m, a width of 12 m and a height of 3.5 m. If the tank is half filled with water, calculate the volume of the water in the tank.",
+            "mode": "choice",
+            "answerKey": "84 m3",
+            "choices": [
+              {
+                "text": "84 m3",
+                "correct": true,
+                "feedback": "Yes. Find the volume of the tank, then multiply by $\\frac{1}{2}$ because it is half filled."
+              },
+              {
+                "text": "168 m3",
+                "correct": false,
+                "feedback": "Good try. 168 m3 is the capacity of the whole tank. It is only half filled, so find half of it."
+              },
+              {
+                "text": "9.75 m3",
+                "correct": false,
+                "feedback": "Good try. You added the measurements and halved: $(4+12+3.5)÷2=9.75$. For volume, multiply them, then find half."
+              }
+            ],
+            "hint": "Find the volume of the whole tank with $V=l×w×h$. Half filled means the water is half of that, so divide by 2.",
+            "solution": [
+              "The volume of the whole tank is $V=l×w×h$.",
+              "First, $4×12=48$.",
+              "Then $48×3.5=168$. The whole tank holds 168 $m^{3}$.",
+              "Half filled means the water fills half the tank. Divide by 2: $168÷2=84$.",
+              "The volume of the water is 84 m3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1964",
+          "b1965",
+          "b1966"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A water tank is in the shape of a cuboid. Its base has area 300 cm2, and its height is 2 metres."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Find the capacity of the tank in cm3.",
+            "mode": "choice",
+            "answerKey": "60,000 cm3",
+            "choices": [
+              {
+                "text": "60,000 cm3",
+                "correct": true,
+                "feedback": "Yes. Convert the height to cm first (2 m = 200 cm), then use $V=A×h$."
+              },
+              {
+                "text": "600 cm3",
+                "correct": false,
+                "feedback": "Good try. You used 2 without converting it. All measurements must be the same units: 2 m = 200 cm."
+              },
+              {
+                "text": "6,000 cm3",
+                "correct": false,
+                "feedback": "Good try. Check the conversion: 1 m = 100 cm, so 2 m = 200 cm, not 20 cm."
+              }
+            ],
+            "hint": "Capacity is how much the tank can hold, so it is the volume. Change the height to cm first (1 m = 100 cm), then use $V=A×h$.",
+            "solution": [
+              "Capacity is the total volume a tank can hold.",
+              "All measurements must be in the same unit. The area is in $cm^{2}$, so change the height to cm.",
+              "1 m = 100 cm. So 2 m = $2×100=200$ cm.",
+              "Use $V=A×h$ with $A=300$ $cm^{2}$ and $h=200$ cm.",
+              "Multiply: $300×200=60,000$.",
+              "The capacity is 60,000 cm3."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "What is the capacity in litres? (1,000 cm3 = 1 litre)",
+            "mode": "choice",
+            "answerKey": "60 litres",
+            "choices": [
+              {
+                "text": "60 litres",
+                "correct": true,
+                "feedback": "Yes. Divide the volume by 1,000 cm3 to find how many litres there are."
+              },
+              {
+                "text": "600 litres",
+                "correct": false,
+                "feedback": "Good try. You divided by 100. There are 1,000 cm3 in 1 litre, so divide by 1,000."
+              },
+              {
+                "text": "60,000 litres",
+                "correct": false,
+                "feedback": "Good try. 60,000 is the volume in cm3. Divide by 1,000 to change it to litres."
+              }
+            ],
+            "hint": "Every 1,000 cm3 makes 1 litre. So count how many lots of 1,000 are in the capacity: divide by 1,000.",
+            "solution": [
+              "From part a, the capacity of the tank is 60,000 $cm^{3}$.",
+              "1,000 $cm^{3}$ = 1 litre. To change $cm^{3}$ to litres, divide by 1,000.",
+              "Divide: $60,000÷1,000=60$.",
+              "The capacity is 60 litres."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1967"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "A water container is 1 m long and 0.8 m wide. The depth of the water inside is 50 cm. What is the volume of water in the tank? Give your answer in m3.",
+            "mode": "choice",
+            "answerKey": "0.4 m3",
+            "choices": [
+              {
+                "text": "0.4 m3",
+                "correct": true,
+                "feedback": "Yes. Convert 50 cm to 0.5 m first, then use $V=l×w×h$."
+              },
+              {
+                "text": "40 m3",
+                "correct": false,
+                "feedback": "Good try. You used 50 without converting it. Convert 50 cm to metres first: $50÷100=0.5$ m."
+              },
+              {
+                "text": "4 m3",
+                "correct": false,
+                "feedback": "Good try. Check the conversion: 50 cm = $50÷100=0.5$ m, not 5 m."
+              }
+            ],
+            "hint": "Depth is the height of the water. Change 50 cm to metres first by dividing by 100, then use $V=l×w×h$.",
+            "solution": [
+              "The depth of the water is its height. The volume of water is $V=l×w×h$.",
+              "All measurements must be in metres. 1 m = 100 cm, so $50÷100=0.5$ m.",
+              "Here $l=1$ m, $w=0.8$ m and $h=0.5$ m.",
+              "First, $1×0.8=0.8$.",
+              "Then $0.8×0.5=0.4$.",
+              "The volume of water is 0.4 m3."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-090 Example 3: the handbook says $400 cm^{2}×100 cm=4,000 cm^{3}$ and a capacity of 4 litres; it should be $40,000 cm^{3}$ and 40 litres. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-090",
+    "title": "Volume Story Problems",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve story problems involving the volumes of cubes and cuboids."
+    ],
+    "teachingAids": "Questions\n2. Word problems",
+    "preparation": "Write the questions, in the Opening, on the board.\n2. Write the word problem, in the Introduction to the New Material and Guide Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is 1 cubic unit?",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is volume?",
+            "label": "d.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share ideas among themselves.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one or two pupils to say the answers verbally. (Example answers: a. 1 cubic unit is a measurement for volume. b. Volume is the amount of space taken up by an object.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today’s topic is how to solve story problems involving the volumes of cubes and cuboids.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2335",
+          "b2336",
+          "b2337",
+          "b2338",
+          "b2339",
+          "b2340",
+          "b2341"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write the formula for the volume of a cuboid on the board. (Answer: $V=l×w×h)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will use this formula to solve story problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A water tank is in the shape of a rectangular prism 12m high, 5m long and 9m wide. A solid metal box 7m high, 4m long and 8m wide is sitting at the bottom of the tank. The tank is filled with water. What is the volume of the water in the tank?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the shape of the water tank and the solid metal?  (Answer: rectangular prism)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we will solve this problem?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In finding the volume of the water in the tank, you calculate the volume of the water tank and subtract it from the volume of the metal box inside. This will give the volume of the water inside the water tank, but outside of the metal box.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a diagram if needed to help them understand:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down the two formulae and substitute the values. Guide pupils through the solution on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$Volume of water in the tank = volume of water tank - volume of metal box$"
+          },
+          {
+            "kind": "do",
+            "text": "$V =(12 × 5 × 9 ) ft^{3}-( 7 ×4 ×8) ft^{3}$"
+          },
+          {
+            "kind": "do",
+            "text": "$V = 540 ft^{3} – 224 ft^{3}$"
+          },
+          {
+            "kind": "do",
+            "text": "Solve another problem from the question bank with pupils if there is enough time remaining.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2342",
+          "b2343",
+          "b2344",
+          "b2345",
+          "b2346",
+          "b2347",
+          "b2348",
+          "b2349",
+          "b2350",
+          "b2351",
+          "b2352",
+          "b2353",
+          "b2354",
+          "b2355",
+          "b2356"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A sea turtle house at the zoo is made by connecting two large glass tanks. The first glass tank is 6 m long, 4 m wide and 2 m high. The second glass tank is 8 m long, 9 m wide and 3 m high. How many cubic meters of space do the sea turtles have in their house?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils draw, in their exercise books, a diagram for the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around and check what the pupils are doing. Check for any misconceptions. Encourage them and tell them that there are many different ways to draw the diagram.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw an example on the board to help them understand the problem.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2357",
+          "b2358",
+          "b2359",
+          "b2360",
+          "b2361",
+          "b2362"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: You will find the volume of the sea turtles’ house.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about the problem by themselves for a minute to determine what operation to use (addition, subtraction, multiplication, or division).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share with the class the operation they will use to solve the problem Guide them to understand that they will use addition.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use addition to find the total amount of space in the two glass tanks.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work independently for several minutes to find the volume.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share with a partner and check their answers.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write their answer. Allow other pupils to assist them and check their own answer. (Answer: V = volume of 1st glass tank + volume of 2nd glass tank; $V=(8×9×3) m^{3}+(6×4×2) m^{3}=216+48= 264 m^{3}$)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2363",
+          "b2364",
+          "b2365",
+          "b2366",
+          "b2367",
+          "b2368",
+          "b2369",
+          "b2370"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: If there are 8 sea turtles living in the glass tank, about how much spaces do they each have?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What operation will we use for this problem? Why? (Answer: division; because the space in the glass tank is divided among the 8 turtles)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and solve the problem (Answer: $264 m^{3}÷8=33 m^{3}$ for each turtle)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Knowing how to calculate volume helps us solve practical problems.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested Homework: Assign a story problem from the question bank.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "Encourage pupils to draw a diagram for each story problem before solving it.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A water tank is 2 meters long and 3 meters wide. The depth of the water inside is 50 cm. What is the volume of the water inside? Remember to use the same units for each measurement.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solution:          Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "Convert height to meters:"
+          },
+          {
+            "kind": "do",
+            "text": "$h=50 cm=50 cm×\\frac{1 m}{100 cm}=0.5 m$"
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the volume:"
+          },
+          {
+            "kind": "do",
+            "text": "$V=3×2×0.5=3 m^{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "Albert is building a box to store his goods in. The box is 60 cm long, 30 cm wide, and has a volume of 18,000 cm2. What is the height of the box?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solution:          Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$V=l×w×h$"
+          },
+          {
+            "kind": "do",
+            "text": "$18,000=60×30×h$"
+          },
+          {
+            "kind": "do",
+            "text": "$h=\\frac{18,000}{60×30}$"
+          },
+          {
+            "kind": "do",
+            "text": "$h=10 cm$"
+          },
+          {
+            "kind": "do",
+            "text": "A cube has edges 20 cm long. It’s filled half way with water, to 10 cm Find the volume of water inside the cube.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solution:          Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$V=l×w×h$"
+          },
+          {
+            "kind": "do",
+            "text": "$V=20×20×10=4,000 cm^{2}$"
+          }
+        ],
+        "source": [
+          "b2371",
+          "b2372",
+          "b2373",
+          "b2374",
+          "b2375",
+          "b2376",
+          "b2377",
+          "b2378",
+          "b2379",
+          "b2380",
+          "b2381",
+          "b2382",
+          "b2383",
+          "b2384",
+          "b2385",
+          "b2386",
+          "b2387",
+          "b2388",
+          "b2389",
+          "b2390",
+          "b2391",
+          "b2392",
+          "b2393",
+          "b2394"
+        ]
+      }
+    ]
+  }
+}

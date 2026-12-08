@@ -1,0 +1,1065 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-142",
+  "code": "PHM-07-142",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 142,
+  "title": "Probability Experiments",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-142.png",
+    "alt": "One die is rolled as an experiment, and an arrow points to its 6 possible outcomes: the faces 1, 2, 3, 4, 5 and 6."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Conduct simple probability experiments.",
+      "2. Use probability terms such as ‘experiment,’ ‘outcome’ and ‘event’."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Experiments in probability",
+        "source": [
+          "b1343"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how we use experiments to understand probability in mathematics."
+          },
+          {
+            "kind": "text",
+            "text": "Before we can do calculations with probability, we must understand experiments. It is important to learn the correct words for talking about probability."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Experiments and outcomes",
+        "source": [
+          "b1344"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image69.png",
+            "alt": "A coin."
+          },
+          {
+            "kind": "text",
+            "text": "In probability, an experiment is a situation involving chance."
+          },
+          {
+            "kind": "text",
+            "text": "An experiment leads to results called outcomes."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Tossing a coin",
+        "source": [
+          "b1345"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, I can toss a coin as an experiment. There is a chance that the coin will land on heads, and a chance that it will land on tails."
+          },
+          {
+            "kind": "text",
+            "text": "This is an experiment involving chance. There are 2 possible outcomes: heads or tails."
+          },
+          {
+            "kind": "tip",
+            "text": "An outcome is a single result of an experiment. It is something that could possibly happen."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What events are",
+        "source": [
+          "b1346"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In probability, the outcomes of an experiment can also be called events."
+          },
+          {
+            "kind": "text",
+            "text": "Events can involve one outcome or more than one outcome."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Outcomes and events example",
+        "source": [
+          "b1347"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image70.png",
+            "alt": "A die."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider a situation where you randomly select a number between 1 and 5. Selecting the number 3 is an outcome, and it is also an event."
+          },
+          {
+            "kind": "text",
+            "text": "Selecting an even number is also an event. We could select 2 or 4."
+          },
+          {
+            "kind": "text",
+            "text": "They are two different outcomes, but they are both even numbers, so in this case we can describe this as one event."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1349",
+          "b1350",
+          "b1351"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu rolls a 6-sided die. What are the possible outcomes?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "A 6-sided die has faces with numbers 1-6.",
+              "There are 6 possible outcomes when rolling a die: 1, 2, 3, 4, 5 or 6."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1352",
+          "b1353",
+          "b1354",
+          "b1355",
+          "b1356",
+          "b1357",
+          "b1358",
+          "b1359",
+          "b1360",
+          "b1361",
+          "b1362",
+          "b1363"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Foday rolls a 6-sided die. Determine how many possible outcomes there are in each event:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Foday rolls a 1.",
+              "b. Foday rolls an even number.",
+              "c. Foday rolls a number greater than 3.",
+              "d. Foday rolls a 3 or 4.",
+              "e. Foday rolls a 6."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Rolling 1 is the only 1 possible outcome.",
+              "b. There are 3 even numbers on a die: 2, 4 and 6. There are 3 possible outcomes.",
+              "c. There are 3 numbers greater than 3 on a die: 4, 5 and 6. There are 3 possible outcomes.",
+              "d. There are 2 possible outcomes: 3 or 4.",
+              "e. Rolling 6 is the only 1 possible outcome."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1364",
+          "b1365",
+          "b1366",
+          "b1367",
+          "b1368",
+          "b1369"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa, Sia and Martin solved a math problem together as a group. The teacher will randomly select one pupil from their group to write the solution on the board. What are the possible outcomes?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. The experiment is that a teacher will randomly select 1 pupil from a group. There are 3 possible outcomes:",
+            "lines": [
+              "The teacher selects Hawa.",
+              "The teacher selects Sia.",
+              "The teacher selects Martin."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374",
+          "b1375",
+          "b1376",
+          "b1377"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each of the following is an experiment or an event:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Determine whether this is an experiment or an event: A teacher selects a random pupil from the class.",
+            "mode": "choice",
+            "answerKey": "Experiment",
+            "choices": [
+              {
+                "text": "Experiment",
+                "correct": true,
+                "feedback": "Yes. Selecting a random pupil is a situation involving chance, so it is an experiment."
+              },
+              {
+                "text": "Event",
+                "correct": false,
+                "feedback": "Good try. No result is given here. It describes the situation involving chance, not an outcome."
+              }
+            ],
+            "hint": "Ask yourself: is this an action that has not finished yet, or is it a result you can already see?",
+            "solution": [
+              "An experiment is an action whose result you cannot know before it happens, such as tossing a coin. An event is one result, or a set of results, of that experiment.",
+              "The sentence describes the teacher doing the action of selecting a pupil.",
+              "We do not know yet which pupil will be chosen. The result is still open.",
+              "An action with an unknown result is an experiment.",
+              "Answer: Experiment."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Determine whether this is an experiment or an event: A coin is tossed.",
+            "mode": "choice",
+            "answerKey": "Experiment",
+            "choices": [
+              {
+                "text": "Experiment",
+                "correct": true,
+                "feedback": "Yes. Tossing a coin is a situation involving chance, so it is an experiment."
+              },
+              {
+                "text": "Event",
+                "correct": false,
+                "feedback": "Good try. It does not say how the coin lands. It is the situation involving chance, not an outcome."
+              }
+            ],
+            "hint": "Ask yourself: does the sentence tell you how the coin lands, or only that it is tossed?",
+            "solution": [
+              "An experiment is an action whose result you cannot know before it happens, such as tossing a coin. An event is one result, or a set of results, of that experiment.",
+              "Tossing a coin is an action.",
+              "The sentence does not say whether it lands on heads or tails. The result is not known.",
+              "An action with an unknown result is an experiment.",
+              "Answer: Experiment."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Determine whether this is an experiment or an event: A teacher selects Fatu.",
+            "mode": "choice",
+            "answerKey": "Event",
+            "choices": [
+              {
+                "text": "Experiment",
+                "correct": false,
+                "feedback": "Good try. Selecting Fatu is a result of the selection, not the situation involving chance."
+              },
+              {
+                "text": "Event",
+                "correct": true,
+                "feedback": "Yes. Selecting Fatu is one result of the experiment, so it is an event."
+              }
+            ],
+            "hint": "Ask yourself: do you know the result here? Is one particular pupil named?",
+            "solution": [
+              "An experiment is an action whose result you cannot know before it happens, such as tossing a coin. An event is one result, or a set of results, of that experiment.",
+              "Here the teacher picks one particular pupil, Fatu.",
+              "Fatu is the result of the selecting. The result is known.",
+              "A result of an experiment is an event.",
+              "Answer: Event."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Determine whether this is an experiment or an event: A die lands on 4.",
+            "mode": "choice",
+            "answerKey": "Event",
+            "choices": [
+              {
+                "text": "Experiment",
+                "correct": false,
+                "feedback": "Good try. Landing on 4 is a result of rolling the die, not the situation involving chance."
+              },
+              {
+                "text": "Event",
+                "correct": true,
+                "feedback": "Yes. Landing on 4 is a result of rolling a die, so it is an event."
+              }
+            ],
+            "hint": "Ask yourself: does the sentence tell you the result of rolling the die?",
+            "solution": [
+              "An experiment is an action whose result you cannot know before it happens, such as tossing a coin. An event is one result, or a set of results, of that experiment.",
+              "Rolling a die is the experiment. The die can land on 1, 2, 3, 4, 5 or 6.",
+              "The sentence tells us the result: the die landed on 4.",
+              "A result of an experiment is an event.",
+              "Answer: Event."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "Determine whether this is an experiment or an event: A coin lands on tails.",
+            "mode": "choice",
+            "answerKey": "Event",
+            "choices": [
+              {
+                "text": "Experiment",
+                "correct": false,
+                "feedback": "Good try. Landing on tails is a result of tossing the coin, not the situation involving chance."
+              },
+              {
+                "text": "Event",
+                "correct": true,
+                "feedback": "Yes. Landing on tails is a result of tossing a coin, so it is an event."
+              }
+            ],
+            "hint": "Ask yourself: is this the action of tossing, or the side the coin shows at the end?",
+            "solution": [
+              "An experiment is an action whose result you cannot know before it happens, such as tossing a coin. An event is one result, or a set of results, of that experiment.",
+              "Tossing a coin is the experiment. The coin can land on heads or tails.",
+              "The sentence tells us the result: the coin landed on tails.",
+              "A result of an experiment is an event.",
+              "Answer: Event."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1f",
+            "prompt": "Determine whether this is an experiment or an event: Michael rolls a die.",
+            "mode": "choice",
+            "answerKey": "Experiment",
+            "choices": [
+              {
+                "text": "Experiment",
+                "correct": true,
+                "feedback": "Yes. Rolling a die is a situation involving chance, so it is an experiment."
+              },
+              {
+                "text": "Event",
+                "correct": false,
+                "feedback": "Good try. It does not say what number the die lands on. It is the situation involving chance."
+              }
+            ],
+            "hint": "Ask yourself: do you know which number Michael gets, or only that he rolls?",
+            "solution": [
+              "An experiment is an action whose result you cannot know before it happens, such as tossing a coin. An event is one result, or a set of results, of that experiment.",
+              "Rolling a die is an action.",
+              "The sentence does not say which number the die shows. The result is not known.",
+              "An action with an unknown result is an experiment.",
+              "Answer: Experiment."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1378"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "In one box, there is a Manchester United jersey, a Chelsea jersey, an Arsenal jersey, and a Real Madrid jersey. Mustapha closes his eyes and selects one at random. What are the possible outcomes?",
+            "mode": "self-check",
+            "answerKey": "There are 4 possible outcomes: choosing Manchester United, choosing Chelsea, choosing Arsenal, or choosing Real Madrid.",
+            "hint": "List each thing in the box that Mustapha could pick. Each jersey he could pull out is one outcome.",
+            "solution": [
+              "An outcome is one possible result of an experiment.",
+              "The experiment is Mustapha picking one jersey from the box without looking.",
+              "He could pick any jersey in the box, so each jersey is one outcome.",
+              "The box holds a Manchester United, a Chelsea, an Arsenal and a Real Madrid jersey. That is 4 jerseys.",
+              "Answer: There are 4 possible outcomes: choosing Manchester United, choosing Chelsea, choosing Arsenal, or choosing Real Madrid."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1379",
+          "b1380",
+          "b1381",
+          "b1382",
+          "b1383",
+          "b1384"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The numbers 1 through 10 are written in pieces of paper and placed in a box. Determine how many possible outcomes there are in each event:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image71.png",
+            "alt": "Ten pieces of paper with the numbers 1 to 10 written on them."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Determine how many possible outcomes there are in this event: Choosing 3.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. There is only one 3, so there is only 1 possible outcome."
+              },
+              {
+                "text": "3",
+                "correct": false,
+                "feedback": "Good try. 3 is the number on the paper. How many papers have the number 3?"
+              },
+              {
+                "text": "10",
+                "correct": false,
+                "feedback": "Good try. 10 is the total number of papers. Count only the papers that make the event true."
+              }
+            ],
+            "hint": "Look at the numbers written on the papers in the box. Count how many papers show the number asked for.",
+            "solution": [
+              "The box holds papers with the numbers 1 to 10. Each number is on one paper.",
+              "An outcome is one number that could be picked. We count the outcomes that fit the event.",
+              "The event is choosing 3. Only one paper has 3 on it.",
+              "Answer: 1."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Determine how many possible outcomes there are in this event: Choosing 4 or 6.",
+            "mode": "choice",
+            "answerKey": "2",
+            "choices": [
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. The event is true for 4 and also for 6. Count both."
+              },
+              {
+                "text": "2",
+                "correct": true,
+                "feedback": "Yes. There are 2 possible outcomes: 4 or 6."
+              },
+              {
+                "text": "3",
+                "correct": false,
+                "feedback": "Good try. Only 4 and 6 make this event true. Count them again."
+              }
+            ],
+            "hint": "Write the numbers 1 to 10 in a row. Circle each number that fits the event, then count the circles.",
+            "solution": [
+              "The box holds papers with the numbers 1 to 10. Each number is on one paper.",
+              "An outcome is one number that could be picked. We count the outcomes that fit the event.",
+              "The event is choosing 4 or 6. Either number makes the event happen.",
+              "The numbers that fit are 4 and 6. That is 2 numbers.",
+              "Answer: 2."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Determine how many possible outcomes there are in this event: Choosing an odd number.",
+            "mode": "choice",
+            "answerKey": "5",
+            "choices": [
+              {
+                "text": "4",
+                "correct": false,
+                "feedback": "Good try. List the odd numbers from 1 to 10: 1, 3, 5, 7, 9. Count them again."
+              },
+              {
+                "text": "5",
+                "correct": true,
+                "feedback": "Yes. The odd numbers are 1, 3, 5, 7 and 9. There are 5 possible outcomes."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. Half of the numbers from 1 to 10 are odd. List them and count."
+              }
+            ],
+            "hint": "Write the numbers 1 to 10 in a row. Circle the numbers that cannot be shared into 2 equal groups, then count them.",
+            "solution": [
+              "The box holds papers with the numbers 1 to 10.",
+              "An odd number cannot be divided by 2 exactly. It ends in 1, 3, 5, 7 or 9.",
+              "The odd numbers from 1 to 10 are 1, 3, 5, 7 and 9.",
+              "Count them: 1, 3, 5, 7, 9 is 5 numbers.",
+              "Answer: 5."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "Determine how many possible outcomes there are in this event: Choosing a number greater than 5.",
+            "mode": "choice",
+            "answerKey": "5",
+            "choices": [
+              {
+                "text": "4",
+                "correct": false,
+                "feedback": "Good try. Don’t forget 10. The numbers greater than 5 are 6, 7, 8, 9 and 10."
+              },
+              {
+                "text": "5",
+                "correct": true,
+                "feedback": "Yes. The numbers greater than 5 are 6, 7, 8, 9 and 10. There are 5 possible outcomes."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. 5 is not greater than 5, so do not count it."
+              }
+            ],
+            "hint": "Write the numbers 1 to 10 in a row. Circle only the numbers bigger than 5. Do not circle 5 itself.",
+            "solution": [
+              "The box holds papers with the numbers 1 to 10.",
+              "'Greater than 5' means bigger than 5. The number 5 itself is not greater than 5, so it does not count.",
+              "The numbers greater than 5 are 6, 7, 8, 9 and 10.",
+              "Count them: 6, 7, 8, 9, 10 is 5 numbers. Check: $10-5=5$.",
+              "Answer: 5."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3e",
+            "prompt": "Determine how many possible outcomes there are in this event: Choosing a number less than 4.",
+            "mode": "choice",
+            "answerKey": "3",
+            "choices": [
+              {
+                "text": "3",
+                "correct": true,
+                "feedback": "Yes. The numbers less than 4 are 1, 2 and 3. There are 3 possible outcomes."
+              },
+              {
+                "text": "4",
+                "correct": false,
+                "feedback": "Good try. 4 is not less than 4, so do not count it."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. That counts the numbers greater than 4. Count the numbers less than 4."
+              }
+            ],
+            "hint": "Write the numbers 1 to 10 in a row. Circle only the numbers smaller than 4. Do not circle 4 itself.",
+            "solution": [
+              "The box holds papers with the numbers 1 to 10.",
+              "'Less than 4' means smaller than 4. The number 4 itself is not less than 4, so it does not count.",
+              "The numbers less than 4 are 1, 2 and 3.",
+              "Count them: 1, 2, 3 is 3 numbers.",
+              "Answer: 3."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-142",
+    "title": "Probability Experiments",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Conduct simple probability experiments.",
+      "2. Use probability terms such as ‘experiment,’ ‘outcome’ and ‘event’."
+    ],
+    "teachingAids": "5 small pieces of paper",
+    "preparation": "Write the number 1, 2, 3, 4, 5 on the pieces of paper.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions for brainstorming. Allow them to discuss.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is probability? (Example answer: Probability is the chance that something will happen or how likely it is that it will happen).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Can anyone tell me a statement of something that is certain? (Example answers: The school day will finish today. The sun will set in the evening.)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Can anyone tell me a statement of something that is likely? (Example answers: I will talk to my family when I go home. I will pass my next math test.)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how we use experiments to understand probability in mathematics.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1900",
+          "b1901",
+          "b1902",
+          "b1903",
+          "b1904",
+          "b1905"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 11,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is an experiment?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to bring out their ideas. (Example answers: It’s when we try something to understand how it works, Scientists do experiments to understand new ideas.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In probability, an experiment is a situation involving chance. An experiment leads to results called outcomes.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For example, I can toss a coin as an experiment. There is a chance that the coin will land on heads, and a chance that it will land on tails. This is an experiment involving chance.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is an outcome when we talk about experiments?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to bring out their ideas.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: An outcome is a single result of an experiment. It is something that could possibly happen.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If I toss a coin, what are the possible outcomes?",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and call out the possible outcomes. (Answers: Head or Tail)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Take the small pieces of paper marked 1 to 5. Show them to the pupils and tell them that they are numbered 1 to 5.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Fold the pieces of paper and put them in a pile on the table.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will now conduct an experiment. I will close my eyes and randomly select one piece of paper from these 5 pieces.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the possible outcomes of my experiment?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to bring out their ideas.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are 5 possible outcomes. I could select a 1, 2, 3, 4, or 5. Those are the only possible outcomes for my experiment of selecting a piece of paper.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Outcomes:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the experiment a few times. Select a piece of paper from the pile, and write the number you chose on the board. Place the paper back in the pile each time before doing the experiment again. (Example on the board: Outcomes: 3, 1, 1, 2, 5)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Another word we use in probability is ‘event’.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the meaning of event in our everyday’ lives?",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answers: Events are things that happen, often at certain times. A party or football match can be called an event.)",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In probability, the outcomes of an experiment can also be called events. Events can involve one outcome or more than one outcome. One event of our experiment is selecting a paper with a 3 on it. Selecting the 3 is an event.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Events can also involve more than 1 outcome. For example, selecting a paper with an even number is an event. We could select 2 or 4. They are two different outcomes, but they are both even numbers, so in this case we can describe this as an event.",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Before we can do calculations with probability, we must understand experiments. It is important to learn the correct words for talking about probability.",
+            "label": "23.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1906",
+          "b1907",
+          "b1908",
+          "b1909",
+          "b1910",
+          "b1911",
+          "b1912",
+          "b1913",
+          "b1914",
+          "b1915",
+          "b1916",
+          "b1917",
+          "b1918",
+          "b1919",
+          "b1920",
+          "b1921",
+          "b1922",
+          "b1923",
+          "b1924",
+          "b1925",
+          "b1926",
+          "b1927",
+          "b1928",
+          "b1929"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 9,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Experiment: Selecting pieces of paper"
+          },
+          {
+            "kind": "do",
+            "text": "Outcomes:"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to make your own experiment. Tear 10 small pieces of paper, from one page of your exercise book or any other sheet. I want you to write on them. You can write letters, numbers, or words. All 10 pieces of paper should be different.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: After you make your papers, I want you to conduct the experiment with your group. Fold the pieces of paper and put them in a pile. Everyone should take turns to randomly choose a piece of paper. Write down the outcomes of your experiment in a list.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding. Make sure each pupil is involved in the experiment. Make sure pupils are writing the list of outcomes correctly. (Example outcomes: depending on what pupils wrote on their papers: 1, 7, 2, 9, or B, F, E, D, A, or Bird, Cow, Dog, Cat)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a group to stand and explain their experiment to the class. Ask them to give the outcomes of their experiment. (Example: In our experiment, we wrote letters on the 10 pieces of paper. The outcomes of our experiment were B, F, E, D, A.)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1930",
+          "b1931",
+          "b1932",
+          "b1933",
+          "b1934",
+          "b1935",
+          "b1936",
+          "b1937",
+          "b1938"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I am going to write down some experiments and outcomes on the board. I will not tell you what type they are. I want you to choose whether each is an experiment or outcome.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do an example first. Write on the board: 1) Tossing a coin",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is this an experiment or outcome? (Answer: experiment)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board after the statement: 1) Tossing a coin - Experiment",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to do the same thing in your exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Continue the list on the board (do as many as you can with the time remaining):",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tossing a coin - Experiment",
+            "label": "1)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A coin landing on heads",
+            "label": "2)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Randomly choosing any pen from a cup of 10 different coloured pens",
+            "label": "3)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Rolling a die",
+            "label": "4)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Choosing a red pen from a cup",
+            "label": "5)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Choosing a football jersey at random from a box of different team jerseys",
+            "label": "6)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A die landing on 3",
+            "label": "7)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Choosing a Manchester United jersey from a box",
+            "label": "8)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Call 7 different pupils to call out the answers. (Answers: (2) Outcome (3) Experiment (4) Experiment (5) Outcome (6) Experiment (7) Outcome (8) Outcome)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make corrections and discuss where necessary.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1939",
+          "b1940",
+          "b1941",
+          "b1942",
+          "b1943",
+          "b1944",
+          "b1945",
+          "b1946",
+          "b1947",
+          "b1948",
+          "b1949",
+          "b1950",
+          "b1951",
+          "b1952",
+          "b1953",
+          "b1954",
+          "b1955"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions and allow them to explain in their own words:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is an experiment? (Example answer: A situation involving chance or probability that leads to results, or outcomes).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is an outcome? (Example answer: It is a single result of an experiment)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is an event? (Example answer: It is one or more outcomes of an experiment)",
+            "label": "c.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1956",
+          "b1957",
+          "b1958",
+          "b1959",
+          "b1960"
+        ]
+      }
+    ]
+  }
+}

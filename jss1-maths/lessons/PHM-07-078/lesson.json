@@ -1,0 +1,861 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-078",
+  "code": "PHM-07-078",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 78,
+  "title": "Area of Triangles",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-078.png",
+    "alt": "A triangle with base 10 m and a dashed height of 12 m at a right angle, with half of 10 × 12 giving an area of 60 m²."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the area of triangles using the formula $\\frac{1}{2}$ base × height."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The triangle formula",
+        "source": [
+          "b1444",
+          "b1445",
+          "b1446",
+          "b1447",
+          "b1448"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The area is found using a formula that is specifically for triangles. Multiply the base and height by $\\frac{1}{2}$."
+          },
+          {
+            "kind": "text",
+            "text": "The formula is:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Shape",
+                "Area"
+              ],
+              [
+                "Triangle",
+                "$A=\\frac{1}{2}b×h$\n$Area = \\frac{1}{2} ×base ×height$"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "For the shape:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image60.png",
+            "alt": "A triangle with its base labelled b and its height labelled h"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Base and height",
+        "source": [
+          "b1449"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Base and height are always perpendicular to each other."
+          },
+          {
+            "kind": "text",
+            "text": "You can take any side of the triangle as its base. Then you find the height of the triangle from that base."
+          },
+          {
+            "kind": "text",
+            "text": "The height is a perpendicular line drawn from the base to the opposite angle of the triangle."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1451",
+          "b1452",
+          "b1453",
+          "b1454",
+          "b1455",
+          "b1456"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the triangle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image69.png",
+            "alt": "A triangle with base 10 m and height 12 m, with a small box showing the right angle"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. In this triangle, the base is 10 m and the height is 12 m. We know that they are perpendicular to each other because of the small box. Apply the formula:",
+            "lines": [
+              "$A$ $=\\frac{1}{2} b×h$",
+              "$=\\frac{1}{2}(10×12)$ Substitute values",
+              "$=\\frac{1}{2}(120)$ Simplify",
+              "$=60 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1457",
+          "b1458",
+          "b1459",
+          "b1460",
+          "b1461"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The equilateral triangle shown below has sides of length 18 cm, and a height of 15.6 cm. Find the area of the triangle."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image64.png",
+            "alt": "An equilateral triangle with sides of 18 cm and a height of 15.6 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. In this triangle, the base is 18 cm and the height is 15.6 cm. Substitute them into the formula and solve:",
+            "lines": [
+              "$A$ $=\\frac{1}{2} b×h$",
+              "$=\\frac{1}{2}×18×15.6$ Substitute values",
+              "$=\\frac{1}{2}(280.8)$ Simplify",
+              "$=140.4 cm^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1462",
+          "b1463",
+          "b1464",
+          "b1465",
+          "b1466",
+          "b1467"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the triangle:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image70.png",
+            "alt": "A triangle with height 6 cm and its base in two parts, 14 cm and 3 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "In this diagram, 2 parts of the base are labelled separately. We need to add to find the length of the base: $14+3=17 cm$.",
+              "Now substitute the base and height into the equation and solve:",
+              "$A$ $=\\frac{1}{2} b×h$",
+              "$=\\frac{1}{2} ×17×6$ Substitute values",
+              "$=\\frac{1}{2}×(102)$ Simplify",
+              "=$51 cm^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1468",
+          "b1469",
+          "b1470",
+          "b1471",
+          "b1472",
+          "b1473"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the triangles:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image71.png",
+            "alt": "Triangle a: a right-angled triangle with sides 6 m and 8 m meeting at the right angle, and a sloping side of 10 m"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image72.png",
+            "alt": "Triangle b: a tilted right-angled triangle with sides 5 m and 12 m meeting at the right angle, and a bottom side of 13 m"
+          },
+          {
+            "kind": "tip",
+            "text": "Solutions. Remember that any side of the triangle can be taken as the base. It is important that the base and height are perpendicular."
+          },
+          {
+            "kind": "text",
+            "text": "The base and height of triangle a. are 6 m and 8 m. The base and height of triangle b are 5 m and 12 m. To see why, rotate the triangle."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image73.png",
+            "alt": "The triangles turned so that the base lies flat and the height stands straight up from it"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4 a",
+        "source": [
+          "b1474",
+          "b1475"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "a. Substitute $b = 6 m$ and $h = 8 m$, and solve:",
+            "lines": [
+              "$A$ $=\\frac{1}{2} b×h$",
+              "$=\\frac{1}{2} ×6×8$ Substitute values",
+              "$=\\frac{1}{2}×48$ Simplify",
+              "=$24 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4 b",
+        "source": [
+          "b1476",
+          "b1477"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "b. Substitute $b = 5 m$ and $h = 12 m$, and solve:",
+            "lines": [
+              "$A$ $=\\frac{1}{2} b×h$",
+              "$=\\frac{1}{2} ×5×12$ Substitute values",
+              "$=\\frac{1}{2}×60$ Simplify",
+              "$=30 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1479",
+          "b1480"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the area of the triangles below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image74.png",
+            "alt": "Triangle a: height 11 cm, base in two parts, 8 cm and 12 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the area of triangle a.",
+            "mode": "choice",
+            "answerKey": "110 cm2",
+            "choices": [
+              {
+                "text": "$110 cm^{2}$",
+                "correct": true,
+                "feedback": "Yes. Add the 2 parts of the base, then use $A=\\frac{1}{2}b×h$."
+              },
+              {
+                "text": "$220 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You found base × height: $20×11=220$. Remember to multiply by $\\frac{1}{2}$."
+              },
+              {
+                "text": "$66 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You used only one part of the base: $\\frac{1}{2}×12×11=66$. Add both parts first: $8+12=20$ cm."
+              }
+            ],
+            "hint": "The base is in two parts, so add them first. Then multiply the base by the height and take half.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The rule for a triangle is $A=\\frac{1}{2}\\times b\\times h$, where b is the base and h is the height.",
+              "The base is in 2 parts: $8+12=20$ cm.",
+              "The height is the dashed line at right angles to the base: 11 cm.",
+              "Base times height: $20\\times11=220$.",
+              "Take half: $220\\div2=110$.",
+              "The area of triangle a is 110 cm2 ($110 cm^{2}$)."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image75.png",
+            "alt": "Triangle b: height 6 cm, base in two parts, 6 cm and 9 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the area of triangle b.",
+            "mode": "choice",
+            "answerKey": "45 cm2",
+            "choices": [
+              {
+                "text": "$45 cm^{2}$",
+                "correct": true,
+                "feedback": "Yes. Add the 2 parts of the base, then use $A=\\frac{1}{2}b×h$."
+              },
+              {
+                "text": "$90 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You found base × height: $15×6=90$. Remember to multiply by $\\frac{1}{2}$."
+              },
+              {
+                "text": "$27 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You used only one part of the base: $\\frac{1}{2}×9×6=27$. Add both parts first: $6+9=15$ cm."
+              }
+            ],
+            "hint": "Add the two parts of the base first. Then use half of base times height.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The rule for a triangle is $A=\\frac{1}{2}\\times b\\times h$.",
+              "The base is in 2 parts: $6+9=15$ cm.",
+              "The height is the dashed line at right angles to the base: 6 cm.",
+              "Base times height: $15\\times6=90$.",
+              "Take half: $90\\div2=45$.",
+              "The area of triangle b is 45 cm2 ($45 cm^{2}$)."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1482",
+          "b1481"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Calculate the area of the following triangles:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image67.jpg",
+            "alt": "Triangle a: sides 20 cm and 16 cm, base 12 cm, height 14.2 cm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Calculate the area of triangle a.",
+            "mode": "choice",
+            "answerKey": "85.2 cm2",
+            "choices": [
+              {
+                "text": "$85.2 cm^{2}$",
+                "correct": true,
+                "feedback": "Yes. Use the base and the height that is perpendicular to it in $A=\\frac{1}{2}b×h$."
+              },
+              {
+                "text": "$170.4 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You found base × height: $12×14.2=170.4$. Remember to multiply by $\\frac{1}{2}$."
+              },
+              {
+                "text": "$120 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You used a sloping side, 20 cm, as the height. The height must be perpendicular to the base: use 14.2 cm."
+              }
+            ],
+            "hint": "The height is the dashed line that meets the base at a right angle. Ignore the sloping sides. Taking half of the height first can make it easier.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The rule for a triangle is $A=\\frac{1}{2}\\times b\\times h$.",
+              "The base is 12 cm. The height is the dashed line at right angles to it: 14.2 cm. The sides 20 cm and 16 cm are not needed.",
+              "Take half of the base: $12\\div2=6$.",
+              "Multiply by the height: $6\\times14.2=85.2$.",
+              "The area of triangle a is 85.2 cm2 ($85.2 cm^{2}$)."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image76.png",
+            "alt": "Triangle b: base 8 cm, sloping sides 15 cm and 16 cm, height 14 cm drawn outside the triangle"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Calculate the area of triangle b.",
+            "mode": "choice",
+            "answerKey": "56 cm2",
+            "choices": [
+              {
+                "text": "$56 cm^{2}$",
+                "correct": true,
+                "feedback": "Yes. The height is the dashed perpendicular line. Use it with the base in $A=\\frac{1}{2}b×h$."
+              },
+              {
+                "text": "$112 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You found base × height: $8×14=112$. Remember to multiply by $\\frac{1}{2}$."
+              },
+              {
+                "text": "$60 cm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You used the sloping side, 15 cm, as the height. The height must be perpendicular to the base: use 14 cm."
+              }
+            ],
+            "hint": "The height is the dashed upright line, even though it is outside the triangle. Use it with the base of the triangle.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The rule for a triangle is $A=\\frac{1}{2}\\times b\\times h$.",
+              "The base is 8 cm. The height is the dashed line at right angles to the line of the base: 14 cm. The sloping sides 15 cm and 16 cm are not needed.",
+              "Base times height: $8\\times14=112$.",
+              "Take half: $112\\div2=56$.",
+              "The area of triangle b is 56 cm2 ($56 cm^{2}$)."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image68.png",
+            "alt": "Triangle c: a right-angled triangle with base 50 mm, height 20 mm and sloping side 55 mm"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Calculate the area of triangle c.",
+            "mode": "choice",
+            "answerKey": "500 mm2",
+            "choices": [
+              {
+                "text": "$500 mm^{2}$",
+                "correct": true,
+                "feedback": "Yes. The base and height meet at the right angle. Use them in $A=\\frac{1}{2}b×h$."
+              },
+              {
+                "text": "$1,000 mm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You found base × height: $50×20=1,000$. Remember to multiply by $\\frac{1}{2}$."
+              },
+              {
+                "text": "$550 mm^{2}$",
+                "correct": false,
+                "feedback": "Good try. You used the sloping side, 55 mm. Use the 2 sides that are perpendicular: 50 mm and 20 mm."
+              }
+            ],
+            "hint": "In a right-angled triangle, the two sides that meet at the right angle are the base and the height. Do not use the longest side.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The rule for a triangle is $A=\\frac{1}{2}\\times b\\times h$.",
+              "This triangle has a right angle. The two sides that meet there are the base, 50 mm, and the height, 20 mm. The 55 mm side slopes, so leave it out.",
+              "Base times height: $50\\times20=1000$.",
+              "Take half: $1000\\div2=500$.",
+              "The area of triangle c is 500 mm2 ($500 mm^{2}$)."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-078 Example 1: the handbook gives the base as 10 m and the height as 12 m but writes the area as $60 cm^{2}$; it should be $60 m^{2}$. Corrected in Sensebod.",
+      "PHM-07-078 Example 2: the handbook gives the equilateral triangle with 18 cm sides a height of 10 cm and an area of 90 cm2; that height is wrong (the true height is $9\\sqrt{3}$, about 15.6 cm), so the area should be $\\frac{1}{2}×18×15.6=\\frac{1}{2}(280.8)=140.4$ cm2. Corrected in Sensebod, with the picture redrawn.",
+      "PHM-07-078 Practice 2a: the handbook picture (pupil-t2/image67) gives sides 20 cm and 16 cm, base 12 cm and height 14.2 cm, which cannot all be true (a 12-16-20 triangle is right-angled, area 96 cm2); the figure is wrong, but the key 85.2 cm2 follows from the given base and height. Left as the handbook has it.",
+      "PHM-07-078 Practice 2b: the handbook picture (pupil-t2/image76) gives sides 16 cm and 15 cm with a height of 14 cm, which fit a base of about 2.4 cm, so the 8 cm base label is wrong; the key 56 cm2 follows from the given base and height. Left as the handbook has it.",
+      "PHM-07-078 Practice 2c: the handbook picture (pupil-t2/image68) labels the sloping side 55 mm; with legs 50 mm and 20 mm it should be about 54 mm. The area 500 mm2 is right. Left as the handbook has it."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-078",
+    "title": "Area of Triangles",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to calculate the area of triangles using the formula $\\frac{1}{2}$ base x height."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask 4 pupils to come to the board at once to sketch the 4 different types of triangles (Equilateral, isosceles, scalene, and right-angled).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Examples:"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask different pupils to each state 1 feature of a triangle on the board. (Example: the equilateral triangle has 3 equal sides).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson, you learned how to find the area of rectangles and squares. Today, you will learn how to find the area of a rectangle using a formula.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1709",
+          "b1710",
+          "b1711",
+          "b1712",
+          "b1713"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw triangle LMN on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the formula for area of a triangle on the board: $Area of a triangle=\\frac{1}{2}base×height=\\frac{1}{2}bh$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the base of this triangle?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers. Tell them that the base is side MN, which is 4 m in length.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the height of the triangle?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers. Tell them that the height is side LM, which is 3 m in length.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are the two numbers we need to find the area of the triangle. We will substitute them in the formula.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Base and height are always perpendicular to each other. You can take any side of the triangle as its base. Then you find the height of the triangle from that base. The height is a perpendicular line drawn from the base to the opposite angle of the triangle.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $A=\\frac{1}{2}bh=\\frac{1}{2}×4 m ×3 m$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve for A by multiplying: $A=\\frac{1}{2}×4 m ×3 m=2 m ×3 m=6 m^{2}$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss with pupils that the area of a triangle with known height and base is half of the area of the rectangle.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils about the formula for area of rectangle: (Length x Width).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make triangle LMN into a rectangle LMNO by drawing two lines:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to find the area of rectangle LMNO on the board.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $A=3 m ×4 m=12 m^{2}$)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Notice that triangle LMN takes up half the space in rectangle LMNO. The area is half as much. We have seen that the area of LMNO is 12 m2, and the area of LMN is 6 m2. This is where the $\\frac{1}{2}$ in the formula for area of a triangle comes from.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw another triangle on the board:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How long is the base? (Answer: 14 in)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How long is the height? (Answer: 8 in)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Notice that the height is perpendicular to the base. It reaches from the base to the opposite angle.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and substitute the values for base and height in the formula: $A=\\frac{1}{2}bh=\\frac{1}{2}×14 in ×8 in$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to do the multiplication: $A=\\frac{1}{2}×14 in ×8 in=7 in ×8 in=56 in^{2}$",
+            "label": "21.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1714",
+          "b1715",
+          "b1716",
+          "b1717",
+          "b1718",
+          "b1719",
+          "b1720",
+          "b1721",
+          "b1722",
+          "b1723",
+          "b1724",
+          "b1725",
+          "b1726",
+          "b1727",
+          "b1728",
+          "b1729",
+          "b1730",
+          "b1731",
+          "b1732",
+          "b1733",
+          "b1734",
+          "b1735",
+          "b1736"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw the triangle to the right on the board. →",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with their seatmates to find the area.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one group to write their solution on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $A=\\frac{1}{2}×8 km×10 km=4 km ×10 km=40 km^{2}$)"
+          }
+        ],
+        "source": [
+          "b1737",
+          "b1738",
+          "b1739",
+          "b1740",
+          "b1741",
+          "b1742"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Choose 2 problems from the question bank on the next page (based on your pupils’ understanding) and write them on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to find the answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to exchange exercise books with a partner to check their answers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1743",
+          "b1744",
+          "b1745",
+          "b1746",
+          "b1747"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review today’s topic. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the formula for area of a triangle? (Answer: $A=\\frac{1}{2}bh$)",
+            "label": "a)",
+            "level": 2
+          },
+          {
+            "kind": "do",
+            "text": "Which side of the triangle is the base? (Answer: any side can be considered the base)",
+            "label": "b)",
+            "level": 2
+          },
+          {
+            "kind": "do",
+            "text": "Describe how to identify the height of a triangle. (Answer: it is a perpendicular line drawn from the base to the opposite angle of the triangle.)",
+            "label": "c)",
+            "level": 2
+          },
+          {
+            "kind": "do",
+            "text": "Inform pupils that the topic for the next lesson is solving story problems involving the perimeter of plane shapes.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "If the base of a triangle is 9 cm and the height is 4 cm, what is the area of the triangle? (Answer: $A=\\frac{1}{2}×9 cm×4 cm=\\frac{1}{2}×4 cm×9 cm=2 cm×9 cm=18 cm^{2}$)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If the base of a triangle is 8 m and a side perpendicular to the base is 3.5 m, find the area of the triangle.    (Answer: $A=\\frac{1}{2}×8 m×3.5 m=4 m×3.5 m=14 m^{2}$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the area of the triangle below. (Answer: $A=\\frac{1}{2}×12 m×5 m=6 m×5 m=30 m^{2}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the area of the triangle below. ($A=\\frac{1}{2}×16 cm×25 cm=8 cm×25 cm=200 cm^{2}$",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1748",
+          "b1749",
+          "b1750",
+          "b1751",
+          "b1752",
+          "b1753",
+          "b1754",
+          "b1755",
+          "b1756",
+          "b1757",
+          "b1758"
+        ]
+      }
+    ]
+  }
+}

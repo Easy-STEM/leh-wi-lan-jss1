@@ -1,0 +1,930 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-026",
+  "code": "PHM-07-026",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 26,
+  "title": "Rounding off Decimal Numbers to Whole Numbers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-026.png",
+    "alt": "A number line from 4 to 5 in tenths with 4.7 marked and an arrow to 5, showing 4.7 rounds up to 5."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to round decimal numbers to the nearest whole number."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Finding the nearest whole number",
+        "source": [
+          "b997",
+          "b998"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To round a decimal number to a whole number, we must find the whole number that it is nearest to."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider 4.7, which is between whole numbers 4 and 5. We can show this on a number line:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image44.png",
+            "alt": "A number line from 4 to 5 with 4.7 marked closer to 5"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rounding 4.7 up",
+        "source": [
+          "b999"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Since 4.7 is closer to the whole number 5, 4.7 rounds up to 5."
+          },
+          {
+            "kind": "text",
+            "text": "The decimal 4.7 is rounded up to 5 by adding 1 onto the ones digit (4) and removing the decimal point."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rules for rounding",
+        "source": [
+          "b1000",
+          "b1001",
+          "b1002"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We do not need to draw a number line to round numbers. Use these rules for rounding decimals to whole numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "If the number after the decimal point is less than 5 (0, 1, 2, 3, 4), it is rounded down: the whole number part stays as it is.",
+              "If the number after the decimal point is 5 or more (5, 6, 7, 8, 9), it is rounded up to the next whole number."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1004",
+          "b1005",
+          "b1006",
+          "b1007"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round 13.29 to the nearest whole number."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "We only consider the digit after the decimal point, 2.",
+              "This is less than 5, so we round down.",
+              "Answer: 13"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1008",
+          "b1009",
+          "b1010",
+          "b1011"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round 412.5 to the nearest whole number."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Numbers 5 and greater tell us to round up.",
+              "Add 1 to 412 to round up.",
+              "Answer: 413"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1012",
+          "b1013",
+          "b1014",
+          "b1015",
+          "b1016",
+          "b1017",
+          "b1018",
+          "b1019",
+          "b1020",
+          "b1021"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round the following numbers to the nearest whole number: a. 20.3, b. 59.9, c. 1,000.82, d. 0.28"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Round down: 20",
+              "b. Round up: 60",
+              "c. Round up: 1001",
+              "d. Round down: 0"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1022",
+          "b1023",
+          "b1024",
+          "b1025",
+          "b1026"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Six farmers harvested their peppers and brought them to the market. They weighed their peppers and recorded the weights in the table below. Round each weight to the nearest kilogramme."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "FARMER",
+                "WEIGHT (KG)",
+                "WEIGHT TO THE NEAREST KG"
+              ],
+              [
+                "Hawa",
+                "50.68",
+                ""
+              ],
+              [
+                "Juliet",
+                "37.09",
+                ""
+              ],
+              [
+                "Martin",
+                "18.389",
+                ""
+              ],
+              [
+                "Abass",
+                "48.218",
+                ""
+              ],
+              [
+                "Alice",
+                "30.9",
+                ""
+              ],
+              [
+                "Mohamed",
+                "45.2",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Round each decimal number up or down based on the digit after the decimal point. The answers are given below (FARMER | WEIGHT (KG) | WEIGHT TO THE NEAREST KG).",
+            "lines": [
+              "Hawa | 50.68 | 51",
+              "Juliet | 37.09 | 37",
+              "Martin | 18.389 | 18",
+              "Abass | 48.218 | 48",
+              "Alice | 30.9 | 31",
+              "Mohamed | 45.2 | 45"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1028",
+          "b1029",
+          "b1030",
+          "b1031",
+          "b1032",
+          "b1033"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round the following numbers to the nearest whole number:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Round the following number to the nearest whole number: 317.95",
+            "mode": "choice",
+            "answerKey": "318",
+            "choices": [
+              {
+                "text": "318",
+                "correct": true,
+                "feedback": "Yes. The digit after the decimal point is 9. This is 5 or more, so we round up: add 1 to the ones digit."
+              },
+              {
+                "text": "317",
+                "correct": false,
+                "feedback": "Good try. Look at the digit after the decimal point, 9. It is 5 or more, so round up."
+              },
+              {
+                "text": "320",
+                "correct": false,
+                "feedback": "Good try. We are rounding to the nearest whole number, so only the ones digit changes. Look at the digit after the decimal point."
+              }
+            ],
+            "hint": "Look only at the first digit after the decimal point. If it is 5 or more, add 1 to the ones digit. If it is less than 5, keep the ones digit as it is.",
+            "solution": [
+              "Rounding to the nearest whole number means finding the whole number that is closest to the decimal number.",
+              "The rule: look at the first digit after the decimal point. If it is 5 or more, round up (add 1 to the ones digit). If it is less than 5, round down (keep the ones digit).",
+              "In $317.95$ the whole number part is 317. The first digit after the decimal point is 9.",
+              "9 is 5 or more, so we round up. Add 1 to the ones digit: $317+1=318$.",
+              "Remove the decimal point and all the digits after it. Do not change the tens digit: 320 would be rounding to the nearest ten.",
+              "The answer is 318."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Round the following number to the nearest whole number: 0.399",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. The digit after the decimal point is 3. This is less than 5, so we round down to 0."
+              },
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. We only consider the digit after the decimal point, 3. It is less than 5, so round down."
+              },
+              {
+                "text": "0.4",
+                "correct": false,
+                "feedback": "Good try. The answer must be a whole number, so remove the decimal point and the digits after it."
+              }
+            ],
+            "hint": "Look at the first digit after the decimal point only. The digits after it do not change the answer.",
+            "solution": [
+              "Rounding to the nearest whole number means finding the whole number that is closest to the decimal number.",
+              "The rule: look at the first digit after the decimal point. If it is 5 or more, round up (add 1 to the ones digit). If it is less than 5, round down (keep the ones digit).",
+              "In $0.399$ the whole number part is 0. The first digit after the decimal point is 3.",
+              "3 is less than 5, so we round down. The ones digit stays 0.",
+              "Remove the decimal point and all the digits after it. 0.4 is not a whole number, so it cannot be the answer.",
+              "The answer is 0."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Round the following number to the nearest whole number: 1.500",
+            "mode": "choice",
+            "answerKey": "2",
+            "choices": [
+              {
+                "text": "2",
+                "correct": true,
+                "feedback": "Yes. The digit after the decimal point is 5. Numbers 5 and greater tell us to round up, so add 1 to 1."
+              },
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. The digit after the decimal point is 5. If it is 5 or more, round up."
+              },
+              {
+                "text": "1.5",
+                "correct": false,
+                "feedback": "Good try. The answer must be a whole number, so remove the decimal point and the digits after it."
+              }
+            ],
+            "hint": "Find the first digit after the decimal point. Remember that when this digit is exactly 5, the rule says round up.",
+            "solution": [
+              "Rounding to the nearest whole number means finding the whole number that is closest to the decimal number.",
+              "The rule: look at the first digit after the decimal point. If it is 5 or more, round up (add 1 to the ones digit). If it is less than 5, round down (keep the ones digit).",
+              "In $1.500$ the whole number part is 1. The first digit after the decimal point is 5.",
+              "5 counts as \"5 or more\", so we round up. Add 1 to the ones digit: $1+1=2$.",
+              "Remove the decimal point and all the digits after it.",
+              "The answer is 2."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Round the following number to the nearest whole number: 70.8",
+            "mode": "choice",
+            "answerKey": "71",
+            "choices": [
+              {
+                "text": "71",
+                "correct": true,
+                "feedback": "Yes. The digit after the decimal point is 8. This is 5 or more, so we round up: add 1 to the ones digit."
+              },
+              {
+                "text": "70",
+                "correct": false,
+                "feedback": "Good try. The digit after the decimal point is 8. It is 5 or more, so round up."
+              },
+              {
+                "text": "80",
+                "correct": false,
+                "feedback": "Good try. We are rounding to the nearest whole number, so only the ones digit changes."
+              }
+            ],
+            "hint": "Look at the digit just after the decimal point. Decide if it is 5 or more, or less than 5. Only the ones digit can change.",
+            "solution": [
+              "Rounding to the nearest whole number means finding the whole number that is closest to the decimal number.",
+              "The rule: look at the first digit after the decimal point. If it is 5 or more, round up (add 1 to the ones digit). If it is less than 5, round down (keep the ones digit).",
+              "In $70.8$ the whole number part is 70. The first digit after the decimal point is 8.",
+              "8 is 5 or more, so we round up. Add 1 to the ones digit: $70+1=71$.",
+              "Remove the decimal point and the digit after it. Do not change the tens digit: 80 would be rounding to the nearest ten.",
+              "The answer is 71."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "Round the following number to the nearest whole number: 200.999",
+            "mode": "choice",
+            "answerKey": "201",
+            "choices": [
+              {
+                "text": "201",
+                "correct": true,
+                "feedback": "Yes. The digit after the decimal point is 9. This is 5 or more, so we round up: add 1 to the ones digit."
+              },
+              {
+                "text": "200",
+                "correct": false,
+                "feedback": "Good try. The digit after the decimal point is 9. It is 5 or more, so round up."
+              },
+              {
+                "text": "210",
+                "correct": false,
+                "feedback": "Good try. We are rounding to the nearest whole number, so add 1 to the ones digit, not the tens digit."
+              }
+            ],
+            "hint": "Look only at the first digit after the decimal point. Then add 1 to the ones digit, or keep it, using the rule.",
+            "solution": [
+              "Rounding to the nearest whole number means finding the whole number that is closest to the decimal number.",
+              "The rule: look at the first digit after the decimal point. If it is 5 or more, round up (add 1 to the ones digit). If it is less than 5, round down (keep the ones digit).",
+              "In $200.999$ the whole number part is 200. The first digit after the decimal point is 9.",
+              "9 is 5 or more, so we round up. Add 1 to the ones digit: $200+1=201$.",
+              "Remove the decimal point and all the digits after it.",
+              "The answer is 201."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1034",
+          "b1035"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "PUPIL",
+                "DISTANCE (KM)",
+                "DISTANCE TO THE NEAREST KM"
+              ],
+              [
+                "Sia",
+                "3.8",
+                ""
+              ],
+              [
+                "David",
+                "1.75",
+                ""
+              ],
+              [
+                "Annette",
+                "0.3",
+                ""
+              ],
+              [
+                "Yusuf",
+                "2.5",
+                ""
+              ],
+              [
+                "Mary",
+                "2.189",
+                ""
+              ],
+              [
+                "Foday",
+                "1.09",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Six pupils measured the distance of their houses from school in kilometres. They recorded the distances in the table below. Round each distance to the nearest whole number.",
+            "mode": "self-check",
+            "answerKey": "Completed table: PUPIL | DISTANCE (KM) | DISTANCE TO THE NEAREST KM.\nSia | 3.8 | 4\nDavid | 1.75 | 2\nAnnette | 0.3 | 0\nYusuf | 2.5 | 3\nMary | 2.189 | 2\nFoday | 1.09 | 1",
+            "hint": "Do one pupil at a time. For each distance, look only at the first digit after the decimal point: 5 or more means round up, less than 5 means keep the whole number part.",
+            "solution": [
+              "The rule: look at the first digit after the decimal point. If it is 5 or more, round up (add 1 to the ones digit). If it is less than 5, round down (keep the ones digit).",
+              "Sia: $3.8$. The first digit after the point is 8, so round up: $3+1=4$.",
+              "David: $1.75$. The first digit after the point is 7, so round up: $1+1=2$.",
+              "Annette: $0.3$. The first digit after the point is 3, so round down. The whole number part 0 stays.",
+              "Yusuf: $2.5$. The first digit after the point is 5, so round up: $2+1=3$.",
+              "Mary: $2.189$. The first digit after the point is 1, so round down. The whole number part 2 stays.",
+              "Foday: $1.09$. The first digit after the point is 0, so round down. The whole number part 1 stays.",
+              "The last column reads: Sia 4, David 2, Annette 0, Yusuf 3, Mary 2, Foday 1."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-026 Example 4: the question table gives Mohamed's weight as 45.2 kg, but the handbook solution gives 49.9 rounded to 50; it should be 45.2 rounded to 45. Corrected in the lesson.",
+      "PHM-07-026 Learn (rules for rounding): the handbook says a number is \"rounded down to the next whole number\"; this is wrong wording for keeping the whole number part (13.29 becomes 13), so it should be \"rounded down: the whole number part stays as it is\". Corrected in the lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-026",
+    "title": "Rounding off Decimal Numbers to Whole Numbers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to round decimal numbers to the nearest whole number."
+    ],
+    "teachingAids": "1. Number lines\n2. Table",
+    "preparation": "1. Draw the number lines, in the Introduction to the New Material, on the board.\n2. Draw the first table, in the Guided Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to express 0.75 as a fraction. (Answer: $0.75=\\frac{75}{100}= \\frac{3}{4}$)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to change $\\frac{3}{8}$  to a decimal. (Answer: $\\frac{3}{8} = 3 ÷8=0.375$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn to round decimal numbers to the nearest whole numbers.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1194",
+          "b1195",
+          "b1196",
+          "b1197"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write examples of decimal numbers on the board: e.g. 3.6, 5.9, 4.7, 2.53, 6.91",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Approximating decimals is a method of assuming precise values to figures. It is a system of counting to the nearest whole number.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a number line on the board as shown below. It shows decimal numbers between 4 and 5 to the tenths digit.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to mark the position of 4.7 on the number line.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: which of the whole numbers (4 and 5) is 4.7 closer to?   (Answer: 5)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: since 4.7 is closer to the whole number 5, 4.7 rounds up to 5. The decimal 4.7 is rounded up to 5 by adding 1 onto the ones digit (4) and removing the decimal point.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to repeat: ‘4.7 rounds up to 5’.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Decimals round to the nearest whole number.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw another number line on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to mark 2.3 on the number line",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: which of the whole numbers 2 or 3 is 2.3 closer to?  (Answer: 2)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Since 2.3 is closer to 2 than it is to 3, the decimal 2.3 is rounded down to 2.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to repeat: ‘2.3 rounds down to 2’.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 6.5",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What whole number will we round 6.5 to?",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm and share their answers.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Any decimal with a 5 in the tenths place rounds up. 6.5 rounds up to 7.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 3.527",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What whole number do you think this rounds to?",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm and share their answers.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 3.527 rounds up to 4. We only look at the decimal in the tenths place when rounding to whole numbers. It doesn’t matter how many decimal places there are.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give additional examples:",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Round 16.4 to the nearest whole number.   (Answer: 16)",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Round 428.27 to the nearest whole number.   (Answer:  429)",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that if the number behind the decimal point is less than 5, it is rounded down to the next whole number. If the number behind the decimal point is 5 or more, it is rounded up to the next whole number.",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We need to round numbers in everyday life. For example, when we measure a length, we round the answer to the nearest unit.",
+            "label": "24.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1198",
+          "b1199",
+          "b1200",
+          "b1201",
+          "b1202",
+          "b1203",
+          "b1204",
+          "b1205",
+          "b1206",
+          "b1207",
+          "b1208",
+          "b1209",
+          "b1210",
+          "b1211",
+          "b1212",
+          "b1213",
+          "b1214",
+          "b1215",
+          "b1216",
+          "b1217",
+          "b1218",
+          "b1219",
+          "b1220",
+          "b1221",
+          "b1222",
+          "b1223",
+          "b1224"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the table below on the board. It shows the weights of six containers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Copy and complete the table. Approximate each number to the nearest whole number.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "CONTAINER",
+                "WEIGHT (KG.)",
+                "WEIGHT TO THE NEAREST KG."
+              ],
+              [
+                "1",
+                "58.3",
+                ""
+              ],
+              [
+                "2",
+                "49.5",
+                ""
+              ],
+              [
+                "3",
+                "36.6",
+                "37"
+              ],
+              [
+                "4",
+                "34.8",
+                ""
+              ],
+              [
+                "5",
+                "33.4",
+                ""
+              ],
+              [
+                "6",
+                "12.7",
+                "13"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to volunteer the answers.\nAnswer (below):",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "CONTAINER",
+                "WEIGHT (KG.)",
+                "WEIGHT TO THE NEAREST KG."
+              ],
+              [
+                "1",
+                "58.3",
+                "58"
+              ],
+              [
+                "2",
+                "49.5",
+                "50"
+              ],
+              [
+                "3",
+                "36.6",
+                "37"
+              ],
+              [
+                "4",
+                "34.8",
+                "35"
+              ],
+              [
+                "5",
+                "33.4",
+                "33"
+              ],
+              [
+                "6",
+                "12.7",
+                "13"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1225",
+          "b1226",
+          "b1227",
+          "b1228",
+          "b1229",
+          "b1230",
+          "b1231",
+          "b1232"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following story problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In a mathematics test, Amadu and Fatmata were asked to round 36.5 to the nearest whole number. Amadu’s answer was 36 while Fatmata’s was 37. Which of them is correct?"
+          },
+          {
+            "kind": "do",
+            "text": "Give reasons."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problem. (Answer: Fatmata’s answer was correct because 0.5 can be rounded up by adding 1 to 36. This makes 36.5 become 37 when rounded to the nearest whole number.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with their seatmates.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around and observe pupils at work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask some pupils to say their answers and explain.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1233",
+          "b1234",
+          "b1235",
+          "b1236",
+          "b1237",
+          "b1238",
+          "b1239",
+          "b1240"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two numbers on the board: 109.6 and 241.863",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to round each number to the nearest whole number. They should write their answers on a small piece of paper with their name and give it to you before leaving class. (Answers: 110, 242)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1241",
+          "b1242",
+          "b1243"
+        ]
+      }
+    ]
+  }
+}

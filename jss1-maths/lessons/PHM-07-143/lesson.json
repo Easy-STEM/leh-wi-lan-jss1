@@ -1,0 +1,835 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-143",
+  "code": "PHM-07-143",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 143,
+  "title": "Certain and Uncertain Probability",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-143.png",
+    "alt": "A probability line from 0 to 1 with 1/2 in the middle, where 0 is marked impossible and 1 is marked certain."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify that a probability of 1 means that an event is certain, and a probability of 0 means that an event is impossible."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Certain and impossible events",
+        "source": [
+          "b1387",
+          "b1388"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn to identify and discuss certain and impossible events in probability."
+          },
+          {
+            "kind": "text",
+            "text": "If an event is impossible, then it definitely won’t happen and the probability of it happening is 0."
+          },
+          {
+            "kind": "text",
+            "text": "If an event is certain, then it will definitely happen and the probability of it happening is 1."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Between 0 and 1",
+        "source": [
+          "b1389",
+          "b1390"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We have also discussed likely and unlikely events. Those events might happen, or they might not."
+          },
+          {
+            "kind": "text",
+            "text": "If there is a chance of them happening, the probability is between 0 and 1. That is, it is a fraction, or part of a whole."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image72.png",
+            "alt": "A line from 0 (impossible) to 1 (certain), with unlikely towards 0 and likely towards 1."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1392",
+          "b1393",
+          "b1394",
+          "b1395",
+          "b1396",
+          "b1397",
+          "b1398",
+          "b1399",
+          "b1400",
+          "b1401",
+          "b1402",
+          "b1403"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Give the probability of each event happening as a number:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The sun will rise tomorrow.",
+              "b. A crocodile will fly.",
+              "c. A father is younger than his daughter.",
+              "d. A mother is older than her son."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. For impossible statements, the probability is 0. For certain statements, the probability is 1. The answers are:",
+            "lines": [
+              "a. 1",
+              "b. 0",
+              "c. 0",
+              "d. 1"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1404",
+          "b1405",
+          "b1406",
+          "b1407",
+          "b1408",
+          "b1409",
+          "b1410",
+          "b1411"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A 6-sided die is rolled. Give the probability of each of the following events as a number. State your reasons."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The outcome is 7.",
+              "b. The outcome is within 1-6.",
+              "c. The outcome is a negative number."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. 0. There is no 7 on a 6-sided die.",
+              "b. 1. The 6 sides of the die are 1-6, so the outcome will certainly be within 1-6.",
+              "c. 0. There are no negative numbers on a die."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1413",
+          "b1414",
+          "b1415",
+          "b1416",
+          "b1417",
+          "b1418"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Give the probability of each event happening as a number:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Give the probability of this event happening as a number: December will come after November in the calendar year.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. December always comes after November, so the event is certain and the probability is 1."
+              },
+              {
+                "text": "0",
+                "correct": false,
+                "feedback": "Good try. 0 is for impossible events. Does December come after November?"
+              }
+            ],
+            "hint": "Say the months of the year in order. Does this always happen, or can it never happen?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "The months go in order: ... September, October, November, December.",
+              "December always comes straight after November. This never changes.",
+              "So the event is certain, and a certain event has probability $1$.",
+              "Answer: 1."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Give the probability of this event happening as a number: Thursday will come before Tuesday in the week.",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. 1 is for certain events. In the week, Tuesday comes before Thursday."
+              },
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. Tuesday comes before Thursday in the week, so this is impossible and the probability is 0."
+              }
+            ],
+            "hint": "Say the days of the week in order, starting from Monday. Which one comes first?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "The days go in order: Monday, Tuesday, Wednesday, Thursday, Friday, Saturday, Sunday.",
+              "Tuesday comes before Thursday, not after it. Thursday can never come before Tuesday.",
+              "So the event is impossible, and an impossible event has probability $0$.",
+              "Answer: 0."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Give the probability of this event happening as a number: Next year will be 2007.",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. 2007 is in the past. Can next year be 2007?"
+              },
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. 2007 is in the past, so this is impossible and the probability is 0."
+              }
+            ],
+            "hint": "Think about what year it is now. Do the years ever go backwards?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "Years always go forward. Next year is this year plus one.",
+              "The year 2007 has already passed long ago, so next year can never be 2007.",
+              "So the event is impossible, and an impossible event has probability $0$.",
+              "Answer: 0."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Give the probability of this event happening as a number: A cat has 10 eyes.",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. 1 is for certain events. Does a cat have 10 eyes?"
+              },
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. A cat does not have 10 eyes, so this is impossible and the probability is 0."
+              }
+            ],
+            "hint": "Think about a real cat. Count how many eyes it has. Could a cat ever have that many?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "A cat has 2 eyes.",
+              "No cat has 10 eyes. This can never happen.",
+              "So the event is impossible, and an impossible event has probability $0$.",
+              "Answer: 0."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "Give the probability of this event happening as a number: The day after Monday will be Tuesday.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. Tuesday always comes after Monday, so the event is certain and the probability is 1."
+              },
+              {
+                "text": "0",
+                "correct": false,
+                "feedback": "Good try. 0 is for impossible events. Which day comes after Monday?"
+              }
+            ],
+            "hint": "Say the days of the week in order. Which day always comes straight after Monday?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "The days go in order: Monday, Tuesday, Wednesday, and so on.",
+              "Tuesday always comes straight after Monday. This never changes.",
+              "So the event is certain, and a certain event has probability $1$.",
+              "Answer: 1."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1419",
+          "b1420",
+          "b1421"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Five girls solve a maths problem together as a group. The teacher randomly selects 1 group member to write their solution on the board. Give the probability of each of the following events as a number."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Five girls solve a maths problem together as a group. The teacher randomly selects 1 group member. Give the probability as a number: The teacher selects a boy from the group.",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. Look again: everyone in the group is a girl."
+              },
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. There are no boys in the group, so this is impossible and the probability is 0."
+              }
+            ],
+            "hint": "Look at who is in the group. Is there anyone in it who could be chosen to make this happen?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "The group has five people, and all of them are girls.",
+              "There are no boys in the group, so the teacher cannot pick a boy.",
+              "So the event is impossible, and an impossible event has probability $0$.",
+              "Answer: 0."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Five girls solve a maths problem together as a group. The teacher randomly selects 1 group member. Give the probability as a number: The teacher selects a girl from the group.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. Every group member is a girl, so this is certain and the probability is 1."
+              },
+              {
+                "text": "0",
+                "correct": false,
+                "feedback": "Good try. 0 is for impossible events. Who is in the group?"
+              }
+            ],
+            "hint": "Look at who is in the group. Whoever the teacher picks, what kind of person will it be?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "The group has five people, and all of them are girls.",
+              "Whichever person the teacher picks, she will be a girl.",
+              "So the event is certain, and a certain event has probability $1$.",
+              "Answer: 1."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1422",
+          "b1423",
+          "b1424"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Martin and his 3 best friends are all 13 years old. Martin will randomly select 1 of his friends to share his lunch. Give the probability of each of the following events as a number."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Martin and his 3 best friends are all 13 years old. Martin will randomly select 1 of his friends. Give the probability as a number: The friend he selects is 13 years old.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. All of his friends are 13 years old, so this is certain and the probability is 1."
+              },
+              {
+                "text": "0",
+                "correct": false,
+                "feedback": "Good try. 0 is for impossible events. How old are his friends?"
+              }
+            ],
+            "hint": "Look at the ages of all the friends. Whichever friend is chosen, how old will that friend be?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "Martin's 3 best friends are all 13 years old.",
+              "Whichever friend he picks, that friend will be 13 years old.",
+              "So the event is certain, and a certain event has probability $1$.",
+              "Answer: 1."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Martin and his 3 best friends are all 13 years old. Martin will randomly select 1 of his friends. Give the probability as a number: The friend he selects is 14 years old.",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. Look again: all of his friends are 13 years old."
+              },
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. None of his friends is 14 years old, so this is impossible and the probability is 0."
+              }
+            ],
+            "hint": "Look at the ages of all the friends. Is any of them the age asked for?",
+            "solution": [
+              "Probability as a number: $0$ means impossible (it can never happen) and $1$ means certain (it will surely happen).",
+              "Martin's 3 best friends are all 13 years old.",
+              "None of them is 14 years old, so he cannot pick a friend who is 14.",
+              "So the event is impossible, and an impossible event has probability $0$.",
+              "Answer: 0."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-143",
+    "title": "Certain and Uncertain Probability",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to identify that a probability of 1 means that an event is certain, and a probability of 0 means that an event is impossible."
+    ],
+    "teachingAids": "1. 5 small pieces of paper\n2. Questions\n3. Statements",
+    "preparation": "Write the number 1, 2, 3, 4, 5 on the pieces of paper.\n2. Write the questions, in the Guided Practice and Independent Practice, on the board.\n3. Write the statements in the on in the Introduction to New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Show pupils the pieces of paper numbered 1 to 5, and put them in a pile on a desk.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Conduct a quick experiment to review. Ask a few pupils to come to the front and randomly select pieces of paper from the pile.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the outcomes of the experiment on the board. (Example: Outcomes: 4, 2, 2, 5, 1, 3)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will talk about certain and impossible events in probability.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1962",
+          "b1963",
+          "b1964",
+          "b1965",
+          "b1966"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The papers in this pile are labelled 1 to 5. What are the chances that I will randomly select a 6?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share answers and discuss. (Answer: It is impossible, we can’t select 6 because it’s not on any of the papers.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the statement is impossible, the probability is 0",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Probability of drawing 6 = 0",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the chances that I will randomly select a number less than 6?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share answers and discuss. (Answer: It is certain, the number selected will definitely be less than 6 because all numbers 1 to 5 are less than 6)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Probability of drawing a number less than 6 = 1",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If an event is impossible, then it definitely won’t happen and the probability of it happening is 0. If an event is certain, then it will definitely happen and the probability of it happening is 1.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have also discussed likely and unlikely events. Those events might happen, or they might not. If there is a chance of them happening, the probability is between 0 and 1. That is, it is a fraction, or part of a whole.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For today we will discuss certain and impossible events.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these additional statements on the board:",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Probability of drawing a negative number =",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Probability of drawing a positive number =",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Probability of drawing a number less than 100 =",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Probability of drawing 7 =",
+            "label": "d.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are also probability statements about my pile of numbers 1 to 5.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the probability of each of these events happening? Is it zero or one?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss the events with neighbours.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read each statement and ask pupils to share their ideas. Write the correct answer after each one. (Answers: a. 0 b. 1 c. 1 d. 0)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the practical questions below and ask pupils to give the probability as 1 or 0:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that the sun will set this evening? (1)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that you will grow another nose? (0)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that next year is 2013? (0)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that we will leave the school today? (1)",
+            "label": "•",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1967",
+          "b1968",
+          "b1969",
+          "b1970",
+          "b1971",
+          "b1972",
+          "b1973",
+          "b1974",
+          "b1975",
+          "b1976",
+          "b1977",
+          "b1978",
+          "b1979",
+          "b1980",
+          "b1981",
+          "b1982",
+          "b1983",
+          "b1984",
+          "b1985",
+          "b1986",
+          "b1987",
+          "b1988",
+          "b1989",
+          "b1990",
+          "b1991"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read this on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are 10 pieces of paper in a bag. They are all numbered 9. I randomly select one of them.  (a) What is the probability of selecting 9? (b) What is the probability of selecting 8?"
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and clearing misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask each question and allow pupils to share their ideas with the class and discuss. (Answers: (a) The probability is 1 and the event is certain, because all papers are labelled 9 (b) The probability is 0 and the event is impossible, because there are no papers labelled 8.)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1992",
+          "b1993",
+          "b1994",
+          "b1995",
+          "b1996",
+          "b1997",
+          "b1998"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these on the board: What is the probability of the following?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A cat giving birth to puppies.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Next year being 2015.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A 14-year-old turning 15 on her next birthday.",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A 14-year-old turning 13 on her next birthday.",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "February coming after January.",
+            "label": "e.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the probability of each statement as 0 or 1.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around checking for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If they finish, ask pupils to turn and discuss with a partner.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils to give the answers to each question and explain. (Answers: (a) 0, Impossible because cats give birth to kittens (b) 0, impossible because 2015 has passed (c) 1, Certain because 15 comes after 14 (d) 0, impossible because we can’t get younger (e) 1, Certain because February is after January in the calendar)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1999",
+          "b2000",
+          "b2001",
+          "b2002",
+          "b2003",
+          "b2004",
+          "b2005",
+          "b2006",
+          "b2007",
+          "b2008",
+          "b2009"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions and allow them to explain in their own words:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What does it mean if probability is 0? (Answer: It means the event is impossible)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What does it mean if probability is 1? (Answer: It means the event is certain to happen)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If there is more time, ask pupils to give their own examples of impossible and certain statements.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2010",
+          "b2011",
+          "b2012",
+          "b2013",
+          "b2014"
+        ]
+      }
+    ]
+  }
+}

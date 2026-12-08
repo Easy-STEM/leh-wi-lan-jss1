@@ -1,0 +1,726 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-086",
+  "code": "PHL-07-086",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 86,
+  "title": "Adjectives: Demonstrative Adjectives",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-086.png",
+    "alt": "Two panels: a big open book close up labelled 'this book' and a small far-off town labelled 'that town', with an arrow from near to far."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define demonstrative adjectives.",
+      "2. Identify and use demonstrative adjectives in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What demonstrative adjectives are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Demonstrative adjectives** modify nouns and pronouns. They point out specific people or things."
+          },
+          {
+            "kind": "text",
+            "text": "Demonstrative adjectives are useful when you want to point to something. It is most useful if you are speaking to someone in person who can see what you are talking about."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The four demonstrative adjectives",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The demonstrative adjectives are: these, that, this, those."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "This and that are singular.",
+              "These and those are plural.",
+              "This and these are used to describe something that is near you.",
+              "That and those are used to describe something that is farther away from you."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "This book is very interesting.",
+              "It will take a long time to reach that town.",
+              "These shoes are mine.",
+              "Can you see those children?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1",
+            "prompt": "Look around you. Use this, that, these or those to talk about the things around you. Write a sentence for each demonstrative adjective.",
+            "mode": "self-check",
+            "answerKey": "Example sentences:\n1. That tree outside my window is old.\n2. Those houses over there belong to my cousins.\n3. This pencil I am using is sharp.\n4. These books are heavy.",
+            "hint": "Pick one thing near you and one far away, then one group near you and one group far away. Put the right word before each noun.",
+            "solution": [
+              "Demonstrative adjectives point out specific people or things: this, that, these, those.",
+              "This and that are singular (one thing). These and those are plural (more than one).",
+              "This and these are for things near you. That and those are for things farther away.",
+              "Write four sentences, one for each word, about real things around you.",
+              "Your sentences will be different. Example sentences: That tree outside my window is old. Those houses over there belong to my cousins. This pencil I am using is sharp. These books are heavy."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 3)",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following sentences so they use the correct demonstrative adjective."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Change the following sentences so they use the correct demonstrative adjective: I have not seen this shoes in a while.",
+            "mode": "choice",
+            "answerKey": "1. I haven’t seen these shoes in a while.",
+            "choices": [
+              {
+                "text": "I haven’t seen these shoes in a while.",
+                "correct": true,
+                "feedback": "Yes. ‘Shoes’ is plural, so ‘this’ changes to the plural ‘these’."
+              },
+              {
+                "text": "I haven’t seen this shoes in a while.",
+                "correct": false,
+                "feedback": "Good try. That is the same mistake: ‘this’ is singular, but ‘shoes’ is plural."
+              },
+              {
+                "text": "I haven’t seen that shoes in a while.",
+                "correct": false,
+                "feedback": "Good try. ‘That’ is singular too. ‘Shoes’ is more than one, so it needs a plural word."
+              }
+            ],
+            "hint": "Is ‘shoes’ one thing or more than one? Choose a word that matches.",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Shoes’ means more than one shoe, so it is plural and needs a plural word.",
+              "‘This’ is singular, so it is wrong here. ‘This’ is for something near you, so we keep the near word and make it plural.",
+              "So the answer is: I haven’t seen these shoes in a while."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Change the following sentences so they use the correct demonstrative adjective: Would you like some of those orange?",
+            "mode": "choice",
+            "answerKey": "2. Would you like some of this orange?",
+            "choices": [
+              {
+                "text": "Would you like some of this orange?",
+                "correct": true,
+                "feedback": "Yes. ‘Orange’ is singular, so the plural ‘those’ changes to the singular ‘this’."
+              },
+              {
+                "text": "Would you like some of these orange?",
+                "correct": false,
+                "feedback": "Good try. ‘These’ is plural, like ‘those’. ‘Orange’ is only one orange."
+              },
+              {
+                "text": "Would you like some of those orange?",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it was. ‘Those’ is plural, but ‘orange’ is singular."
+              }
+            ],
+            "hint": "Is ‘orange’ one thing or more than one? ‘Those’ is only for more than one.",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Orange’ is one orange, so it is singular.",
+              "‘Those’ is plural, so it does not match. ‘Orange’ is singular, so we need ‘this’ or ‘that’. The answer key uses ‘this’.",
+              "So the answer is: Would you like some of this orange?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Change the following sentences so they use the correct demonstrative adjective: That bananas are really ripe.",
+            "mode": "choice",
+            "answerKey": "3. Those bananas are really ripe.",
+            "choices": [
+              {
+                "text": "Those bananas are really ripe.",
+                "correct": true,
+                "feedback": "Yes. ‘Bananas’ is plural, so the singular ‘that’ changes to the plural ‘those’."
+              },
+              {
+                "text": "This bananas are really ripe.",
+                "correct": false,
+                "feedback": "Good try. ‘This’ is singular, like ‘that’. ‘Bananas’ is plural."
+              },
+              {
+                "text": "That bananas are really ripe.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it was. ‘That’ is singular, but ‘bananas’ is plural."
+              }
+            ],
+            "hint": "Is ‘bananas’ one thing or more than one? ‘That’ is for something far away; which word is far away and plural?",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "‘Bananas’ is plural: more than one banana.",
+              "‘That’ is the singular word for something far away. The plural word for things far away is ‘those’.",
+              "So the answer is: Those bananas are really ripe."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (4 and 5)",
+        "source": [
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Change the following sentences so they use the correct demonstrative adjective: I think this car over there is going too fast.",
+            "mode": "choice",
+            "answerKey": "4. I think that car is going too fast.",
+            "choices": [
+              {
+                "text": "I think that car is going too fast.",
+                "correct": true,
+                "feedback": "Yes. The car is far away and singular, so ‘this’ changes to ‘that’. The answer key leaves out ‘over there’, but you may keep it."
+              },
+              {
+                "text": "I think those car is going too fast.",
+                "correct": false,
+                "feedback": "Good try. ‘Those’ is for something far away, but it is plural. ‘Car’ is only one car."
+              },
+              {
+                "text": "I think this car is going too fast.",
+                "correct": false,
+                "feedback": "Good try. ‘This’ is for something near you, but the car is over there, far away."
+              }
+            ],
+            "hint": "‘Over there’ tells you the car is far away. Is ‘car’ one thing or more than one?",
+            "solution": [
+              "That and those are used to describe something that is farther away from you.",
+              "The car is ‘over there’, so it is far away, not near.",
+              "‘Car’ is one car, so it is singular. The singular word for something far away is ‘that’.",
+              "So the answer is: I think that car is going too fast. (You may also keep ‘over there’: I think that car over there is going too fast.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Change the following sentences so they use the correct demonstrative adjective: Looking at these food is making me hungry.",
+            "mode": "choice",
+            "answerKey": "5. Looking at this food is making me hungry.",
+            "choices": [
+              {
+                "text": "Looking at this food is making me hungry.",
+                "correct": true,
+                "feedback": "Yes. ‘Food’ is singular, so the plural ‘these’ changes to the singular ‘this’."
+              },
+              {
+                "text": "Looking at those food is making me hungry.",
+                "correct": false,
+                "feedback": "Good try. ‘Those’ is plural, like ‘these’. ‘Food’ here is singular."
+              },
+              {
+                "text": "Looking at these food is making me hungry.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it was. ‘These’ is plural, but ‘food’ is singular."
+              }
+            ],
+            "hint": "Is ‘food’ said as one thing or as many? ‘These’ is only for plural nouns.",
+            "solution": [
+              "This and that are singular. These and those are plural.",
+              "We say ‘food’, not ‘foods’, here, so it is singular.",
+              "‘These’ is plural, so it does not match. The singular word for something near you is ‘this’.",
+              "So the answer is: Looking at this food is making me hungry."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-086 Activity 2: only the plural/singular mistake is tested. Where the near/far choice could go either way (Q1 ‘those shoes’, Q2 ‘that orange’, Q3 ‘these bananas’, Q5 ‘that food’), that option is not offered as a wrong choice.",
+      "PHL-07-086 Activity 2 Q1: the answer key says ‘I haven’t seen’, the question says ‘I have not seen’. Kept as in the key.",
+      "PHL-07-086 Activity 2 Q4: the answer key drops ‘over there’ from the sentence (‘I think that car is going too fast’). Left as in the key, since the sentence is still right; the feedback tells learners they may keep ‘over there’.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-086",
+    "title": "Adjectives: Demonstrative Adjectives",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define demonstrative adjectives.",
+      "2. Identify and use demonstrative adjectives in sentences."
+    ],
+    "teachingAids": "Dialogue and sentences at the end of the lesson plan",
+    "preparation": "1. Write the dialogue at the end of the lesson plan on the board.\n2. Write the true/false statements and the incorrect sentences at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Do you like music? What kind of music do you like? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We’re going to listen to Fatmata and Mustapha talk about the Ballanta Music Festival. Their conversation will help us learn about demonstrative adjectives.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1436",
+          "b1437",
+          "b1438"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Fatmata and Mustapha are talking about the Ballanta Music Festival.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you know anything about this festival? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the true/false statements on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: As you listen to the dialogue, decide if these statements are true or false.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the dialogue. Try to use different voices for Fatmata and Mustapha.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the dialogue again to give pupils time to check all 4 statements.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the statements as a class. (Answers: 1. False – Fatmata’s friend is interested, 2. False – Mustapha says he doesn’t know much, 3. True, 4. False)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the dialogue. Underline ‘this festival’ and ‘these visitors’.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use words like ‘this and ‘these’ to point out particular people or things. We call these words demonstrative adjectives.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1439",
+          "b1440",
+          "b1441",
+          "b1442",
+          "b1443",
+          "b1444",
+          "b1445",
+          "b1446",
+          "b1447",
+          "b1448"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write ‘Demonstrative Adjectives’ at the top of the board",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Hold a pencil in your hand. Say: This is a pencil.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point out of the window at a tree. Say: That is a tree.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: ‘This’ is used to point out something near to you. ‘That’ is used to point out something far away.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Hold 3 pencils in your hand. Say: These are pencils.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point out of the window at some trees. Say: Those are trees.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: ‘These’ is used to point out things that are near to you. ‘Those’ is used to point out things far away.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to things inside and outside the classroom. Ask pupils to make sentences using ‘this,’ ‘that,’ ‘these’ or ‘those’.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the table on the board.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Singular",
+                "Plural"
+              ],
+              [
+                "this (near)\nthat (far)",
+                "This is a pencil.\nThat is a tree.",
+                "these (near)\nthose (far)",
+                "These are pencils.\nThose are trees."
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table into their exercise book.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write one sentence for each of the demonstrative adjectives: this, that, these, those in their exercise book.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their sentences.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share a sentence with the class.",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1449",
+          "b1450",
+          "b1451",
+          "b1452",
+          "b1453",
+          "b1454",
+          "b1455",
+          "b1456",
+          "b1457",
+          "b1458",
+          "b1459",
+          "b1460",
+          "b1461",
+          "b1462",
+          "b1463"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the incorrect sentences on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each of these sentences has a mistake with the words ‘this,’ ‘that,’ ‘these’ and ‘those’. Can you find the mistakes?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to correct the sentences.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: 1. these shelves, 2. this is my friend, 3. this pen, 4. those shops, 5. that car)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the correct sentences in their exercise book.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1464",
+          "b1465",
+          "b1466",
+          "b1467",
+          "b1468",
+          "b1469",
+          "b1470"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘this’ and ‘these’? (Answer: to talk about things that are near us)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘that’ and ‘those’? (Answer: to talk about things that are far from us)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[DIALOGUE]"
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata   Hi Mustapha. My friend was asking me about the Ballanta Music Festival."
+          },
+          {
+            "kind": "do",
+            "text": "Mustapha:  Oh yeah?"
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata:  Do you know anything about this festival?"
+          },
+          {
+            "kind": "do",
+            "text": "Mustapha:  Not much. It happens in March I think. In Freetown. Lots of visitors come and enjoy"
+          },
+          {
+            "kind": "do",
+            "text": "the music."
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata:  These visitors…..where are they from?"
+          },
+          {
+            "kind": "do",
+            "text": "Mustapha:  From our country and abroad."
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata:  It sounds fun. I’d love to go one day!"
+          },
+          {
+            "kind": "do",
+            "text": "[TRUE/FALSE]"
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata is interested in the Ballanta Music Festival.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mustapha knows a lot about this festival.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Visitors come from many different countries to the festival.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata doesn’t want to go to the festival.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "Put the new English books on this shelves.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Hello Musa. That is my friend Mohamed.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Where did you buy these pen?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "These shops are very far away.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "This car over there is my father’s.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1471",
+          "b1472",
+          "b1473",
+          "b1474",
+          "b1475",
+          "b1476",
+          "b1477",
+          "b1478",
+          "b1479",
+          "b1480",
+          "b1481",
+          "b1482",
+          "b1483",
+          "b1484",
+          "b1485",
+          "b1486",
+          "b1487",
+          "b1488",
+          "b1489",
+          "b1490",
+          "b1491",
+          "b1492",
+          "b1493"
+        ]
+      }
+    ]
+  }
+}

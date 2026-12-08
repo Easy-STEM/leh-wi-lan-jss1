@@ -1,0 +1,988 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-061",
+  "code": "PHM-07-061",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 61,
+  "title": "Subtraction of Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-061.png",
+    "alt": "Two minus signs turning into a plus sign, above the example -5 - (-3) = -2."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to subtract any two positive or negative integers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Plus and minus together",
+        "source": [
+          "b706",
+          "b707",
+          "b708",
+          "b709"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will subtract positive and negative integers using rules."
+          },
+          {
+            "kind": "text",
+            "text": "Remember from the previous lesson that adding a negative is the same as subtraction. For example, $-3+(-4)=-3-4=-7$."
+          },
+          {
+            "kind": "tip",
+            "text": "A plus and minus sign together always make a minus sign. For example:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "$-2-(+6)=-2-6=-8$",
+              "$+5-(+10)=5-10=-5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use the bigger number's sign",
+        "source": [
+          "b710",
+          "b711"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When adding a negative and positive in the previous lesson, the answer took the sign of the bigger number. You will use that rule again in this lesson."
+          },
+          {
+            "kind": "tip",
+            "text": "Subtract the numbers, and use the sign of the bigger number."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Consider the example above. The step-by-step subtraction is shown below:",
+            "lines": [
+              "$5-10$",
+              "→ $10-5=5$",
+              "→ $5-10=-5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Subtracting positive or negative",
+        "source": [
+          "b712",
+          "b713"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtracting a positive number from a positive number is normal subtraction. For example, $+4-(+6)=4-6=-2$."
+          },
+          {
+            "kind": "text",
+            "text": "Subtracting a negative number is the same as addition. For example, $-5-(-3)=-5+3=-2$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The rules",
+        "source": [
+          "b714",
+          "b715"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "It is important to remember that a minus sign always changes the sign on the number you are adding or subtracting. Here are the rules:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Subtracting a Negative → Addition",
+                "$-(-)$ → $+$"
+              ],
+              [
+                "Subtracting a Positive → Subtraction",
+                "$-(+)$ → $-$"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1a",
+        "source": [
+          "b717",
+          "b718",
+          "b719",
+          "b720",
+          "b721",
+          "b722",
+          "b723",
+          "b724"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the numbers: a. $6-(-7)$, b. $-2-(-5)$, c. $-10-(-3)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. All of these problems involve subtracting a negative. Remember that this is the same as addition.",
+            "lines": [
+              "a. $6-(-7)=6+7=13$",
+              "This becomes a normal addition problem."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1b and 1c",
+        "source": [
+          "b725",
+          "b726",
+          "b727",
+          "b728"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "lines": [
+              "b. $-2-(-5)=-2+5=3$",
+              "Note that $-2+5$ is the same as $5-2$.",
+              "Subtract and give the sign of the bigger number, 5, to the answer. The result is positive 3.",
+              "c. $-10-(-3)=-10+3=-7$",
+              "Note that to solve $-10+3$, we should subtract and give the sign of the bigger number, -10, to the answer.",
+              "$-10+3$ → $10-3=7$ → $-10+3=-7$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b729",
+          "b730",
+          "b731",
+          "b732",
+          "b733",
+          "b734",
+          "b735",
+          "b736",
+          "b737",
+          "b738",
+          "b739",
+          "b740"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the numbers: a. $5-(+6)$, b. $-9-(+5)$, c. $10-(+4)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. All of these problems involve subtracting a positive. Remember that is the same as subtraction.",
+            "lines": [
+              "a. $5-(+6)=5-6=-1$",
+              "Subtract the numbers and give the sign of the bigger number, $-6$, to the answer:",
+              "$5-6$ → $6-5=1$ → $5-6=-1$",
+              "b. $-9-(+5)=-9-5=-14$",
+              "This is the same as adding 2 negative numbers. Add the numbers and give a negative sign to the answer.",
+              "c. $10-(+4)=10-4=6$",
+              "This is a normal subtraction problem."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b742",
+          "b743"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Subtract the numbers: $-4-(+7)$",
+            "mode": "choice",
+            "answerKey": "$-11$",
+            "choices": [
+              {
+                "text": "$-11$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a positive is subtraction, so this is the same as adding 2 negative numbers. Add 4 and 7 and give a negative sign to the answer."
+              },
+              {
+                "text": "$3$",
+                "correct": false,
+                "feedback": "Good try. Both numbers end up negative, so add 4 and 7 and give a negative sign to the answer."
+              },
+              {
+                "text": "$11$",
+                "correct": false,
+                "feedback": "Good try. This is the same as adding 2 negative numbers, so the answer must be negative."
+              }
+            ],
+            "hint": "Change $-(+)$ into a single minus sign first. Then you are going further down from a negative number, so both parts count in the same direction.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a plus sign, $-(+)$, becomes one minus sign, $-$.",
+              "So $-4-(+7)$ becomes $-4-7$.",
+              "Start at $-4$ and go 7 more steps down. Both numbers are negative, so add their sizes: $4+7=11$.",
+              "Give the answer a negative sign: $-4-7=-11$.",
+              "The answer is $-11$. It is not $3$: that comes from taking 4 from 7 and ignoring the signs."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b744"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Subtract the numbers: $5-(+12)$",
+            "mode": "choice",
+            "answerKey": "$-7$",
+            "choices": [
+              {
+                "text": "$7$",
+                "correct": false,
+                "feedback": "Good try. The bigger number, 12, is being subtracted, so the answer takes a negative sign."
+              },
+              {
+                "text": "$-7$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a positive is subtraction. Subtract 5 from 12 and give the sign of the bigger number, which is negative."
+              },
+              {
+                "text": "$17$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a positive is subtraction, not addition."
+              }
+            ],
+            "hint": "First change $-(+)$ into a single minus sign. Then ask: which number is bigger, and what sign does it have?",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a plus sign, $-(+)$, becomes one minus sign, $-$.",
+              "So $5-(+12)$ becomes $5-12$.",
+              "12 is bigger than 5, so take the smaller size from the bigger: $12-5=7$.",
+              "The bigger number, 12, is being taken away, so the answer is negative: $5-12=-7$.",
+              "The answer is $-7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b745"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Subtract the numbers: $-16-(-7)$",
+            "mode": "choice",
+            "answerKey": "$-9$",
+            "choices": [
+              {
+                "text": "$-23$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a negative is the same as addition, so the 7 becomes positive."
+              },
+              {
+                "text": "$9$",
+                "correct": false,
+                "feedback": "Good try. The bigger number, 16, is negative, so the answer is negative."
+              },
+              {
+                "text": "$-9$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a negative is addition. Subtract 7 from 16 and give the sign of the bigger number, which is negative."
+              }
+            ],
+            "hint": "Change $-(-)$ into a plus sign first. Then you are adding a positive number to a negative number, so take the smaller size from the bigger.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a minus sign, $-(-)$, becomes a plus sign, $+$.",
+              "So $-16-(-7)$ becomes $-16+7$.",
+              "The signs are different, so take the smaller size from the bigger: $16-7=9$.",
+              "The bigger number, 16, is negative, so the answer is negative: $-16+7=-9$.",
+              "The answer is $-9$. It is not $-23$: that comes from keeping the 7 negative."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b746"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Subtract the numbers: $-5-(-6)$",
+            "mode": "choice",
+            "answerKey": "$1$",
+            "choices": [
+              {
+                "text": "$1$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a negative is addition. Subtract 5 from 6 and give the sign of the bigger number, 6, which is positive."
+              },
+              {
+                "text": "$-11$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a negative is the same as addition, so the 6 becomes positive."
+              },
+              {
+                "text": "$-1$",
+                "correct": false,
+                "feedback": "Good try. The bigger number, 6, becomes positive, so the answer is positive."
+              }
+            ],
+            "hint": "Change $-(-)$ into a plus sign first. Then picture a number line: start at $-5$ and move to the right.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a minus sign, $-(-)$, becomes a plus sign, $+$.",
+              "So $-5-(-6)$ becomes $-5+6$.",
+              "The signs are different, so take the smaller size from the bigger: $6-5=1$.",
+              "The bigger number, 6, is positive, so the answer is positive: $-5+6=1$.",
+              "The answer is $1$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b747"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Subtract the numbers: $17-(-10)$",
+            "mode": "choice",
+            "answerKey": "$27$",
+            "choices": [
+              {
+                "text": "$7$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a negative is the same as addition, so add 17 and 10."
+              },
+              {
+                "text": "$27$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a negative is addition, so this becomes a normal addition problem: add 17 and 10."
+              },
+              {
+                "text": "$-27$",
+                "correct": false,
+                "feedback": "Good try. Both numbers end up positive, so the answer is positive."
+              }
+            ],
+            "hint": "Change $-(-)$ into a plus sign first. Then it becomes a normal sum of two positive numbers.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a minus sign, $-(-)$, becomes a plus sign, $+$.",
+              "So $17-(-10)$ becomes $17+10$.",
+              "Both numbers are positive, so add them: $17+10=27$.",
+              "The answer is $27$. It is not $7$: that comes from treating the $-(-)$ as a minus."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b748"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Subtract the numbers: $-5-(+13)$",
+            "mode": "choice",
+            "answerKey": "$-18$",
+            "choices": [
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. This is the same as adding 2 negative numbers, so add 5 and 13 and give a negative sign."
+              },
+              {
+                "text": "$-8$",
+                "correct": false,
+                "feedback": "Good try. Both numbers end up negative, so add them instead of subtracting."
+              },
+              {
+                "text": "$-18$",
+                "correct": true,
+                "feedback": "Yes. This is the same as adding 2 negative numbers. Add 5 and 13 and give a negative sign to the answer."
+              }
+            ],
+            "hint": "Change $-(+)$ into a single minus sign first. You start below zero and go further down, so add the sizes and think about the sign.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a plus sign, $-(+)$, becomes one minus sign, $-$.",
+              "So $-5-(+13)$ becomes $-5-13$.",
+              "Start at $-5$ and go 13 more steps down. Both parts are negative, so add their sizes: $5+13=18$.",
+              "Give the answer a negative sign: $-5-13=-18$.",
+              "The answer is $-18$. It is not $-8$: both parts go down, so you add the sizes."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b749"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Subtract the numbers: $19-(+2)$",
+            "mode": "choice",
+            "answerKey": "$17$",
+            "choices": [
+              {
+                "text": "$17$",
+                "correct": true,
+                "feedback": "Yes. This is a normal subtraction problem: take 2 from 19."
+              },
+              {
+                "text": "$21$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a positive is subtraction, not addition."
+              },
+              {
+                "text": "$-17$",
+                "correct": false,
+                "feedback": "Good try. The bigger number, 19, is positive, so the answer is positive."
+              }
+            ],
+            "hint": "Change $-(+)$ into a single minus sign. Then it is the normal take-away you already know.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a plus sign, $-(+)$, becomes one minus sign, $-$.",
+              "So $19-(+2)$ becomes $19-2$.",
+              "This is a normal subtraction: take 2 away from 19, $19-2=17$.",
+              "The answer is $17$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b750"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Subtract the numbers: $-2-(-2)$",
+            "mode": "choice",
+            "answerKey": "$0$",
+            "choices": [
+              {
+                "text": "$-4$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a negative is the same as addition, so the second 2 becomes positive."
+              },
+              {
+                "text": "$0$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a negative is addition. The two numbers are the same size with different signs, so the answer is 0."
+              },
+              {
+                "text": "$4$",
+                "correct": false,
+                "feedback": "Good try. After the change, one 2 is negative and one is positive. Subtract the numbers."
+              }
+            ],
+            "hint": "Change $-(-)$ into a plus sign first. Then think what happens when you add a number and its opposite.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a minus sign, $-(-)$, becomes a plus sign, $+$.",
+              "So $-2-(-2)$ becomes $-2+2$.",
+              "Start at $-2$ on the number line and move 2 steps to the right. You land on 0.",
+              "So $-2+2=0$.",
+              "The answer is $0$. It is not $-4$: that comes from keeping the second 2 negative."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b751"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Subtract the numbers: $0-(+6)$",
+            "mode": "choice",
+            "answerKey": "$-6$",
+            "choices": [
+              {
+                "text": "$6$",
+                "correct": false,
+                "feedback": "Good try. A plus and minus sign together always make a minus sign, so the answer is negative."
+              },
+              {
+                "text": "$-6$",
+                "correct": true,
+                "feedback": "Yes. A plus and minus sign together make a minus sign, so you take 6 away from 0 and the answer is negative."
+              },
+              {
+                "text": "$0$",
+                "correct": false,
+                "feedback": "Good try. Taking 6 away from 0 does not leave 0. Use the sign of the bigger number."
+              }
+            ],
+            "hint": "Change $-(+)$ into a single minus sign. Then picture a number line: start at zero and move to the left.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a plus sign, $-(+)$, becomes one minus sign, $-$.",
+              "So $0-(+6)$ becomes $0-6$.",
+              "Start at 0 on the number line and move 6 steps to the left. Numbers to the left of 0 are negative.",
+              "So $0-6=-6$.",
+              "The answer is $-6$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 10",
+        "source": [
+          "b752"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Subtract the numbers: $0-(-7)$",
+            "mode": "choice",
+            "answerKey": "$7$",
+            "choices": [
+              {
+                "text": "$7$",
+                "correct": true,
+                "feedback": "Yes. Subtracting a negative is the same as addition, so you add 7 to 0."
+              },
+              {
+                "text": "$-7$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a negative is the same as addition, so the answer is positive."
+              },
+              {
+                "text": "$0$",
+                "correct": false,
+                "feedback": "Good try. Subtracting a negative is addition, so you add 7 to 0."
+              }
+            ],
+            "hint": "Change $-(-)$ into a plus sign first. Then picture a number line: start at zero and move to the right.",
+            "solution": [
+              "To subtract integers, first look at the two signs in the middle.",
+              "A minus sign followed by a minus sign, $-(-)$, becomes a plus sign, $+$.",
+              "So $0-(-7)$ becomes $0+7$.",
+              "Start at 0 on the number line and move 7 steps to the right.",
+              "So $0+7=7$.",
+              "The answer is $7$. It is not $-7$: taking away a negative makes the number go up."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-061: the handbook joins the step-by-step working with arrows (e.g. '5-10 → 10-5=5 → 5-10=-5', and in the rules table 'Subtracting a Negative → Addition'). The arrows were Symbol-font characters that the source text dropped; they are put back as '→'."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-061",
+    "title": "Subtraction of Integers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to subtract any two positive or negative integers."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this on the board:     $-3+(-3)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask : which sign do we use when + and – are together (Answer: $-$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to rewrite the problem on the board. Ask all other pupils to do the task in their exercise books. (Answer: ($-3)+(-3)=-3-3$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem in their exercise books. Ask one pupil to call out the answer. (Answer: $-6$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b794",
+          "b795",
+          "b796",
+          "b797",
+          "b798"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this on the board: $(+4)-(+6)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We apply the same rule as in the example in the opening. Remember that adding a negative number is the same as subtraction. We use the same idea here.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which 2 signs are together? (Answer: $- and+)$.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Putting a minus sign before a number in brackets means we should change the sign on that number. When there is a minus sign in front of a positive number, remove the bracket and give the number a minus sign.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Rewrite the problem using 1 sign: $+4-(+6)=+4-6$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we will solve this?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is same process we used in the last class to add a negative number. When the signs are not the same, subtract the numbers and the bigger number carries the sign.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What sign will the answer have? Why? (Answer: It will have a negative sign because 6 is bigger than 4, and the 6 has a minus sign.)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board: $+4-6$ → $6-4=2$ → $+4-6=-2$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $-12-(+6)$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we rewrite this? (Answer: $-12-6$)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This looks like some of the addition problems we did in the last class. Can anyone tell me what to do? (Answer: Add the two numbers and give the answer a negative sign)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $-12-6$ → $12+6=18$ → $-12-6=-18$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $-8-(-9)$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the 2 signs that are together. (Answer:$-and-)$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that putting a minus sign before a number in brackets means we should change the sign on that number. When there is a minus sign in front of a negative number, remove the bracket and give the number a plus sign.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Rewrite the problem:$(-8)-(-9)=-8+9$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain how to solve this problem. (For example: subtract 8 from 9 and let the answer be positive because +9 is bigger than -8)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $-8+9=9-8=1$",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b799",
+          "b800",
+          "b801",
+          "b802",
+          "b803",
+          "b804",
+          "b805",
+          "b806",
+          "b807",
+          "b808",
+          "b809",
+          "b810",
+          "b811",
+          "b812",
+          "b813",
+          "b814",
+          "b815",
+          "b816",
+          "b817",
+          "b818",
+          "b819"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: (a) $5-(+5 )$        (b) $-15-(+12)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss and solve the problem in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and help pupils with misconceptions. For example, in question (b) you may need to remind them that when the signs on the two numbers are the same, we add the numbers and use the same sign for the answer.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pairs to come to the board and work out the two problems.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) $5-(+5)=5-5=0$  (b)$-15-(+12)=-15-12= -27$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare the answers on the board with the answers they got.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b820",
+          "b821",
+          "b822",
+          "b823",
+          "b824",
+          "b825",
+          "b826"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board. Example: (a) $-6-(-9)$        (b)  $8-(+12)$      (c) $3-(-8)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work out the problems individually in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and help where required.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share ideas with the person sitting next to them.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to each solve 1 problem on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a)  $-6-(-9)=-6+9=3$  (b)$8-(+12)=8-12=-4$"
+          },
+          {
+            "kind": "do",
+            "text": "(c)$3-(-8)=3+8=11$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b827",
+          "b828",
+          "b829",
+          "b830",
+          "b831",
+          "b832",
+          "b833",
+          "b834",
+          "b835"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write an exit ticket problem on the board.   $-18-(+7)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to quickly solve the problem in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to briefly check their answers and make sure they understood the topic. (Answer: $-18-(+7)=-18-7 =-25)$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answer. (Answer: $-25$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b836",
+          "b837",
+          "b838",
+          "b839",
+          "b840"
+        ]
+      }
+    ]
+  }
+}

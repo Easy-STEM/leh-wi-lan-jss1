@@ -1,0 +1,737 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-061",
+  "code": "PHL-07-061",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 61,
+  "title": "Reading of Newspapers or Magazines",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-061.png",
+    "alt": "A newspaper page with the headline Schools of the Future, beside a laptop and a tablet, two new words from the article."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Be introduced to other reading materials apart from textbooks.",
+      "2. Learn to spell and pronounce new words."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a newspaper article is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **newspaper article** is a story that is printed in a newspaper. Most articles in newspapers are true stories. They tell facts about events."
+          },
+          {
+            "kind": "text",
+            "text": "Sometimes the articles are fiction. Fiction stories are made up. They come from a writer’s imagination. The writer is sharing his or her thoughts and ideas."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Words in the article",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You will read a newspaper article about classrooms in the future. Here are some definitions for words in the article:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "computer: a machine for storing information and performing operations at very high speed",
+              "laptop: a small computer that you can carry in a bag from place to place",
+              "tablet: a very small computer that has a screen for viewing information and no keyboard",
+              "solar energy: electricity made from the sun",
+              "materials: texts, pictures or games for learning"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: read the article",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following newspaper article."
+          },
+          {
+            "kind": "text",
+            "text": "Schools of the Future"
+          },
+          {
+            "kind": "text",
+            "text": "What are your thoughts about schools of the future? How will you learn? What will you learn? What will your teachers do? These are some questions to think about."
+          },
+          {
+            "kind": "text",
+            "text": "We all know that computers are changing our lives more and more each day. In the future, pupils will not only use books and a board. They will also learn with a laptop or tablet. They will be small, cheap and powered by solar energy. You will be able to study all subjects and the materials will be interesting and fun."
+          },
+          {
+            "kind": "text",
+            "text": "Will you still need a teacher? Of course! Teachers will be there to guide you in your studies, to ask the right questions and help you find the answers. You will still study in a classroom, but you will work with your friends in pairs and groups."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the newspaper article."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the newspaper article: How does the writer of the article think children will learn in the future?",
+            "mode": "choice",
+            "answerKey": "The writer thinks that children will learn on laptops and tablets in the future.",
+            "choices": [
+              {
+                "text": "on laptops and tablets",
+                "correct": true,
+                "feedback": "Yes. The article says pupils ‘will also learn with a laptop or tablet’."
+              },
+              {
+                "text": "only with books and a board",
+                "correct": false,
+                "feedback": "Good try. The article says pupils will not only use books and a board. What else will they use?"
+              },
+              {
+                "text": "at home without a teacher",
+                "correct": false,
+                "feedback": "Good try. The article says you will still study in a classroom with a teacher."
+              }
+            ],
+            "hint": "Find the second paragraph, the one about computers changing our lives. What will pupils learn with, besides books and a board?",
+            "solution": [
+              "Find the part of the article about how pupils will learn: ‘In the future, pupils will not only use books and a board. They will also learn with a laptop or tablet.’",
+              "So the writer thinks children will learn on laptops and tablets in the future."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the newspaper article: How will the laptops and tablets be powered?",
+            "mode": "choice",
+            "answerKey": "The laptops and tablets will be powered by solar energy.",
+            "choices": [
+              {
+                "text": "by solar energy",
+                "correct": true,
+                "feedback": "Yes. The article says they will be ‘powered by solar energy’, electricity made from the sun."
+              },
+              {
+                "text": "by batteries",
+                "correct": false,
+                "feedback": "Good try. The article does not talk about batteries. Read the sentence that says they will be small and cheap."
+              },
+              {
+                "text": "by books and a board",
+                "correct": false,
+                "feedback": "Good try. Books and a board are what pupils use now. They do not power a laptop."
+              }
+            ],
+            "hint": "Find the sentence that says the laptops and tablets will be small and cheap. Read to its end.",
+            "solution": [
+              "The article says: ‘They will be small, cheap and powered by solar energy.’",
+              "Solar energy is electricity made from the sun.",
+              "So the laptops and tablets will be powered by solar energy."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the newspaper article: Does the writer of the article think that the materials will be interesting?",
+            "mode": "choice",
+            "answerKey": "Yes, the author thinks that the materials will be fun and interesting.",
+            "choices": [
+              {
+                "text": "Yes",
+                "correct": true,
+                "feedback": "Yes. The article says ‘the materials will be interesting and fun’."
+              },
+              {
+                "text": "No",
+                "correct": false,
+                "feedback": "Good try. Read the end of the second paragraph: what does the writer say the materials will be?"
+              }
+            ],
+            "hint": "Find the word ‘materials’ in the article and read the words that come after it.",
+            "solution": [
+              "Materials are texts, pictures or games for learning.",
+              "The article says: ‘the materials will be interesting and fun.’",
+              "So the answer is Yes: the writer thinks the materials will be interesting."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the newspaper article: Will you need a teacher in the future?",
+            "mode": "choice",
+            "answerKey": "Yes, you will still need a teacher to guide you in your studies.",
+            "choices": [
+              {
+                "text": "Yes",
+                "correct": true,
+                "feedback": "Yes. The writer says ‘Of course!’ Teachers will be there to guide you in your studies."
+              },
+              {
+                "text": "No",
+                "correct": false,
+                "feedback": "Good try. Read the third paragraph: the writer answers the question with ‘Of course!’"
+              }
+            ],
+            "hint": "The third paragraph starts with this same question. Read the answer the writer gives straight after it.",
+            "solution": [
+              "The third paragraph asks: ‘Will you still need a teacher?’",
+              "The writer answers: ‘Of course! Teachers will be there to guide you in your studies.’",
+              "So the answer is Yes: you will still need a teacher."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the newspaper article: How will you work with your friends in the classroom?",
+            "mode": "choice",
+            "answerKey": "You would work with your friends in the classroom by working in pairs and groups.",
+            "choices": [
+              {
+                "text": "in pairs and groups",
+                "correct": true,
+                "feedback": "Yes. The article says ‘you will work with your friends in pairs and groups’."
+              },
+              {
+                "text": "alone at a laptop",
+                "correct": false,
+                "feedback": "Good try. The article says you will work with your friends, not alone."
+              },
+              {
+                "text": "only with the teacher",
+                "correct": false,
+                "feedback": "Good try. Teachers will guide you, but the last sentence says how you work with your friends."
+              }
+            ],
+            "hint": "Look at the last sentence of the article, about the classroom and your friends.",
+            "solution": [
+              "The last sentence of the article says: ‘You will still study in a classroom, but you will work with your friends in pairs and groups.’",
+              "So you will work with your friends in pairs and groups."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions about the newspaper article: Do you agree with the writer? Explain your answer.",
+            "mode": "self-check",
+            "answerKey": "Answers will vary. Example: I agree with the writer because people are already using computers in schools.",
+            "hint": "Decide first: do you think schools will change like this? Then give one reason from what you see around you, starting with ‘because’.",
+            "solution": [
+              "This question asks for your own opinion, so there is more than one good answer.",
+              "Start by saying ‘I agree with the writer’ or ‘I do not agree with the writer’.",
+              "Then explain why, using ‘because’ and a reason.",
+              "Answers will vary. Example: I agree with the writer because people are already using computers in schools."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Create a sentence for each of the following vocabulary words."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Create a sentence for each of the following vocabulary words: computer",
+            "mode": "self-check",
+            "answerKey": "My school has a computer lab that I use sometimes.",
+            "hint": "Read the meaning of ‘computer’ in the overview. Think of a place where you have seen or used it, and write one sentence about that.",
+            "solution": [
+              "First read what the word means: computer: a machine for storing information and performing operations at very high speed.",
+              "A sentence starts with a capital letter, has a subject and a verb, and ends with a full stop.",
+              "Write a sentence that uses ‘computer’ with this meaning, about your own life.",
+              "Your sentence will be different. Example: My school has a computer lab that I use sometimes."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Create a sentence for each of the following vocabulary words: laptop",
+            "mode": "self-check",
+            "answerKey": "Laptops are nice because they work for a short time even when the power is out.",
+            "hint": "Read the meaning of ‘laptop’ in the overview. Think of a place where you have seen or used it, and write one sentence about that.",
+            "solution": [
+              "First read what the word means: laptop: a small computer that you can carry in a bag from place to place.",
+              "A sentence starts with a capital letter, has a subject and a verb, and ends with a full stop.",
+              "Write a sentence that uses ‘laptop’ with this meaning, about your own life.",
+              "Your sentence will be different. Example: Laptops are nice because they work for a short time even when the power is out."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Create a sentence for each of the following vocabulary words: tablet",
+            "mode": "self-check",
+            "answerKey": "Tablets look like very big smart phones.",
+            "hint": "Read the meaning of ‘tablet’ in the overview. Think of a place where you have seen or used it, and write one sentence about that.",
+            "solution": [
+              "First read what the word means: tablet: a very small computer that has a screen for viewing information and no keyboard.",
+              "A sentence starts with a capital letter, has a subject and a verb, and ends with a full stop.",
+              "Write a sentence that uses ‘tablet’ with this meaning, about your own life.",
+              "Your sentence will be different. Example: Tablets look like very big smart phones."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Create a sentence for each of the following vocabulary words: solar energy",
+            "mode": "self-check",
+            "answerKey": "My uncle has a shop that uses solar energy.",
+            "hint": "Read the meaning of ‘solar energy’ in the overview. Think of a place where you have seen or used it, and write one sentence about that.",
+            "solution": [
+              "First read what the word means: solar energy: electricity made from the sun.",
+              "A sentence starts with a capital letter, has a subject and a verb, and ends with a full stop.",
+              "Write a sentence that uses ‘solar energy’ with this meaning, about your own life.",
+              "Your sentence will be different. Example: My uncle has a shop that uses solar energy."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Create a sentence for each of the following vocabulary words: materials",
+            "mode": "self-check",
+            "answerKey": "We use a lot of different materials in art class.",
+            "hint": "Read the meaning of ‘materials’ in the overview. Think of a place where you have seen or used it, and write one sentence about that.",
+            "solution": [
+              "First read what the word means: materials: texts, pictures or games for learning.",
+              "A sentence starts with a capital letter, has a subject and a verb, and ends with a full stop.",
+              "Write a sentence that uses ‘materials’ about your own life, for example about the books, pictures or games you learn with.",
+              "Your sentence will be different. Example: We use a lot of different materials in art class. (Here ‘materials’ means the things you work with in art, such as paper and paint.)"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-061 Activity 1 (read the article) has nothing to check: kept as a reading step with no question; the article is read there and used by Activity 2.",
+      "PHL-07-061 Activity 2 Q5: the answer key says ‘You would work with your friends in the classroom by working in pairs and groups.’; the article and the question use ‘will’, so it should be ‘You will work…’. Kept as printed: it is still correct English, and the question’s correct choice is ‘in pairs and groups’.",
+      "PHL-07-061 Activity 3 Q5: the answer key’s example ‘We use a lot of different materials in art class.’ uses ‘materials’ for things like paper and paint, not the overview’s meaning (texts, pictures or games for learning). Kept as printed; the worked solution says which meaning the example uses, instead of a wrong claim."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-061",
+    "title": "Reading of Newspapers or Magazines",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Be introduced to other reading materials apart from text books.",
+      "2. Learn to spell and pronounce new words."
+    ],
+    "teachingAids": "1. Text at the end of the lesson plan\n2. Statements",
+    "preparation": "1. Write the text at the end of the lesson plan on the board.\n2. Write the 3 statements at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe their classroom. Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think your classroom will be like in the future? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share their opinions about what a future classroom would look like.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read a newspaper article about classrooms in the future.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b263",
+          "b264",
+          "b265",
+          "b266",
+          "b267"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: A newspaper article is a story that is printed in a newspaper. Most of the articles are true stories. They tell facts about events. Sometimes the articles are fiction. The writer is sharing his or her thoughts and ideas.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: First let’s practice some new words that we will read in the newspaper article.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these words on the board: computer, laptop, tablet, solar energy, materials.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Listen to the definitions. Can you figure out which word am I describing?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This word means a machine for storing information and performing operations at very high speed. (Answer: computer)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This word means a small computer that you can carry in a bag from place to place. (Answer: laptop)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This word means a very small computer that has a screen for viewing information and no keyboard. (Answer: tablet)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This word means making electricity from the sun. (Answer: solar energy)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This word means texts, pictures or games for learning. (Answer: materials)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to think about how all these things might belong to a classroom of the future.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to think. Ask 2-3 pupils to share their thoughts with the whole class.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b268",
+          "b269",
+          "b270",
+          "b271",
+          "b272",
+          "b273",
+          "b274",
+          "b275",
+          "b276",
+          "b277",
+          "b278",
+          "b279"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to read a newspaper article about a classroom of the future.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the 3 statements on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Think about these 3 statements while we read the newspaper article. After we finish reading the article I want your tell me which statement matches the idea in the article.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the newspaper article aloud to the class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which statement matches the idea in the newspaper article? (Answer: b)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the article silently and draw a picture of the future classroom in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs to share and compare your pictures of a future classroom. Explain to your partner what you think a classroom in the future will look like.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b280",
+          "b281",
+          "b282",
+          "b283",
+          "b284",
+          "b285",
+          "b286",
+          "b287"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these incomplete words on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "c _ _ p _ _ _ r",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "_ a _ _ o p",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "t a _ _ _ t",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "_ o w _ r _ d",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "_ _ l a _  e _ e _ g y",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "m _ _ e _ i _ l s",
+            "label": "f)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Copy these new words into your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to fill in the missing letters.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to come to the board and fill in the missing letters. Have the rest of the class check their answers with the answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say each of the new words aloud. Underline the stressed syllable in each word:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "computer  laptop  tablet  powered  solar energy  materials"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to repeat the words after you.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b288",
+          "b289",
+          "b290",
+          "b291",
+          "b292",
+          "b293",
+          "b294",
+          "b295",
+          "b296",
+          "b297",
+          "b298",
+          "b299",
+          "b300",
+          "b301"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a newspaper article? (Answer: a story printed in a newspaper)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you agree with the writer about classrooms in the future? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Schools of the future"
+          },
+          {
+            "kind": "do",
+            "text": "What are your thoughts about schools of the future? How will you learn? What will you learn? What will your teachers do? These are some questions to think about."
+          },
+          {
+            "kind": "do",
+            "text": "We all know that computers are changing our lives more and more each day. In the future, pupils will not only use books and a board. They will also learn with a laptop or tablet. They will be small, cheap and powered by solar energy. You will be able to study all subjects and the materials will be interesting and fun."
+          },
+          {
+            "kind": "do",
+            "text": "Will you still need a teacher? Of course! Teachers will be there to guide you in your studies, to ask the right questions and help you find the answers. You will still study in a classroom but you will work with your friends in pairs and groups."
+          },
+          {
+            "kind": "do",
+            "text": "[STATEMENTS]"
+          },
+          {
+            "kind": "do",
+            "text": "Pupils will study at home using a laptop or tablet.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Pupils will study in school using a laptop or tablet.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Pupils will study in school alone using a laptop or tablet.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b302",
+          "b303",
+          "b304",
+          "b305",
+          "b306",
+          "b307",
+          "b308",
+          "b309",
+          "b310",
+          "b311",
+          "b312",
+          "b313"
+        ]
+      }
+    ]
+  }
+}

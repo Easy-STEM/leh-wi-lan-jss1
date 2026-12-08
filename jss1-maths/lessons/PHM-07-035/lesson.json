@@ -1,0 +1,928 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-035",
+  "code": "PHM-07-035",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 35,
+  "title": "Story Problems with Whole Numbers and Decimals",
+  "theme": "Everyday Arithmetic",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-035.png",
+    "alt": "A 1.5 m bar and a 1.3 m bar joined to reach 2.8 m on a scale from 0 to 3, rounded to about 3 m."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Solve story problems with whole numbers and decimals.",
+      "2. Give answers to a specified degree of accuracy.",
+      "3. Estimate answers to story problems with whole numbers and decimals before solving."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Key words for operations",
+        "source": [
+          "b1379",
+          "b1380",
+          "b1381",
+          "b1382",
+          "b1383"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you read story problems, look for key words that tell you which operation to use. Here are some examples of key words:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Addition: Sum, total, add, increase, altogether",
+              "Subtraction: Subtract, takeaway, difference, reduce, decrease, left",
+              "Multiplication: Multiply, ‘of’, product, each, times",
+              "Division: divide, quotient, share, each"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Write the units",
+        "source": [
+          "b1384"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember to write the units for each answer. For example, if the numbers in the problem give metres, you will also write metres on your answer."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1386",
+          "b1387",
+          "b1388",
+          "b1389",
+          "b1390"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Abu’s height is 1.5 m. and Foday’s height is 1.3 m. What is their total height? Round your answer to the nearest metre."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The word ‘total’ tells us to add their heights: $1.5+1.3=2.8$",
+              "We are asked to round the answer to the nearest metre. $2.8≈3$ m."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "1",
+                ".",
+                "5"
+              ],
+              [
+                "+",
+                "1",
+                ".",
+                "3"
+              ],
+              [
+                "",
+                "2",
+                ".",
+                "8"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1391",
+          "b1392",
+          "b1393",
+          "b1394",
+          "b1395"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Abu’s height is 1.5 m and Foday’s height is 1.3 m. How much taller is Abu than Foday?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. None of the key words are here. However, the words ‘how much taller’ tell us that we want to find the difference in their heights. We will subtract: $1.5-1.3$"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "1",
+                ".",
+                "5"
+              ],
+              [
+                "−",
+                "1",
+                ".",
+                "3"
+              ],
+              [
+                "",
+                "0",
+                ".",
+                "2"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Abu is 0.2 metres taller than Foday."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1396",
+          "b1397",
+          "b1398",
+          "b1399",
+          "b1400"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This morning, Mr. Bangura harvested 25.92 kg pepper from his farm. If he sold 12.67 kg of the pepper, how much does he have left?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. The words ‘how much does he have left’ tell us to subtract: $25.92-12.67$"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "",
+                "",
+                "",
+                "8",
+                ""
+              ],
+              [
+                "",
+                "2",
+                "5",
+                ".",
+                "9",
+                "12"
+              ],
+              [
+                "−",
+                "1",
+                "2",
+                ".",
+                "6",
+                "7"
+              ],
+              [
+                "",
+                "1",
+                "3",
+                ".",
+                "2",
+                "5"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Mr. Bangura has 13.25 kg pepper left."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1401",
+          "b1402",
+          "b1403",
+          "b1404",
+          "b1405"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa earns Le 65,000.00 each day. How much does she earn in 3 days?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Multiply to find the amount she earns in 3 days: $3×65,000$"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "",
+                "1",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "",
+                "6",
+                "5",
+                "0",
+                "0",
+                "0"
+              ],
+              [
+                "",
+                "",
+                "×",
+                "",
+                "",
+                "",
+                "3"
+              ],
+              [
+                "",
+                "1",
+                "9",
+                "5",
+                "0",
+                "0",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Hawa earns Le 195,000 in 3 days."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1406",
+          "b1407",
+          "b1408",
+          "b1409",
+          "b1410"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Three farmers work together on a farm. They share all of the work and all of the food equally. Today they harvested 31.2 kg of eggplant. How much will each farmer get?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. The words “share…equally” tell us to divide: $31.2÷3$"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "",
+                "1",
+                "0",
+                ".",
+                "4"
+              ],
+              [
+                "",
+                "3",
+                "3",
+                "1",
+                ".",
+                "2"
+              ],
+              [
+                "",
+                "-",
+                "3",
+                "0",
+                "",
+                "↓"
+              ],
+              [
+                "",
+                "",
+                "",
+                "1",
+                "",
+                "2"
+              ],
+              [
+                "",
+                "",
+                "-",
+                "1",
+                "",
+                "2"
+              ],
+              [
+                "",
+                "",
+                "",
+                "",
+                "",
+                "0"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Each farmer gets 10.4 kg of eggplant."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1412"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Sia has Le 36,000.00. She wants to buy new clothes for her 2 children. She will share the money equally between them. How much money will each child get for new clothes?",
+            "mode": "choice",
+            "answerKey": "Le 18,000.00",
+            "choices": [
+              {
+                "text": "Le 18,000.00",
+                "correct": true,
+                "feedback": "Yes. The words ‘share… equally’ tell us to divide by the 2 children."
+              },
+              {
+                "text": "Le 72,000.00",
+                "correct": false,
+                "feedback": "Good try. You multiplied. The words ‘share… equally’ tell us to divide."
+              },
+              {
+                "text": "Le 12,000.00",
+                "correct": false,
+                "feedback": "Good try. Sia has 2 children, so divide the money by 2, not by 3."
+              }
+            ],
+            "hint": "Sharing equally means dividing. Divide the money by the number of children.",
+            "solution": [
+              "\"Share equally\" means each one gets the same amount. To find it, divide.",
+              "Divide the money by 2 children: $36,000\\div2$.",
+              "$36\\div2=18$, so $36,000\\div2=18,000$.",
+              "Each child gets Le 18,000.00.",
+              "Check: $18,000\\times2=36,000$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1413"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Abu has a shop. He sells 3.8 kg of sugar each day. If his store is open for 6 days in a week, how much sugar does he sell in 1 week?",
+            "mode": "choice",
+            "answerKey": "22.8 kg",
+            "choices": [
+              {
+                "text": "22.8 kg",
+                "correct": true,
+                "feedback": "Yes. The word ‘each’ tells us to multiply the amount for one day by 6 days."
+              },
+              {
+                "text": "9.8 kg",
+                "correct": false,
+                "feedback": "Good try. You added 3.8 and 6. He sells 3.8 kg each day for 6 days, so multiply."
+              },
+              {
+                "text": "2.28 kg",
+                "correct": false,
+                "feedback": "Good try. Check the decimal point. The problem has 1 decimal place, so the answer needs 1 decimal place."
+              }
+            ],
+            "hint": "He sells the same amount each day, so multiply the daily amount by the number of days. Work out 38 × 6, then put back 1 decimal place.",
+            "solution": [
+              "The same amount each day for several days means multiply.",
+              "Write the sum: $3.8\\times6$.",
+              "Ignore the decimal point: $38\\times6=228$.",
+              "$3.8$ has 1 decimal place, so the answer has 1 decimal place: $228$ becomes $22.8$.",
+              "He sells 22.8 kg of sugar in 1 week. Adding ($3.8+6$) is wrong, because there are 6 days of sugar, not 6 kg more."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1414"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Juliet is 167 cm tall, and Alice is 159.5 cm tall. How much taller is Juliet than Alice?",
+            "mode": "choice",
+            "answerKey": "7.5 cm",
+            "choices": [
+              {
+                "text": "7.5 cm",
+                "correct": true,
+                "feedback": "Yes. The words ‘how much taller’ tell us to find the difference, so we subtract."
+              },
+              {
+                "text": "8.5 cm",
+                "correct": false,
+                "feedback": "Good try. Write 167 as 167.0 and line up the decimal points, then subtract carefully, borrowing where you need to."
+              },
+              {
+                "text": "326.5 cm",
+                "correct": false,
+                "feedback": "Good try. You added the heights. ‘How much taller’ means find the difference, so subtract."
+              }
+            ],
+            "hint": "'How much taller' means find the difference, so subtract. Write 167 as 167.0 and line up the decimal points.",
+            "solution": [
+              "\"How much taller\" asks for the difference between the heights. To find a difference, subtract.",
+              "Write the sum: $167-159.5$. Write 167 as $167.0$ so the decimal points line up.",
+              "Tenths: you cannot take 5 from 0. Borrow 1 from the ones. Now you have 10 tenths and 6 ones. $10-5=5$.",
+              "Ones: you cannot take 9 from 6. Borrow 1 ten. Now you have 16 ones and 5 tens. $16-9=7$.",
+              "Tens: $5-5=0$. Hundreds: $1-1=0$.",
+              "So $167.0-159.5=7.5$. Juliet is 7.5 cm taller. Check: $159.5+7.5=167$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1415"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Mustapha harvested the cassava from his farm. It took him 3 days to sell all of it. He recorded the weight of the cassava he sold each day: 21.5 kg, 30.6 kg, 9.3 kg. How much cassava did he have all together?",
+            "mode": "choice",
+            "answerKey": "61.4 kg",
+            "choices": [
+              {
+                "text": "61.4 kg",
+                "correct": true,
+                "feedback": "Yes. The words ‘all together’ tell us to add the 3 weights."
+              },
+              {
+                "text": "52.1 kg",
+                "correct": false,
+                "feedback": "Good try. You added only the first 2 days. Add the weights from all 3 days."
+              },
+              {
+                "text": "60.4 kg",
+                "correct": false,
+                "feedback": "Good try. Line up the decimal points and remember to carry when the tenths add up to more than 9."
+              }
+            ],
+            "hint": "'All together' means add. Line up the decimal points and add the three weights in columns.",
+            "solution": [
+              "\"All together\" means add all the amounts.",
+              "Write the sum: $21.5+30.6+9.3$, with the decimal points in a line.",
+              "Tenths: $5+6+3=14$. Write 4 and carry 1 to the ones.",
+              "Ones: $1+0+9+1=11$. Write 1 and carry 1 to the tens.",
+              "Tens: $2+3+1=6$.",
+              "So $21.5+30.6+9.3=61.4$. He had 61.4 kg of cassava."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1416"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "David weighed 87.4 kg. If he reduced his weight by 4.9 kg, how much does he weigh now?",
+            "mode": "choice",
+            "answerKey": "82.5 kg",
+            "choices": [
+              {
+                "text": "82.5 kg",
+                "correct": true,
+                "feedback": "Yes. The word ‘reduced’ tells us to subtract."
+              },
+              {
+                "text": "92.3 kg",
+                "correct": false,
+                "feedback": "Good try. You added. The word ‘reduced’ tells us to subtract."
+              },
+              {
+                "text": "83.5 kg",
+                "correct": false,
+                "feedback": "Good try. Line up the decimal points and remember to borrow when you subtract the tenths."
+              }
+            ],
+            "hint": "'Reduced' means his weight went down, so subtract. Line up the decimal points and borrow when you need to.",
+            "solution": [
+              "\"Reduced\" means made smaller. So subtract the weight he lost.",
+              "Write the sum: $87.4-4.9$, with the decimal points in a line.",
+              "Tenths: you cannot take 9 from 4. Borrow 1 from the 7 ones. Now you have 14 tenths and 6 ones. $14-9=5$.",
+              "Ones: $6-4=2$. Tens: $8-0=8$.",
+              "So $87.4-4.9=82.5$. David now weighs 82.5 kg.",
+              "Check: $82.5+4.9=87.4$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-035 Examples 2, 3, 4 and 5: the working tables used Symbol-font characters that do not display (U+F02D, U+F0B4, U+F0AF). They were shown as −, × and ↓ (the down arrow in the long division of Example 5 is a guess); please check against the handbook page.",
+      "PHM-07-035 Example 4: the handbook says 3 × Le 65,000 = Le 1,950,000; it should be Le 195,000. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-035",
+    "title": "Story Problems with Whole Numbers and Decimals",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve story problems with whole numbers and decimals."
+    ],
+    "teachingAids": "Story problems",
+    "preparation": "Write the story problems, in the Introduction to the New Material and Guided Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I know you have all done addition, subtraction, multiplication and division of both whole numbers and decimals. Today we will use these in story problems.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils open-ended questions: What are the words used for addition in maths?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to give their answers, and tell them any other answers. (Example answers: Sum, total, add, increase, altogether).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Repeat this question for subtraction, multiplication and division. (Answer: Subtraction (subtract, takeaway, difference, reduce, decrease) Multiplication (Multiply, ‘of’, product) division (divide, quotient, share).",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1642",
+          "b1643",
+          "b1644",
+          "b1645",
+          "b1646"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem: Abu’s height is 1.5 m. and Foday’s height is 1.3 m. What is their total height? Round your answer to the nearest metre.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What can we to do to find the total height of the boys? (Answer: We add 1.5 m. and 1.3 m.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why do you think we should add? (Answer: Because of the word total.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to solve the addition problem in their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1 pupil to come to the board and present their answer. (Answer: 2.8 m. which rounds up to 3 m.)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Their total height is 2.8 metres. We know to round up to 3 kg. because 8 is greater than 5.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these story problems on the board:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abigail sells sugar by the pound. At the beginning of the day she had 19.5 pounds of sugar, and at the end of the day 12.5 pounds remained. How much sugar did she sell?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mr. Koroma is paid le 8,000 for each hour he works. How much will he be paid if he works for 7.5 hours?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Four friends did some gold mining together. They found 3.6 grams of gold, and want to divide it evenly between themselves. How much gold will each friend get?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Read the problems on the board and say which operation we use to solve each of them. (Answer: a) Subtraction, b) Multiplication, c) Division)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: For each problem, ask pupils in the class to call out the math problem. Work through each problem with the whole class.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solutions:"
+          },
+          {
+            "kind": "do",
+            "text": "Make sure pupils give the correct units for each answer. (Answers: a) 7 pounds b) le 60,000 c) 0.9 grams)",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1647",
+          "b1648",
+          "b1649",
+          "b1650",
+          "b1651",
+          "b1652",
+          "b1653",
+          "b1654",
+          "b1655",
+          "b1656",
+          "b1657",
+          "b1658",
+          "b1659",
+          "b1660",
+          "b1661"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these 3 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Five boys in a class have equal weights of 70.5 kg. What is their total weight? Round your answer to the nearest kilogram.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The total weight of 6 tins of sardines is 540 g. What is the weight of 1 tin of sardines?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "James, Sarah and Martha went to the forest to collect fruit. James collected 10.5 kg. of mangoes, Sarah 16 kg. of guavas, and Martha 18.5 kg. of oranges. What was the total weight of the fruit they collected?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs and discuss the problems on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around the class to check for the understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their answers with the class. (Answers: a) $5×70.5 kg.=352.5 kg.→353 kg.$ b) $540 g. ÷6=90 g.$ c) $10.5+16+18.5=45 kg.$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1662",
+          "b1663",
+          "b1664",
+          "b1665",
+          "b1666",
+          "b1667",
+          "b1668",
+          "b1669"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A trader has 500 mangoes. After selling some mangoes, the number reduced to 289. How many mangoes were sold?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After recovering from illness, Mustapha tried to gain weight. For 7 weeks he was able to gain 0.4 kg. each week. How much did he gain in total? Round your answer to the nearest kilogram.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve the problems individually in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure all the pupils work in their own and help where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: 2 pupils to solve each of the problems on the board 1 at a time. (Answers: a) $500-289=211$ mangoes; b) $7×0.4 kg.=2.8 kg.→3 kg.$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare your answers with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1670",
+          "b1671",
+          "b1672",
+          "b1673",
+          "b1674",
+          "b1675",
+          "b1676",
+          "b1677"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Anyone I point at should say 1 word and the operation used for that word. (Examples: ‘Of’ is for multiplication, decrease is for subtraction, sum is for addition, quotient is for division)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework:  Assign any story problems from the question bank on the next page.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "Mary bought a carton with 25 fish inside. If the fish weighed 12.5 kg. in total, around how much did each fish weigh?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $12.5 kg. ÷25=0.5 kg.$"
+          },
+          {
+            "kind": "do",
+            "text": "Bendu uses 6.5 g. of milk powder each day. She wants to buy enough milk powder for 2 weeks. How much should she buy?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $6.5 g. ×14=91 g.$"
+          },
+          {
+            "kind": "do",
+            "text": "Musu and Albert are planting a rice farm together. They have 3 hectares of land, and Albert planted on 1.4 hectares. If Musu comes to plant on the rest, how many hectares will she plant on?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $3-1.4=1.6$hectares"
+          },
+          {
+            "kind": "do",
+            "text": "Philip has 0.8 litres of fuel in his motorbike. If he buys 1.5 more litres of fuel, how much will he have in total?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer:  $0.8+1.5=2.3$ litres"
+          }
+        ],
+        "source": [
+          "b1678",
+          "b1679",
+          "b1680",
+          "b1681",
+          "b1682",
+          "b1683",
+          "b1684",
+          "b1685",
+          "b1686",
+          "b1687",
+          "b1688",
+          "b1689"
+        ]
+      }
+    ]
+  }
+}

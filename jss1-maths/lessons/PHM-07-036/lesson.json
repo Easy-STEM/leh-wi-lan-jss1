@@ -1,0 +1,1006 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-036",
+  "code": "PHM-07-036",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 36,
+  "title": "Percentages",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-036.png",
+    "alt": "A hundred square with 30 of its 100 small squares shaded, labelled 30% and 30 over 100."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify percentages as part of 100."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What percent means",
+        "source": [
+          "b1419"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Percent means part of 100, or out of 100. For example, 30 percent means 30 out of one hundred."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Showing 30% on a square",
+        "source": [
+          "b1419",
+          "b1420"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The square below is divided into 100 small pieces. Thirty of the squares are shaded. This shows 30%."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image45.png",
+            "alt": "A square divided into 100 small squares, with 30 of them shaded."
+          },
+          {
+            "kind": "text",
+            "text": "This can also be written as a fraction: $30\\%=\\frac{30}{100}$"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1422",
+          "b1423",
+          "b1424"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A pupil scored 92 marks out of 100 on an exam. Express this as a percentage."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Percent means out of 100.",
+              "This problem tells us that 92 is out of 100, so 92 is written as a percentage: 92%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1425",
+          "b1426",
+          "b1427",
+          "b1428",
+          "b1429",
+          "b1430",
+          "b1431",
+          "b1432",
+          "b1433",
+          "b1434",
+          "b1435"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following as a percentage:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. 41 out of 100",
+              "b. $\\frac{7}{100}$",
+              "c. $\\frac{99}{100}$",
+              "d. 68 out of 100"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Each number is given out of 100. Each one can simply be expressed as a percentage:",
+            "lines": [
+              "a. 41%",
+              "b. 7%",
+              "c. 99%",
+              "d. 68%"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1436",
+          "b1437",
+          "b1438",
+          "b1439",
+          "b1440",
+          "b1441"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The diagrams below each have 100 boxes. Write the percentage of boxes that are shaded in each one:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image46.png",
+            "alt": "Diagram a: a grid of 100 boxes with some boxes shaded.",
+            "caption": "a."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image47.png",
+            "alt": "Diagram b: a grid of 100 boxes with some boxes shaded.",
+            "caption": "b."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Count the number of shaded boxes in each diagram. This number gives the percentage.",
+              "Note that each row has 10 boxes. You can count quickly by counting by 10s.",
+              "a. 23%",
+              "b. 46%"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1442",
+          "b1443",
+          "b1444"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 100 pupils enrolled in JSS1 in a certain school. Ninety-five of them passed their maths exam. What percentage of the pupils passed?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "95 out of 100 passed the test.",
+              "That is, 95% passed."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1445",
+          "b1446",
+          "b1447"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Of the 100 pupils in JSS1, 53 of them are girls. What percentage are girls?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "53 out of 100 are girls.",
+              "That is, 53% are girls."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b1448",
+          "b1449",
+          "b1450",
+          "b1451",
+          "b1452",
+          "b1453",
+          "b1454"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A newspaper seller went out with 100 newspapers to sell. He sold 62 and the rest were unsold."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. What percentage of the papers were sold?",
+              "b. What percentage of the papers were unsold?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Sixty-two out of 100 were sold. That is 62%.",
+              "b. Subtract to find the number out of 100 that were unsold: $100-62=38$.",
+              "Thirty-eight out of 100 were unsold. That is 38%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1456"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "There are 100 children in a certain village. 21 of them are under 5 years old. What percentage of the children are under 5 years old?",
+            "mode": "choice",
+            "answerKey": "21%",
+            "choices": [
+              {
+                "text": "21%",
+                "correct": true,
+                "feedback": "Yes. 21 out of 100 children are under 5 years old. That is 21%."
+              },
+              {
+                "text": "79%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage who are not under 5. The question asks about the children under 5 years old."
+              },
+              {
+                "text": "5%",
+                "correct": false,
+                "feedback": "Good try. 5 is the age, not the number of children. Count how many children out of 100 are under 5."
+              }
+            ],
+            "hint": "Percent means 'out of 100'. The total here is already 100 children, so the number of children in the group is the percentage straight away. Use the number of children, not their age.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "There are 100 children in all, so the total is already 100.",
+              "21 of the 100 children are under 5 years old.",
+              "21 out of 100 is the fraction $\\frac{21}{100}$.",
+              "A fraction out of 100 is a percentage: the top number goes in front of the % sign.",
+              "So 21% of the children are under 5 years old. (79% is the part who are not under 5.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1457"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Of the 100 children in the village, 11 of them are over 15 years old. What percentage of the children are over 15 years old?",
+            "mode": "choice",
+            "answerKey": "11%",
+            "choices": [
+              {
+                "text": "11%",
+                "correct": true,
+                "feedback": "Yes. 11 out of 100 children are over 15 years old. That is 11%."
+              },
+              {
+                "text": "89%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage who are not over 15. The question asks about the children over 15 years old."
+              },
+              {
+                "text": "15%",
+                "correct": false,
+                "feedback": "Good try. 15 is the age, not the number of children. Count how many children out of 100 are over 15."
+              }
+            ],
+            "hint": "Look at how many children are over 15, not at the age. The total is 100, so that number of children is the percentage.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "There are 100 children in all, so the total is already 100.",
+              "11 of the 100 children are over 15 years old.",
+              "11 out of 100 is the fraction $\\frac{11}{100}$.",
+              "A fraction out of 100 is a percentage: the top number goes in front of the % sign.",
+              "So 11% of the children are over 15 years old."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1458",
+          "b1459",
+          "b1460",
+          "b1461",
+          "b1462"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following as a percentage:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Express the following as a percentage: $\\frac{15}{100}$",
+            "mode": "choice",
+            "answerKey": "15%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "Yes. The number is given out of 100, so 15 out of 100 is 15%."
+              },
+              {
+                "text": "85%",
+                "correct": false,
+                "feedback": "Good try. Percent means out of 100. 15 out of 100 is written as 15%."
+              },
+              {
+                "text": "1.5%",
+                "correct": false,
+                "feedback": "Good try. The number is already out of 100, so the top number is the percentage."
+              }
+            ],
+            "hint": "Percent means 'out of 100'. When the bottom number of a fraction is 100, the top number is the percentage.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "$\\frac{15}{100}$ means 15 parts out of 100 equal parts.",
+              "The bottom number is already 100, so the top number is the percentage.",
+              "So $\\frac{15}{100}$ is 15%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Express the following as a percentage: 3 out of 100",
+            "mode": "choice",
+            "answerKey": "3%",
+            "choices": [
+              {
+                "text": "3%",
+                "correct": true,
+                "feedback": "Yes. 3 out of 100 is 3%."
+              },
+              {
+                "text": "30%",
+                "correct": false,
+                "feedback": "Good try. Percent means out of 100, so 3 out of 100 is simply 3%."
+              },
+              {
+                "text": "97%",
+                "correct": false,
+                "feedback": "Good try. That is the part that is left. 3 out of 100 is written as 3%."
+              }
+            ],
+            "hint": "Percent means 'out of 100'. When something is already out of 100, just write that number with the % sign.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "3 out of 100 means 3 parts out of 100 equal parts.",
+              "The total is already 100, so the 3 is the percentage.",
+              "So 3 out of 100 is 3%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Express the following as a percentage: $\\frac{50}{100}$",
+            "mode": "choice",
+            "answerKey": "50%",
+            "choices": [
+              {
+                "text": "50%",
+                "correct": true,
+                "feedback": "Yes. The number is given out of 100, so 50 out of 100 is 50%."
+              },
+              {
+                "text": "5%",
+                "correct": false,
+                "feedback": "Good try. The top number is 50, so the percentage is 50%."
+              },
+              {
+                "text": "2%",
+                "correct": false,
+                "feedback": "Good try. The number is already out of 100, so the top number is the percentage."
+              }
+            ],
+            "hint": "Percent means 'out of 100'. When the bottom number of a fraction is 100, the top number is the percentage.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "$\\frac{50}{100}$ means 50 parts out of 100 equal parts.",
+              "The bottom number is already 100, so the top number is the percentage.",
+              "So $\\frac{50}{100}$ is 50%. This is the same as one half."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "Express the following as a percentage: 81 out of 100",
+            "mode": "choice",
+            "answerKey": "81%",
+            "choices": [
+              {
+                "text": "81%",
+                "correct": true,
+                "feedback": "Yes. 81 out of 100 is 81%."
+              },
+              {
+                "text": "19%",
+                "correct": false,
+                "feedback": "Good try. That is the part that is left. 81 out of 100 is written as 81%."
+              },
+              {
+                "text": "8.1%",
+                "correct": false,
+                "feedback": "Good try. Percent means out of 100, so 81 out of 100 is simply 81%."
+              }
+            ],
+            "hint": "Percent means 'out of 100'. When something is already out of 100, just write that number with the % sign.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "81 out of 100 means 81 parts out of 100 equal parts.",
+              "The total is already 100, so the 81 is the percentage.",
+              "So 81 out of 100 is 81%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1463",
+          "b1464"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The diagrams below each have 100 boxes. Write the percentage of boxes that are shaded in each one:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image48.png",
+            "alt": "Diagram a: a grid of 100 boxes with the top boxes shaded.",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "Write the percentage of boxes that are shaded in diagram a.",
+            "mode": "choice",
+            "answerKey": "17%",
+            "choices": [
+              {
+                "text": "17%",
+                "correct": true,
+                "feedback": "Yes. One full row of 10 boxes plus 7 more boxes are shaded. That is 17 out of 100."
+              },
+              {
+                "text": "83%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage of boxes that are not shaded. Count the shaded boxes."
+              },
+              {
+                "text": "27%",
+                "correct": false,
+                "feedback": "Good try. The second row is not full. Count 10 for the full row, then count the shaded boxes in the second row one by one."
+              }
+            ],
+            "hint": "The grid has 100 boxes, 10 in each row. Count the full shaded rows in 10s, then count the extra shaded boxes one by one and add them on.",
+            "solution": [
+              "The diagram has 100 boxes: 10 rows with 10 boxes in each row.",
+              "Percent means 'out of 100'. The sign % stands for percent. With 100 boxes, the number of shaded boxes is the percentage.",
+              "One full row is shaded. That is 10 boxes.",
+              "The next row has 7 shaded boxes.",
+              "Add them: $10+7=17$ shaded boxes.",
+              "So 17 out of 100 boxes are shaded. That is 17%."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image49.png",
+            "alt": "Diagram b: a grid of 100 boxes with most of the top rows shaded.",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "Write the percentage of boxes that are shaded in diagram b.",
+            "mode": "choice",
+            "answerKey": "61%",
+            "choices": [
+              {
+                "text": "61%",
+                "correct": true,
+                "feedback": "Yes. Six full rows of 10 boxes plus 1 more box are shaded. That is 61 out of 100."
+              },
+              {
+                "text": "39%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage of boxes that are not shaded. Count the shaded boxes."
+              },
+              {
+                "text": "71%",
+                "correct": false,
+                "feedback": "Good try. Count the full rows again by 10s, then add the 1 extra shaded box."
+              }
+            ],
+            "hint": "The grid has 100 boxes, 10 in each row. Count the full shaded rows in 10s, then add the extra shaded boxes. Check: shaded and not shaded together make 100.",
+            "solution": [
+              "The diagram has 100 boxes: 10 rows with 10 boxes in each row.",
+              "Percent means 'out of 100'. The sign % stands for percent. With 100 boxes, the number of shaded boxes is the percentage.",
+              "Six full rows are shaded: $6\\times10=60$ boxes.",
+              "One more box is shaded in the next row.",
+              "Add them: $60+1=61$ shaded boxes.",
+              "So 61 out of 100 boxes are shaded. That is 61%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1465",
+          "b1466",
+          "b1467"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 100 people living in a certain village. 32 of them are children and the rest are adults."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5a",
+            "prompt": "What percentage of the people are children?",
+            "mode": "choice",
+            "answerKey": "32%",
+            "choices": [
+              {
+                "text": "32%",
+                "correct": true,
+                "feedback": "Yes. 32 out of 100 people are children. That is 32%."
+              },
+              {
+                "text": "68%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage of adults. The question asks about the children."
+              }
+            ],
+            "hint": "Percent means 'out of 100'. There are exactly 100 people, so the number of children is the percentage.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "There are 100 people in the village, so the total is already 100.",
+              "32 of the 100 people are children.",
+              "32 out of 100 is $\\frac{32}{100}$, and a fraction out of 100 is a percentage.",
+              "So 32% of the people are children. (68% is the adults, not the children.)"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5b",
+            "prompt": "What percentage of the people are adults?",
+            "mode": "choice",
+            "answerKey": "68%",
+            "choices": [
+              {
+                "text": "68%",
+                "correct": true,
+                "feedback": "Yes. Subtract to find the number out of 100 that are adults, then write it as a percentage."
+              },
+              {
+                "text": "32%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage of children. Subtract the children from 100 to find the adults."
+              },
+              {
+                "text": "132%",
+                "correct": false,
+                "feedback": "Good try. You added. The rest are adults, so subtract the children from 100."
+              }
+            ],
+            "hint": "Everyone who is not a child is an adult. Take the number of children away from 100 to find the adults. Then check: children and adults together make 100%.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent.",
+              "There are 100 people. 32 are children and the rest are adults.",
+              "To find the adults, take the children away from all the people: $100-32=68$.",
+              "So 68 out of 100 people are adults.",
+              "Check: $32+68=100$, so all the people are counted.",
+              "So 68% of the people are adults."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-036",
+    "title": "Percentages",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify percentages as part of 100."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the story problems, in the Guided Practice and Independent practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two fractions on the board: i. $\\frac{30}{100}$      ii.     $\\frac{5}{100}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Simplify the fractions and express as decimals.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask volunteers to come to the board to solve the problems. (Answers: i. $\\frac{30}{100}$ $=$ $\\frac{3}{10}=0.3$ ii. $\\frac{5}{100}$ $=$ $\\frac{1}{20}=0.05$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today you are going to learn about percentages.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1691",
+          "b1692",
+          "b1693",
+          "b1694",
+          "b1695"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What do we mean by ‘per cent’?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm in pairs for 1 minute.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to explain the meaning of ‘per cent’ to the class in their own words. (Example answer: Per cent means per hundred, or part of 100, or out of 100).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For example 30 per cent means 30 per hundred or 30 out of hundred.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils the diagram on the last page of this lesson. Make sure all of the pupils see it.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a square divided into 100 small pieces. Thirty of the squares are shaded. This shows 30%.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 30 per cent = 30% = $\\frac{30}{100}$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can you imagine the same large square with 50 pieces shaded? What will it look like?",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. Guide them to understand that half of the small squares would be shaded.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the percentage on the board: 50%",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write some fractions with denominator 100 on the board, for example: $\\frac{45}{100}$, $\\frac{20}{100}$, $\\frac{7}{100}$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come one at a time to write the per cent for each fraction (Answers: 45%, 20%, and 7%)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write the fraction of ‘20 out of 100’ on the board. (Answer: $\\frac{20}{100}$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to write this as a percentage. (Answer: 20%).",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Erase the board and write another question:",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "60 pupils out of 100 pupils said mathematics is their favourite class. Express this as a percentage."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil at the back of the class to read the question on the board while others sit and listen carefully.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many pupils are there in total? (Answer: 100 pupils)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many pupils like mathematics best? (Answer: 60 pupils)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What percentage of pupils like mathematics best? (Answer: 60%)",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1696",
+          "b1697",
+          "b1698",
+          "b1699",
+          "b1700",
+          "b1701",
+          "b1702",
+          "b1703",
+          "b1704",
+          "b1705",
+          "b1706",
+          "b1707",
+          "b1708",
+          "b1709",
+          "b1710",
+          "b1711",
+          "b1712",
+          "b1713",
+          "b1714",
+          "b1715",
+          "b1716"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a question on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A team lost 5 games out of 100 games. What is the percentage of the games they lost?"
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pairs to read and discuss the question for one minute, and then allow them to solve the problem.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around the class, discuss with them, and check for understanding and misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow a pupil from any pair to come to the board and write the answer.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the class to compare their answers with the answer on the board, and discuss in pairs until they arrive at a final and correct answer. (Answer: 5 games out of 100 games$=5 out of 100=\\frac{5}{100}=5\\%$)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1717",
+          "b1718",
+          "b1719",
+          "b1720",
+          "b1721",
+          "b1722",
+          "b1723",
+          "b1724"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A student scored 85 marks out of 100 on an exam. Express this as a percentage.",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There were 100 women in a meeting, but 25 of them left. What percentage of the women left the meeting?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are 100 pupils registered in a school, and 56 of them are girls. What percentage of the pupils are girls? What percentage are boys?",
+            "label": "iii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around the class and check for understanding and misconceptions. Discuss and assist where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to exchange answers with their seatmates to check and compare their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to come to the board and solve the problems while other watch carefully. (Answers: i. 85 out of 100 = 85% ii. 25 out of 100 = 25% iii. Girls: 56 out of 100 = 56% Boys: $100-56=44$ → 44 out of 100 = 44%)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1725",
+          "b1726",
+          "b1727",
+          "b1728",
+          "b1729",
+          "b1730",
+          "b1731",
+          "b1732",
+          "b1733"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "53 out 0f 100",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "75 out of 100",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call pupils one at a time to give the percentage of each. (Answers: i. 53 out of 100 $=$ 53% ii. 75 out of 100 $=$ 75%)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[PERCENTAGE DIAGRAM: 30%]"
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t1/image18.png]"
+          }
+        ],
+        "source": [
+          "b1734",
+          "b1735",
+          "b1736",
+          "b1737",
+          "b1738",
+          "b1739",
+          "b1740"
+        ]
+      }
+    ]
+  }
+}

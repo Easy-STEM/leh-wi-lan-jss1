@@ -1,0 +1,818 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-085",
+  "code": "PHL-07-085",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 85,
+  "title": "Prose",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-085.png",
+    "alt": "A dialogue in two speech bubbles: Tamba asks How many onions? and Mamie answers One small one."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read aloud with fluency.",
+      "2. Highlight important points or facts from the reading."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What prose is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Remember, **prose** is the ordinary form of written or spoken English or any other language."
+          },
+          {
+            "kind": "text",
+            "text": "It is any kind of writing that follows the regular rules of grammar and sentence structure."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading fluency",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Reading different texts helps you improve your reading fluency."
+          },
+          {
+            "kind": "text",
+            "text": "**Fluency** is the ability to read a text aloud accurately, quickly and with expression."
+          },
+          {
+            "kind": "text",
+            "text": "When you are able to read with fluency, you are able to better understand what you read."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading a dialogue",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You will practise your reading fluency by reading a dialogue."
+          },
+          {
+            "kind": "text",
+            "text": "A dialogue is a conversation between two or more people. It is common to find dialogue in a book, play or film."
+          },
+          {
+            "kind": "text",
+            "text": "When you read a dialogue, remember to read with expression. The punctuation in the dialogue will help you."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: read the dialogue",
+        "source": [
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following dialogue aloud to practise your fluency."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Tamba:",
+                "How many black-eyed beans do I need for Binch Akara?"
+              ],
+              [
+                "Mamie:",
+                "You need a pound."
+              ],
+              [
+                "Tamba:",
+                "And how many onions do I need?"
+              ],
+              [
+                "Mamie:",
+                "One small one."
+              ],
+              [
+                "Tamba:",
+                "What about salt? How much do I need?"
+              ],
+              [
+                "Mamie:",
+                "Two teaspoons."
+              ],
+              [
+                "Tamba:",
+                "Thanks! What do I have to do after that?"
+              ],
+              [
+                "Mamie:",
+                "Blend the beans with water. Strain the beans then mix with onion. Add some salt, then cook in hot oil until brown. Delicious!"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the dialogue."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the dialogue. Who knows the recipe?",
+            "mode": "choice",
+            "answerKey": "Mamie knows the recipe.",
+            "choices": [
+              {
+                "text": "Mamie",
+                "correct": true,
+                "feedback": "Yes. Mamie answers all of Tamba’s questions about the recipe."
+              },
+              {
+                "text": "Tamba",
+                "correct": false,
+                "feedback": "Good try. Tamba asks the questions. The person who knows the recipe gives the answers."
+              }
+            ],
+            "hint": "Look at who asks the questions and who gives the answers.",
+            "solution": [
+              "A dialogue is a conversation between two or more people. The name before each line tells you who is speaking.",
+              "Tamba asks how many beans and onions he needs, and how much salt.",
+              "The other speaker answers every question and tells him what to do next.",
+              "So Mamie knows the recipe."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the dialogue. Who is learning?",
+            "mode": "choice",
+            "answerKey": "Tamba is learning how to make the recipe.",
+            "choices": [
+              {
+                "text": "Tamba",
+                "correct": true,
+                "feedback": "Yes. Tamba asks the questions, so he is learning how to make the recipe."
+              },
+              {
+                "text": "Mamie",
+                "correct": false,
+                "feedback": "Good try. Mamie gives the answers, so she already knows the recipe."
+              }
+            ],
+            "hint": "The person who is learning is the one who needs help. Who asks the questions?",
+            "solution": [
+              "A dialogue is a conversation between two or more people. The name before each line tells you who is speaking.",
+              "A person who is learning asks questions to find out what to do.",
+              "Tamba asks: ‘How many black-eyed beans do I need for Binch Akara?’ and ‘What do I have to do after that?’",
+              "So Tamba is learning how to make the recipe."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the dialogue. How much salt is needed to make Binch Akara?",
+            "mode": "choice",
+            "answerKey": "Two teaspoons are needed.",
+            "choices": [
+              {
+                "text": "Two teaspoons",
+                "correct": true,
+                "feedback": "Yes. Mamie says ‘Two teaspoons.’"
+              },
+              {
+                "text": "A pound",
+                "correct": false,
+                "feedback": "Good try. A pound is for the black-eyed beans. Find the line about salt."
+              },
+              {
+                "text": "One small one",
+                "correct": false,
+                "feedback": "Good try. That is for the onions. Find the line about salt."
+              }
+            ],
+            "hint": "Find the line where Tamba asks about salt. Read the answer on the next line.",
+            "solution": [
+              "A dialogue is a conversation between two or more people. The name before each line tells you who is speaking.",
+              "Tamba asks: ‘What about salt? How much do I need?’",
+              "Mamie answers on the next line: ‘Two teaspoons.’",
+              "So two teaspoons are needed."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the dialogue. What do you mix the beans with?",
+            "mode": "choice",
+            "answerKey": "You mix the beans with onion.",
+            "choices": [
+              {
+                "text": "onion",
+                "correct": true,
+                "feedback": "Yes. Mamie says ‘Strain the beans then mix with onion.’"
+              },
+              {
+                "text": "hot oil",
+                "correct": false,
+                "feedback": "Good try. The hot oil is for cooking at the end, not for mixing. Find the word ‘mix’."
+              },
+              {
+                "text": "tomatoes",
+                "correct": false,
+                "feedback": "Good try. Tomatoes are not in this recipe. Find the word ‘mix’ in Mamie’s last line."
+              }
+            ],
+            "hint": "Read Mamie’s last line. Find the word ‘mix’ and read what comes after it.",
+            "solution": [
+              "A dialogue is a conversation between two or more people. The name before each line tells you who is speaking.",
+              "Mamie’s last line tells Tamba what to do.",
+              "She says: ‘Strain the beans then mix with onion.’",
+              "So you mix the beans with onion."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the dialogue. What colour should the mixture turn?",
+            "mode": "choice",
+            "answerKey": "The mixture should turn brown.",
+            "choices": [
+              {
+                "text": "brown",
+                "correct": true,
+                "feedback": "Yes. Mamie says to cook it in hot oil until brown."
+              },
+              {
+                "text": "black",
+                "correct": false,
+                "feedback": "Good try. Black would mean it is burnt. Read the end of Mamie’s last line."
+              },
+              {
+                "text": "white",
+                "correct": false,
+                "feedback": "Good try. Read the end of Mamie’s last line: it says what colour to cook it until."
+              }
+            ],
+            "hint": "Read the end of Mamie’s last line. How long do you cook it in hot oil?",
+            "solution": [
+              "A dialogue is a conversation between two or more people. The name before each line tells you who is speaking.",
+              "Mamie’s last line says: ‘cook in hot oil until brown.’",
+              "‘Until brown’ tells us the colour it should turn.",
+              "So the mixture should turn brown."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions about the dialogue. Do you think Tamba will prepare the meal well?",
+            "mode": "self-check",
+            "answerKey": "Answers will vary.",
+            "hint": "Think about how carefully Tamba asks his questions. Does he know what to do now? Give a reason.",
+            "solution": [
+              "This question asks what you think, so there is no single right answer.",
+              "Look at the dialogue: Tamba asks about the beans, onions and salt, and what to do after that.",
+              "Say whether you think he will prepare the meal well, and give a reason from the dialogue.",
+              "Answers will vary."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the correct word from the options provided in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Fill in the blanks with the correct word from the options provided in brackets. How ________ (much/many) milk do you want in your tea?",
+            "mode": "choice",
+            "answerKey": "much",
+            "choices": [
+              {
+                "text": "much",
+                "correct": true,
+                "feedback": "Yes. Milk is uncountable: we do not say ‘one milk, two milks’. ‘How much’ is used for uncountable nouns."
+              },
+              {
+                "text": "many",
+                "correct": false,
+                "feedback": "Good try. ‘How many’ is for countable nouns, but you cannot count milk one by one."
+              }
+            ],
+            "hint": "Can you count milk one by one? Think about which word goes with nouns you cannot count.",
+            "solution": [
+              "Read the sentence with each word in the blank, and see which one makes sense.",
+              "Here, milk is uncountable: we do not say ‘one milk, two milks’. ‘How much’ is used for uncountable nouns.",
+              "So the answer is much."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Fill in the blanks with the correct word from the options provided in brackets. Please ___________ (cut/stir) the meat into large pieces.",
+            "mode": "choice",
+            "answerKey": "cut",
+            "choices": [
+              {
+                "text": "cut",
+                "correct": true,
+                "feedback": "Yes. You cut meat into pieces with a knife. Stirring mixes food in a pot; it does not make pieces."
+              },
+              {
+                "text": "stir",
+                "correct": false,
+                "feedback": "Good try. Stirring mixes food in a pot. It does not make pieces."
+              }
+            ],
+            "hint": "Which word makes pieces of something?",
+            "solution": [
+              "Read the sentence with each word in the blank, and see which one makes sense.",
+              "Here, you cut meat into pieces with a knife. Stirring mixes food in a pot; it does not make pieces.",
+              "So the answer is cut."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Fill in the blanks with the correct word from the options provided in brackets. How _________ (much/many) bananas do you need for the dessert?",
+            "mode": "choice",
+            "answerKey": "many",
+            "choices": [
+              {
+                "text": "many",
+                "correct": true,
+                "feedback": "Yes. Bananas are countable: one banana, two bananas. ‘How many’ is used for countable nouns."
+              },
+              {
+                "text": "much",
+                "correct": false,
+                "feedback": "Good try. ‘How much’ is for uncountable nouns, but you can count bananas one by one."
+              }
+            ],
+            "hint": "Can you count bananas one by one? Think about which word goes with nouns you can count.",
+            "solution": [
+              "Read the sentence with each word in the blank, and see which one makes sense.",
+              "Here, bananas are countable: one banana, two bananas. ‘How many’ is used for countable nouns.",
+              "So the answer is many."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Fill in the blanks with the correct word from the options provided in brackets. Will you _________ (chop/blend) the flour and water together?",
+            "mode": "choice",
+            "answerKey": "blend",
+            "choices": [
+              {
+                "text": "blend",
+                "correct": true,
+                "feedback": "Yes. You blend things together to mix them smoothly. You chop solid food into pieces, and flour and water are not solid pieces."
+              },
+              {
+                "text": "chop",
+                "correct": false,
+                "feedback": "Good try. You chop solid food, like onions, into pieces. Flour and water are mixed together."
+              }
+            ],
+            "hint": "Which word means mixing things together? Look at the word ‘together’.",
+            "solution": [
+              "Read the sentence with each word in the blank, and see which one makes sense.",
+              "Here, you blend things together to mix them smoothly. You chop solid food into pieces, and flour and water are not solid pieces.",
+              "So the answer is blend."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Fill in the blanks with the correct word from the options provided in brackets. __________ (add/strain) the carrots to the stew.",
+            "mode": "choice",
+            "answerKey": "Add",
+            "choices": [
+              {
+                "text": "Add",
+                "correct": true,
+                "feedback": "Yes. You add carrots to a stew to put them in. Straining takes water out; it does not put food in."
+              },
+              {
+                "text": "Strain",
+                "correct": false,
+                "feedback": "Good try. Straining takes water out of food. The carrots are going into the stew."
+              }
+            ],
+            "hint": "Which word means putting something into the stew?",
+            "solution": [
+              "Read the sentence with each word in the blank, and see which one makes sense.",
+              "Here, you add carrots to a stew to put them in. Straining takes water out; it does not put food in.",
+              "So the answer is Add."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q6",
+            "prompt": "Fill in the blanks with the correct word from the options provided in brackets. __________(simmer/add) the stew on low heat.",
+            "mode": "choice",
+            "answerKey": "Simmer",
+            "choices": [
+              {
+                "text": "Simmer",
+                "correct": true,
+                "feedback": "Yes. You simmer a stew on low heat: you cook it gently. You add something to a stew; you do not add the stew itself."
+              },
+              {
+                "text": "Add",
+                "correct": false,
+                "feedback": "Good try. You add food to a stew. The stew itself is being cooked on low heat."
+              }
+            ],
+            "hint": "Which word means cooking gently on low heat?",
+            "solution": [
+              "Read the sentence with each word in the blank, and see which one makes sense.",
+              "Here, you simmer a stew on low heat: you cook it gently. You add something to a stew; you do not add the stew itself.",
+              "So the answer is Simmer."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-085 Activity 1: reading the dialogue aloud has nothing to check (the answer key has no Activity 1), so the step has the dialogue and no question block.",
+      "PHL-07-085 overview: the handbook says ‘able to ready with fluency’; it should be ‘read’. Corrected in Sensebod.",
+      "PHL-07-085 Activity 1: the third speaker is printed ‘Tambe:’; it should be ‘Tamba:’. Corrected in Sensebod.",
+      "PHL-07-085 Activity 2 Q6 is self-check: the key says ‘Answers will vary.’"
+    ]
+  },
+  "teacher": {
+    "code": "L-07-085",
+    "title": "Prose",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read aloud with fluency.",
+      "2. Highlight important points or facts from the reading."
+    ],
+    "teachingAids": "Word search puzzle and dialogue at the end of the lesson plan",
+    "preparation": "1. Draw the word search puzzle at the end of the lesson plan on the board.\n2. Write the dialogue at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let’s remember some of the verbs we learnt when we read recipes.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show the Word Search Puzzle on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils they have 1 minute to find 5 verbs in the puzzle. The words are written down and across in the puzzle. (Answers: blend, chop, cut, mix, add)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to read a recipe today and practise our reading fluency.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1393",
+          "b1394",
+          "b1395",
+          "b1396",
+          "b1397"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Do you like Binch Akara? Do you know how to make it?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the conversation between Tamba and Mamie on the board (found at the end of the lesson plan).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the conversation. Read slowly and clearly using correct intonation. Try to use different voices for Tamba and Mamie.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: Choose the correct word for each of the gaps.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers as a whole class. (Answers: 1. many, 2. many, 3. much, 4. blend, 5. strain, 6. mix, 7. add)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to copy the dialogue into their exercise books.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1398",
+          "b1399",
+          "b1400",
+          "b1401",
+          "b1402",
+          "b1403",
+          "b1404"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to practise the dialogue.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw arrows on the dialogue at the end of Tamba’s questions to show the correct intonation patterns (found at the end of the lesson plan).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Pupil A will read Tamba and Pupil B will read Mamie.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Practise the dialogue and pay attention to the intonation of Tamba’s questions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pupils have finished practicing the dialogue, ask pupils to change roles. Tell pupils to practise the dialogue a second time.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1405",
+          "b1406",
+          "b1407",
+          "b1408",
+          "b1409",
+          "b1410",
+          "b1411",
+          "b1412"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write a short dialogue about cooking. You can write about shopping for ingredients or how to prepare a dish. I want you to include questions in your dialogue.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to practise reading their dialogue with their partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pair to come to the front of the class and perform their dialogue.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1413",
+          "b1414",
+          "b1415",
+          "b1416",
+          "b1417"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils these questions:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Who knows how to make the Binch Akara? (Answer: Mamie)",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What kind of information does Tamba want to know? (Answer: how much of the different ingredients go into the recipe)",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "[PUZZLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "b",
+                "x",
+                "p",
+                "m",
+                "a"
+              ],
+              [
+                "l",
+                "r",
+                "t",
+                "I",
+                "d"
+              ],
+              [
+                "e",
+                "o",
+                "y",
+                "x",
+                "d"
+              ],
+              [
+                "n",
+                "c",
+                "h",
+                "o",
+                "p"
+              ],
+              [
+                "d",
+                "z",
+                "c",
+                "u",
+                "t"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "[DIALOGUE]"
+          },
+          {
+            "kind": "do",
+            "text": "Making Binch Akara"
+          },
+          {
+            "kind": "do",
+            "text": "Tamba:    How ___(1)______ (much/many) black-eyed beans do I need for Binch Akara?"
+          },
+          {
+            "kind": "do",
+            "text": "Mamie:    You need a pound."
+          },
+          {
+            "kind": "do",
+            "text": "Tamba:    And how ___(2)______ (much/many) onions do I need?"
+          },
+          {
+            "kind": "do",
+            "text": "Mamie:    1 small one."
+          },
+          {
+            "kind": "do",
+            "text": "Tamba:    What about salt? How ____(3)______ (much/many) do I need?"
+          },
+          {
+            "kind": "do",
+            "text": "Mamie:    2 teaspoonfuls."
+          },
+          {
+            "kind": "do",
+            "text": "Tamba:    Thanks! What do I have to do after that?"
+          },
+          {
+            "kind": "do",
+            "text": "Mamie:  ____(4)_____ (Blend/Add) the beans with water. ___(5)____ (Cut/Strain) the beans then ____(6)______ (add/mix) with the onion. ____(7)______ (Chop/Add) some salt"
+          },
+          {
+            "kind": "do",
+            "text": "then cook in hot oil until brown. Delicious!"
+          }
+        ],
+        "source": [
+          "b1418",
+          "b1419",
+          "b1420",
+          "b1421",
+          "b1422",
+          "b1423",
+          "b1424",
+          "b1425",
+          "b1426",
+          "b1427",
+          "b1428",
+          "b1429",
+          "b1430",
+          "b1431",
+          "b1432",
+          "b1433",
+          "b1434"
+        ]
+      }
+    ]
+  }
+}

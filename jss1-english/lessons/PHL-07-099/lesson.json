@@ -1,0 +1,567 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-099",
+  "code": "PHL-07-099",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 99,
+  "title": "Shakespearean Text (Abridged Form)",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-099.png",
+    "alt": "A family tree with the father Baptista at the top and his two daughters, the sisters Kate and Bianca, below."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read, dramatise and role play scenes from the play.",
+      "2. Discuss details of the play."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "William Shakespeare",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "William Shakespeare was a famous English writer who lived more than 400 years ago."
+          },
+          {
+            "kind": "text",
+            "text": "He wrote many poems and plays that people still enjoy today. In JSS 1 you already looked at Romeo and Juliet."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The Taming of the Shrew",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Now you are going to study another play by Shakespeare. It is about the relationship between a husband and wife."
+          },
+          {
+            "kind": "text",
+            "text": "It is called The Taming of the Shrew."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The main characters",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are five main characters in the play:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Katherine (Kate is a short name for Katherine) and Bianca (sisters)",
+              "Baptista (Kate and Bianca’s father)",
+              "Lucentio (a man who loves Bianca)",
+              "Petruchio (a man who agrees to marry Kate)"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a shrew is",
+        "source": [
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A shrew is a small animal like a mouse. It has a bad temper. It gets angry very easily."
+          },
+          {
+            "kind": "text",
+            "text": "At the beginning of the play Kate is like a shrew. She is also clever and strong."
+          },
+          {
+            "kind": "text",
+            "text": "Her husband, Petruchio, tries to tame her. This means that he tries to make her obey him. At the end of the play she does what her husband tells her."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: read aloud",
+        "source": [
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following two excerpts aloud. The first is a summary of The Taming of the Shrew."
+          },
+          {
+            "kind": "text",
+            "text": "The second is a short speech by Kate (Katherine) at the end of the play. In the speech Kate tells the other characters that it is important to obey and respect your husband."
+          },
+          {
+            "kind": "text",
+            "text": "Plot summary: The Taming of the Shrew"
+          },
+          {
+            "kind": "text",
+            "text": "In Italy a young man called Lucentio wants to marry a beautiful woman called Bianca. Her father Baptista says no one can marry her until her older, bad-tempered sister Katherine is married. Petruchio wants to marry a rich woman and does not care about her character. He agrees to marry Katherine without seeing her. Katherine does not like him, but Petruchio tells her father that she has agreed to marry him. Bianca marries Lucentio and Katherine becomes a happier woman who finally obeys her husband."
+          },
+          {
+            "kind": "text",
+            "text": "Kate’s speech in The Taming of the Shrew (Act 5, Scene 2)"
+          },
+          {
+            "kind": "text",
+            "text": "Girls, girls! Wipe those frowns off your faces and stop rolling your eyes. This disrespectful attitude toward the man who is your lord, your king, your governor spoils your beauty the way the frosts of winter spoil the land. It is bad for your reputations. It is not fitting or attractive. An angry woman is like an upset fountain—muddy, unpleasant, lacking in beauty. And in this condition, no one—however dry or thirsty he may be—will bend down to sip or touch one drop of it."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 3)",
+        "source": [
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions. Who wants to marry Bianca?",
+            "mode": "choice",
+            "answerKey": "Lucentio wants to marry Bianca.",
+            "choices": [
+              {
+                "text": "Lucentio wants to marry Bianca.",
+                "correct": true,
+                "feedback": "Yes. The summary says ‘a young man called Lucentio wants to marry a beautiful woman called Bianca’."
+              },
+              {
+                "text": "Petruchio wants to marry Bianca.",
+                "correct": false,
+                "feedback": "Good try. Petruchio agrees to marry Katherine, Bianca’s sister."
+              },
+              {
+                "text": "Baptista wants to marry Bianca.",
+                "correct": false,
+                "feedback": "Good try. Baptista is Bianca’s father."
+              }
+            ],
+            "hint": "Read the first sentence of the plot summary again.",
+            "solution": [
+              "Look in the plot summary for the person who wants to marry Bianca.",
+              "The first sentence says: ‘a young man called Lucentio wants to marry a beautiful woman called Bianca’.",
+              "So the answer is: Lucentio wants to marry Bianca."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions. Why won’t her father, Baptista, allow Bianca to marry?",
+            "mode": "self-check",
+            "answerKey": "Baptista won’t allow Bianca to marry until her older sister, Kate, is married.",
+            "hint": "Read the second sentence of the plot summary. What must happen to the older sister first?",
+            "solution": [
+              "Look in the plot summary for what Baptista says.",
+              "It says: ‘no one can marry her until her older, bad-tempered sister Katherine is married’.",
+              "Katherine is also called Kate.",
+              "So the answer is: Baptista won’t allow Bianca to marry until her older sister, Kate, is married."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions. What kind of woman does Petruchio want to marry?",
+            "mode": "self-check",
+            "answerKey": "Petruchio wants to marry a rich woman and does not care about her character.",
+            "hint": "Find the sentence in the plot summary that begins with Petruchio’s name.",
+            "solution": [
+              "Look in the plot summary for the sentence about Petruchio.",
+              "It tells us what kind of woman he wants, and what he does not care about.",
+              "So the answer is: Petruchio wants to marry a rich woman and does not care about her character."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (4 to 6)",
+        "source": [
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions. Do Petruchio and Kate meet before he agrees to marry her?",
+            "mode": "choice",
+            "answerKey": "Petruchio and Kate do not meet before he agrees to marry her.",
+            "choices": [
+              {
+                "text": "Petruchio and Kate do not meet before he agrees to marry her.",
+                "correct": true,
+                "feedback": "Yes. The summary says he agrees to marry Katherine ‘without seeing her’."
+              },
+              {
+                "text": "Petruchio and Kate meet before he agrees to marry her.",
+                "correct": false,
+                "feedback": "Good try. Read the summary again: he agrees to marry her without seeing her."
+              }
+            ],
+            "hint": "Find the sentence in the plot summary that says how Petruchio agrees to marry Katherine. Look at the last words.",
+            "solution": [
+              "Look in the plot summary for when Petruchio agrees to marry Katherine (Kate).",
+              "It says: ‘He agrees to marry Katherine without seeing her.’",
+              "Without seeing her means they have not met.",
+              "So the answer is: Petruchio and Kate do not meet before he agrees to marry her."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions. What happens to Kate in the end?",
+            "mode": "self-check",
+            "answerKey": "Kate becomes a happier woman who finally obeys her husband.",
+            "hint": "Read the last sentence of the plot summary.",
+            "solution": [
+              "Look at the end of the plot summary.",
+              "It says: ‘Katherine becomes a happier woman who finally obeys her husband.’",
+              "So the answer is: Kate becomes a happier woman who finally obeys her husband."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions. What do you think about Kate’s speech?",
+            "mode": "self-check",
+            "answerKey": "Answers will vary.",
+            "hint": "Read Kate’s speech again. Do you agree with what she says? Give one reason from the speech.",
+            "solution": [
+              "This question asks for your own opinion, so there is no single right answer.",
+              "Read the speech again: Kate says it is important to obey and respect your husband.",
+              "Decide if you agree or disagree, and give a reason. Write it as one or two full sentences.",
+              "Answers will vary: your answer is your own opinion."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-099 Activity 1 (read the two excerpts aloud) has no answer key, so it has no question block.",
+      "PHL-07-099 overview: the handbook spells the name ‘Pertruchio’ (the printed handbook, page 94, has the same slip); it should be ‘Petruchio’. Corrected in Sensebod.",
+      "PHL-07-099 overview: ‘In JSS 1 you already looked at Romeo and Juliet’, but this is the JSS 1 handbook (printed: ‘In JSS 1 you have already looked at’). Kept as in the Word file.",
+      "PHL-07-099 overview: ‘There are five main characters’ but the list names them in four lines (Katherine and Bianca share one line). Kept as printed.",
+      "PHL-07-099 overview: the Word file says ‘study another play by Shakespeare’; the printed handbook says ‘study a Shakespeare play’. Kept as in the Word file.",
+      "PHL-07-099 plot summary: ‘He agrees to marry Katherine without seeing her’ is a fair summary of the play: Petruchio decides to marry her and agrees the dowry with Baptista before he first meets her. Kept as printed."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-099",
+    "title": "Shakespearean Text (Abridged Form)",
+    "theme": "Reading, Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read, dramatise and role play scenes from the play.",
+      "2. Discuss details of the play."
+    ],
+    "teachingAids": "1. Plot summary at the end of the lesson plan\n2. Kate’s speech at the end of the lesson plan",
+    "preparation": "1. Read the plot summary at the end of the lesson plan.\n2. Read Kate’s speech at the end of the lesson plan.\n3. Write Kate’s speech at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to look at another play by Shakespeare. It is about the relationship between a husband and a wife.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: husband/wife. Ask: What is a good husband? How does he behave? What does he do? What is a good wife? How does she behave? What does she do?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share their opinions.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1967",
+          "b1968",
+          "b1969",
+          "b1970"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw 5 stick people on the board: Kate and Bianca (sisters), Baptista (Kate and Bianca’s father), Lucentio (a man who loves Bianca), Petruchio (who agrees to marry Kate).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use the stick figures to introduce the characters.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the title of the play on the board: The Taming of the Shrew. Tell pupil that a shrew is a small animal like a mouse. It has a bad temper. This means that it gets angry very easily. At the beginning of the play Kate is like a shrew. She is also clever and strong. Her husband, Petruchio, tries to tame her. This means that he tries to make her obey him. At the end of the play she does what her husband tells her.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read pupils the plot summary (found at the end of the lesson).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think of this story? Does it remind you of anything you have seen or read before? Listen to pupils’ answers.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1971",
+          "b1972",
+          "b1973",
+          "b1974",
+          "b1975",
+          "b1976"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We are going to read an extract from The Taming of the Shrew. It’s a short speech by Kate from the end of the play. In the speech Kate tells the other characters that it is important to obey and respect your husband.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Before we read, let’s look at some of the descriptions from Kate’s speech.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "An angry woman is like a dirty fountain. If you are angry no one will want you. If you are angry no one will marry you.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Your husband is like a king.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When you are angry, you do not look beautiful.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do not frown or make ugly faces.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to read these sentences. If they do not understand the sentences, discuss the meaning as a class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Listen while I read. I want you to put these sentences in the correct order.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the Kate’s speech, slowly and clearly with expression.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their order in pairs. Read the speech again if necessary.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the order with the class. (Answers: d, e, c, a)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1977",
+          "b1978",
+          "b1979",
+          "b1980",
+          "b1981",
+          "b1982",
+          "b1983",
+          "b1984",
+          "b1985",
+          "b1986",
+          "b1987",
+          "b1988",
+          "b1989"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you to copy Kate’s speech into your exercise books. Then read the speech silently. Make sure you understand the main ideas.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils have finished reading the text silently, ask them to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Practise reading Kate’s speech to your partner. She is very passionate so remember to make your voice sound passionate and excited.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to practise reading in pairs.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1990",
+          "b1991",
+          "b1992",
+          "b1993",
+          "b1994"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: At the end of the play Kate does everything her husband tells her to do. Should a woman do everything that her husband says? Why? Why not?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share their ideas with the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Plot summary: The Taming of the Shrew by Shakespeare"
+          },
+          {
+            "kind": "do",
+            "text": "In Italy a young man called Lucentio wants to marry a beautiful woman called Bianca. Her father Baptista says no one can marry her until her older, bad-tempered sister Katherine is married. Petruchio wants to marry a rich woman and does not care about her character. He agrees to marry Katherine without seeing her. Katherine does not like him but Petruchio tells her father that she has agreed to marry him. Bianca marries Lucentio and Katherine becomes a happier woman who finally obeys her husband."
+          },
+          {
+            "kind": "do",
+            "text": "[SPEECH]"
+          },
+          {
+            "kind": "do",
+            "text": "Kate’s speech:"
+          },
+          {
+            "kind": "do",
+            "text": "Girls, girls! Wipe those frowns off your faces and stop rolling your eyes. This disrespectful attitude toward the man who is your lord, your king, your governor spoils your beauty the way the frosts of winter spoil the land. It is bad for your reputations. It is not fitting or attractive. An angry woman is like an upset fountain—muddy, unpleasant, lacking in beauty. And in this condition, no one—however dry or thirsty he may be—will bend down to sip or touch one drop of it."
+          },
+          {
+            "kind": "do",
+            "text": "(Modern English version)"
+          }
+        ],
+        "source": [
+          "b1995",
+          "b1996",
+          "b1997",
+          "b1998",
+          "b1999",
+          "b2000",
+          "b2001",
+          "b2002",
+          "b2003",
+          "b2004"
+        ]
+      }
+    ]
+  }
+}

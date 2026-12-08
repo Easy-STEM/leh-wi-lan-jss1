@@ -1,0 +1,819 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-089",
+  "code": "PHM-07-089",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 89,
+  "title": "Problem Solving with Volume",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-089.png",
+    "alt": "A flat cuboid 10 cm long and 4 cm wide with volume 60 cm³ and unknown height, worked out as h = 60 ÷ 40 = 1.5 cm."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve multi-step problems involving length, area and volume measurements."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Multi-step volume problems",
+        "source": [
+          "b1881"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will use information from previous lessons to solve problems on volume."
+          },
+          {
+            "kind": "text",
+            "text": "These will be multi-step problems involving measurements of length, area and volume."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Cross-section times height",
+        "source": [
+          "b1882",
+          "b1883",
+          "b1884"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember from Lesson 86 that the volume of a shape is the area of one of its cross-section times its height."
+          },
+          {
+            "kind": "text",
+            "text": "The area of any of its faces can be taken as the cross-section. The cross-section of the rectangular prism shown is $A=l×w$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image115.png",
+            "alt": "A rectangular prism with the top face as the cross-section A (cm2) and height h (cm), labelled V (cm3) = A×h"
+          },
+          {
+            "kind": "text",
+            "text": "To calculate the volume of the rectangular solid, multiply the cross-section by its height: $V = l×w×h$. This can also be written as $V = A×h$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Any face can be used",
+        "source": [
+          "b1885",
+          "b1886"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Any face can be taken as the cross-section, but take the correct height for that cross-section."
+          },
+          {
+            "kind": "text",
+            "text": "For example, we can take the front face as the cross-section, and the height will be as shown:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image116.png",
+            "alt": "The same prism with the front face as the cross-section A (cm2) and the height h (cm) measured from front to back, labelled V (cm3) = A×h"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two more formulae",
+        "source": [
+          "b1887",
+          "b1888",
+          "b1889"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "From the formula $V = A×h$, we can get 2 more formulae."
+          },
+          {
+            "kind": "text",
+            "text": "If the volume and the height are given, then we can find the area of the cross-section of the prism. It will be the volume divided by the height: $A=\\frac{V}{h}$."
+          },
+          {
+            "kind": "text",
+            "text": "If the volume and area of a cross-section are given, we can find the height of the prism. It will be volume divided by area: $h=\\frac{V}{A}$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1891",
+          "b1892",
+          "b1893",
+          "b1894",
+          "b1895",
+          "b1896"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A box has a base with an area of 25 $cm^{2}$. Calculate the volume of the box if it is 8 cm deep."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image117.png",
+            "alt": "A box with base area 25 cm2 and depth 8 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "We are given the area of a cross-section and the height of the box. Use the formula $V = A×h$ to find the volume:",
+            "lines": [
+              "$V$ $=$ $A×h$ Formula",
+              "$=$ $25 cm^{2}×8 cm$ Substitute values",
+              "$=$ $200 cm^{3}$ Multiply",
+              "The volume of the box is $200 cm^{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1897",
+          "b1898",
+          "b1899",
+          "b1900",
+          "b1901",
+          "b1902"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The volume of a rectangular box is 500 cm3. The height of the box is 20 cm. What is the area of the top of the box?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image118.png",
+            "alt": "A rectangular box with height 20 cm, V = 500 cm3 and the area of the top marked A = ?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "We are given volume and height. Use the formula $A=\\frac{V}{h}$ to find area:",
+            "lines": [
+              "$A$ $=$ $\\frac{V}{h}$ Formula",
+              "$=$ $\\frac{500 cm^{3}}{20 cm}$ Substitute values",
+              "$=$ $25 cm^{2}$ Divide",
+              "Remember that area is always given in units squared. The answer is $25 cm^{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1903",
+          "b1904",
+          "b1905",
+          "b1906",
+          "b1907"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The volume of a cuboid is 60 cm3. Its length is 10 cm and its breadth is 4 cm. Find its height."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image119.png",
+            "alt": "A cuboid with length 10 cm, breadth 4 cm, V = 60 cm3 and the height marked h = ?"
+          },
+          {
+            "kind": "text",
+            "text": "Remember that length and breadth give the area of one side. If we find the area of that side, we can use the formula $h=\\frac{V}{A}$ to find the height."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3: the working",
+        "source": [
+          "b1908",
+          "b1909",
+          "b1910",
+          "b1911",
+          "b1912"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "Step 1. Find the area of the cross-section:",
+            "lines": [
+              "A $=$ $lw$ Formula",
+              "$=$ $10×4$ Substitute values",
+              "$=$ $40$ cm2 Multiply"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Find the height:",
+            "lines": [
+              "$h$ $=$ $\\frac{V}{A}$ Formula",
+              "$=$ $\\frac{60 cm^{3}}{40 cm^{2}}$ Substitute values",
+              "$=$ $\\frac{3}{2} cm$ Divide",
+              "$=$ $1.5 cm$",
+              "The height of the cuboid is 1.5 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1914"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "The top of a wooden box has an area of 35 $cm^{2}$. Calculate the volume of the box if it is 20 cm deep.",
+            "mode": "choice",
+            "answerKey": "V = 700 cm3",
+            "choices": [
+              {
+                "text": "V = 700 cm3",
+                "correct": true,
+                "feedback": "Yes. Use $V = A×h$: $35×20=700$."
+              },
+              {
+                "text": "V = 55 cm3",
+                "correct": false,
+                "feedback": "Good try. You added: $35+20=55$. Use $V = A×h$ and multiply."
+              },
+              {
+                "text": "V = 1.75 cm3",
+                "correct": false,
+                "feedback": "Good try. You divided: $35÷20=1.75$. To find volume, multiply the area by the height."
+              }
+            ],
+            "hint": "The top of the box is its cross-section, and how deep it is is its height. Use $V=A×h$.",
+            "solution": [
+              "The volume of a box is the area of its cross-section times its height: $V=A×h$.",
+              "The top of the box is the cross-section, so $A=35$ $cm^{2}$.",
+              "The box is 20 cm deep, so the height is $h=20$ cm.",
+              "Multiply: $35×20=700$.",
+              "The answer is V = 700 cm3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1915"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The volume of a rectangular box is 250 $cm^{3}$. The height of the box is 10 cm. What is the area of the top of the box?",
+            "mode": "choice",
+            "answerKey": "A = 25 cm2",
+            "choices": [
+              {
+                "text": "A = 25 cm2",
+                "correct": true,
+                "feedback": "Yes. Use $A=\\frac{V}{h}$: $250÷10=25$."
+              },
+              {
+                "text": "A = 2,500 cm2",
+                "correct": false,
+                "feedback": "Good try. You multiplied: $250×10=2,500$. To find area, divide the volume by the height."
+              },
+              {
+                "text": "A = 240 cm2",
+                "correct": false,
+                "feedback": "Good try. You subtracted: $250-10=240$. Use $A=\\frac{V}{h}$."
+              }
+            ],
+            "hint": "Since $V=A×h$, you can find the area by dividing: $A=\\frac{V}{h}$. Check your answer by multiplying it by the height.",
+            "solution": [
+              "The volume of a box is $V=A×h$, where $A$ is the area of the top (cross-section).",
+              "To find $A$, do the opposite of multiplying by $h$: divide. So $A=\\frac{V}{h}$.",
+              "Here $V=250$ $cm^{3}$ and $h=10$ cm.",
+              "Divide: $250÷10=25$.",
+              "Check: $25×10=250$. This is correct.",
+              "The answer is A = 25 cm2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1916"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "The volume of a rectangular box is 420 $cm^{3}$. The height of the box is 80 cm. What is the area of the cross-section of the box? Give your answer to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "A = 5.3 cm2",
+            "choices": [
+              {
+                "text": "A = 5.3 cm2",
+                "correct": true,
+                "feedback": "Yes. Use $A=\\frac{V}{h}$: $420÷80=5.25$, which is 5.3 to 1 decimal place."
+              },
+              {
+                "text": "A = 5.2 cm2",
+                "correct": false,
+                "feedback": "Good try. $420÷80=5.25$. When the next digit is 5, round up: 5.3."
+              },
+              {
+                "text": "A = 33,600 cm2",
+                "correct": false,
+                "feedback": "Good try. You multiplied: $420×80=33,600$. To find area, divide the volume by the height."
+              }
+            ],
+            "hint": "Use $A=\\frac{V}{h}$ and divide the volume by the height. The answer will have a decimal part, so round it at the end.",
+            "solution": [
+              "The volume is $V=A×h$. To find the area, divide: $A=\\frac{V}{h}$.",
+              "Here $V=420$ $cm^{3}$ and $h=80$ cm.",
+              "Divide: $420÷80=5.25$.",
+              "To round to 1 decimal place, look at the second decimal digit. In 5.25 it is 5. When it is 5 or more, round up.",
+              "5.25 rounds up to 5.3. The answer is A = 5.3 cm2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1917"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "The volume of a cuboid is 520 $cm^{3}$. If the area of its cross-section is 20 cm2, what is the height of the cuboid?",
+            "mode": "choice",
+            "answerKey": "h = 26 cm",
+            "choices": [
+              {
+                "text": "h = 26 cm",
+                "correct": true,
+                "feedback": "Yes. Use $h=\\frac{V}{A}$: $520÷20=26$."
+              },
+              {
+                "text": "h = 10,400 cm",
+                "correct": false,
+                "feedback": "Good try. You multiplied: $520×20=10,400$. To find height, divide the volume by the area."
+              },
+              {
+                "text": "h = 500 cm",
+                "correct": false,
+                "feedback": "Good try. You subtracted: $520-20=500$. Use $h=\\frac{V}{A}$."
+              }
+            ],
+            "hint": "Since $V=A×h$, you can find the height by dividing: $h=\\frac{V}{A}$. You can cancel a 0 from each number before you divide.",
+            "solution": [
+              "The volume is $V=A×h$. To find the height, divide: $h=\\frac{V}{A}$.",
+              "Here $V=520$ $cm^{3}$ and $A=20$ $cm^{2}$.",
+              "Divide: $520÷20=26$.",
+              "Check: $26×20=520$. This is correct.",
+              "The answer is h = 26 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1918"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "The volume of a cuboid is 400 cm3. Its length is 10 cm and its width is 8 cm. Find its height.",
+            "mode": "choice",
+            "answerKey": "h = 5 cm",
+            "choices": [
+              {
+                "text": "h = 5 cm",
+                "correct": true,
+                "feedback": "Yes. First find the area: $10×8=80$ cm2. Then $h=\\frac{V}{A}$: $400÷80=5$."
+              },
+              {
+                "text": "h = 40 cm",
+                "correct": false,
+                "feedback": "Good try. You divided by the length only: $400÷10=40$. First find the area of the cross-section: length × width."
+              },
+              {
+                "text": "h = 80 cm",
+                "correct": false,
+                "feedback": "Good try. 80 cm2 is the area of the cross-section. Now divide the volume by it to find the height."
+              }
+            ],
+            "hint": "First find the area of the cross-section from the length and width. Then divide the volume by that area to get the height.",
+            "solution": [
+              "The volume of a cuboid is $V=l×w×h$, which is the same as $V=A×h$ with $A=l×w$.",
+              "Find the area of the cross-section: $A=10×8=80$ $cm^{2}$.",
+              "To find the height, divide: $h=\\frac{V}{A}$.",
+              "Divide: $400÷80=5$.",
+              "Check: $10×8×5=400$. This is correct.",
+              "The answer is h = 5 cm."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-089 Example 1: the handbook says \"an area if 25 cm2\"; it should be \"an area of 25 cm2\". Corrected in the interactive lesson.",
+      "PHM-07-089 Example 2: the handbook says the volume is \"500 cm2\"; it should be 500 cm3 (a volume is in units cubed, and the working uses $500 cm^{3}$). Corrected in the interactive lesson.",
+      "PHM-07-089 Example 3: the handbook says to use $A=\\frac{V}{h}$ to find the height; it should be $h=\\frac{V}{A}$, as its own working uses. Corrected in the interactive lesson.",
+      "PHM-07-089 Example 3: the handbook writes $\\frac{60 cm^{3}}{40 cm}$; it should be $\\frac{60 cm^{3}}{40 cm^{2}}$, since the area from Step 1 is 40 cm2. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-089",
+    "title": "Problem Solving with Volumes",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the Lesson pupils will be able to solve multi-step problems involving length, area and volume measurements."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board: A cuboid has length 5 m, width 2 m, and height 3 m. What is its volume?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the volume of the cuboid in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to call out their answers and explain. (Answer: $V=5×2×3=30 m^{3}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today our lesson is to solve multi-step problems involving length, area and volume.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2283",
+          "b2284",
+          "b2285",
+          "b2286",
+          "b2287"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state formula for finding the volume of cuboid.        ($V= l×w×h)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the formula for finding the volume of a cube.   ($V= l^{3})$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In finding the volume of any shape it is the cross-sectional area multiply by the height. We can use this information to solve problems.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the area of one face and the height are given, the volume is the area multiplied by the height.   $Volume = Area × Height$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the diagram on the board to help pupils understand:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the volume and the height are given, then we can find the area of the top or the bottom of the prism. It will be the volume divided by the height.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $A=\\frac{V}{h}$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a problem on the board:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The volume of a rectangular box is 330 cubic feet. The height of the box is 3 feet. What is the area of the top of the box?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the known values in the question given. (Answer: $V = 330 ft^{3}$ and $h = 3 ft$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to substitute these values in the equation from step 6, and guide them through the solution:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$A=\\frac{V}{h}$      ← state the formula"
+          },
+          {
+            "kind": "do",
+            "text": "$A= \\frac{330 ft^{3}}{3 ft}$    ← substitute the values"
+          },
+          {
+            "kind": "do",
+            "text": "$A= 110 ft^{2}$    ← divide and solve"
+          },
+          {
+            "kind": "draw",
+            "text": "Draw and label the rectangular prism below. Write the question on the board.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the unknown edge $l$ of the cuboid below?"
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image29.png][img:plan-t2/image33.png]"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the known values on the diagram.    ($v=4500cm^{3}$and $A=150cm^{2}$)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the unknown side?    ( Answer: length)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the formula and substitute the values.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$Length=\\frac{volume}{Area of the shaded face}$    ← State the formula"
+          },
+          {
+            "kind": "do",
+            "text": "$L=\\frac{4500}{150} cm$      ← Substitute the values"
+          },
+          {
+            "kind": "do",
+            "text": "$L=30 cm$      ← Divide and solve"
+          }
+        ],
+        "source": [
+          "b2288",
+          "b2289",
+          "b2290",
+          "b2291",
+          "b2292",
+          "b2293",
+          "b2294",
+          "b2295",
+          "b2296",
+          "b2297",
+          "b2298",
+          "b2299",
+          "b2300",
+          "b2301",
+          "b2302",
+          "b2303",
+          "b2304",
+          "b2305",
+          "b2306",
+          "b2307",
+          "b2308",
+          "b2309",
+          "b2310",
+          "b2311"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw and label the rectangular prism below. Write the question on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the unknown length of the cuboid below?"
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image29.png][img:plan-t2/image33.png]"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problem",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around, check on pupils as they are working and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one or two pupils to write the correct answer on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $l=\\frac{V}{A}=\\frac{600}{50}=12cm$)"
+          }
+        ],
+        "source": [
+          "b2312",
+          "b2313",
+          "b2314",
+          "b2315",
+          "b2316",
+          "b2317",
+          "b2318",
+          "b2319"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two problems on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A box has a base with area 81 $cm^{2}$. Calculate the volume of the box if it is 10 cm deep.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A wooden cupboard is 10cm high. The volume of wood used to make the cupboard is $1000 cm^{3}.$  Calculate the area of the base of the wooden cupboard.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to do the work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around and check how they solve the problems and clear any misconceptions. Encourage them to draw a diagram for each story problem",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one or two pupils to write the correct answers on the board.               (Answers:$(a) V=A×h=81×10=810cm^{3} (b) A=\\frac{v}{l}=\\frac{1000}{10}=100cm^{2}$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2320",
+          "b2321",
+          "b2322",
+          "b2323",
+          "b2324",
+          "b2325",
+          "b2326",
+          "b2327"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A room is 3m high and has a volume of$60m^{3}$. Calculate the area of the floor of the room."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to say the answer verbally before you leave the class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board.  (Answer:$A=\\frac{V}{H}=\\frac{60}{3}=20m^{2})$.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2328",
+          "b2329",
+          "b2330",
+          "b2331",
+          "b2332",
+          "b2333"
+        ]
+      }
+    ]
+  }
+}

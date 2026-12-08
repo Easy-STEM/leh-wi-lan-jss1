@@ -1,0 +1,528 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-123",
+  "code": "PHM-07-123",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 123,
+  "title": "Plotting Points in the First Quadrant of the Cartesian Plane",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-123.png",
+    "alt": "A first-quadrant grid showing how to plot (4, 3): an arrow moves 4 right from the origin, then an arrow moves 3 up to the point."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to plot given points in the first quadrant of the Cartesian plane."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "From coordinates to points",
+        "source": [
+          "b692"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you wrote the coordinates for points that were plotted on the Cartesian plane."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will plot points in the first quadrant using coordinates."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Which way to move",
+        "source": [
+          "b693"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that a set of coordinates is an ordered pair $(x, y)$. The x-value tells you how far to move along the x-axis, and the y-value tells you how far to move along the y-axis."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "If the x-value is positive, move to the right.",
+              "If the x-value is negative, move to the left.",
+              "If the y-value is positive, move up.",
+              "If the y-value is negative, move down."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Steps to plot a point",
+        "source": [
+          "b694",
+          "b695",
+          "b696",
+          "b697",
+          "b698"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Follow these steps to plot any point:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Start at the origin $(0, 0);$",
+              "Move along the $x$-axis $x$ units from the origin, stop;",
+              "Move $y$ units parallel to the $y$-axis to the required point;",
+              "Mark the point and write it as the ordered pair, $(x, y)$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b700",
+          "b701",
+          "b702",
+          "b703",
+          "b704",
+          "b705",
+          "b706"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Plot each of the given points on the Cartesian plane below: a. (1, 1), b. (5, 2), c. (6, 3), d. (0, 5)"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image11.png",
+            "alt": "An empty Cartesian plane with a grid"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "For each point, start at the origin.",
+              "Move in the x-direction the given number of units, then move in the y-direction the given number of units.",
+              "Label each point with its coordinates.",
+              "The answers are given below:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image12.png",
+            "alt": "The Cartesian plane with the points (1, 1), (5, 2), (6, 3) and (0, 5) plotted and labelled",
+            "caption": "The answers"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b707",
+          "b708",
+          "b709",
+          "b710",
+          "b711",
+          "b712"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a Cartesian plane and plot the point (4, 7)."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To draw your Cartesian plane, you do not need to draw the grid. You can draw only the 2 axes.",
+              "Make sure the tick marks on your axes are all the same distance apart.",
+              "Use a ruler or any type of straight edge (for example, the side of a book) to locate the point.",
+              "Put your ruler at 4 on the x-axis, and draw a vertical line.",
+              "Put your ruler at 7 on the y-axis and draw a horizontal line.",
+              "Label the point with its coordinates, (4, 7)."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image13.png",
+            "alt": "Two axes with the point (4, 7) plotted where a vertical line from 4 and a horizontal line from 7 meet"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b714",
+          "b715",
+          "b716"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image11.png",
+            "alt": "An empty Cartesian plane with a grid"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Plot each of the given points on the Cartesian plane above: a. (1, 4), b. (3, 3), c. (5, 1), d. (2, 7)",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image3.png]",
+            "answerPictures": [
+              "answers-t3/image3.png"
+            ],
+            "hint": "Always start at the origin. Move along the x-axis first by the first number, then go up by the second number.",
+            "solution": [
+              "A point $(x, y)$ is found by starting at the origin $(0, 0)$. The first number says how far to move right. The second says how far to move up.",
+              "For a. $(1, 4)$: start at the origin, move 1 unit right, then 4 units up. Mark a dot and write its label.",
+              "For b. $(3, 3)$: start at the origin, move 3 units right, then 3 units up. Mark a dot and write its label.",
+              "For c. $(5, 1)$: start at the origin, move 5 units right, then 1 unit up. Mark a dot and write its label.",
+              "For d. $(2, 7)$: start at the origin, move 2 units right, then 7 units up. Mark a dot and write its label.",
+              "Check each dot: read down to the x-axis and across to the y-axis, and see that you get the same pair.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b717"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw a Cartesian plane and plot the points (1, 4) and (4, 0).",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image4.png]",
+            "answerPictures": [
+              "answers-t3/image4.png"
+            ],
+            "hint": "Number both axes first. For each point, go across by the first number and up by the second. If a number is 0, you do not move that way.",
+            "solution": [
+              "Draw the x-axis across and the y-axis up and down, crossing at the origin $(0, 0)$. Number each axis with equal spaces, at least up to 4.",
+              "A point $(x, y)$ means: move $x$ units right from the origin, then $y$ units up.",
+              "For $(1, 4)$: start at the origin, move 1 unit right, then 4 units up. Mark a dot and write its label.",
+              "For $(4, 0)$: start at the origin, move 4 units right, do not move up or down, because $y$ is 0. Mark a dot and write its label.",
+              "The point $(4, 0)$ lies on the x-axis, because its y value is 0.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b718"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Draw a Cartesian plane and plot the point (7, 7).",
+            "mode": "self-check",
+            "answerKey": "See below: [img:answers-t3/image5.png]",
+            "answerPictures": [
+              "answers-t3/image5.png"
+            ],
+            "hint": "Make sure each axis goes up to at least 7. Then count across from the origin and up, using the same number both times.",
+            "solution": [
+              "Draw the x-axis across and the y-axis up and down, crossing at the origin $(0, 0)$. Number each axis with equal spaces from 0 to at least 7.",
+              "A point $(x, y)$ means: move $x$ units right from the origin, then $y$ units up.",
+              "For $(7, 7)$: start at the origin, move 7 units right, then 7 units up. Mark a dot and write its label.",
+              "Check: the dot should be in line with 7 on the x-axis and with 7 on the y-axis.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-123 Practice 1-3: the answer key answers are pictures, so each answerKey is copied as \"See below:\" followed by the picture as [img:answers-t3/...]. The app must show that picture when the answer is revealed."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-123",
+    "title": "Plotting Points in the First Quadrant of the Cartesian Plane",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to plot given points in the first quadrant of the Cartesian plane."
+    ],
+    "teachingAids": "Rulers",
+    "preparation": "1. Find enough rulers for each pair to use.\n2. Write the instructions, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board: Draw the Cartesian plane. Label the axes and each of the four quadrants.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 2 min to draw the Cartesian plane in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the Cartesian plane on the board while they are working and ask them to check their work.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to plot given points in the first quadrant of the Cartesian plane.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b975",
+          "b976",
+          "b977",
+          "b978",
+          "b979"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Erase the quadrant labels from the Cartesian plane on the board. You will use it to plot points.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: A(2, 3), B(3, 1), C(4, 2)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are the coordinates for 3 points: A, B, and C. The letter before the bracket is the name of the point.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that the first quadrant contains only positive values for x and y.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let us plot point A first.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the x-value of point A? (Answer: 2)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the y-value of point A? (Answer: 3)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils how to count 2 spaces in the positive direction along the x-axis and 3 spaces in the positive direction along the y-axis.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find a point on the plane, make a vertical line from the x-value and a horizontal line from the y-value. These two lines intersect at the given point.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use a ruler or any type of straight edge (for example, the side of a book or a straight piece of wood) to locate point A: Put your ruler at 2 on the x-axis, and draw a vertical line. Put your ruler at 3 on the y-axis and draw a horizontal line. Mark the point of intersection.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the point of intersection A.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Continue with the same process for point B (3, 1) and C (4, 2).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can use the same steps to plot any given points on the Cartesian plane.",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b980",
+          "b981",
+          "b982",
+          "b983",
+          "b984",
+          "b985",
+          "b986",
+          "b987",
+          "b988",
+          "b989",
+          "b990",
+          "b991",
+          "b992",
+          "b993"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw the Cartesian plane with axes from -4 to +4. Use it to plot the following points: M (1,2) and N (3,4).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around, check for pupils understanding of the concept, clear any misconceptions. Make sure pupils are using a ruler or any other straight edge (for example, the side of a book or a piece of paper) to draw the lines.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pairs to each plot one of the two points. You can use the coordinate plan already on the board to save time. Answer →",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b994",
+          "b995",
+          "b996",
+          "b997",
+          "b998"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a Cartesian plane with axes from -5 to +5.",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use it to plot the points: Q (2,5), R (4, 3) and S (5,1).",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and draw the Cartesian plane.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call 3 pupils one at a time to plot each point. (Answer: See the Cartesian plane below)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b999",
+          "b1000",
+          "b1001",
+          "b1002",
+          "b1003",
+          "b1004",
+          "b1005",
+          "b1006"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain in his/her own words the steps in plotting a point (for example, (4,5)). (Example answer: Put a ruler at 4 on the positive x-axis, move up to meet the positive 5 on the y-axis. Mark the point of intersection.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process for additional points in the first quadrant if time allows.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1007",
+          "b1008",
+          "b1009"
+        ]
+      }
+    ]
+  }
+}

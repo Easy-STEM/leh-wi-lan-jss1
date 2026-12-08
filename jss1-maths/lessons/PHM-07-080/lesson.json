@@ -1,0 +1,902 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-080",
+  "code": "PHM-07-080",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 80,
+  "title": "Area Story Problems",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-080.png",
+    "alt": "A football field 120 m long and 80 m wide, with 120 × 80 giving an area of 9,600 m²."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems involving the area of plane shapes."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Area story problems",
+        "source": [
+          "b1515"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve area story problems."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that area is the space inside a shape."
+          },
+          {
+            "kind": "text",
+            "text": "You will also apply area formulae to find the space inside real-life objects, and use maths skills that you learned from other lessons to solve problems involving area."
+          },
+          {
+            "kind": "text",
+            "text": "For example, you may be asked to convert units or use ratio."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Draw a diagram first",
+        "source": [
+          "b1516"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "It can be helpful to draw a diagram before solving story problems."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1518",
+          "b1519",
+          "b1520",
+          "b1521",
+          "b1522",
+          "b1523"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The area of a square is 49 m2. Find the length of its side."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image80.png",
+            "alt": "A square with area 49 m2 and sides labelled l"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Recall that the area formula for a square is $A=l ×l=l^{2}$.",
+              "In this case, the area is 49 m2, so we have $l^{2}=49$ m2.",
+              "You can use the multiplication table or recall perfect squares to identify that $7^{2}=49$.",
+              "The length of each side of the square is 7 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1524",
+          "b1525",
+          "b1526",
+          "b1527",
+          "b1528"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Bright Secondary School has a football field that measures $120$ metres on one side and $80$ metres on the other side."
+          },
+          {
+            "kind": "text",
+            "text": "A gardener is hired to plant carpet grass on the field, and he needs to know the area of the field. Calculate the area."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. First, draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image81.png",
+            "alt": "A rectangular field 120 m long and 80 m wide"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Calculate the area:",
+            "lines": [
+              "A $=$ $l×w$",
+              "$=$ $120 m×80 m$",
+              "$=$ $9,600 m^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1529",
+          "b1530",
+          "b1531",
+          "b1532",
+          "b1533"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the area of square is $25 cm^{2}$, find its perimeter."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem involves 2 steps. First, use the area to find the length $l$ of the square. Use $l$ to calculate the perimeter."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Step 1. Find $l$ using the area. Identify that $5^{2}=25$, so each side of the square is 5 cm.",
+              "Step 2. Find the perimeter: $P=4l=4×5 cm =20 cm$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1534",
+          "b1535",
+          "b1536",
+          "b1537",
+          "b1538",
+          "b1539",
+          "b1540",
+          "b1541"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The dimensions of the floor of a room are 20 ft by 15 ft. If rectangular tiles of dimensions 1.0 ft by 1.5 ft are used to tile the room, find the number of tiles required."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem involves multiple steps. Find the area of the room, then the area of each tile. Divide the area of the room by the area of 1 tile to find the total number of tiles required."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Step 1. Area of the room: $A=l×w=20×15=300 ft^{2}$",
+              "Step 2. Area of 1 tile: $A=l×w=1.5×1.0=1.5 ft^{2}$",
+              "Step 3. Divide the area of the room by the area of 1 tile:",
+              "$300 ft^{2}÷1.5 ft^{2}=3,000 ÷15=200$",
+              "Answer: 200 tiles are needed."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1542",
+          "b1543",
+          "b1544",
+          "b1545",
+          "b1546",
+          "b1547",
+          "b1548",
+          "b1549",
+          "b1550"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "How many tiles of 50 cm by 50 cm are needed to tile a floor of 3 m by 4 m? (1 m = 100 cm)."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem is similar to problem 4, but the numbers are given with different units."
+          },
+          {
+            "kind": "tip",
+            "text": "All of the measurements should be in the same units. You may convert them all to cm, or all to m."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Step 1. Convert the sides of the tiles to metres: $50 cm = 50÷100=0.5 m$",
+              "Step 2. Area of the floor: $A=l×w=4×3=12 m^{2}$",
+              "Step 3. Area of 1 tile:  $A=l^{2}=0.5×0.5=0.25 m^{2}$",
+              "Step 4. Divide the area of the room by the area of 1 tile:",
+              "$12 m^{2}÷0.25 m^{2}=1200÷25=48$",
+              "Answer: 48 tiles are needed."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b1551",
+          "b1552",
+          "b1553",
+          "b1554",
+          "b1555",
+          "b1556",
+          "b1557",
+          "b1558"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A square has a side of 6 cm. A triangle has a base of 8 cm and a height of 4 cm. What is the ratio of the area of the square to that of the triangle? Give your answer in its lowest term."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. You may first draw the shapes, shown on the right."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image82.png",
+            "alt": "A square with sides of 6 cm, and a triangle with base 8 cm and height 4 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Find the area of each shape, then write them in ratio form.",
+            "lines": [
+              "Step 1. Area of the square: $A=l^{2}=6^{2}=36 cm^{2}$",
+              "Step 2. Area of the triangle: $A=\\frac{1}{2}bh=\\frac{1}{2}×8×4=16 cm^{2}$",
+              "Step 3. Ratio of the area of the square to that of the triangle: $36 : 16=\\frac{36}{4} : \\frac{16}{4}=9 :4$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1560"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "The area of a square is 36 m2. Find the perimeter of the square.",
+            "mode": "choice",
+            "answerKey": "P = 24 m",
+            "choices": [
+              {
+                "text": "$P = 24 m$",
+                "correct": true,
+                "feedback": "Yes. First use the area to find the length of a side, then use $P=4l$."
+              },
+              {
+                "text": "$P = 6 m$",
+                "correct": false,
+                "feedback": "Good try. 6 m is the length of one side, because $6^{2}=36$. Now use $P=4l$ to find the perimeter."
+              },
+              {
+                "text": "$P = 144 m$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the area by 4. First find the side from the area, then multiply the side by 4."
+              }
+            ],
+            "hint": "Think: which number times itself gives the area? That number is the side. Then multiply the side by 4.",
+            "solution": [
+              "The area of a square is side times side: $A=l\\times l$.",
+              "We need a number that times itself gives 36. Try 6: $6\\times6=36$.",
+              "Each side of the square is 6 m.",
+              "Perimeter means the distance around the shape. For a square, $P=4\\times l$.",
+              "Put in the side: $P=4\\times6=24$.",
+              "The perimeter is P = 24 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1561",
+          "b1562",
+          "b1563"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The dimensions of the floor of a rectangular room are 10 metres by 12 metres."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Find the area of the floor of the room.",
+            "mode": "choice",
+            "answerKey": "120 m2",
+            "choices": [
+              {
+                "text": "$120 m^{2}$",
+                "correct": true,
+                "feedback": "Yes. The floor is a rectangle, so use $A=l×w$."
+              },
+              {
+                "text": "$44 m$",
+                "correct": false,
+                "feedback": "Good try. You found the perimeter: $2×10+2×12=44$. For area, multiply the length by the width."
+              },
+              {
+                "text": "$22 m^{2}$",
+                "correct": false,
+                "feedback": "Good try. You added the sides: $10+12=22$. For area, multiply them."
+              }
+            ],
+            "hint": "The floor is a rectangle. For area, multiply the length by the width, and write the unit squared.",
+            "solution": [
+              "Area means the amount of flat space inside a shape.",
+              "The floor is a rectangle, 10 m by 12 m. The rule is $A=l\\times w$.",
+              "Put in the numbers: $A=12\\times10$.",
+              "Work it out: $12\\times10=120$.",
+              "We multiplied m by m, so the unit is square metres.",
+              "The area of the floor is 120 m2 ($120 m^{2}$)."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "How many tiles would you need to cover the floor if the tiles are 20 cm by 20 cm?",
+            "mode": "choice",
+            "answerKey": "3000 tiles",
+            "choices": [
+              {
+                "text": "3000 tiles",
+                "correct": true,
+                "feedback": "Yes. Put all measurements in the same units, find the area of 1 tile, then divide the area of the floor by the area of 1 tile."
+              },
+              {
+                "text": "600 tiles",
+                "correct": false,
+                "feedback": "Good try. You divided by the side of the tile ($120÷0.2=600$). Divide by the area of 1 tile: $0.2×0.2=0.04$ m2."
+              },
+              {
+                "text": "30 tiles",
+                "correct": false,
+                "feedback": "Good try. The area of 1 tile is $0.2×0.2=0.04$ m2, not 4 m2. Divide the area of the floor by 0.04."
+              }
+            ],
+            "hint": "Change the room size to centimetres first. Then find how many tiles fit along each wall, and multiply the two numbers.",
+            "solution": [
+              "Use the same units for the room and the tiles. 1 m is 100 cm.",
+              "The room is $10\\times100=1000$ cm by $12\\times100=1200$ cm.",
+              "Tiles along the 10 m side: $1000\\div20=50$ tiles.",
+              "Tiles along the 12 m side: $1200\\div20=60$ tiles.",
+              "The tiles make rows: $50\\times60=3000$ tiles in all.",
+              "Check with areas: 1 tile is $0.2\\times0.2=0.04$ m2, and $120\\div0.04=3000$.",
+              "You would need 3000 tiles."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1564"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "A square has a side of 5 cm. A triangle has a base of 10 cm and a height of 3 cm. What is the ratio of the area of the square to that of the triangle? Give your answer in its lowest term.",
+            "mode": "choice",
+            "answerKey": "5 : 3",
+            "choices": [
+              {
+                "text": "5 : 3",
+                "correct": true,
+                "feedback": "Yes. Find the area of each shape, write them in ratio form, then divide both sides by the same number."
+              },
+              {
+                "text": "5 : 6",
+                "correct": false,
+                "feedback": "Good try. The area of a triangle is $\\frac{1}{2}×$ base × height. You may have forgotten the $\\frac{1}{2}$."
+              },
+              {
+                "text": "3 : 5",
+                "correct": false,
+                "feedback": "Good try. The ratio is the square to the triangle, so the area of the square comes first."
+              }
+            ],
+            "hint": "Find the area of the square and the area of the triangle. Write them as square : triangle, then divide both by the same number until you cannot go lower.",
+            "solution": [
+              "Area of a square: $A=l\\times l$. Here $A=5\\times5=25$ cm2.",
+              "Area of a triangle: $A=\\frac{1}{2}\\times b\\times h$.",
+              "Here $10\\times3=30$, and half of 30 is $30\\div2=15$ cm2.",
+              "Write the ratio with the square first: 25 : 15.",
+              "Lowest terms means dividing both sides by the biggest number that goes into both. 5 goes into both 25 and 15.",
+              "Divide: $25\\div5=5$ and $15\\div5=3$.",
+              "The ratio is 5 : 3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1565",
+          "b1566",
+          "b1567",
+          "b1568"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A school principal has a rectangular office with a length 10 metres, and an area of 70 square metres."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "Draw a diagram of the principal’s office.",
+            "mode": "self-check",
+            "answerKey": "See diagram below",
+            "answerPictures": [
+              "answers-t2/image11.png"
+            ],
+            "hint": "The office is a rectangle. Draw a rectangle, write the length along the long side, and write the area in the middle. Mark the unknown width with a question mark.",
+            "solution": [
+              "The office is a rectangle, so draw a rectangle with 4 straight sides and 4 square corners.",
+              "Make it a bit longer than it is wide.",
+              "Write \"10 m\" along the top side. This is the length.",
+              "Write \"A = 70 m2\" inside the rectangle. This is the area.",
+              "We do not know the width yet. Write \"?\" next to one of the short sides.",
+              "Compare your drawing with the answer picture."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "Find the width of her office.",
+            "mode": "choice",
+            "answerKey": "w = 7 m",
+            "choices": [
+              {
+                "text": "$w = 7 m$",
+                "correct": true,
+                "feedback": "Yes. Area = length × width, so the width is the area divided by the length."
+              },
+              {
+                "text": "$w = 60 m$",
+                "correct": false,
+                "feedback": "Good try. You subtracted: $70-10=60$. Since $A=l×w$, divide the area by the length."
+              },
+              {
+                "text": "$w = 700 m$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the area by the length. Since $A=l×w$, divide the area by the length."
+              }
+            ],
+            "hint": "Area is length times width. Ask yourself: 10 times what number gives the area? Dividing will tell you.",
+            "solution": [
+              "For a rectangle, area = length × width: $A=l\\times w$.",
+              "We know the area, 70 m2, and the length, 10 m. The width is missing.",
+              "To find a missing number in a multiplication, divide: $w=A\\div l$.",
+              "Put in the numbers: $w=70\\div10=7$.",
+              "Check: $10\\times7=70$. That matches the area.",
+              "The width is w = 7 m."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4c",
+            "prompt": "Find the perimeter of her office.",
+            "mode": "choice",
+            "answerKey": "P = 34 m",
+            "choices": [
+              {
+                "text": "$P = 34 m$",
+                "correct": true,
+                "feedback": "Yes. Add 2 lengths and 2 widths of the office."
+              },
+              {
+                "text": "$P = 17 m$",
+                "correct": false,
+                "feedback": "Good try. You added one length and one width: $10+7=17$. A rectangle has 2 lengths and 2 widths."
+              },
+              {
+                "text": "$P = 70 m$",
+                "correct": false,
+                "feedback": "Good try. 70 is the area in square metres. The perimeter is the distance around the office."
+              }
+            ],
+            "hint": "Use the length you were given and the width you just found. Add one length and one width, then double it.",
+            "solution": [
+              "Perimeter means the total distance around the outside of a shape.",
+              "The office is a rectangle: length 10 m, and width 7 m from part b.",
+              "The rule for a rectangle is $P=2l+2w$.",
+              "Two lengths: $2\\times10=20$.",
+              "Two widths: $2\\times7=14$.",
+              "Add them: $20+14=34$.",
+              "The perimeter is P = 34 m."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-080 Example 5: the handbook divides by the tile side, $12 m^{2}÷0.5 m^{2}=120÷5=24$, and says 24 tiles; it should divide by the tile area from its own Step 3: $12 m^{2}÷0.25 m^{2}=1200÷25=48$, so 48 tiles are needed (check: 6 × 8 = 48). Corrected in Sensebod.",
+      "PHM-07-080 Example 4: the handbook says \"the total number of times required\"; it should be \"tiles\". Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-080",
+    "title": "Area Story Problems",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to solve story problems involving  the area of plane shapes."
+    ],
+    "teachingAids": "1. Shapes\n2. Problem",
+    "preparation": "1. Draw and label the shapes in the Opening on the board.\n2. Write the problem, in the Guide Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following shapes on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the shapes (Rectangle, Square, and Triangle)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a girl to tell the formula for area of the first shape.  (A = L x W = LW).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a boy to tell the formula for area of the second shape (A = L  x L = L2)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to tell the formula for area of the third shape $(A=\\frac{1}{2}bh)$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to solve story problems involving area of plane shapes.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1816",
+          "b1817",
+          "b1818",
+          "b1819",
+          "b1820",
+          "b1821",
+          "b1822"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this story problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The teacher’s table in JSS 1 is 4 ft. wide and 5 ft. long. She wants to make a table cloth for it. How much cloth will the teacher need to cover the top of the table?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to read the question aloud to the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the meaning of this question with the pupils. Remind pupils that the area is the size inside of a shape.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: we need to find the area of the teacher’s table which will give us an idea about the size of cloth to provide.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To be able to understand story problems involving area of plane shapes, we need to draw the picture of the shapes first, and then we apply the correct formula of area to solve the problem.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw and label the teacher’s table in question on the board. →",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the shape of the table (rectangle).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the area of the table as below:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$A = LW = 5 ft x 4 ft = 20 ft^{2}$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we understand area story problems we will be able to provide either the exact or enough of any material required to cover the size of any place.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1823",
+          "b1824",
+          "b1825",
+          "b1826",
+          "b1827",
+          "b1828",
+          "b1829",
+          "b1830",
+          "b1831",
+          "b1832",
+          "b1833",
+          "b1834"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with their seatmates to solve the following problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A Farmer wants to find the area of his farm so that he can buy fertilizer for his crops. His farm is 150 m long and 80 m wide. What is the area of his farm? If one container of fertilizer covers 1000 square meters, how many containers of fertilizer will the farmer need?"
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their work. Make sure they are drawing the picture, applying the correct formula and their answers are in correct units.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that the second question is a division story problem if needed.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils on the middle seat to compare their answers with those on the front seat.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a group to present their answers on the board. (Answers: Area of farm: $A=150 m× 80 m =12,000 m^{2}$; Containers of fertilizer: $12,000 m^{2}÷1000m^{2}=12$ containers)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1835",
+          "b1836",
+          "b1837",
+          "b1838",
+          "b1839",
+          "b1840",
+          "b1841"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Choose two problems from the question bank on the next page (based on your pupils’ level of understanding) and write them on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to find the answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come solve the problems on the board.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1842",
+          "b1843",
+          "b1844",
+          "b1845",
+          "b1846"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we need to know how to find the area of plane shapes?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers (Example answers: to know how much it will cost to paint a floor, to know how many floor mats to buy, to know how long it will take to cut grass in a yard).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Assign problems from the question bank.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "The Kamara family owns a plot of land with a triangular shape. Mrs. Kamara wants to know the area of the land, so she measured it and drew a diagram The base of the triangle is 250 m long, and the height is 200 m long. What is the area of the land?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer:             Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$A=\\frac{1}{2}×250 m×200 m=125 m×200 m=25,000 m^{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "Bendu wants to buy net for her windows to keep the mosquitos out and prevent malaria. Each of her windows is 2.4 feet wide, and 1.5 feet high. How much net will she need for each window?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer:             Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$A=2.4 ft ×1.5 ft=3.6 ft^{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "Amma wants to calculate how much cassava her farm will produce. She knows that first she must calculate the area. If the farm is 75 metres long and 20 metres wide, what is the area of the farm?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer:             Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$A=75 m ×20 m=1500 m^{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "Abass wants to paint the ceiling in his bedroom. If the ceiling is 15 feet long and 20 feet wide, what is the area of his ceiling? Bonus: If one can of paint covers 100 square feet, how many cans of paint should Abass buy?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer:             Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$A=20 ft ×15 ft=300 ft^{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "Bonus: $300 ft^{2}÷100 ft^{2}=3$cans of paint"
+          },
+          {
+            "kind": "do",
+            "text": "At the city centre there is a square piece of land 40 m long, which is used as a lorry park. The Drivers’ Union wants to know how many lorries can park there at once, so they ask you to calculate the area. What is the area of the lorry park? Bonus: If each lorry needs 20 square metres to park, how many lorries can park there at once?"
+          },
+          {
+            "kind": "do",
+            "text": "Answer:             Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$A=40 m ×40 m=1600 m^{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "Bonus: $1600 m^{2}÷20 m^{2}=80$lorries"
+          }
+        ],
+        "source": [
+          "b1847",
+          "b1848",
+          "b1849",
+          "b1850",
+          "b1851",
+          "b1852",
+          "b1853",
+          "b1854",
+          "b1855",
+          "b1856",
+          "b1857",
+          "b1858",
+          "b1859",
+          "b1860",
+          "b1861",
+          "b1862",
+          "b1863",
+          "b1864",
+          "b1865",
+          "b1866",
+          "b1867",
+          "b1868"
+        ]
+      }
+    ]
+  }
+}

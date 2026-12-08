@@ -1,0 +1,691 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-071",
+  "code": "PHL-07-071",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 71,
+  "title": "A Comprehension Passage",
+  "theme": "Reading and Listening",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-071.png",
+    "alt": "A magnifying glass over the word heir in the sentence Samuel would be his heir, with the meaning gets the money."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read a story silently and understand the main points.",
+      "2. Define and use new words from the story.",
+      "3. Infer information from the story using textual clues."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Reading silently",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The ability to read a story silently on your own and understand the main points is a reading skill that you need to practise."
+          },
+          {
+            "kind": "text",
+            "text": "When you read a story silently you need to make sure that you think about what you are reading."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Context clues",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you read words that you do not understand, look at the way they are used in the sentence."
+          },
+          {
+            "kind": "text",
+            "text": "You can try to find ‘context clues’ around a new word that will help you understand its meaning."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Inferring information",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can also use context clues or textual clues in the story to help you infer information."
+          },
+          {
+            "kind": "text",
+            "text": "Some information can be found directly in a text, but not all information. When you infer information from the story, you have to figure out what is being said."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Words for the story",
+        "source": [
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The story below is about a millionaire. A millionaire is someone with more than a million dollars. Most would consider them rich."
+          },
+          {
+            "kind": "text",
+            "text": "Here are some vocabulary that will help you understand the story:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "millionaire – a very rich man/woman",
+              "heir – a person who receives the property and money of another person who dies",
+              "reach – arrive (at)",
+              "praise – express approval and admiration",
+              "respect elders – consider and appreciate someone’s knowledge, age and experience"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following story."
+          },
+          {
+            "kind": "text",
+            "text": "The Millionaire’s Heir"
+          },
+          {
+            "kind": "text",
+            "text": "There once lived a millionaire named Edward. He lived in a big house in the city with his three sons called Francis, Michael and Samuel. Francis was the eldest son, Michael the second son and Samuel the youngest."
+          },
+          {
+            "kind": "text",
+            "text": "One day the millionaire told his sons that he was getting old and could no longer travel the long distance to his home village. He said he wanted to send a gift to his home village. He said, ‘I want you to take a gift to my home village. The son who takes the best gift to the village will become my heir! The people in the village will choose the best gift.’"
+          },
+          {
+            "kind": "text",
+            "text": "Francis travelled for hours to reach the village with a car full of sweets for the village children. When he arrived in the village, all the children ran to receive the gift. Michael travelled for hours to reach the village with a car full of delicious food. When he arrived, he invited the whole village to spend the day eating, singing and dancing. Samuel travelled for hours to reach the village with a car full of books for the local school. When he arrived, he immediately found the village elder and gave the books to him. He said, ‘Please accept these books for the village school as a gift from my father.’"
+          },
+          {
+            "kind": "text",
+            "text": "Which gift do you think the village chose? Yes, Samuel’s gift. The millionaire praised his son for remembering to always respect elders. He decided that Samuel would be his heir. The other two brothers were angry. After a few years..."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the story."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the story: Who were the sons of Edward?",
+            "mode": "choice",
+            "answerKey": "Francis, Michael and Samuel were Edward’s sons.",
+            "choices": [
+              {
+                "text": "Francis, Michael and Samuel",
+                "correct": true,
+                "feedback": "Yes. Edward lived with his three sons called Francis, Michael and Samuel."
+              },
+              {
+                "text": "Francis and Michael",
+                "correct": false,
+                "feedback": "Good try. Francis and Michael are two of his sons, but Edward had three sons. Who was the youngest?"
+              },
+              {
+                "text": "Edward, Francis and Michael",
+                "correct": false,
+                "feedback": "Good try. Edward is the father, the millionaire. Look for the names of his three sons."
+              }
+            ],
+            "hint": "Look at the first paragraph of the story. It says how many sons Edward had and what they were called.",
+            "solution": [
+              "This is a factual question: the answer is written in the story.",
+              "Edward is the millionaire. The first paragraph says he lived ‘with his three sons called Francis, Michael and Samuel.’",
+              "So Francis, Michael and Samuel were Edward’s sons."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the story: Who would choose what the best gift was?",
+            "mode": "choice",
+            "answerKey": "The people in the village would choose the best gift.",
+            "choices": [
+              {
+                "text": "The people in the village",
+                "correct": true,
+                "feedback": "Yes. Edward said, ‘The people in the village will choose the best gift.’"
+              },
+              {
+                "text": "Edward, the millionaire",
+                "correct": false,
+                "feedback": "Good try. Edward chose his heir, but he said someone else would choose the best gift. Read his words again."
+              },
+              {
+                "text": "The three sons",
+                "correct": false,
+                "feedback": "Good try. The sons took the gifts, so they could not choose. Read what Edward said."
+              }
+            ],
+            "hint": "Find what Edward said to his sons, in the quotation marks. The last sentence he says gives the answer.",
+            "solution": [
+              "This is a factual question: the answer is in Edward’s words.",
+              "Edward told his sons to take a gift to his home village. The son with the best gift would become his heir.",
+              "He also said, ‘The people in the village will choose the best gift.’",
+              "So the people in the village would choose the best gift."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the story: What gift did Francis bring to the village?",
+            "mode": "choice",
+            "answerKey": "Francis brought a car full of sweets.",
+            "choices": [
+              {
+                "text": "a car full of sweets",
+                "correct": true,
+                "feedback": "Yes. Francis brought a car full of sweets for the village children."
+              },
+              {
+                "text": "a car full of delicious food",
+                "correct": false,
+                "feedback": "Good try. That was Michael’s gift. Find the sentence that starts with ‘Francis’."
+              },
+              {
+                "text": "a car full of books",
+                "correct": false,
+                "feedback": "Good try. That was Samuel’s gift. Find the sentence that starts with ‘Francis’."
+              }
+            ],
+            "hint": "Each brother has his own part of the third paragraph. Find the sentence that starts with Francis’s name.",
+            "solution": [
+              "This is a factual question: the answer is in the third paragraph.",
+              "Francis was the eldest son, so his trip comes first.",
+              "It says, ‘Francis travelled for hours to reach the village with a car full of sweets for the village children.’",
+              "So Francis brought a car full of sweets."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the story: What gift did Michael bring to the village?",
+            "mode": "choice",
+            "answerKey": "Michael brought a car full of delicious food.",
+            "choices": [
+              {
+                "text": "a car full of delicious food",
+                "correct": true,
+                "feedback": "Yes. Michael brought a car full of delicious food and invited the whole village to eat, sing and dance."
+              },
+              {
+                "text": "a car full of sweets",
+                "correct": false,
+                "feedback": "Good try. That was Francis’s gift. Find the sentence that starts with ‘Michael’."
+              },
+              {
+                "text": "a car full of books",
+                "correct": false,
+                "feedback": "Good try. That was Samuel’s gift. Find the sentence that starts with ‘Michael’."
+              }
+            ],
+            "hint": "Michael was the second son, so his trip comes second in the third paragraph. Find the sentence that starts with his name.",
+            "solution": [
+              "This is a factual question: the answer is in the third paragraph.",
+              "Michael was the second son, so his trip comes after Francis’s.",
+              "It says, ‘Michael travelled for hours to reach the village with a car full of delicious food.’",
+              "So Michael brought a car full of delicious food."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the story: How did the two brothers feel about Samuel being chosen to become the heir?",
+            "mode": "choice",
+            "answerKey": "The two brothers were angry.",
+            "choices": [
+              {
+                "text": "angry",
+                "correct": true,
+                "feedback": "Yes. The story says, ‘The other two brothers were angry.’"
+              },
+              {
+                "text": "happy",
+                "correct": false,
+                "feedback": "Good try. The brothers wanted to be the heir themselves. Read the end of the story to see how they felt."
+              },
+              {
+                "text": "proud",
+                "correct": false,
+                "feedback": "Good try. It was the millionaire who praised Samuel. Read the end of the story to see how the brothers felt."
+              }
+            ],
+            "hint": "Read the last paragraph of the story. Find the sentence about ‘the other two brothers’.",
+            "solution": [
+              "This is a factual question: the answer is in the last paragraph.",
+              "The village chose Samuel’s gift, so Samuel would be the heir. Francis and Michael lost.",
+              "The story says, ‘The other two brothers were angry.’",
+              "So the two brothers were angry."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write one sentence each for the following vocabulary words: millionaire, heir, reach, praise, respect elders."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write one sentence each for the following vocabulary words: millionaire, heir, reach, praise, respect elders. Word 1: millionaire",
+            "mode": "self-check",
+            "answerKey": "I want to be a **millionaire**.",
+            "hint": "A millionaire is a very rich man or woman. Write about someone who is very rich, or someone who wants to be.",
+            "solution": [
+              "First, remember what the word means: a millionaire is a very rich man/woman.",
+              "Use the word in one full sentence, with a capital letter and a full stop.",
+              "For example, you can say who is a millionaire, or who would like to be one.",
+              "Your sentence will be different. The handbook’s example: I want to be a millionaire."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write one sentence each for the following vocabulary words: millionaire, heir, reach, praise, respect elders. Word 2: heir",
+            "mode": "self-check",
+            "answerKey": "Samuel was Edward’s chosen **heir**.",
+            "hint": "An heir is a person who receives the property and money of another person who dies. Who is the heir in the story?",
+            "solution": [
+              "First, remember what the word means: an heir is a person who receives the property and money of another person who dies.",
+              "Use the word in one full sentence. You can use the story: Edward chose one son to be his heir.",
+              "Your sentence will be different. The handbook’s example: Samuel was Edward’s chosen heir."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write one sentence each for the following vocabulary words: millionaire, heir, reach, praise, respect elders. Word 3: reach",
+            "mode": "self-check",
+            "answerKey": "She stretched her arm to **reach** the top shelf.",
+            "hint": "In the story, reach means arrive (at). You can also reach for something with your hand. Use one of these meanings.",
+            "solution": [
+              "First, remember what the word means: reach means arrive (at). It can also mean stretch out your arm to touch something.",
+              "In the story the brothers travelled for hours to reach the village: there it means arrive at.",
+              "Use the word in one full sentence, with a capital letter and a full stop.",
+              "Your sentence will be different. The handbook’s example: She stretched her arm to reach the top shelf."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Write one sentence each for the following vocabulary words: millionaire, heir, reach, praise, respect elders. Word 4: praise",
+            "mode": "self-check",
+            "answerKey": "My parents **praise** my good grades.",
+            "hint": "To praise is to express approval and admiration. Think of something good you did, and who said ‘Well done!’",
+            "solution": [
+              "First, remember what the word means: praise means express approval and admiration.",
+              "In the story, the millionaire praised his son.",
+              "Use the word in one full sentence that says who praises, and for what.",
+              "Your sentence will be different. The handbook’s example: My parents praise my good grades."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Write one sentence each for the following vocabulary words: millionaire, heir, reach, praise, respect elders. Word 5: respect elders",
+            "mode": "self-check",
+            "answerKey": "My mother taught me it is important to **respect elders**.",
+            "hint": "To respect elders is to consider and appreciate someone’s knowledge, age and experience. Who taught you to be polite to older people?",
+            "solution": [
+              "First, remember what the words mean: respect elders means consider and appreciate someone’s knowledge, age and experience.",
+              "In the story, Samuel gave his gift to the village elder, and his father praised him for it.",
+              "Use both words together in one full sentence.",
+              "Your sentence will be different. The handbook’s example: My mother taught me it is important to respect elders."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-071 Activity 1 (reading the story) has nothing to check in the answer key: kept as a practice step with the story, and no question block.",
+      "PHL-07-071 Activity 3: the key gives one example sentence per word; it is split into five self-check questions, one per word.",
+      "PHL-07-071 Activity 3 Q3: the vocabulary gives ‘reach – arrive (at)’, but the key’s example ‘She stretched her arm to reach the top shelf’ uses another meaning of reach; an example with the taught meaning should be used, e.g. ‘We reached the village after three hours.’ The key is kept, as the sentence is correct English; the hint and solution give both meanings."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-071",
+    "title": "A Comprehension Passage",
+    "theme": "Reading and Listening",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read a story silently and understand the main points.",
+      "2. Define and use new words from the story.",
+      "3. Infer information from the story using textual clues."
+    ],
+    "teachingAids": "1. Story at the end of the lesson plan\n2. Questions",
+    "preparation": "1. Write the story at the end of the lesson plan on the board.\n2. Write the questions at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a millionaire? (Answer: someone with more than a million dollars)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What would you do if you were a millionaire? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read a story about a millionaire.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b739",
+          "b740",
+          "b741",
+          "b742"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words in a circle on the board: old millionaire, village, test, 3 sons, gift, village elder.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you predict what this story is about from these words? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the story to the class. Ask pupils to follow along.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b743",
+          "b744",
+          "b745",
+          "b746"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to read the story again and answer some questions. These will help them to understand the story better.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the questions on the board. Read the questions to pupils.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to read the story silently and write down the answers in your exercise book.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers as a whole class. (Answers: 1. Francis; 2. to find his heir, 3. to take a gift to the father’s home village, 4. Samuel, 5. Samuel showed respect for his elders, 6. the people in the village/the village elder)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b747",
+          "b748",
+          "b749",
+          "b750",
+          "b751",
+          "b752"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these phrases (a-e) on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a very rich man",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a person who receives the property and money of another person who dies",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "arrive (at)",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "express approval and admiration",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "consider and appreciate someone’s knowledge, age and experience",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to find words in the story that mean the same as a-e.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, check answers as a class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline the words in the story on the board. (Answers: a. millionaire, b. heir, c. reach, d. praise, e. respect elders)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write one sentence for each of the new words. When they finish, invite different pupils to read their sentences to the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b753",
+          "b754",
+          "b755",
+          "b756",
+          "b757",
+          "b758",
+          "b759",
+          "b760",
+          "b761",
+          "b762",
+          "b763"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The story is not finished. How do you think the story will end? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[STORY: THE MILLIONAIRE’S HEIR]"
+          },
+          {
+            "kind": "do",
+            "text": "There once lived a millionaire named Edward. He lived in a big house in the city with his three sons called Francis, Michael and Samuel. Francis was the eldest son, Michael the second son and Samuel the youngest."
+          },
+          {
+            "kind": "do",
+            "text": "One day the millionaire told his sons that he was getting old and could no longer travel the long distance to his home village. He said he wanted to send a gift to his home village. He said, ‘I want you to take a gift to my home village. The son who takes the best gift to the village will become my heir! The people in the village will choose the best gift.’\n\nFrancis travelled for hours to reach the village with a car full of sweets for the village children. When he arrived in the village, all the children ran to receive the gift. Michael travelled for hours to reach the village with a car full of delicious food. When he arrived, he invited the whole village to spend the day eating, singing and dancing. Samuel travelled for hours to reach the village with a car full of books for the local school. When he arrived, he immediately found the village elder and gave the books to him. He said, ‘Please accept these books for the village school as a gift from my father.’"
+          },
+          {
+            "kind": "do",
+            "text": "Which gift do you think the village chose? Yes, Samuel’s gift. The millionaire praised his son for remembering to always respect elders. He decided that Samuel would be his heir. The other two brothers were angry. After a few years…"
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTIONS]"
+          },
+          {
+            "kind": "do",
+            "text": "What’s the name of the eldest son?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why did the old millionaire want to test his sons?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What was the test?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Who passed the test?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why did he pass the test?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Who really decided the millionaire’s heir?",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b764",
+          "b765",
+          "b766",
+          "b767",
+          "b768",
+          "b769",
+          "b770",
+          "b771",
+          "b772",
+          "b773",
+          "b774",
+          "b775",
+          "b776"
+        ]
+      }
+    ]
+  }
+}

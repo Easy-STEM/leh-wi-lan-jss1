@@ -1,0 +1,893 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-148",
+  "code": "PHM-07-148",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 148,
+  "title": "Probability as a Percent",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-148.png",
+    "alt": "Twenty oranges with 4 spoiled ones crossed out, and the probability 4/20 = 20% of choosing a spoiled orange."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to interpret probability statements involving percent."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Probability as a percentage",
+        "source": [
+          "b1601",
+          "b1602",
+          "b1603"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how to represent probability with percentages."
+          },
+          {
+            "kind": "text",
+            "text": "To find the probability that something will occur as a percentage, follow these steps:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Find the probability as a fraction.",
+              "Convert the fraction to a percentage."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "From 0% to 100%",
+        "source": [
+          "b1604",
+          "b1605",
+          "b1606"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following diagram shows probability expressed as percentages:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image75.png",
+            "alt": "A line from 0% (impossible) to 100% (certain), with 50% in the middle, unlikely towards 0% and likely towards 100%."
+          },
+          {
+            "kind": "text",
+            "text": "Likely events have a more than 50% chance of occurring. Unlikely events have a less than 50% chance of occurring."
+          },
+          {
+            "kind": "tip",
+            "text": "0% is the same as 0, so it means an event is impossible. 100% is the same as one whole, so it means that an event is certain to occur."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1608",
+          "b1609",
+          "b1610",
+          "b1611",
+          "b1612",
+          "b1613",
+          "b1614",
+          "b1615",
+          "b1616",
+          "b1617"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each statement is impossible, unlikely, likely, or certain:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. There is a 30% chance of rain tomorrow.",
+              "b. There is a 0% chance of snow tomorrow.",
+              "c. There is an 80% chance that the building will collapse.",
+              "d. There is a 100% chance that tomorrow is Tuesday."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Unlikely. The percentage is less than 50%.",
+              "b. Impossible. An event with probability 0% will not occur.",
+              "c. Likely. The percentage is greater than 50%.",
+              "d. Certain. An event with a probability of 100% will definitely occur."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1618",
+          "b1619",
+          "b1620",
+          "b1621",
+          "b1622",
+          "b1623",
+          "b1624",
+          "b1625",
+          "b1626"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 7 red balls and 3 blue balls in a bag. A ball is selected at random from the bag. Find the following, and express your answers as percentages: a. The probability of choosing a red ball. b. The probability of choosing a blue ball."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Write each probability as a fraction, then convert the fraction to a percentage. Remember that a fraction can be converted to a percentage by multiplying by 100%.",
+            "lines": [
+              "a. Probability of choosing red: $\\frac{7}{10}=\\frac{7}{10}×100\\%=\\frac{700}{10}\\%=70\\%$.",
+              "There is a 70% chance of choosing red.",
+              "b. Probability of choosing blue: $\\frac{3}{10}=\\frac{3}{10}×100\\%=\\frac{300}{10}\\%=30\\%$.",
+              "There is a 30% chance of choosing blue."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1627",
+          "b1628",
+          "b1629",
+          "b1630"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Foday has 20 oranges in a bag. Four of them are spoiled. If he chooses an orange at random, what is the probability that it will be spoiled? Express your answer as a percentage."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The probability of choosing a spoiled orange is $\\frac{4}{20}$.",
+              "Convert this to a percentage: $\\frac{4}{20}=\\frac{4}{20}×100\\%=\\frac{400}{20}\\%=20\\%$.",
+              "There is a 20% probability that Foday will choose a spoiled orange."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1632",
+          "b1633",
+          "b1634",
+          "b1635",
+          "b1636"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each statement is impossible, unlikely, likely, or certain:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Determine whether this statement is impossible, unlikely, likely, certain, or neither unlikely nor likely: There is a 50% chance of rain tomorrow.",
+            "mode": "choice",
+            "answerKey": "Neither unlikely or likely, there is an equal chance that it will rain or not rain",
+            "choices": [
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Unlikely events have a less than 50% chance. This is exactly 50%."
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Likely events have a more than 50% chance. This is exactly 50%."
+              },
+              {
+                "text": "Neither unlikely nor likely",
+                "correct": true,
+                "feedback": "Yes. 50% is exactly in the middle, so there is an equal chance that it will rain or not rain."
+              }
+            ],
+            "hint": "Compare the percent with 50%, which is exactly half way between 0% and 100%.",
+            "solution": [
+              "The scale goes: 0% is impossible, less than 50% is unlikely, 50% is an equal chance, more than 50% is likely, and 100% is certain.",
+              "Here the chance of rain is 50%.",
+              "50% is exactly half. So it is just as likely to rain as not to rain.",
+              "The answer is: neither unlikely nor likely. There is an equal chance that it will rain or not rain."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Determine whether this statement is impossible, unlikely, likely, or certain: There is a 20% chance that lessons will be canceled tomorrow.",
+            "mode": "choice",
+            "answerKey": "unlikely",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": false,
+                "feedback": "Good try. Impossible means 0%. A 20% chance means it could happen."
+              },
+              {
+                "text": "Unlikely",
+                "correct": true,
+                "feedback": "Yes. The percentage is less than 50%, so it is unlikely."
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Likely events have a more than 50% chance. Is 20% more than 50%?"
+              }
+            ],
+            "hint": "Think of 0% as never and 100% as always. Is this percent closer to 0% or to 100%? Is it 0% exactly?",
+            "solution": [
+              "The scale goes: 0% is impossible, less than 50% is unlikely, 50% is an equal chance, more than 50% is likely, and 100% is certain.",
+              "Here the chance is 20%.",
+              "20% is more than 0%, so it can happen. It is not impossible.",
+              "20% is less than 50%, so it will probably not happen.",
+              "The answer is unlikely."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Determine whether this statement is impossible, unlikely, likely, or certain: There is a 90% chance that she has malaria.",
+            "mode": "choice",
+            "answerKey": "likely",
+            "choices": [
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Unlikely events have a less than 50% chance. Is 90% less than 50%?"
+              },
+              {
+                "text": "Likely",
+                "correct": true,
+                "feedback": "Yes. The percentage is greater than 50%, so it is likely."
+              },
+              {
+                "text": "Certain",
+                "correct": false,
+                "feedback": "Good try. Certain means 100%. A 90% chance is very likely, but not certain."
+              }
+            ],
+            "hint": "Compare the percent with 50% and with 100%. Only 100% means it will surely happen.",
+            "solution": [
+              "The scale goes: 0% is impossible, less than 50% is unlikely, 50% is an equal chance, more than 50% is likely, and 100% is certain.",
+              "Here the chance is 90%.",
+              "90% is more than 50%, so it will probably happen.",
+              "90% is less than 100%, so it is not sure. It is not certain.",
+              "The answer is likely."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Determine whether this statement is impossible, unlikely, likely, or certain: There is a 0% chance that the car will start.",
+            "mode": "choice",
+            "answerKey": "impossible",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": true,
+                "feedback": "Yes. An event with probability 0% will not occur."
+              },
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Unlikely means less than 50% but more than 0%. This is 0%."
+              },
+              {
+                "text": "Certain",
+                "correct": false,
+                "feedback": "Good try. Certain means 100%. This is 0%."
+              }
+            ],
+            "hint": "Remember what 0% means: none of the time. Ask yourself if the car can start at all.",
+            "solution": [
+              "The scale goes: 0% is impossible, less than 50% is unlikely, 50% is an equal chance, more than 50% is likely, and 100% is certain.",
+              "Here the chance is 0%.",
+              "0% means there is no chance at all. The car will not start.",
+              "The answer is impossible."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1637"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "There are 9 boys and 11 girls in a class. If a pupil is selected at random, what is the probability that it will be a girl? Give your answer as a percentage.",
+            "mode": "choice",
+            "answerKey": "55%",
+            "choices": [
+              {
+                "text": "55%",
+                "correct": true,
+                "feedback": "Yes. There are 11 girls out of 20 pupils. Multiply $\\frac{11}{20}$ by 100% to get 55%."
+              },
+              {
+                "text": "45%",
+                "correct": false,
+                "feedback": "Good try. That is the probability of selecting a boy. Use the number of girls on top."
+              },
+              {
+                "text": "11%",
+                "correct": false,
+                "feedback": "Good try. 11 is the number of girls. Write it as a fraction of all the pupils first, then multiply by 100%."
+              }
+            ],
+            "hint": "First write the probability as a fraction with the total underneath. Then change the bottom number to 100 by multiplying top and bottom by the same number.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Count all the pupils: $9+11=20$.",
+              "There are 11 girls. So the probability is $\\frac{11}{20}$.",
+              "To make the bottom 100, multiply by 5, because $20\\times5=100$. Then the top is $11\\times5=55$.",
+              "So $\\frac{11}{20}=\\frac{55}{100}$, and 55 out of 100 is 55%.",
+              "The answer is 55%. 45% is the chance of a boy."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1638",
+          "b1639",
+          "b1640",
+          "b1641",
+          "b1642"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a bag there are 7 green shirts, 8 blue shirts, 9 red shirts and 1 black shirt. A shirt is selected at random. Express the probability of selecting each of the following. Express your answers as percentages:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "In a bag there are 7 green shirts, 8 blue shirts, 9 red shirts and 1 black shirt. A shirt is selected at random. Express the probability of selecting a green shirt as a percentage.",
+            "mode": "choice",
+            "answerKey": "28%",
+            "choices": [
+              {
+                "text": "28%",
+                "correct": true,
+                "feedback": "Yes. Write the probability as a fraction of all the shirts, then multiply by 100%. There is a 28% chance."
+              },
+              {
+                "text": "7%",
+                "correct": false,
+                "feedback": "Good try. 7 is the number of green shirts. Write it as a fraction of all the shirts first, then multiply by 100%."
+              },
+              {
+                "text": "25%",
+                "correct": false,
+                "feedback": "Good try. There are 4 colours, but not the same number of each. Use the number of green shirts over the total."
+              }
+            ],
+            "hint": "Add all the shirts for the total. Write the fraction, then multiply top and bottom by the same number to get 100 at the bottom.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the shirts: $7+8+9+1=25$.",
+              "There are 7 green shirts. So the probability is $\\frac{7}{25}$.",
+              "To make the bottom 100, multiply by 4, because $25\\times4=100$. Then the top is $7\\times4=28$.",
+              "So $\\frac{7}{25}=\\frac{28}{100}$, and that is 28%.",
+              "The answer is 28%. Do not just write 7%: the total is 25 shirts, not 100."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "In a bag there are 7 green shirts, 8 blue shirts, 9 red shirts and 1 black shirt. A shirt is selected at random. Express the probability of selecting a blue shirt as a percentage.",
+            "mode": "choice",
+            "answerKey": "32%",
+            "choices": [
+              {
+                "text": "8%",
+                "correct": false,
+                "feedback": "Good try. 8 is the number of blue shirts. Write it as a fraction of all the shirts first, then multiply by 100%."
+              },
+              {
+                "text": "32%",
+                "correct": true,
+                "feedback": "Yes. Write the probability as a fraction of all the shirts, then multiply by 100%. There is a 32% chance."
+              },
+              {
+                "text": "36%",
+                "correct": false,
+                "feedback": "Good try. That is the red shirts. Use the number of blue shirts on top."
+              }
+            ],
+            "hint": "Find the total number of shirts. Write the fraction for blue, then change the bottom to 100.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the shirts: $7+8+9+1=25$.",
+              "There are 8 blue shirts. So the probability is $\\frac{8}{25}$.",
+              "To make the bottom 100, multiply by 4, because $25\\times4=100$. Then the top is $8\\times4=32$.",
+              "So $\\frac{8}{25}=\\frac{32}{100}$, and that is 32%.",
+              "The answer is 32%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "In a bag there are 7 green shirts, 8 blue shirts, 9 red shirts and 1 black shirt. A shirt is selected at random. Express the probability of selecting a red shirt as a percentage.",
+            "mode": "choice",
+            "answerKey": "36%",
+            "choices": [
+              {
+                "text": "36%",
+                "correct": true,
+                "feedback": "Yes. Write the probability as a fraction of all the shirts, then multiply by 100%. There is a 36% chance."
+              },
+              {
+                "text": "9%",
+                "correct": false,
+                "feedback": "Good try. 9 is the number of red shirts. Write it as a fraction of all the shirts first, then multiply by 100%."
+              },
+              {
+                "text": "32%",
+                "correct": false,
+                "feedback": "Good try. That is the blue shirts. Use the number of red shirts on top."
+              }
+            ],
+            "hint": "Write the fraction for red over the total number of shirts. The total goes into 100 four times, so you know what to multiply by.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the shirts: $7+8+9+1=25$.",
+              "There are 9 red shirts. So the probability is $\\frac{9}{25}$.",
+              "To make the bottom 100, multiply by 4, because $25\\times4=100$. Then the top is $9\\times4=36$.",
+              "So $\\frac{9}{25}=\\frac{36}{100}$, and that is 36%.",
+              "The answer is 36%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "In a bag there are 7 green shirts, 8 blue shirts, 9 red shirts and 1 black shirt. A shirt is selected at random. Express the probability of selecting a black shirt as a percentage.",
+            "mode": "choice",
+            "answerKey": "4%",
+            "choices": [
+              {
+                "text": "1%",
+                "correct": false,
+                "feedback": "Good try. There is 1 black shirt, but you must write it as a fraction of all the shirts, then multiply by 100%."
+              },
+              {
+                "text": "4%",
+                "correct": true,
+                "feedback": "Yes. There is 1 black shirt. Write it as a fraction of all the shirts, then multiply by 100%. There is a 4% chance."
+              },
+              {
+                "text": "0%",
+                "correct": false,
+                "feedback": "Good try. 0% means impossible. There is 1 black shirt, so it could happen."
+              }
+            ],
+            "hint": "Write the fraction for black over the total number of shirts. Then multiply top and bottom so the bottom becomes 100.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the shirts: $7+8+9+1=25$.",
+              "There is 1 black shirt. So the probability is $\\frac{1}{25}$.",
+              "To make the bottom 100, multiply by 4, because $25\\times4=100$. Then the top is $1\\times4=4$.",
+              "So $\\frac{1}{25}=\\frac{4}{100}$, and that is 4%.",
+              "The answer is 4%."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-148 Practice 1a: the handbook asks whether 50% is impossible, unlikely, likely or certain, but the expected answer is none of these; the prompt should also offer 'neither unlikely nor likely'. Added to the prompt in Sensebod.",
+      "PHM-07-148 Practice 1a: the handbook's answer 'Neither unlikely or likely' is wrong grammar; it should be 'Neither unlikely nor likely'. Corrected in the answer choice; the answer key line is kept as printed because it must match the handbook's key."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-148",
+    "title": "Probability as a Percent",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to interpret probability statements involving percent."
+    ],
+    "teachingAids": "Problems",
+    "preparation": "Write the problem, in the Opening, Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board: A matchbox contains 25 used sticks and 75 unused sticks. What is the probability that a stick chosen at random is unused?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many matchsticks are in the box? (Answer: 25+75=100 matchsticks)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem in their exercise books. Ask one pupil to give the answer. (Answer: $\\frac{75}{100}=\\frac{3}{4}$; There is a 3-in-4 chance of the matchstick being unused)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to talk about probability with percentages. You can already discuss probability as a fraction of a whole, and you can already convert between fractions and percentages.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2239",
+          "b2240",
+          "b2241",
+          "b2242",
+          "b2243"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: In the matchstick problem, we had a 75-in-100 or 3-in-4 chance of choosing an unused stick. We can also express this probability as a percentage.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{75}{100}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we write this as a percentage? (Answer: 75%; remind pupils how to convert to percentages if necessary; the numerator in a fraction over 100 can simply be written as a percentage)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a 75% chance that the matchstick we choose will be unused.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you think it is likely or unlikely that we will choose an unused matchstick?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answer: It is likely, because 75% is more than 50%, which is half)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is likely that we will choose an unused matchstick.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw on the board:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Percentages that are greater than 50% are likely. Percentages less than 50% are unlikely. 0% is the same as 0, so it means impossible. 100% is the same as one whole, so it means certain.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If you toss a coin, what is the probability that it will land on heads?",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the probability as a fraction. (Answer: $\\frac{1}{2}$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to convert the fraction to a percentage in their exercise books. Ask one pupil to write the answer on the board. (Answer:$\\frac{1}{2}=0.5$→ $0.5×100=50\\%$).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a 50% chance of the coin landing on heads.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it likely or unlikely that the coin will land on heads?",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. Guide them to see that it’s neither likely nor unlikely. There is an even chance of the coin landing on heads or tails.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are 4 bad oranges and 6 good oranges in a bag. What is the probability of selecting a bad one from the bag?",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many oranges are in the bag? (Answer: 10 oranges)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the probability of selecting a bad orange as a fraction in their exercise books. Ask one pupil to write the answer on the board. (Answer: $\\frac{4}{10}$)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to express the probability of selecting a bad orange as a percentage in their exercise books. Ask one pupil to write the answer on the board. (Answer: $\\frac{4}{10}=0.4$→ $0.4×100=40\\%$)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are we likely to select a bad orange from the bag?",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to give their answers in their own words and discuss. (Example answers: It is unlikely. We are more likely to select a good orange, but the percentage of bad oranges is nearly 50%, so we still might get a bad one.)",
+            "label": "21.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2244",
+          "b2245",
+          "b2246",
+          "b2247",
+          "b2248",
+          "b2249",
+          "b2250",
+          "b2251",
+          "b2252",
+          "b2253",
+          "b2254",
+          "b2255",
+          "b2256",
+          "b2257",
+          "b2258",
+          "b2259",
+          "b2260",
+          "b2261",
+          "b2262",
+          "b2263",
+          "b2264",
+          "b2265"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board: A collection of books consists of 6 Math books and 4 English books. A book is chosen at random from the collection. Find the probability of choosing (a) A math book (b) An English book. Write your answers as percentages.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around checking for understanding and clearing misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to say out the total number of books. (Answer: 10 books)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to solve (a) on the board. (Answer: $\\frac{6}{10}=0.6$→ $0.6×100=60\\%$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to solve (b) on the board. (Answer: $\\frac{4}{10}=0.4$→ $0.4×100=40\\%$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are we more likely to choose a math book or an English book? (Answer: math book, because 60% is greater than 40%)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2266",
+          "b2267",
+          "b2268",
+          "b2269",
+          "b2270",
+          "b2271",
+          "b2272",
+          "b2273"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Martina has 100 mangoes for sale. 20 of them are unripe. Another 5 of them are bad. If a mango is picked at random, find:"
+          },
+          {
+            "kind": "do",
+            "text": "The probability that it is unripe mango.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The probability that it is a bad mango.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write your answers as percentages.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to turn and compare answers with their partner if they finish working.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to solve (a) on the board. (Answer: $\\frac{20}{100}=20\\%$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to solve (b) on the board. (Answer: $\\frac{5}{100}=5\\%$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a 20% chance of choosing an unripe mango, and a 5% chance of choosing a bad mango.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2274",
+          "b2275",
+          "b2276",
+          "b2277",
+          "b2278",
+          "b2279",
+          "b2280",
+          "b2281",
+          "b2282",
+          "b2283",
+          "b2284",
+          "b2285"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: A meteorologist told me there is a 70% chance of rain tomorrow.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you think it will rain tomorrow? Is it likely or unlikely?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers with the class and discuss. (Example answers: It is likely that it will rain tomorrow, because 70% a high percentage. It is greater than 50%. However, it still might not rain. If there is a 70% chance of rain, then there is a 30% chance that it will not rain because $100\\%-70\\%=30\\%$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2286",
+          "b2287",
+          "b2288",
+          "b2289"
+        ]
+      }
+    ]
+  }
+}

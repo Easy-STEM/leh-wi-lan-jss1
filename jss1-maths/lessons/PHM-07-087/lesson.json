@@ -1,0 +1,795 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-087",
+  "code": "PHM-07-087",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 87,
+  "title": "Volume of Cubes",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-087.png",
+    "alt": "A cube made of 4 by 4 by 4 small cubes with 4 cm sides, beside V = 4³ = 64 cm³."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the volume of a cube using the formula ($A=l^{3}$)."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a cube is",
+        "source": [
+          "b1809"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A cube is a special type of rectangular prism. The height, length and width are all equal."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The cube formula",
+        "source": [
+          "b1810",
+          "b1811"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Remember that we find volume of a rectangular prism by multiplying the length, width and height: $V=l×w×h=lwh$."
+          },
+          {
+            "kind": "text",
+            "text": "Since all the sides are of the same length, then one number will represents all the sides."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image109.png",
+            "alt": "A cube with all its sides the same length l"
+          },
+          {
+            "kind": "tip",
+            "text": "Volume of a cube is $V=l×l×l=l^{3}$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "One side is enough",
+        "source": [
+          "b1812"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you know only the length of one side of the cube then you will know its volume."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1814",
+          "b1815",
+          "b1816",
+          "b1817",
+          "b1818",
+          "b1819"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the volume of a cube of side length$l=4$ cm."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. You may sketch the cube to help solve the problem."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image110.png",
+            "alt": "A sketch of a cube with sides of 4 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the formula for volume of a cube:",
+            "lines": [
+              "$V$ $=$ $l^{3}$ Formula",
+              "$=$ $4^{3}$ Substitute $l=4$",
+              "$=$ $4×4×4$ Calculate $4^{3}$",
+              "$=$ $16×4$",
+              "$=$ $64$ cm3"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember to give your answer in units cubed."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1820",
+          "b1821",
+          "b1822",
+          "b1823",
+          "b1824",
+          "b1825"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the volume of the cube shown:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image111.png",
+            "alt": "A cube with sides of 2 m"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Apply the formula for volume of a cube:",
+            "lines": [
+              "$V$ $=$ $l^{3}$ Formula",
+              "$=$ $2^{3}$ Substitute $l=2$",
+              "$=$ $2×2×2$ Calculate $2^{3}$",
+              "$=$ $4×2$",
+              "$=$ $8$ m3"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember to give your answer in units cubed."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1826",
+          "b1827",
+          "b1828",
+          "b1829",
+          "b1830"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The edges of a cube are 8.5 cm long. Find its volume. Give your answer to the nearest whole number."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Apply the formula for volume of a cube:",
+            "lines": [
+              "$V$ $=$ $l^{3}$ Formula",
+              "$=$ $8.5^{3}$ Substitute $l=8.5$",
+              "$=$ $8.5×8.5×8.5$ Calculate $8.5^{3}$",
+              "$=$ $72.25×8.5$",
+              "$=$ $614.125$ cm3",
+              "$=$ $614$ cm3 Round to the nearest whole number"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember to give your answer in units cubed."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1831",
+          "b1832",
+          "b1833",
+          "b1834",
+          "b1835"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine the length of the side of a cube if its volume is 27 cm3."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem asks us to do the opposite of the problems above. In this case, you are given the volume and asked to find the lengths of the sides of the cube."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Since $V=l^{3}$, we have $27=l^{3}$.",
+              "Think of a number that can be multiplied by itself 3 times to get 27. You may use a multiplication table to help you brainstorm.",
+              "Note that $3^{3}=3×3×3=27$.",
+              "The sides of the cube must be 3 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1837"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find the volume of a cube of sides 7 cm.",
+            "mode": "choice",
+            "answerKey": "343 cm3",
+            "choices": [
+              {
+                "text": "343 cm3",
+                "correct": true,
+                "feedback": "Yes. Use $V=l^{3}$: multiply 7 by itself 3 times."
+              },
+              {
+                "text": "49 cm3",
+                "correct": false,
+                "feedback": "Good try. $7×7=49$ is $7^{2}$. For volume, multiply by 7 once more."
+              },
+              {
+                "text": "21 cm3",
+                "correct": false,
+                "feedback": "Good try. You worked out $7×3=21$. $l^{3}$ means $l×l×l$, not $l×3$."
+              }
+            ],
+            "hint": "A cube has all sides the same length. Use $V=l^{3}$, which means $l×l×l$. Multiply two sides first, then multiply by the side again.",
+            "solution": [
+              "A cube is a box where every edge has the same length.",
+              "The volume of a cube is $V=l^{3}$. This means $l×l×l$: multiply the side by itself 3 times.",
+              "Here $l=7$ cm. First, $7×7=49$.",
+              "Then multiply by 7 again: $49×7=343$.",
+              "The volume is 343 cm3. Be careful: $7×3=21$ is wrong, because $l^{3}$ is not $l×3$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1838"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the volume of a cube with sides 2.5 metres. Give your answer to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "15.6 m3",
+            "choices": [
+              {
+                "text": "15.6 m3",
+                "correct": true,
+                "feedback": "Yes. Use $V=l^{3}$, then round to 1 decimal place."
+              },
+              {
+                "text": "6.3 m3",
+                "correct": false,
+                "feedback": "Good try. $2.5×2.5=6.25$ is $2.5^{2}$. For volume, multiply by 2.5 once more."
+              },
+              {
+                "text": "7.5 m3",
+                "correct": false,
+                "feedback": "Good try. You worked out $2.5×3=7.5$. $l^{3}$ means $l×l×l$, not $l×3$."
+              }
+            ],
+            "hint": "Use $V=l×l×l$. Work out $2.5×2.5$ first, then multiply that by 2.5. Round to 1 decimal place only at the very end.",
+            "solution": [
+              "A cube has all edges the same length. Its volume is $V=l^{3}=l×l×l$.",
+              "Here $l=2.5$ m. First, $2.5×2.5=6.25$.",
+              "Then multiply by 2.5 again: $6.25×2.5=15.625$.",
+              "To round to 1 decimal place, look at the second decimal digit. In 15.625 it is 2, which is less than 5, so round down.",
+              "15.625 rounds to 15.6. The volume is 15.6 m3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1839"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "The edges of a cube are 9 cm long. Find its volume.",
+            "mode": "choice",
+            "answerKey": "729 cm3",
+            "choices": [
+              {
+                "text": "729 cm3",
+                "correct": true,
+                "feedback": "Yes. Use $V=l^{3}$: multiply 9 by itself 3 times."
+              },
+              {
+                "text": "81 cm3",
+                "correct": false,
+                "feedback": "Good try. $9×9=81$ is $9^{2}$. For volume, multiply by 9 once more."
+              },
+              {
+                "text": "27 cm3",
+                "correct": false,
+                "feedback": "Good try. You worked out $9×3=27$. $l^{3}$ means $l×l×l$, not $l×3$."
+              }
+            ],
+            "hint": "The edges are the sides of the cube. Use $V=l×l×l$: multiply two edges first, then multiply by the edge again.",
+            "solution": [
+              "A cube has 12 edges, all the same length. Here each edge is 9 cm.",
+              "The volume of a cube is $V=l^{3}=l×l×l$.",
+              "First, $9×9=81$.",
+              "Then multiply by 9 again: $81×9=729$.",
+              "The volume is 729 cm3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1840",
+          "b1841"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image112.png",
+            "alt": "A cube with sides of 8 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find the volume of the cube shown:",
+            "mode": "choice",
+            "answerKey": "512 m3",
+            "choices": [
+              {
+                "text": "512 m3",
+                "correct": true,
+                "feedback": "Yes. Use $V=l^{3}$ with the side shown in the diagram."
+              },
+              {
+                "text": "64 m3",
+                "correct": false,
+                "feedback": "Good try. $8×8=64$ is $8^{2}$. For volume, multiply by 8 once more."
+              },
+              {
+                "text": "24 m3",
+                "correct": false,
+                "feedback": "Good try. You worked out $8×3=24$. $l^{3}$ means $l×l×l$, not $l×3$."
+              }
+            ],
+            "hint": "Read the side length from the diagram. All sides of a cube are equal, so use $V=l×l×l$.",
+            "solution": [
+              "The diagram shows a cube with each side 8 m long.",
+              "The volume of a cube is $V=l^{3}=l×l×l$.",
+              "First, $8×8=64$.",
+              "Then multiply by 8 again: $64×8=512$.",
+              "The volume is 512 m3. Note that 64 is only $8^{2}$, so it is not the volume."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1842"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "If the volume of a cube is 8 ft3, what is the length of its sides?",
+            "mode": "choice",
+            "answerKey": "2 ft",
+            "choices": [
+              {
+                "text": "2 ft",
+                "correct": true,
+                "feedback": "Yes. Think of a number that can be multiplied by itself 3 times to get 8: $2×2×2=8$."
+              },
+              {
+                "text": "4 ft",
+                "correct": false,
+                "feedback": "Good try. You halved 8. Find a number that multiplied by itself 3 times gives 8: $4×4×4=64$, which is too big."
+              },
+              {
+                "text": "512 ft",
+                "correct": false,
+                "feedback": "Good try. You cubed 8. Here you do the opposite: find the number that cubes to 8."
+              }
+            ],
+            "hint": "Work backwards. Try small whole numbers: multiply each one by itself 3 times and see which one gives 8.",
+            "solution": [
+              "The volume of a cube is $V=l×l×l$. Here we know $V=8$ and must find $l$.",
+              "We need a number that, multiplied by itself 3 times, gives 8.",
+              "Try 1: $1×1×1=1$. This is too small.",
+              "Try 2: $2×2×2=8$. This is correct.",
+              "The length of each side is 2 ft. Halving 8 to get 4 is wrong, because $4×4×4=64$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-087",
+    "title": "Volume of a Cube",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate the volume of a cube using the formula ($A=l^{3}$)."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "State the formula of the volume of a rectangular solid.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If the unit is feet, what will the unit for volume be?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to say the answer out loud.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer: ( a.    $V=l×w×h$     b. cubic feet )"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today our lesson topic is how to calculate the volume of a cube using the formula.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2182",
+          "b2183",
+          "b2184",
+          "b2185",
+          "b2186",
+          "b2187",
+          "b2188"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How many dimensions does a cube have? (Answer: 3 dimensions)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a cube on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Because it is a cube, each face is a square.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Every edge is the same length, labelled as $l$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the formula of the volume of rectangular solid:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$V=l×w×h=lwh$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Since all the sides are of the same length, then one number will represents all the sides.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to replace the width and height with length. For a square, they are all the same.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Volume of a cube is $V=l×l×l=l^{3}$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If you know only the length of one side of the cube then you will know its volume.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the problem on the board: Calculate the volume of a cube with sides of length 7 cm",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw and label a diagram of the cube in their exercise books. Draw it on the board to help them.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind them of the formula: $V=l×l×l$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $V=7×7×7$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the multiplication problem and give the answer. (Answer: 343)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The calculated number 343 carries no meaning unless the unit for it is included.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the units of this volume? (Answer: cm2)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $V=7×7×7=343 cm^{2}$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: Calculate the volume of a square with sides of length 3 cm.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw the cube in their exercise books.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the formula and substitute the value of 3 cm to find the answer.  (Answer: $V=l^{3}=3^{3}=27cm^{3}$)",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2189",
+          "b2190",
+          "b2191",
+          "b2192",
+          "b2193",
+          "b2194",
+          "b2195",
+          "b2196",
+          "b2197",
+          "b2198",
+          "b2199",
+          "b2200",
+          "b2201",
+          "b2202",
+          "b2203",
+          "b2204",
+          "b2205",
+          "b2206",
+          "b2207",
+          "b2208",
+          "b2209",
+          "b2210"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Draw a cube of sides 5 cm and calculate its volume.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one or two pairs to write their answers on the board",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and check their answers. (Answer: $V=5×5×5=125 cm^{3}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2211",
+          "b2212",
+          "b2213",
+          "b2214",
+          "b2215"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the volume of a cube with sides 10 ft.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the volume of a cube with side 6 m",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their answers in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around the room and check their answers and clear any misconceptions. (For example, make sure pupils write the units for volume correctly: ft.3 and m3)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to call out their answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a.) $V=10^{3}=1000ft^{3}$  (b.) $V=6^{3}=216m^{3}$)"
+          }
+        ],
+        "source": [
+          "b2216",
+          "b2217",
+          "b2218",
+          "b2219",
+          "b2220",
+          "b2221",
+          "b2222",
+          "b2223",
+          "b2224"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Fill in the blank spaces to show volume of a cube with sides of length 15 feet:"
+          },
+          {
+            "kind": "do",
+            "text": "V= _______× _______×_______ = _______$ft^{3}$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem on the exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answer verbally.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the correct answer on the board.  (Answer: $V=15×15×15=3375 ft^{3})$",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2225",
+          "b2226",
+          "b2227",
+          "b2228",
+          "b2229",
+          "b2230",
+          "b2231"
+        ]
+      }
+    ]
+  }
+}

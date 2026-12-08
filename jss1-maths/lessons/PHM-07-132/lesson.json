@@ -1,0 +1,959 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-132",
+  "code": "PHM-07-132",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 132,
+  "title": "Pie Charts",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-132.png",
+    "alt": "A pie chart split into sectors of 60%, 25%, 10% and 5% that together make the whole 100%."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to interpret information from a pie chart."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a pie chart is",
+        "source": [
+          "b1011"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on interpreting pie charts and solving problems related to pie charts."
+          },
+          {
+            "kind": "text",
+            "text": "A pie chart is a type of graph in which a circle is divided into sectors that each represents a portion of the whole."
+          },
+          {
+            "kind": "text",
+            "text": "A pie chart is also known as a circle chart."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Parts as percentages",
+        "source": [
+          "b1012"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, parts of the whole will be given as percentages. The percentages in a pie chart always add up to 100%."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that 100% is the same as one whole."
+          },
+          {
+            "kind": "text",
+            "text": "A bigger percentage takes up more space in the pie chart."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Number in each sector",
+        "source": [
+          "b1013"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can find the number of items represented by each sector of a pie chart using the percentage of the whole."
+          },
+          {
+            "kind": "text",
+            "text": "You also need to know the total number represented in the chart. See parts c and d of Solved Example 1."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1014",
+          "b1015",
+          "b1016",
+          "b1017",
+          "b1018",
+          "b1019",
+          "b1020",
+          "b1021",
+          "b1022",
+          "b1023",
+          "b1024"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The principal of a school conducted a survey of 200 pupils to learn their favourite subjects. The result of the survey is in the pie chart to the right. Use the pie chart to answer the questions:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image51.png",
+            "alt": "Pie chart titled Pupils' Favourite Subjects: Mathematics 60%, English 25%, Science 10%, Other 5%"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Which subject was the most popular?",
+              "b. What percentage of pupils prefer English?",
+              "c. How many pupils prefer English?",
+              "d. How many pupils prefer mathematics?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Mathematics was the most popular subject. It has the largest sector in the pie chart.",
+              "b. A total of 25% of pupils prefer English.",
+              "c. To find the number of pupils who prefer English, find 25% of 200, the number of pupils surveyed.",
+              "Number who prefer English $=\\frac{25}{100}×200=25×2=50$ pupils.",
+              "d. To find the number who prefer mathematics, find 60% of 200.",
+              "Number who prefer maths $=\\frac{60}{100}×200=60×2=120$ pupils."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2: reading the chart",
+        "source": [
+          "b1025",
+          "b1026",
+          "b1027",
+          "b1028",
+          "b1029",
+          "b1030",
+          "b1031",
+          "b1032",
+          "b1033",
+          "b1034",
+          "b1035"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This week, Aminata earned Le 2,000,000.00 by selling goods in her shop. The pie chart at right shows the percentage that Aminata has earned this week in each category of goods that she sells. Use the pie chart to answer the questions."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image52.png",
+            "alt": "Pie chart titled Goods Aminata Sells: Tools 55%, Food 20%, Electronics 15%, Miscellaneous 10%"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. From which category of goods did Aminata earn the most money?",
+              "b. From which category of goods did Aminata earn the least amount of money?",
+              "c. How much did Aminata earn from electronics?",
+              "d. How much did Aminata earn from food?",
+              "e. How much more did Aminata earn from tools than from electronics?",
+              "f. Do you have any business ideas for Aminata?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Aminata earned the most money from tools, which has the largest sector.",
+              "b. Aminata earned the least amount of money from “miscellaneous”, which has the smallest sector.",
+              "This is a category that includes everything she sold that is not tools, food, or electronics."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2: the amounts",
+        "source": [
+          "b1036",
+          "b1037",
+          "b1038",
+          "b1039",
+          "b1040",
+          "b1041",
+          "b1042"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "Solutions (continued)",
+            "lines": [
+              "c. To find how much she earned from electronics, find 15% of Le 2,000,000.00.",
+              "Earned from electronics $=\\frac{15}{100}×Le 2,000,000=15×20,000=Le 300,000.00$",
+              "d. Earned from food $=\\frac{20}{100}×Le 2,000,000=20×20,000=Le 400,000.00$",
+              "e. To find how much more she earned from tools than electronics, we need to first know how much she earned from tools.",
+              "Earned from tools $=\\frac{55}{100}×Le 2,000,000= 55×20,000=Le 1,100,000.00$",
+              "Remember that she earned Le 300,000.00 from electronics (part c).",
+              "Subtract to find the difference: $1,100,000-300,000=Le 800,000$",
+              "Aminata earned Le 800,000.00 more from tools than from electronics."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1: news sources",
+        "source": [
+          "b1043",
+          "b1044",
+          "b1045",
+          "b1046",
+          "b1047",
+          "b1048"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu conducted a survey of 300 members of her community to learn how people get their news. The results of her survey are in the pie chart at right. Use the chart to answer the following questions:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image53.png",
+            "alt": "Pie chart titled Sources of News: Mobile Phone 50%, Radio 35%, Other 10%, Television 5%"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "How do most people get their news?",
+            "mode": "choice",
+            "answerKey": "mobile phone",
+            "choices": [
+              {
+                "text": "mobile phone",
+                "correct": true,
+                "feedback": "Yes. Mobile phone has the largest sector in the pie chart."
+              },
+              {
+                "text": "radio",
+                "correct": false,
+                "feedback": "Good try. Radio has a big sector, but another sector is larger. Find the largest sector."
+              },
+              {
+                "text": "television",
+                "correct": false,
+                "feedback": "Good try. Television has the smallest sector. Most people are shown by the largest sector."
+              }
+            ],
+            "hint": "In a pie chart, the biggest sector stands for the most people. Compare the percentages written on each sector.",
+            "solution": [
+              "A pie chart is a circle cut into parts called sectors. Each sector shows part of the whole group.",
+              "A bigger sector, with a bigger percentage, means more people.",
+              "The sectors are: mobile phone 50%, radio 35%, other 10% and television 5%.",
+              "The biggest percentage is 50%, so the biggest sector is mobile phone.",
+              "So most people get their news by mobile phone."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "What is the least common news source?",
+            "mode": "choice",
+            "answerKey": "television",
+            "choices": [
+              {
+                "text": "television",
+                "correct": true,
+                "feedback": "Yes. Television has the smallest sector in the pie chart."
+              },
+              {
+                "text": "other",
+                "correct": false,
+                "feedback": "Good try. ‘Other’ is small, but one sector is smaller. Find the smallest sector."
+              },
+              {
+                "text": "mobile phone",
+                "correct": false,
+                "feedback": "Good try. Mobile phone has the largest sector, so it is the most common. Find the smallest sector."
+              }
+            ],
+            "hint": "Least common means used by the fewest people. Look for the smallest sector, the one with the smallest percentage.",
+            "solution": [
+              "In a pie chart, a smaller sector, with a smaller percentage, means fewer people.",
+              "The sectors are: mobile phone 50%, radio 35%, other 10% and television 5%.",
+              "The smallest percentage is 5%.",
+              "The 5% sector is television.",
+              "So the least common news source is television."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "How many people get their news by radio?",
+            "mode": "choice",
+            "answerKey": "105 people",
+            "choices": [
+              {
+                "text": "105 people",
+                "correct": true,
+                "feedback": "Yes. Find the percentage for radio of 300, the number of people surveyed."
+              },
+              {
+                "text": "35 people",
+                "correct": false,
+                "feedback": "Good try. 35% is the percentage, not the number of people. Find 35% of 300: $\\frac{35}{100}×300$."
+              },
+              {
+                "text": "150 people",
+                "correct": false,
+                "feedback": "Good try. That is the number who use mobile phones. Use the percentage for radio."
+              }
+            ],
+            "hint": "Change the percentage to a number of people. Remember that 10% of 300 is 30. Use this to build up the percentage for radio.",
+            "solution": [
+              "“Per cent” (%) means “out of 100”. So 35% means 35 out of every 100.",
+              "Fatu asked 300 people. Radio is 35% of the pie chart.",
+              "To find 35% of 300, multiply: $\\frac{35}{100}\\times300$.",
+              "First divide 300 by 100: $300\\div100=3$.",
+              "Then multiply by 35: $35\\times3=105$.",
+              "So 105 people get their news by radio. The answer is not 35, because 35 is the percentage, not the number of people."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "How many people get their news by mobile phone?",
+            "mode": "choice",
+            "answerKey": "150 people",
+            "choices": [
+              {
+                "text": "150 people",
+                "correct": true,
+                "feedback": "Yes. Find 50% of 300, the number of people surveyed."
+              },
+              {
+                "text": "50 people",
+                "correct": false,
+                "feedback": "Good try. 50% is the percentage, not the number of people. Find 50% of 300."
+              },
+              {
+                "text": "105 people",
+                "correct": false,
+                "feedback": "Good try. That is the number who use radio. Use the percentage for mobile phone."
+              }
+            ],
+            "hint": "Find the percentage for mobile phone on the chart. A quick way: 50% is the same as one half.",
+            "solution": [
+              "“Per cent” (%) means “out of 100”. So 50% means 50 out of every 100.",
+              "Fatu asked 300 people. Mobile phone is 50% of the pie chart.",
+              "50% is the same as $\\frac{50}{100}$, which is one half.",
+              "Half of 300: $300\\div2=150$.",
+              "So 150 people get their news by mobile phone."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2: company expenses",
+        "source": [
+          "b1049",
+          "b1050",
+          "b1051",
+          "b1052",
+          "b1053"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Abu started a company. He created a pie chart to show his company expenses this week. His company spent a total of Le 4,000,000.00 this week. Use this information to answer the following questions:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image54.png",
+            "alt": "Pie chart titled Company Expenses: Wages 45%, Material 30%, Taxes 15%, Transport 10%"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "What was the company’s greatest expense this week?",
+            "mode": "choice",
+            "answerKey": "wages",
+            "choices": [
+              {
+                "text": "wages",
+                "correct": true,
+                "feedback": "Yes. Wages has the largest sector in the pie chart."
+              },
+              {
+                "text": "materials",
+                "correct": false,
+                "feedback": "Good try. Materials has a big sector, but another sector is larger. Find the largest sector."
+              },
+              {
+                "text": "taxes",
+                "correct": false,
+                "feedback": "Good try. Taxes is one of the smaller sectors. The greatest expense has the largest sector."
+              }
+            ],
+            "hint": "The greatest expense is the one with the biggest sector. Compare the percentages on the chart.",
+            "solution": [
+              "A pie chart is a circle cut into sectors. Each sector shows part of the total money spent.",
+              "A bigger sector, with a bigger percentage, means more money.",
+              "The sectors are: wages 45%, material 30%, taxes 15% and transport 10%.",
+              "The biggest percentage is 45%, which is wages.",
+              "So the greatest expense was wages."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "How much did the company spend on transport?",
+            "mode": "choice",
+            "answerKey": "Le 400,000.00",
+            "choices": [
+              {
+                "text": "Le 400,000.00",
+                "correct": true,
+                "feedback": "Yes. Find the percentage for transport of Le 4,000,000.00, the total the company spent."
+              },
+              {
+                "text": "Le 40,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros. 10% of Le 4,000,000.00 is more than Le 40,000.00."
+              },
+              {
+                "text": "Le 1,800,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the amount spent on wages. Use the percentage for transport."
+              }
+            ],
+            "hint": "Find the percentage for transport. To find 10% of an amount, divide it by 10.",
+            "solution": [
+              "“Per cent” (%) means “out of 100”. The whole pie is 100%, which is Le 4,000,000.00.",
+              "Transport is 10% of the pie chart.",
+              "10% is $\\frac{10}{100}$, which is the same as $\\frac{1}{10}$. So divide the total by 10.",
+              "$4000000\\div10=400000$.",
+              "So the company spent Le 400,000.00 on transport. Count the zeros carefully: 400,000 has 5 zeros."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "How much did the company spend on taxes?",
+            "mode": "choice",
+            "answerKey": "Le 600,000.00",
+            "choices": [
+              {
+                "text": "Le 600,000.00",
+                "correct": true,
+                "feedback": "Yes. Find 15% of Le 4,000,000.00, the total the company spent."
+              },
+              {
+                "text": "Le 60,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros. 15% of Le 4,000,000.00 is more than Le 60,000.00."
+              },
+              {
+                "text": "Le 1,200,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the amount spent on materials. Use the percentage for taxes."
+              }
+            ],
+            "hint": "Find the percentage for taxes. Work out 10% and 5% of the total first, then add them.",
+            "solution": [
+              "“Per cent” (%) means “out of 100”. The whole pie is 100%, which is Le 4,000,000.00.",
+              "Taxes is 15% of the pie chart. Split it: 15% is 10% and 5%.",
+              "10% of the total: $4000000\\div10=400000$.",
+              "5% is half of 10%: $400000\\div2=200000$.",
+              "Add them: $400000+200000=600000$.",
+              "So the company spent Le 600,000.00 on taxes."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "How much more money did the company spend on wages than materials?",
+            "mode": "choice",
+            "answerKey": "Le 600,000.00",
+            "choices": [
+              {
+                "text": "Le 600,000.00",
+                "correct": true,
+                "feedback": "Yes. Find how much was spent on wages and on materials, then subtract to find the difference."
+              },
+              {
+                "text": "Le 1,800,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the amount spent on wages only. Subtract the amount spent on materials."
+              },
+              {
+                "text": "Le 3,000,000.00",
+                "correct": false,
+                "feedback": "Good try. You added wages and materials. The words “how much more” tell us to subtract to find the difference."
+              }
+            ],
+            "hint": "First find the money spent on wages and on materials. “How much more” then means subtract. You can also subtract the percentages first.",
+            "solution": [
+              "The whole pie is 100%, which is Le 4,000,000.00. So 1% is $4000000\\div100=40000$, that is Le 40,000.00.",
+              "Wages is 45%: $45\\times40000=1800000$, that is Le 1,800,000.00.",
+              "Materials is 30%: $30\\times40000=1200000$, that is Le 1,200,000.00.",
+              "“How much more” means find the difference, so subtract: $1800000-1200000=600000$.",
+              "Check another way: $45-30=15$, and 15% of the total is $15\\times40000=600000$.",
+              "So the company spent Le 600,000.00 more on wages than on materials."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-132: in the source the section headings are joined to pictures (b1014 is the pie chart pupil-t3/image51.png followed by \"Solved Examples\"; b1043 is pupil-t3/image53.png followed by \"Practice\"), so every block is marked section \"overview\". The steps follow the handbook's real sections: Example 1 uses image51, Practice 1 uses image53."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-132",
+    "title": "Pie Charts",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to interpret information from a pie chart."
+    ],
+    "teachingAids": "1. Pie charts\n2. Questions",
+    "preparation": "1. Draw the pie charts, in the Introduction to the New Material, Guided Practice and Independent Practice, on the board.\n2. Write the questions, in the Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review the types of graphs learned so far (bar chart and line graph). Allow pupils to share their ideas and discuss:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why are bar charts useful? (Example answer: they help us to compare different quantities)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Why are line graphs useful?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answer: they help us to see how a quantity changes over time)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are learning how to interpret information from another type of chart, pie chart.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1384",
+          "b1385",
+          "b1386",
+          "b1387",
+          "b1388",
+          "b1389"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a pie chart?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to come out with their definitions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A pie chart is a type of graph in which a circle is divided into sectors that each represents a portion of the whole.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A pie chart is also known as circle chart.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the pie chart below.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This pie chart shows the percentage of blood types for a group of 200 pupils.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does percentage (%) mean? (Answer: Percentage means out of 100)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s add the percentages on this pie chart.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $25\\%+16\\%+19\\%+40\\%$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to add the numbers in their exercise books. Then ask them to give the answer (100%).",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The percentages in a pie chart always add up to 100%. Remember that 100% is the same as one whole. A bigger percentage takes up more space in the pie chart. In this pie chart, a bigger piece means that more pupils have that blood type.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions to check for understanding of the pie chart. Discuss each one and explain as needed.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which blood group has the least percentage? (Answer: A)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which blood group has the highest percentage? (Answer: O)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What percentage of pupils has blood type B? (Answer: 25%)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What percentage of pupils has blood type AB? (Answer: 19%)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many pupils in this group of 200 have blood type AB?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This question asks us how many, not what percentage. We will need to find the number of pupils out of the 200 that have blood type AB. That means we need to find 19% of 200 pupils.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board with pupils’ participation. (Answer: $\\frac{19}{100}×200=38$ pupils)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many pupils in this group do not have blood type O?",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the first thing we need to do to solve this problem?",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm. Guide them to understand that we first need to find the percentage of pupils who do not have blood type O.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the percentage of pupils who do have blood type O is 40%, then we need to subtract this number from 100%. This will tell us the percentage of pupils who do not have blood type O.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $100\\% - 40\\% =60\\%$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 60% of pupils do not have blood type O.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find 60% of the 200 pupils in their exercise books. (Answer: $\\frac{60}{100}×200=120$ pupils)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board and ask them to check their answers.",
+            "label": "23.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1390",
+          "b1391",
+          "b1392",
+          "b1393",
+          "b1394",
+          "b1395",
+          "b1396",
+          "b1397",
+          "b1398",
+          "b1399",
+          "b1400",
+          "b1401",
+          "b1402",
+          "b1403",
+          "b1404",
+          "b1405",
+          "b1406",
+          "b1407",
+          "b1408",
+          "b1409",
+          "b1410",
+          "b1411",
+          "b1412",
+          "b1413",
+          "b1414",
+          "b1415",
+          "b1416",
+          "b1417"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the pie chart below and write on the board: On 1st October 2016, 300 vehicles travelled on Mango Road. This pie chart shows the types of vehicles in traffic that day.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the questions on the board for them to answer. Write as many as they can complete in 8 minutes:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which vehicles travelled on Mango Road at the lowest percentage that day? (Answer: Buses)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which vehicles travelled on Mango Road at the highest percentage? (Answer: Cars)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What percentage of the vehicles were vans? (Answer: 20%)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many of the vehicles were cars? (Answer: $\\frac{53}{100}×300=159$)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many of the vehicles were buses? (Answer: $\\frac{2}{100}×300=6$)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom and check pupils as they work. Check that their answers are clearly written.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make corrections where necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1418",
+          "b1419",
+          "b1420",
+          "b1421",
+          "b1422",
+          "b1423",
+          "b1424",
+          "b1425",
+          "b1426",
+          "b1427",
+          "b1428"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the pie chart below and write on the board: This pie chart shows the different types of transportation used by 800 pupils to come to school.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write some questions on the board for them to answer. Write as many as they can complete in 10 minutes:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which means of transportation does the highest percentage of pupils use? (Answer: Bicycle)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which means of transportation does the lowest percentage of pupils use? (Answer: Car)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the different between the percentages of pupil that use bicycle and car. (Answer: $45-10=35\\%$)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What percentage of pupils that do not walk to school? (Answer: $100-15=85\\%$)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many pupils come to school using bicycle? (Answer: $\\frac{45}{100}×800=360$ pupils)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many pupils do not walk to school? (Answer:$\\frac{85}{100}×800=680$ pupils)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check for understanding.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their neighbour and compare their answers when they are finished.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1429",
+          "b1430",
+          "b1431",
+          "b1432",
+          "b1433",
+          "b1434",
+          "b1435",
+          "b1436",
+          "b1437",
+          "b1438",
+          "b1439",
+          "b1440"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a pie chart? Why are they useful?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas and discuss. (Example answer: A pie chart is a type of chart in which a circle is divided into sections; they help us compare parts of a whole.)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1441",
+          "b1442",
+          "b1443"
+        ]
+      }
+    ]
+  }
+}

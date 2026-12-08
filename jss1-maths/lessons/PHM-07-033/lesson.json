@@ -1,0 +1,824 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-033",
+  "code": "PHM-07-033",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 33,
+  "title": "Order of Operations - BODMAS",
+  "theme": "Everyday Arithmetic",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-033.png",
+    "alt": "The letters B O D M A S in order, with O in gold, above the working 4 + 2 cubed = 4 + 8 = 12, powers done first."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to carry out calculations using the correct order of operations (BODMAS)."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What BODMAS stands for",
+        "source": [
+          "b1307"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The letters BODMAS stand for: Bracket, Of, Division, Multiplication, Addition and Subtraction."
+          },
+          {
+            "kind": "text",
+            "text": "When working problems which have more than one operation (of, $×$, +, −, ÷), we use BODMAS."
+          },
+          {
+            "kind": "tip",
+            "text": "The letters of the word (BODMAS) tell us the order in which we should work the operations in a math problem."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Where powers come",
+        "source": [
+          "b1308"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The term ‘of’ represents the multiplication sign, which includes powers. For example, $3^{2}$."
+          },
+          {
+            "kind": "text",
+            "text": "Now we need to know where powers come in the order of operations. Remember that they are like multiplication, because $3^{2}$ means ‘3 times 3’."
+          },
+          {
+            "kind": "tip",
+            "text": "Powers are with ‘of’. We work powers after brackets and before division."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1310",
+          "b1311",
+          "b1312",
+          "b1313"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $4+2^{3}$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. First, look at the problem and decide what needs to be done. There is addition, and a power. Simplify the power first, then add:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$4+2^{3}$",
+              "$=4+2×2×2$ (Find $2^{3}$)",
+              "$=4+8$",
+              "$=12$ (Add)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1314",
+          "b1315",
+          "b1316"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $7+(6+5^{2})×3$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$7+(6+5^{2})×3$",
+              "$=7+(6+25)×3$ (Start inside brackets, using of first.)",
+              "$=7+(31)×3$ (Add inside the brackets)",
+              "$=7+93$ (Multiply)",
+              "$=100$ (Add)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1317",
+          "b1318",
+          "b1319"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $3+6×(5+4)÷3-7$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Bracket: $=3+6×9÷3-7$",
+              "Division: $=3+6×3-7$",
+              "Multiplication: $=3+18-7$",
+              "Addition: $=21-7$",
+              "Subtraction: $=14$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1320",
+          "b1321",
+          "b1322",
+          "b1323"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $1\\frac{2}{3}-(1\\frac{3}{4}÷2\\frac{5}{8})$"
+          },
+          {
+            "kind": "tip",
+            "text": "BODMAS applies to fractions and decimal numbers."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$1\\frac{2}{3}-(1\\frac{3}{4}÷2\\frac{5}{8})$",
+              "$=\\frac{5}{3}-(\\frac{7}{4}÷\\frac{21}{8})$ (Convert mixed fraction to improper fraction)",
+              "$=\\frac{5}{3}-(\\frac{7}{4}×\\frac{8}{21})$ (Solve inside the bracket)",
+              "$=\\frac{5}{3}-(\\frac{1}{1}×\\frac{2}{3})$",
+              "$=\\frac{5}{3}-\\frac{2}{3}$ (Subtract)",
+              "$=\\frac{3}{3}$",
+              "$=1$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1324",
+          "b1325",
+          "b1326"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $2.5×(1.8+1.2)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Bracket: $=2.5×(3.0)$",
+              "Multiplication: $=7.5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1328"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Evaluate $3^{2} × \\frac{1}{3}$",
+            "mode": "choice",
+            "answerKey": "$3$",
+            "choices": [
+              {
+                "text": "$3$",
+                "correct": true,
+                "feedback": "Yes. Work the power first: $3^{2}$ means ‘3 times 3’. Then multiply by $\\frac{1}{3}$."
+              },
+              {
+                "text": "$2$",
+                "correct": false,
+                "feedback": "Good try. $3^{2}$ means 3 times 3, not 3 times 2. Find the power again, then multiply."
+              },
+              {
+                "text": "$27$",
+                "correct": false,
+                "feedback": "Good try. Multiplying by $\\frac{1}{3}$ is the same as dividing by 3, so the answer gets smaller, not bigger."
+              }
+            ],
+            "hint": "BODMAS: work out the power (powers are with the 'O' for 'of') before you multiply. A power of 2 means the number times itself.",
+            "solution": [
+              "BODMAS gives the order: Brackets, Of (which includes powers), Division, Multiplication, Addition, Subtraction.",
+              "There are no brackets. Do the power first: $3^{2}$ means $3\\times3=9$.",
+              "Now multiply: $9\\times\\frac{1}{3}$ means one third of 9.",
+              "$9\\div3=3$.",
+              "So $3^{2}\\times\\frac{1}{3}=3$. Note that $3^{2}$ is 9, not $3\\times2$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1329"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Evaluate $(10+5.5)×3$",
+            "mode": "choice",
+            "answerKey": "$46.5$",
+            "choices": [
+              {
+                "text": "$46.5$",
+                "correct": true,
+                "feedback": "Yes. Work the bracket first, then multiply."
+              },
+              {
+                "text": "$26.5$",
+                "correct": false,
+                "feedback": "Good try. You multiplied only 5.5 by 3. The bracket comes first: add $10+5.5$, then multiply the result by 3."
+              },
+              {
+                "text": "$45.15$",
+                "correct": false,
+                "feedback": "Good try. Check your decimal addition inside the bracket, then multiply by 3."
+              }
+            ],
+            "hint": "B comes first in BODMAS: work out the brackets before you multiply.",
+            "solution": [
+              "BODMAS gives the order: Brackets, Of (which includes powers), Division, Multiplication, Addition, Subtraction.",
+              "Brackets first: $10+5.5=15.5$.",
+              "Now multiply: $15.5\\times3$.",
+              "$15\\times3=45$ and $0.5\\times3=1.5$, so $45+1.5=46.5$.",
+              "So $(10+5.5)\\times3=46.5$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1330"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Simplify $12+5^{2}×2$",
+            "mode": "choice",
+            "answerKey": "$62$",
+            "choices": [
+              {
+                "text": "$62$",
+                "correct": true,
+                "feedback": "Yes. Work the power first, then multiply, then add."
+              },
+              {
+                "text": "$74$",
+                "correct": false,
+                "feedback": "Good try. You added before multiplying. In BODMAS, multiplication comes before addition."
+              },
+              {
+                "text": "$32$",
+                "correct": false,
+                "feedback": "Good try. $5^{2}$ means 5 times 5, not 5 times 2. Find the power first."
+              }
+            ],
+            "hint": "Follow BODMAS: power first, then multiply, then add. Do not add 12 and 25 first.",
+            "solution": [
+              "BODMAS gives the order: Brackets, Of (which includes powers), Division, Multiplication, Addition, Subtraction.",
+              "There are no brackets. Do the power: $5^{2}=5\\times5=25$.",
+              "Now multiply: $25\\times2=50$.",
+              "Last, add: $12+50=62$.",
+              "So $12+5^{2}\\times2=62$. If you add first, you get $37\\times2=74$, which is wrong."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1331"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Simplify $10+(4^{2}-3)×2$",
+            "mode": "choice",
+            "answerKey": "$36$",
+            "choices": [
+              {
+                "text": "$36$",
+                "correct": true,
+                "feedback": "Yes. Start inside the bracket with the power, then subtract, then multiply, then add."
+              },
+              {
+                "text": "$46$",
+                "correct": false,
+                "feedback": "Good try. You added 10 before multiplying by 2. Multiplication comes before addition."
+              },
+              {
+                "text": "$20$",
+                "correct": false,
+                "feedback": "Good try. $4^{2}$ means 4 times 4, not 4 times 2. Find the power again."
+              }
+            ],
+            "hint": "Start inside the brackets, and do the power there first. Then multiply, and add last.",
+            "solution": [
+              "BODMAS gives the order: Brackets, Of (which includes powers), Division, Multiplication, Addition, Subtraction.",
+              "Inside the brackets, do the power first: $4^{2}=4\\times4=16$.",
+              "Finish the brackets: $16-3=13$.",
+              "Now multiply: $13\\times2=26$.",
+              "Last, add: $10+26=36$.",
+              "So $10+(4^{2}-3)\\times2=36$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1332"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Simplify $\\frac{1}{3}+\\frac{5}{12}-\\frac{5}{8}×\\frac{4}{10}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{2}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": true,
+                "feedback": "Yes. Multiply first, then add and subtract the fractions."
+              },
+              {
+                "text": "$\\frac{1}{20}$",
+                "correct": false,
+                "feedback": "Good try. You worked from left to right. In BODMAS, do the multiplication $\\frac{5}{8}×\\frac{4}{10}$ before adding and subtracting."
+              },
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": false,
+                "feedback": "Good try. You added $\\frac{1}{3}+\\frac{5}{12}$ but did not subtract the product $\\frac{5}{8}×\\frac{4}{10}$."
+              }
+            ],
+            "hint": "Do the multiplication of the two fractions first. Then add and subtract using a common denominator such as 12.",
+            "solution": [
+              "BODMAS gives the order: Brackets, Of (which includes powers), Division, Multiplication, Addition, Subtraction. So multiply first.",
+              "To multiply fractions, multiply the tops and the bottoms: $\\frac{5}{8}\\times\\frac{4}{10}=\\frac{20}{80}$.",
+              "Divide the top and bottom of $\\frac{20}{80}$ by 20 to get $\\frac{1}{4}$.",
+              "Now the sum is $\\frac{1}{3}+\\frac{5}{12}-\\frac{1}{4}$. Use 12 as the common denominator.",
+              "$\\frac{1}{3}=\\frac{4}{12}$ and $\\frac{1}{4}=\\frac{3}{12}$.",
+              "Now work out $\\frac{4}{12}+\\frac{5}{12}-\\frac{3}{12}=\\frac{6}{12}$, because $4+5-3=6$.",
+              "Divide the top and bottom of $\\frac{6}{12}$ by 6 to get $\\frac{1}{2}$.",
+              "So the answer is $\\frac{1}{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1333"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Simplify $2\\frac{1}{2}×(\\frac{1}{6}+\\frac{1}{3})$",
+            "mode": "choice",
+            "answerKey": "$1\\frac{1}{4}$",
+            "choices": [
+              {
+                "text": "$1\\frac{1}{4}$",
+                "correct": true,
+                "feedback": "Yes. Convert the mixed fraction to an improper fraction, work the bracket first, then multiply."
+              },
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied before working the bracket. Add $\\frac{1}{6}+\\frac{1}{3}$ first, then multiply."
+              },
+              {
+                "text": "$\\frac{5}{12}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied $2\\frac{1}{2}$ by $\\frac{1}{6}$ only. Add the fractions inside the bracket first."
+              }
+            ],
+            "hint": "Add the fractions in the brackets first. Then change the mixed number into an improper fraction before you multiply.",
+            "solution": [
+              "BODMAS gives the order: Brackets, Of (which includes powers), Division, Multiplication, Addition, Subtraction. So do the brackets first.",
+              "In the brackets, use 6 as the common denominator: $\\frac{1}{3}=\\frac{2}{6}$. Then $\\frac{1}{6}+\\frac{2}{6}=\\frac{3}{6}$.",
+              "Divide the top and bottom of $\\frac{3}{6}$ by 3 to get $\\frac{1}{2}$.",
+              "Change the mixed number to an improper fraction: $2\\times2+1=5$, so $2\\frac{1}{2}=\\frac{5}{2}$.",
+              "Multiply the tops and the bottoms: $\\frac{5}{2}\\times\\frac{1}{2}=\\frac{5}{4}$.",
+              "Change $\\frac{5}{4}$ to a mixed number: 4 goes into 5 once, with 1 left over. So $\\frac{5}{4}=1\\frac{1}{4}$.",
+              "So the answer is $1\\frac{1}{4}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-033",
+    "title": "Order of Operations - BODMAS",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to carry out calculations using the correct order of operations (BODMAS)."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $6-2×3$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to find the answer. They may share ideas in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to call out their answers. (Some pupils might call out 12 (incorrect), and others might call out 0 (correct))",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which of the operations do we work first in the problem? (Answer: multiplication)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve the multiplication first and then the subtraction.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2×3=6$ and $6-6=0$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If you work the subtraction before the multiplication, you will get 12, which is not the correct answer.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1539",
+          "b1540",
+          "b1541",
+          "b1542",
+          "b1543",
+          "b1544",
+          "b1545",
+          "b1546"
+        ]
+      },
+      {
+        "name": "Introduction to New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask:   Who can tell us what the letters of BODMAS stand for? (Answer: Bracket, Of, Division, Multiplication, Addition and Subtraction)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: BODMAS = Bracket Of Division Multiplication Addition Subtraction",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say:  This tells us the order in which we should work the operations in a math problem.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which sign does the word ‘of’ represent? (Answer: It represents the multiplication sign)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This year in JSS 1, we started learning about powers. For example, $3^{2}$. Now we need to know where powers come in the order of operations. Remember that they are like multiplication, because $3^{2}$ means ‘3 times 3’. Powers are with ‘of’. We work powers after brackets and before division.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $4+2^{3}$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What will we do first to solve this? (Answer: Find $2^{3}$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $4+2^{3}=4+2×2×2=4+8=12$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(a) $4 + 2 × 3$      (b) $(4+2)×3$"
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 2 minutes to work in pairs to find the answers to the two problems.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different pair to give each answer on the board. Make sure pupils understand why the two answers are different (question b asks us to do the addition before the multiplication by placing the addition problem in brackets).",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers: (a) $4 + 2 × 3=4+6=10$          (b)$(4+2)×3=6×3=18$"
+          },
+          {
+            "kind": "do",
+            "text": "Give questions on decimals and fractions to review the work from previous weeks:\n(a)   $(1.2+3.5)+3^{2}$     (b)    $\\frac{5}{12}+\\frac{1}{3}(\\frac{1}{4}+\\frac{1}{2})$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go through each steps on the board with the pupils and make sure they understand:\n(a)   $(1.2+3.5)+3^{2}$     (b)    $\\frac{5}{12}+\\frac{1}{3}(\\frac{1}{4}+\\frac{1}{2})$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$=4.7+3^{2}$        $=\\frac{5}{12}+\\frac{1}{3}(\\frac{3}{4})$"
+          },
+          {
+            "kind": "do",
+            "text": "$=4.7+9$        $=\\frac{5}{12}+\\frac{3}{12}=13.7$                                                        $=\\frac{8}{12}=\\frac{2}{3}$"
+          }
+        ],
+        "source": [
+          "b1547",
+          "b1548",
+          "b1549",
+          "b1550",
+          "b1551",
+          "b1552",
+          "b1553",
+          "b1554",
+          "b1555",
+          "b1556",
+          "b1557",
+          "b1558",
+          "b1559",
+          "b1560",
+          "b1561",
+          "b1562",
+          "b1563",
+          "b1564"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$(5+3)×2.5$    b) $4^{2} × \\frac{1}{2}$",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to solve the problems with a partner.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around and check pupils’ work and clear any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from any seat to solve the first problem.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:  $(5+3)×2.5$"
+          },
+          {
+            "kind": "do",
+            "text": "$=8×2.5$"
+          },
+          {
+            "kind": "do",
+            "text": "$=20$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to solve the second problem.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:   $4^{2} × \\frac{1}{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "$=16×\\frac{1}{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "$=8$"
+          }
+        ],
+        "source": [
+          "b1565",
+          "b1566",
+          "b1567",
+          "b1568",
+          "b1569",
+          "b1570",
+          "b1571",
+          "b1572",
+          "b1573",
+          "b1574",
+          "b1575",
+          "b1576",
+          "b1577"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5.1 × (6.2 – 3)$",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "$7 × 2^{3}÷4$",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "$15 ÷3 + 4^{3}$",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve the problems on the board in your exercise books individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil at a time to solve the problems on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:  a. $5.1 × (6.2 – 3)=5.1×3.2=16.32$"
+          },
+          {
+            "kind": "do",
+            "text": "b. $7 × 2^{3}÷4=7×8÷4=7×2=14$"
+          },
+          {
+            "kind": "do",
+            "text": "c. $15 ÷3 + 4^{3}=15÷3+64=5+64=69$"
+          }
+        ],
+        "source": [
+          "b1578",
+          "b1579",
+          "b1580",
+          "b1581",
+          "b1582",
+          "b1583",
+          "b1584",
+          "b1585",
+          "b1586",
+          "b1587"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 1 problem on the board. Example: $4+8×1$.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve this problem. (Answer: $4+8=12)$.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Briefly check pupils’ work, and make sure they understand today’s topic.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1588",
+          "b1589",
+          "b1590",
+          "b1591"
+        ]
+      }
+    ]
+  }
+}

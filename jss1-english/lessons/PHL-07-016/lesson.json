@@ -1,0 +1,712 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-016",
+  "code": "PHL-07-016",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 16,
+  "title": "Types of Prose",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-016.png",
+    "alt": "Three cards for three types of prose: an open book for narrative, an eye for descriptive and a question mark for explanatory."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify the various divisions of prose: narrative, descriptive and explanatory."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What prose is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Prose** is the ordinary form of writing. It has no meter, pattern or rhyme."
+          },
+          {
+            "kind": "text",
+            "text": "It is any writing that is not poetry. But there are different types of prose."
+          },
+          {
+            "kind": "text",
+            "text": "Below are some examples of different types of prose:"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Narrative text",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **narrative text** is a story or a sequence of events. It is usually told in the simple past tense."
+          },
+          {
+            "kind": "text",
+            "text": "The story can be either real or fiction (not real). It is usually told in a way that entertains the reader."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Explanatory text",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An **explanatory text** gives information or tries to explain something. It tries to answer ‘why’ and ‘how’."
+          },
+          {
+            "kind": "text",
+            "text": "School textbooks and instruction manuals are an example."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Descriptive text",
+        "source": [
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **descriptive text** uses interesting words to make a picture in the reader’s mind. It includes lots of descriptive words, like adjectives and figurative language."
+          },
+          {
+            "kind": "text",
+            "text": "Sometimes a writer will use one image to actually mean something else. For example, clouds might be called ‘cotton balls in the sky’. Or leaves might ‘whisper’ as they rub against each other."
+          },
+          {
+            "kind": "text",
+            "text": "We know leaves do not talk. The writer is trying to use an interesting way to say the leaves are making a soft noise as they rub against each other."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following examples of prose aloud with correct voice modulation."
+          },
+          {
+            "kind": "text",
+            "text": "Narrative text:"
+          },
+          {
+            "kind": "text",
+            "text": "Hara ran all the way to the market. Her grandmother was sitting beside a pile of tomatoes. Hara greeted her quietly. She wanted to tell her grandmother what she had seen, but she was afraid. What would her grandmother do if she knew what happened?"
+          },
+          {
+            "kind": "text",
+            "text": "Explanatory text:"
+          },
+          {
+            "kind": "text",
+            "text": "The planet earth is like the human body. We become hot with fever when we are infected by a disease. The earth is also becoming hotter because heat is trapped inside the atmosphere by greenhouse gases."
+          },
+          {
+            "kind": "text",
+            "text": "Descriptive text:"
+          },
+          {
+            "kind": "text",
+            "text": "The tops of the hills were hidden in the clouds, which covered them like thick blankets. The wind made the leaves of the mango trees chatter together and tossed the birds into the sky. The children in the village were running as if the wind was chasing them."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the texts."
+          },
+          {
+            "kind": "text",
+            "text": "Narrative text:"
+          },
+          {
+            "kind": "text",
+            "text": "Hara ran all the way to the market. Her grandmother was sitting beside a pile of tomatoes. Hara greeted her quietly. She wanted to tell her grandmother what she had seen, but she was afraid. What would her grandmother do if she knew what happened?"
+          },
+          {
+            "kind": "text",
+            "text": "Explanatory text:"
+          },
+          {
+            "kind": "text",
+            "text": "The planet earth is like the human body. We become hot with fever when we are infected by a disease. The earth is also becoming hotter because heat is trapped inside the atmosphere by greenhouse gases."
+          },
+          {
+            "kind": "text",
+            "text": "Descriptive text:"
+          },
+          {
+            "kind": "text",
+            "text": "The tops of the hills were hidden in the clouds, which covered them like thick blankets. The wind made the leaves of the mango trees chatter together and tossed the birds into the sky. The children in the village were running as if the wind was chasing them."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the comprehension questions about the texts: How is the descriptive text different from the narrative text?",
+            "mode": "self-check",
+            "answerKey": "The descriptive text uses more interesting descriptions to create a picture in the reader’s mind.",
+            "hint": "Read both texts again. Which one tells you what happened next, and which one helps you see the hills, the wind and the trees in your mind?",
+            "solution": [
+              "A narrative text is a story or a sequence of events. A descriptive text uses interesting words to make a picture in the reader’s mind.",
+              "The narrative text tells what Hara did: she ran to the market and greeted her grandmother.",
+              "The descriptive text says the clouds covered the hills ‘like thick blankets’ and the leaves ‘chatter together’. These words help you see the scene.",
+              "So the descriptive text uses more interesting descriptions to create a picture in the reader’s mind."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the comprehension questions about the texts: What does the explanatory text give information about?",
+            "mode": "choice",
+            "answerKey": "The explanatory text was giving information about the planet earth becoming hotter.",
+            "choices": [
+              {
+                "text": "the planet earth becoming hotter",
+                "correct": true,
+                "feedback": "Yes. The text explains why the earth is becoming hotter: heat is trapped inside the atmosphere by greenhouse gases."
+              },
+              {
+                "text": "a person with a fever",
+                "correct": false,
+                "feedback": "Good try. The fever is only a comparison. Look at what the text is mainly about."
+              },
+              {
+                "text": "a trip to the market",
+                "correct": false,
+                "feedback": "Good try. That is the narrative text about Hara. Look at the explanatory text."
+              }
+            ],
+            "hint": "An explanatory text tries to answer ‘why’ and ‘how’. Read its last sentence: what is it explaining?",
+            "solution": [
+              "An explanatory text gives information or tries to explain something.",
+              "The explanatory text compares the earth to the human body: we become hot with fever, and the earth is also becoming hotter.",
+              "It explains why: heat is trapped inside the atmosphere by greenhouse gases.",
+              "So the explanatory text gives information about the planet earth becoming hotter."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the comprehension questions about the texts: In the descriptive text example, it says, ‘The tops of the hills were hidden in the clouds, which covered them like thick blankets’. Were there actually thick blankets covering the hills?",
+            "mode": "choice",
+            "answerKey": "No, this is an example of descriptive text. The author is actually talking about the clouds.",
+            "choices": [
+              {
+                "text": "No",
+                "correct": true,
+                "feedback": "Right. The clouds are only compared to thick blankets, to make a picture in your mind."
+              },
+              {
+                "text": "Yes",
+                "correct": false,
+                "feedback": "Good try. There were no real blankets. The writer compares the clouds to blankets to make a picture in your mind."
+              }
+            ],
+            "hint": "A descriptive text can use one image to mean something else, like clouds called ‘cotton balls in the sky’. What is really covering the hills?",
+            "solution": [
+              "A descriptive text sometimes uses one image to actually mean something else.",
+              "The sentence says the hills were hidden in the clouds, and the clouds covered them ‘like thick blankets’.",
+              "The blankets are only an image: the clouds lie thick over the hills, the way a blanket covers a bed.",
+              "So the answer is no: the author is actually talking about the clouds."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the comprehension questions about the texts: What tense is a narrative text usually told in?",
+            "mode": "choice",
+            "answerKey": "Simple past tense.",
+            "choices": [
+              {
+                "text": "Simple past tense",
+                "correct": true,
+                "feedback": "Yes. Stories tell what already happened: ‘Hara ran all the way to the market.’"
+              },
+              {
+                "text": "Simple present tense",
+                "correct": false,
+                "feedback": "Good try. The Hara story says ‘ran’ and ‘greeted’, not ‘runs’ and ‘greets’."
+              },
+              {
+                "text": "Future tense",
+                "correct": false,
+                "feedback": "Good try. A story tells what happened, not what will happen."
+              }
+            ],
+            "hint": "Look again at what the lesson says about a narrative text. In the Hara story, look at the verbs: ran, was, greeted.",
+            "solution": [
+              "A narrative text is a story or a sequence of events.",
+              "A story usually tells about things that already happened, so its verbs show that: ‘Hara ran’, ‘she greeted’.",
+              "So a narrative text is usually told in the simple past tense."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b23",
+          "b24",
+          "b25",
+          "b26"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following sentences. Identify if they are examples of narrative, explanatory or descriptive texts."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Read the following sentences. Identify if they are examples of narrative, explanatory or descriptive texts: In order to make ice cream you need the following ingredients: milk, sugar, cream and vanilla.",
+            "mode": "choice",
+            "answerKey": "Explanatory text",
+            "choices": [
+              {
+                "text": "Explanatory text",
+                "correct": true,
+                "feedback": "Yes. It gives information about how to make ice cream, like an instruction manual."
+              },
+              {
+                "text": "Narrative text",
+                "correct": false,
+                "feedback": "Good try. A narrative tells a story or a sequence of events. This sentence only gives information."
+              },
+              {
+                "text": "Descriptive text",
+                "correct": false,
+                "feedback": "Good try. It does not use interesting images; it gives plain information."
+              }
+            ],
+            "hint": "Ask: does it tell a story, paint a picture, or give information about how to do something?",
+            "solution": [
+              "A narrative text is a story or a sequence of events. An explanatory text gives information or tries to explain something. A descriptive text uses interesting words to make a picture in the reader’s mind.",
+              "This sentence tells you what you need to make ice cream. It gives information, like instructions in a manual.",
+              "So it is an explanatory text."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Read the following sentences. Identify if they are examples of narrative, explanatory or descriptive texts: The car hummed like a swarm of bees as it drove down the highway.",
+            "mode": "choice",
+            "answerKey": "Descriptive text",
+            "choices": [
+              {
+                "text": "Descriptive text",
+                "correct": true,
+                "feedback": "Yes. ‘Hummed like a swarm of bees’ makes a picture and a sound in your mind."
+              },
+              {
+                "text": "Narrative text",
+                "correct": false,
+                "feedback": "Good try. It tells one moment, but the important part is the image of the bees."
+              },
+              {
+                "text": "Explanatory text",
+                "correct": false,
+                "feedback": "Good try. It does not explain why or how; it describes the sound of the car."
+              }
+            ],
+            "hint": "Can a car really hum like bees? Think about what the writer is trying to make you see and hear.",
+            "solution": [
+              "A narrative text is a story or a sequence of events. An explanatory text gives information or tries to explain something. A descriptive text uses interesting words to make a picture in the reader’s mind.",
+              "The sentence compares the sound of the car to a swarm of bees. This image makes a picture in the reader’s mind.",
+              "So it is a descriptive text."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Read the following sentences. Identify if they are examples of narrative, explanatory or descriptive texts: Once upon a time there lived a little girl named Ada. She was a princess and lived in a big castle. Everyone thought she was very lucky. However, she was not happy at all. She was lonely and wanted a friend.",
+            "mode": "choice",
+            "answerKey": "Narrative text",
+            "choices": [
+              {
+                "text": "Narrative text",
+                "correct": true,
+                "feedback": "Yes. ‘Once upon a time’ starts a story, told in the simple past tense."
+              },
+              {
+                "text": "Descriptive text",
+                "correct": false,
+                "feedback": "Good try. It says some things about Ada, but mostly it tells her story."
+              },
+              {
+                "text": "Explanatory text",
+                "correct": false,
+                "feedback": "Good try. It does not give information or explain how something works."
+              }
+            ],
+            "hint": "Look at how it starts: ‘Once upon a time’. Does it tell a story about someone, in the past tense?",
+            "solution": [
+              "A narrative text is a story or a sequence of events. An explanatory text gives information or tries to explain something. A descriptive text uses interesting words to make a picture in the reader’s mind.",
+              "These sentences tell a story about Ada, in the simple past tense: ‘there lived’, ‘she was’. It is a story, not real, told to entertain.",
+              "So it is a narrative text."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-016 Activity 1 is reading aloud: the answer key has nothing for it, so it is a practice step without a question (RULES.md, English lessons).",
+      "PHL-07-016 Activity 2: the three texts from Activity 1 are shown again so the questions can be answered on the same screen.",
+      "PHL-07-016 overview: the handbook says ‘a picture in the readers mind’; it should be ‘the reader’s mind’ (missing apostrophe). Corrected in Sensebod.",
+      "PHL-07-016 Activity 1 descriptive text: the handbook says ‘the leaves of the mango tress’; it should be ‘mango trees’. Corrected in Sensebod (Activity 1 and Activity 2)."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-016",
+    "title": "Types of Prose",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to identify the various divisions of prose: narrative, descriptive and explanatory."
+    ],
+    "teachingAids": "Texts at the end of the lesson plan.",
+    "preparation": "1. Write the three texts at the end of the lesson plan on the board.\n2. Read through the texts at the end of the lesson plan and practise reading them aloud.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: You wrote a composition about what you do at weekends. Now who can tell us what they did on the best day of their life? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You have some interesting stories! Today we are going to learn about different kinds of prose.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you know what prose is? If pupils do not reply, Say: Prose is any writing that is not poetry.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b649",
+          "b650",
+          "b651",
+          "b652"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I’m going to read you a text.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read Text A from the board. Ask pupils listen and read along.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When you finish, ask pupils questions about the story. Use your own questions or you can Ask: What happens in the story? What is a good title for the story? Why is that a good title?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that the story is an example of narrative text. At the side of the board, write ‘Narrative text’. Say: A narrative text is a story or a sequence of events usually told in the simple past tense)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I’m going to read you another text.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read Text B from the board. Ask pupils listen and read along.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is this a narrative text? (Answer: no) Ask: Is it a story? What do you think is the purpose of the text? If pupils don’t know, tell them the answer.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is not a narrative text. It is a text that gives information or tries to explain something. School textbooks are an example of this kind of text. It is called an explanatory text.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘Explanatory text’ at the side of the board under ‘Narrative text’.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will read one more text. It is not a narrative and it is not an explanatory text.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read Text C from the board. Ask pupils listen and read along.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a descriptive text. It uses interesting words to make a clear picture in our minds. For example, covered them like thick blankets, leaves of the mango trees chatter together,",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘Descriptive text’ on the board under ‘Explanatory text’.",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b653",
+          "b654",
+          "b655",
+          "b656",
+          "b657",
+          "b658",
+          "b659",
+          "b660",
+          "b661",
+          "b662",
+          "b663",
+          "b664",
+          "b665",
+          "b666"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask them to look at the board and match the headings at the side of the board to the correct text.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the headings and texts into their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Draw 3 columns in your exercise books. Use these headings for each column: Narrative text, Explanatory text, Descriptive text.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Narrative text",
+                "Explanatory text",
+                "Descriptive text"
+              ]
+            ]
+          },
+          {
+            "kind": "write",
+            "text": "Write the following titles on the board: How to grow cassava, My big brother, Bintu had a bad day, Planet Mars, Primary English for Sierra Leone and My bedroom. You can also add some titles of well-known stories or textbooks in Sierra Leone.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs and put the titles into the correct columns.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different groups to tell you the answers. (Answer: Narrative – Bintu had a bad day, Explanatory - Planet Mars, Primary English for Sierra Leone, Descriptive - My big brother, My bedroom)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b667",
+          "b668",
+          "b669",
+          "b670",
+          "b671",
+          "b672",
+          "b673",
+          "b674"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils to look at the 3 texts on the board. Remind pupils of the differences between the three types of text.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to read each of the texts again. Then I want to you write 1-2 more sentences for each text.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand the text and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs and share the sentences they have written for each text with each other.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b675",
+          "b676",
+          "b677",
+          "b678",
+          "b679"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name the different types of text they have studied today. (Answer: narrative, explanatory and descriptive)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Encourage pupils to finish writing the story of Hara (narrative text) for homework. They can then read it to the class at another lesson.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXTS]"
+          },
+          {
+            "kind": "do",
+            "text": "Text A: Hara ran all the way to the market. Her grandmother was sitting beside a pile of tomatoes."
+          },
+          {
+            "kind": "do",
+            "text": "Hara greeted her quietly. She wanted to tell her grandmother what she had seen, but she was afraid."
+          },
+          {
+            "kind": "do",
+            "text": "What would her grandmother do if she knew what happened?"
+          },
+          {
+            "kind": "do",
+            "text": "Text B: The planet earth is like the human body. We become hot with fever when we are infected by"
+          },
+          {
+            "kind": "do",
+            "text": "a disease. The earth too is becoming hotter because heat is trapped inside the atmosphere by"
+          },
+          {
+            "kind": "do",
+            "text": "greenhouse gases."
+          },
+          {
+            "kind": "do",
+            "text": "Text C: The tops of the hills were hidden in the clouds, which covered them like thick blankets. The"
+          },
+          {
+            "kind": "do",
+            "text": "wind made the leaves of the mango trees chatter together and tossed the birds into the sky. The"
+          },
+          {
+            "kind": "do",
+            "text": "children in the village were running as if the wind was chasing them."
+          }
+        ],
+        "source": [
+          "b680",
+          "b681",
+          "b682",
+          "b683",
+          "b684",
+          "b685",
+          "b686",
+          "b687",
+          "b688",
+          "b689",
+          "b690",
+          "b691",
+          "b692"
+        ]
+      }
+    ]
+  }
+}

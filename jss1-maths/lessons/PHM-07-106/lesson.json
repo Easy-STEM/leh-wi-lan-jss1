@@ -1,0 +1,797 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-106",
+  "code": "PHM-07-106",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 106,
+  "title": "Identifying Number Patterns",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-106.png",
+    "alt": "The pattern 5, 7, 9, 11, 13 with a jump of +2 between each pair of numbers."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify and describe an arithmetic pattern from a list of numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a pattern is",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a pattern, objects are arranged according to rules. For example, this is a pattern involving shapes:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image1.png",
+            "alt": "A row of shapes arranged in a repeating pattern"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Arithmetic patterns",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We also have patterns of numbers. In mathematics, a list of numbers that follows a certain pattern can be referred to as a sequence."
+          },
+          {
+            "kind": "text",
+            "text": "A pattern where the same number is added again and again to previous numbers is called an arithmetic pattern or arithmetic sequence."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The common difference",
+        "source": [
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In an arithmetic pattern, the difference between each term and the next term is constant."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that the difference between two numbers is what you get when you subtract the two numbers."
+          },
+          {
+            "kind": "text",
+            "text": "This constant difference between the terms of an arithmetic pattern is called the common difference."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Testing a list of numbers",
+        "source": [
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To determine if a list of numbers is an arithmetic pattern, you find the difference between each of the consecutive numbers. If the difference is the same, it is an arithmetic pattern."
+          },
+          {
+            "kind": "text",
+            "text": "Consider the number pattern: 5, 7, 9, 11, 13, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Subtract the consecutive terms:",
+            "lines": [
+              "7 – 5 = 2",
+              "9 – 7 = 2",
+              "11 – 9 = 2",
+              "13 – 11 = 2",
+              "The difference between consecutive terms is always 2. This means that the list of numbers is an arithmetic pattern.",
+              "The common difference is 2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1a and 1b",
+        "source": [
+          "b13",
+          "b14",
+          "b15",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether each of the following lists of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference:"
+          },
+          {
+            "kind": "text",
+            "text": "a. 1, 3, 5, 7, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution a. Subtract the consecutive numbers to find the differences:",
+            "lines": [
+              "3 – 1 = 2  5 – 3 = 2  7 – 5 = 2",
+              "The difference is always 2. This is an arithmetic pattern with a common difference of 2."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "b. 1, 2, 4, 8, 16, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution b. Subtract the consecutive numbers to find the differences:",
+            "lines": [
+              "2 – 1 = 1  4 – 2 = 2  8 – 4 = 4   …",
+              "There is not a common difference. This is not an arithmetic pattern."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1c to 1e",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33",
+          "b34"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "c. 4, 6, 8, 10, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution c. Subtract the consecutive numbers to find the differences:",
+            "lines": [
+              "6 – 4 = 2  8 – 6 = 2  10 – 8 = 2",
+              "The difference is always 2. This is an arithmetic pattern with a common difference of 2."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "d. 1, 3, 6, 10, 15, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution d. Subtract the consecutive numbers to find the differences:",
+            "lines": [
+              "3 – 1 = 2  6 – 3 = 3  10 – 6 = 4",
+              "There is not a common difference. This is not an arithmetic pattern."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "e. 10, 20, 30, 40, 50, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution e. Subtract the consecutive numbers to find the differences:",
+            "lines": [
+              "20 – 10 = 10  30 – 20 = 10  40 – 30 = 10",
+              "The difference is always 10. This is an arithmetic pattern with a common difference of 10."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b35",
+          "b36",
+          "b37",
+          "b38"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write down the first 6 multiples of 5. Is this an arithmetic pattern?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The first 6 multiples of 5 are:  5, 10, 15, 20, 25, 30",
+              "In this pattern, 5 is added to each number to find the next number.",
+              "This means that the common difference is 5, and it is an arithmetic pattern."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b40",
+          "b41",
+          "b42",
+          "b43",
+          "b44",
+          "b45"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether each of the following lists of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Identify whether the following list of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference: 8, 16, 24, 32, …",
+            "mode": "choice",
+            "answerKey": "Yes, common difference 8",
+            "choices": [
+              {
+                "text": "Yes, common difference 8",
+                "correct": true,
+                "feedback": "Yes. 16 – 8 = 8, 24 – 16 = 8 and 32 – 24 = 8. The difference is always 8."
+              },
+              {
+                "text": "No",
+                "correct": false,
+                "feedback": "Good try. Subtract the consecutive numbers to find the differences. Are they all the same?"
+              },
+              {
+                "text": "Yes, common difference 16",
+                "correct": false,
+                "feedback": "Good try. 16 is the second number, not the difference. Subtract the consecutive numbers: 16 – 8 = 8."
+              }
+            ],
+            "hint": "Take each number away from the one after it. If every gap is the same, the list is arithmetic and that gap is the common difference.",
+            "solution": [
+              "An arithmetic pattern is a list of numbers where you add (or take away) the same number each time. That number is the common difference.",
+              "To find the gaps, take each number away from the next one.",
+              "$16-8=8$, $24-16=8$ and $32-24=8$.",
+              "Every gap is 8, so the gap is always the same.",
+              "Answer: Yes, common difference 8."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Identify whether the following list of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference: 1, 4, 7, 10, 13, …",
+            "mode": "choice",
+            "answerKey": "Yes, common difference 3",
+            "choices": [
+              {
+                "text": "No",
+                "correct": false,
+                "feedback": "Good try. Subtract the consecutive numbers to find the differences. Are they all the same?"
+              },
+              {
+                "text": "Yes, common difference 3",
+                "correct": true,
+                "feedback": "Yes. 4 – 1 = 3, 7 – 4 = 3, 10 – 7 = 3 and 13 – 10 = 3. The difference is always 3."
+              },
+              {
+                "text": "Yes, common difference 4",
+                "correct": false,
+                "feedback": "Good try. 4 is the second number, not the difference. Subtract the consecutive numbers: 4 – 1 = 3."
+              }
+            ],
+            "hint": "Find the gap between each pair of numbers next to each other. Check every gap, not only the first one.",
+            "solution": [
+              "An arithmetic pattern is a list of numbers where you add (or take away) the same number each time. That number is the common difference.",
+              "To find the gaps, take each number away from the next one.",
+              "$4-1=3$, $7-4=3$, $10-7=3$ and $13-10=3$.",
+              "Every gap is 3, so the gap is always the same.",
+              "Answer: Yes, common difference 3."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Identify whether the following list of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference: 3, 6, 12, 24, 48, …",
+            "mode": "choice",
+            "answerKey": "No",
+            "choices": [
+              {
+                "text": "Yes, common difference 3",
+                "correct": false,
+                "feedback": "Good try. 6 – 3 = 3, but 12 – 6 = 6. Check all the differences, not just the first one."
+              },
+              {
+                "text": "No",
+                "correct": true,
+                "feedback": "Yes. 6 – 3 = 3, 12 – 6 = 6 and 24 – 12 = 12. There is not a common difference, so this is not an arithmetic pattern."
+              }
+            ],
+            "hint": "Work out every gap between numbers next to each other. Do the gaps stay the same, or do they change?",
+            "solution": [
+              "An arithmetic pattern is a list of numbers where you add (or take away) the same number each time. That number is the common difference.",
+              "To find the gaps, take each number away from the next one.",
+              "$6-3=3$, $12-6=6$, $24-12=12$ and $48-24=24$.",
+              "The gaps are 3, 6, 12 and 24. They are not the same. Here each number is doubled, which is not adding the same number.",
+              "There is no common difference. Answer: No."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Identify whether the following list of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference: 4, 6, 8, 10, …",
+            "mode": "choice",
+            "answerKey": "Yes, common difference 2",
+            "choices": [
+              {
+                "text": "Yes, common difference 2",
+                "correct": true,
+                "feedback": "Yes. 6 – 4 = 2, 8 – 6 = 2 and 10 – 8 = 2. The difference is always 2."
+              },
+              {
+                "text": "Yes, common difference 4",
+                "correct": false,
+                "feedback": "Good try. 4 is the first number, not the difference. Subtract the consecutive numbers: 6 – 4 = 2."
+              },
+              {
+                "text": "No",
+                "correct": false,
+                "feedback": "Good try. Subtract the consecutive numbers to find the differences. Are they all the same?"
+              }
+            ],
+            "hint": "Take each number away from the next one. The first number of the list is not the gap, so do the subtraction.",
+            "solution": [
+              "An arithmetic pattern is a list of numbers where you add (or take away) the same number each time. That number is the common difference.",
+              "To find the gaps, take each number away from the next one.",
+              "$6-4=2$, $8-6=2$ and $10-8=2$.",
+              "Every gap is 2, so the gap is always the same.",
+              "Answer: Yes, common difference 2."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "Identify whether the following list of numbers is an arithmetic pattern. If it is an arithmetic pattern, give the common difference: 3, 5, 8, 12, 17, …",
+            "mode": "choice",
+            "answerKey": "No.",
+            "choices": [
+              {
+                "text": "Yes, common difference 2",
+                "correct": false,
+                "feedback": "Good try. 5 – 3 = 2, but 8 – 5 = 3. Check all the differences, not just the first one."
+              },
+              {
+                "text": "No.",
+                "correct": true,
+                "feedback": "Yes. 5 – 3 = 2, 8 – 5 = 3, 12 – 8 = 4 and 17 – 12 = 5. There is not a common difference, so this is not an arithmetic pattern."
+              }
+            ],
+            "hint": "Work out all four gaps between numbers next to each other. A pattern is arithmetic only if every gap is the same.",
+            "solution": [
+              "An arithmetic pattern is a list of numbers where you add (or take away) the same number each time. That number is the common difference.",
+              "To find the gaps, take each number away from the next one.",
+              "$5-3=2$, $8-5=3$, $12-8=4$ and $17-12=5$.",
+              "The gaps are 2, 3, 4 and 5. They grow by 1 each time, so they are not the same.",
+              "There is no common difference. Answer: No."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b46"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Write down all multiples of 6 greater than 20 but less than 50. Is it an arithmetic pattern?",
+            "mode": "self-check",
+            "answerKey": "24, 30, 36, 42, 48; Yes.",
+            "hint": "Count up in sixes from 6 and keep only the numbers between 20 and 50. Then look at the gap between them.",
+            "solution": [
+              "A multiple of 6 is a number in the 6 times table, like $6\\times1$, $6\\times2$, $6\\times3$ and so on.",
+              "Count in sixes: 6, 12, 18, 24, 30, 36, 42, 48, 54.",
+              "Greater than 20 and less than 50 means we keep only numbers between 20 and 50. 18 is too small and 54 is too big.",
+              "The multiples are 24, 30, 36, 42, 48.",
+              "Check the gaps: $30-24=6$, $36-30=6$, $42-36=6$, $48-42=6$. Every gap is 6, so it is an arithmetic pattern.",
+              "Answer: 24, 30, 36, 42, 48; Yes."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-106",
+    "title": "Identifying Number Patterns",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify and describe an arithmetic pattern from a list of numbers."
+    ],
+    "teachingAids": "Number patterns",
+    "preparation": "Write the number patterns, in the Opening, Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board: What are the first 6 multiples of 4?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the answer in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the list of numbers one at a time, and write their answers on the board. (Answer: 4, 8, 12, 16, 20, 24)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The lesson for today is how to identify and describe an arithmetic pattern from a list of numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b63",
+          "b64",
+          "b65",
+          "b66",
+          "b67"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following set of numbers on the board: 1, 4, 7, 10, 13, 16, 19",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the list of numbers on the board for a moment. Then, ask them what they notice. (Example answers: 3 is added to each number to get the next number, the list is counting in 3s from 1 onward)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In this list, each number is 3 plus the number that comes before it. It counts in 3s.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In Mathematics, when a list of numbers follow a certain pattern can be referred to as a sequence. A pattern where the same number is added again and again to previous numbers is called an arithmetic pattern or arithmetic sequence.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 5, 7, 9, 11, 13",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is the pattern on the board an arithmetic pattern? (Answer: yes)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is an arithmetic pattern because the same number is added each time. It doesn’t matter what number the pattern starts with, so it’s okay to start at 5.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the number being added to this pattern each time? (Answer: 2)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 8, 6, 4, 2, 0, -2",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the list of numbers on the board for a moment. Then, ask them what they notice. (Example answers: 2 is subtracted from each number to get the next number, the list is counting down in 2s.)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In this list, each number is found by subtracting 2 from the previous number. It counts down in 2s.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Patterns that count down, or subtract a number each time, are also arithmetic patterns.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 2, 3, 5, 8, 12, 17",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the list of numbers on the board for a moment. Then, ask them what they notice. (Example answers: different numbers are added to each term to make the next term; the numbers added to each term are 1, 2, 3, 4, and 5)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This list of numbers does not follow an arithmetic pattern. This is not an arithmetic sequence of numbers. For an arithmetic pattern, the same number must be added or subtracted each time. In this list, a different number is added each time.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the list of multiples of 4 that they wrote in their exercise books (during the opening).",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them what they notice about the list and allow them to share.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answer: the list of multiples of 4 is an arithmetic pattern)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Any list of multiples of a given number follows an arithmetic pattern. That is because the same number is added each time to get the next number, which is the next multiple of the given number.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write down the first 6 multiples of 5 in their exercise books. Ask one pupil to write the list on the board. (Answer: 5, 10, 15, 20, 25, 30)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they notice about the list of numbers.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: it follows an arithmetic pattern, 5 is added each time)"
+          }
+        ],
+        "source": [
+          "b68",
+          "b69",
+          "b70",
+          "b71",
+          "b72",
+          "b73",
+          "b74",
+          "b75",
+          "b76",
+          "b77",
+          "b78",
+          "b79",
+          "b80",
+          "b81",
+          "b82",
+          "b83",
+          "b84",
+          "b85",
+          "b86",
+          "b87",
+          "b88",
+          "b89",
+          "b90"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the following on the board:\nChoose from the lists of numbers which ones are arithmetic patterns. Discuss with your partner.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "20, 30, 40, 50, 60",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "4, 8, 16, 20, 28, 32",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "21, 17, 13, 9, 5, 1",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "10, 20, 40, 70, 110",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share ideas with their partners.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class checking for understanding and clearing misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a few pairs to share their answers with the class and explain their reasons. (Answers: a is an arithmetic pattern because 10 is added each time; c is an arithmetic pattern because 4 is subtracted each time)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b91",
+          "b92",
+          "b93",
+          "b94",
+          "b95",
+          "b96",
+          "b97",
+          "b98",
+          "b99",
+          "b100"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write all multiples of 3 greater than 20 but less than 40.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "write",
+            "text": "Write the first 6 multiples of 7.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently (allow pupils only a few minutes to work independently, so there is time for steps 4-6).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class checking for understanding and misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to turn to a neighbour and discuss whether (a) and (b) are arithmetic patterns.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to write the list of numbers for (a) and (b) on the board. (Answers: (a) 21, 24, 27, 30, 33, 36, 39; (b) 7, 14, 21, 28, 35, 42)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share with the class whether they decided (a) and (b) are arithmetic patterns or not. (Answer: both (a) and (b) are both arithmetic patterns because the same number is added each time. The starting number does not matter.)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b101",
+          "b102",
+          "b103",
+          "b104",
+          "b105",
+          "b106",
+          "b107",
+          "b108",
+          "b109"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe in their own words what an arithmetic pattern or arithmetic sequence is. Allow them to discuss with the class. (Example answers: it’s a list of numbers with the same difference between each number; where the same number is added or subtracted each time)",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b110",
+          "b111"
+        ]
+      }
+    ]
+  }
+}

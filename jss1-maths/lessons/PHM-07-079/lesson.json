@@ -1,0 +1,777 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-079",
+  "code": "PHM-07-079",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 79,
+  "title": "Perimeter Story Problems",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-079.png",
+    "alt": "A rectangular field 21 m long and 10 m wide with a fence of posts around it, and 2×21 + 2×10 giving a perimeter of 62 m."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems involving the perimeter of plane shapes."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Perimeter story problems",
+        "source": [
+          "b1485"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve perimeter story problems."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that perimeter is the distance around a shape."
+          },
+          {
+            "kind": "text",
+            "text": "You will also apply perimeter formulae to find the distance around real-life objects. You will also use maths skills that you learned from other lessons to solve problems involving perimeter."
+          },
+          {
+            "kind": "text",
+            "text": "For example, you may be asked to convert units or increase or decrease the size of a shape."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Draw a diagram first",
+        "source": [
+          "b1486"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "It can be helpful to draw a diagram before solving story problems. A diagram is given for each of the Solved Examples below."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1488",
+          "b1489",
+          "b1490",
+          "b1491",
+          "b1492"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A rectangular field has width of 10 m and a length of 21 m. The owner wants to build a fence around the field. Find the perimeter for her."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image77.png",
+            "alt": "A rectangle with length 21 m and width 10 m"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the perimeter formula:",
+            "lines": [
+              "$P = 2×10+2×21=20+42=62 m$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1493",
+          "b1494",
+          "b1495",
+          "b1496",
+          "b1497",
+          "b1498"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A rectangle is 80 cm long and 50 cm wide. What is the perimeter of the rectangle? Give your answer in metres."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image78.png",
+            "alt": "A rectangle with length 80 cm and width 50 cm"
+          },
+          {
+            "kind": "text",
+            "text": "In this problem, the measurements are given in centimetres but we are asked to give the answer in metres. We can convert the cm to m either before or after doing the perimeter calculation."
+          },
+          {
+            "kind": "text",
+            "text": "In this case, it is better to convert the units after. If you convert the units before, you will do calculations on decimal numbers."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Apply the perimeter formula: $P = 2×80+2×50=160+100=260 cm$",
+              "Convert the perimeter to metres. Remember that 1 m = 100 cm.",
+              "Divide because you are converting from the smaller unit to the larger unit: $260 cm=260÷100=2.6 m$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1499",
+          "b1500",
+          "b1501",
+          "b1502",
+          "b1503",
+          "b1504",
+          "b1505",
+          "b1506"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A square of side 20 m had its sides reduced by 10%. Calculate the perimeter of the new square."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image79.png",
+            "alt": "A square with sides of 20 m"
+          },
+          {
+            "kind": "text",
+            "text": "To solve this problem, use percentage decrease. The length of each side of the square is reduced by 10%."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the formula for percentage decrease to find the new length:",
+            "lines": [
+              "New length $=$ $\\frac{100-percentage decrease}{100}×\\frac{the given length}{1}$",
+              "$=$ $\\frac{100-10}{100}×\\frac{20}{1}$",
+              "$=$ $\\frac{90}{100}×\\frac{20}{1}$",
+              "$=$ $\\frac{9}{1}×\\frac{2}{1}$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$=$ $9×2$",
+              "$=$ $18$ m",
+              "The new length of the sides of the square are 18 metres. Apply the formula to find the perimeter:",
+              "$P=4l=4 × 18 m=72 m$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1508"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "A plot of land to be cultivated is in the shape of a triangle which has sides of length $24 m$, $20 m$ and $18 m$. Find the perimeter of the plot of land.",
+            "mode": "choice",
+            "answerKey": "62 m",
+            "choices": [
+              {
+                "text": "$62 m$",
+                "correct": true,
+                "feedback": "Yes. The perimeter is the distance around the shape, so add all 3 sides."
+              },
+              {
+                "text": "$44 m$",
+                "correct": false,
+                "feedback": "Good try. You added only 2 sides: $24+20=44$. Add all 3 sides of the triangle."
+              },
+              {
+                "text": "$124 m$",
+                "correct": false,
+                "feedback": "Good try. You doubled the sides as for a rectangle. A triangle has 3 sides, so add each side once."
+              }
+            ],
+            "hint": "Perimeter is the distance around the edge. A triangle has 3 sides, so add each side once.",
+            "solution": [
+              "Perimeter means the total distance around the outside of a shape.",
+              "The plot is a triangle, so it has 3 sides. The rule is $P=a+b+c$.",
+              "The sides are 24 m, 20 m and 18 m.",
+              "Add two sides: $24+20=44$.",
+              "Add the third side: $44+18=62$.",
+              "The perimeter of the plot of land is 62 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1509"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Sam built a small building to store his farm equipment. The building measures 3 m by 1.5 m. What is the perimeter of the building?",
+            "mode": "choice",
+            "answerKey": "9 m",
+            "choices": [
+              {
+                "text": "$9 m$",
+                "correct": true,
+                "feedback": "Yes. The building is a rectangle, so add 2 lengths and 2 widths."
+              },
+              {
+                "text": "$4.5 m$",
+                "correct": false,
+                "feedback": "Good try. You added one length and one width: $3+1.5=4.5$. A rectangle has 2 lengths and 2 widths."
+              },
+              {
+                "text": "$4.5 m^{2}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied to find the area: $3×1.5=4.5$. Perimeter is the distance around the shape."
+              }
+            ],
+            "hint": "\"3 m by 1.5 m\" means a rectangle with length 3 m and width 1.5 m. Add one length and one width, then double it.",
+            "solution": [
+              "Perimeter means the total distance around the outside of a shape.",
+              "\"3 m by 1.5 m\" means the building is a rectangle with length 3 m and width 1.5 m.",
+              "A rectangle has 2 lengths and 2 widths. The rule is $P=2l+2w$.",
+              "Two lengths: $2\\times3=6$.",
+              "Two widths: $2\\times1.5=3$.",
+              "Add them: $6+3=9$.",
+              "The perimeter of the building is 9 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1510"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "A farmer wants to build a fence around his field. The field is 30 metres long by 25 metres wide. What is the perimeter of the field?",
+            "mode": "choice",
+            "answerKey": "110 m",
+            "choices": [
+              {
+                "text": "$110 m$",
+                "correct": true,
+                "feedback": "Yes. Apply the perimeter formula for a rectangle: 2 lengths plus 2 widths."
+              },
+              {
+                "text": "$55 m$",
+                "correct": false,
+                "feedback": "Good try. You added one length and one width: $30+25=55$. The fence goes around all 4 sides."
+              },
+              {
+                "text": "$750 m^{2}$",
+                "correct": false,
+                "feedback": "Good try. You found the area: $30×25=750$. The fence goes around the field, so find the perimeter."
+              }
+            ],
+            "hint": "A fence goes around the edge, so you need the perimeter, not the area. Add one length and one width, then double it.",
+            "solution": [
+              "A fence goes around the outside of the field, so we need the perimeter: the total distance around it.",
+              "The field is a rectangle with length 30 m and width 25 m.",
+              "The rule for a rectangle is $P=2l+2w$.",
+              "Two lengths: $2\\times30=60$.",
+              "Two widths: $2\\times25=50$.",
+              "Add them: $60+50=110$.",
+              "The perimeter of the field is 110 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1511"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "A square of side 50 cm had its sides increased by 6%. What is the perimeter of the square now?",
+            "mode": "choice",
+            "answerKey": "212 cm",
+            "choices": [
+              {
+                "text": "$212 cm$",
+                "correct": true,
+                "feedback": "Yes. Use percentage increase to find the new length of each side, then apply $P=4l$."
+              },
+              {
+                "text": "$53 cm$",
+                "correct": false,
+                "feedback": "Good try. 53 cm is the new length of one side. Now use $P=4l$ to find the perimeter."
+              },
+              {
+                "text": "$188 cm$",
+                "correct": false,
+                "feedback": "Good try. You decreased the sides by 6%. The sides were increased, so the new side is longer than 50 cm."
+              }
+            ],
+            "hint": "First find the new side: work out 6% of 50 cm and add it on. Remember 1% of 50 is half of 1. Then use the rule for the perimeter of a square.",
+            "solution": [
+              "\"Increased by 6%\" means each side gets longer by 6 hundredths of its old length.",
+              "Find 6% of 50 cm: $\\frac{6}{100}\\times50=\\frac{300}{100}=3$ cm.",
+              "Add it to the old side: $50+3=53$ cm. This is the new side.",
+              "Perimeter means the distance around the shape. For a square, $P=4\\times l$.",
+              "Put in the new side: $P=4\\times53=212$.",
+              "The perimeter of the square now is 212 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1512"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "A square has sides of 90 cm. What is the perimeter of the square? Give your answer in metres.",
+            "mode": "choice",
+            "answerKey": "3.6 m",
+            "choices": [
+              {
+                "text": "$3.6 m$",
+                "correct": true,
+                "feedback": "Yes. Use $P=4l$ to get the perimeter in cm, then divide by 100 to convert to metres."
+              },
+              {
+                "text": "$360 m$",
+                "correct": false,
+                "feedback": "Good try. The perimeter is $4×90=360$ cm, not metres. Divide by 100 to convert cm to m."
+              },
+              {
+                "text": "$36 m$",
+                "correct": false,
+                "feedback": "Good try. Remember that 1 m = 100 cm, so divide by 100, not 10."
+              }
+            ],
+            "hint": "Find the perimeter in centimetres first. Then change to metres: 100 cm make 1 m, so divide by 100.",
+            "solution": [
+              "Perimeter means the total distance around the outside of a shape.",
+              "A square has 4 equal sides, so $P=4\\times l$.",
+              "Put in the side: $P=4\\times90=360$ cm.",
+              "To change centimetres to metres, use $1 m=100 cm$. Divide by 100.",
+              "Work it out: $360\\div100=3.6$.",
+              "The perimeter of the square is 3.6 m."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-079 Example 3: the handbook says \"each side of the rectangle is reduced by 10%\"; the shape is a square, so it should be \"each side of the square\". Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-079",
+    "title": "Perimeter Story Problems",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to solve story problems involving the perimeter of plane shapes."
+    ],
+    "teachingAids": "Shapes",
+    "preparation": "Draw and label the shapes in the Opening on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the three different plane shapes on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the shapes (Rectangle, Triangle, and Square)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a boy to tell the formula for perimeter of the rectangle. (P = 2 (L + W))",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a girl to tell the formula for perimeter of the triangle. (P = L + L + L = 3L)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the back of the class to tell the formula for perimeter of the square.\n(P = L + L + L + L = 4(L)).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to solve story problems involving perimeter of plane shapes.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1760",
+          "b1761",
+          "b1762",
+          "b1763",
+          "b1764",
+          "b1765",
+          "b1766"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this story problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The playground in a primary school is 60 yards long and 30 yards wide. What is the perimeter of the playground?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to read the question aloud to the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discus the meaning of this question with the pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that perimeter is the distance around a plane shape. We therefore need to find the distance around the playground.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To be able to understand story problems involving perimeter of plane shapes, we need to draw the shape first, and then we apply the formula to find the perimeter.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw and label the shape of the playground in the question on the board:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the shape of the playground. (Answer: rectangle)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the perimeter of the playground. Give them 1 minute to solve it independently in their exercise books before having one pupils solve it on the board.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: P = 60 yd + 30 yd + 60 yd + 30 yd = 2 (60 yd + 30 yd) = 2 (90 yd) = 180 yd)"
+          }
+        ],
+        "source": [
+          "b1767",
+          "b1768",
+          "b1769",
+          "b1770",
+          "b1771",
+          "b1772",
+          "b1773",
+          "b1774",
+          "b1775",
+          "b1776",
+          "b1777"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a perimeter story problem on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mr. Bangura wants to build a fence around his house. His yard is 40 metres long and 30 metres wide. How long will the fence be?"
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils at work, make sure they are drawing the picture and applying the correct formula.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their answers with someone sitting next to them They can turn and check with the group behind them",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to draw the diagram on the board, and another pupil to give the answer. (Answer:  P = 2 (40 m + 30 m) = 2 (70 m) = 140 m)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1778",
+          "b1779",
+          "b1780",
+          "b1781",
+          "b1782",
+          "b1783",
+          "b1784"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Choose 2 problems from the question bank on the next page (based on your pupils’ level of understanding) and write them on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to find the answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come solve the problems on the board.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1785",
+          "b1786",
+          "b1787",
+          "b1788",
+          "b1789"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we need to know how to find the perimeter of plane shapes?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers.  (Example answers: to know the amount of sticks to provide for fencing a farm; to know the amount of money it will cost to buy fencing materials like zinc or mesh to fence round place or an area, to know the total distance one would have to travel around an area)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Assign problems from the question bank.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "It is Sarah’s dream to build a cook shop and start her business. She wants the building to be 8 meters long, and 5 meters wide. What will be the perimeter of her cook shop?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:         Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$P=2(8 m +5 m)=2×13 m=26 m$"
+          },
+          {
+            "kind": "do",
+            "text": "Watta wove a grass mat that was 4 feet wide and 5 feet long. She wanted to put ribbon around the outside. How much ribbon will she need?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:         Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$P=2(5 ft +4 ft)=2×9 ft=18 ft$"
+          },
+          {
+            "kind": "do",
+            "text": "A principal wants to build a fence around her school. The schoolyard is 75 meters long, and 50 meters wide. How long will the fence be?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:         Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$P=2(75 m +50 m)=2×125 m=250 m$"
+          },
+          {
+            "kind": "do",
+            "text": "Sam wants to build a wooden frame around his door. If the door is 3 feet wide and 6 feet tall, what is the perimeter of the door?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:         Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$P=2(3 ft +6 ft)=2×9 ft=18 ft$"
+          },
+          {
+            "kind": "do",
+            "text": "Pa Musa bought 500 yards of mesh to fence a section of his farm, which he wants to use for a back house garden. If he wants the garden to be square, find the length of one side of the garden.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:         Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$P=500=l+l+l+l=4l$"
+          },
+          {
+            "kind": "do",
+            "text": "$l=\\frac{500}{4}=125 yd$"
+          },
+          {
+            "kind": "do",
+            "text": "Uncle Joe’s farm has the shape of a triangle. It measures 176 yards along one side, 264 yards along another and 220 yards along the third side. He wants to use wire mesh to fence the whole farm How long will the fence be?  Bonus: If one yard of the mesh costs Le 250, how much would it cost Uncle Joe to fence his farm?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:          Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "$P=176 yd+264 yd +220 yd=660 yd$"
+          },
+          {
+            "kind": "do",
+            "text": "Bonus: Cost $=660×250=Le165,000$"
+          }
+        ],
+        "source": [
+          "b1790",
+          "b1791",
+          "b1792",
+          "b1793",
+          "b1794",
+          "b1795",
+          "b1796",
+          "b1797",
+          "b1798",
+          "b1799",
+          "b1800",
+          "b1801",
+          "b1802",
+          "b1803",
+          "b1804",
+          "b1805",
+          "b1806",
+          "b1807",
+          "b1808",
+          "b1809",
+          "b1810",
+          "b1811",
+          "b1812",
+          "b1813",
+          "b1814"
+        ]
+      }
+    ]
+  }
+}

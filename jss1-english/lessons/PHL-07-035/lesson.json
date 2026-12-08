@@ -1,0 +1,687 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-035",
+  "code": "PHL-07-035",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 35,
+  "title": "Chapters 2 and 3 of Prose Text",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-035.png",
+    "alt": "A dotted route from London to Suez in 7 days and on to Bombay in 13 days, part of Mr Fogg's 80-day journey around the world."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify new words.",
+      "2. Answer short questions from the passage."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The story continues",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you will continue reading the story, ‘Around the World in 80 Days’."
+          },
+          {
+            "kind": "text",
+            "text": "This story was written by the French writer Jules Verne. It was published in 1873."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The two main characters",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The story is about two main characters. Phileas Fogg is a rich British gentleman. He lives a very organised life."
+          },
+          {
+            "kind": "text",
+            "text": "He makes a bet with other gentlemen at his club about whether or not it is possible to travel around the world in 80 days."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The journey begins",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "On 2nd October, 1872, Mr Fogg leaves London on a train with Passepartout, his valet. A valet is a male servant."
+          },
+          {
+            "kind": "text",
+            "text": "They plan to travel around the world in 80 days to win the bet."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: the passage (1)",
+        "source": [
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following passage."
+          },
+          {
+            "kind": "text",
+            "text": "Around the World in 80 Days – Part 3"
+          },
+          {
+            "kind": "text",
+            "text": "Mr Fogg is at the club with his friends. They are talking about a bank robbery while they play cards."
+          },
+          {
+            "kind": "text",
+            "text": "Between rounds of cards, the conversation continued. They discussed where the thief might have gone. ‘He could be anywhere in the world,’ said one man. ‘The world is big enough to hide him.’"
+          },
+          {
+            "kind": "text",
+            "text": "‘In the past, it was,’ said Mr Fogg. The others agreed the world had grown smaller. Now with railways and steamships, you could go around the world in three months."
+          },
+          {
+            "kind": "text",
+            "text": "‘In 80 days,’ said Mr Fogg. They all looked at the timetable printed in his newspaper. The exact times were given. London to Suez: 7 days, Suez to Bombay: 13 days… Then to Hong Kong, to San Francisco, to New York and back to London; the whole journey would take exactly 80 days."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: the passage (2)",
+        "source": [
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "‘I don’t believe it,’ said one of the players. ‘Such a journey is not possible.’"
+          },
+          {
+            "kind": "text",
+            "text": "‘I will go around the world in 80 days,’ said Mr Fogg. ‘If I fail, I will give you all the money I have.’"
+          },
+          {
+            "kind": "text",
+            "text": "‘We accept.’ said the other men. ‘Good,’ said Mr Fogg. ‘The boat-train leaves for Dover at 8.45. I will catch that.’ ‘This evening?’ his friends asked, amazed. ‘This very evening.’ Mr Fogg took out his pocket diary. ‘Today is Wednesday, 2nd October. I shall be due back in London, at the Reform Club on Sunday, 21st December, at 8.45 p.m.’"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 and 2)",
+        "source": [
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the passage."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the comprehension questions about the passage: What were Mr Fogg and his friends talking about while they played cards?",
+            "mode": "choice",
+            "answerKey": "They were talking about a bank robbery.",
+            "choices": [
+              {
+                "text": "They were talking about a bank robbery.",
+                "correct": true,
+                "feedback": "Yes. The passage says they are talking about a bank robbery while they play cards."
+              },
+              {
+                "text": "They were talking about Mr Fogg’s new servant.",
+                "correct": false,
+                "feedback": "Good try. Passepartout is not in this passage. Read the first two sentences again."
+              },
+              {
+                "text": "They were talking about the boat-train to Dover.",
+                "correct": false,
+                "feedback": "Good try. Mr Fogg talks about the boat-train at the end, after the bet. Read the first two sentences again."
+              }
+            ],
+            "hint": "Look at the first two sentences of the passage, before the conversation starts.",
+            "solution": [
+              "Find the start of the passage, where Mr Fogg is at the club with his friends.",
+              "It says: ‘They are talking about a bank robbery while they play cards.’",
+              "So: They were talking about a bank robbery."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the comprehension questions about the passage: What do you think ‘the world had grown smaller’ means?",
+            "mode": "self-check",
+            "answerKey": "Because of technology like railways and steamships, you could travel to far off places more easily than before. This makes the world seem smaller.",
+            "hint": "The world did not really change size. Read the next sentence in the passage: what new ways to travel does it name?",
+            "solution": [
+              "The world did not really get smaller. This is a way of saying something seems smaller.",
+              "The next sentence says: ‘Now with railways and steamships, you could go around the world in three months.’",
+              "Faster travel makes far places feel closer.",
+              "Your words may be different. Example: Because of technology like railways and steamships, you could travel to far off places more easily than before. This makes the world seem smaller."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (3 and 4)",
+        "source": [
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the comprehension questions about the passage: How long will the whole journey take?",
+            "mode": "choice",
+            "answerKey": "The whole journey will take 80 days.",
+            "choices": [
+              {
+                "text": "The whole journey will take 80 days.",
+                "correct": true,
+                "feedback": "Yes. The timetable shows the whole journey would take exactly 80 days."
+              },
+              {
+                "text": "The whole journey will take three months.",
+                "correct": false,
+                "feedback": "Good try. Three months is what the others said at first. Mr Fogg and the timetable say something shorter."
+              },
+              {
+                "text": "The whole journey will take 7 days.",
+                "correct": false,
+                "feedback": "Good try. 7 days is only London to Suez, the first part of the journey."
+              }
+            ],
+            "hint": "Find the sentence with the timetable that ends with ‘the whole journey would take exactly …’.",
+            "solution": [
+              "Find the timetable in Mr Fogg’s newspaper.",
+              "The passage says: ‘the whole journey would take exactly 80 days’.",
+              "So: The whole journey will take 80 days."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the comprehension questions about the passage: What time is the boat-train leaving for Dover?",
+            "mode": "choice",
+            "answerKey": "It leaves at 8.45 in the evening.",
+            "choices": [
+              {
+                "text": "It leaves at 8.45 in the evening.",
+                "correct": true,
+                "feedback": "Yes. Mr Fogg says it leaves at 8.45, and that he will catch it this very evening."
+              },
+              {
+                "text": "It leaves at 8.45 in the morning.",
+                "correct": false,
+                "feedback": "Good try. His friends ask ‘This evening?’ and Mr Fogg says yes."
+              },
+              {
+                "text": "It leaves on Sunday, 21st December.",
+                "correct": false,
+                "feedback": "Good try. That is when Mr Fogg will be back in London, not when the train leaves."
+              }
+            ],
+            "hint": "Find what Mr Fogg says about the boat-train, and what his friends ask him next.",
+            "solution": [
+              "Mr Fogg says: ‘The boat-train leaves for Dover at 8.45. I will catch that.’",
+              "His friends ask: ‘This evening?’ He answers: ‘This very evening.’",
+              "So: It leaves at 8.45 in the evening."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following definitions. Then use each word in a sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Read the following definitions. Then use each word in a sentence. Robbery: the crime of taking money or other things of value which are not yours",
+            "mode": "self-check",
+            "answerKey": "A **robbery** took place at the corner store.",
+            "hint": "Read the meaning again. Think of where a robbery could happen, like a shop or a bank. Then write one sentence that uses the word.",
+            "solution": [
+              "‘Robbery’ means: the crime of taking money or other things of value which are not yours.",
+              "Think of where a robbery could happen, like a shop or a bank.",
+              "Write one sentence with the word. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: A **robbery** took place at the corner store."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Read the following definitions. Then use each word in a sentence. Thief: a person who takes money or other things of value which are not his or hers",
+            "mode": "self-check",
+            "answerKey": "The police have not been able to find the **thief**.",
+            "hint": "Read the meaning again. Think of who might look for a thief, or what a thief takes. Then write one sentence that uses the word.",
+            "solution": [
+              "‘Thief’ means: a person who takes money or other things of value which are not his or hers.",
+              "Think of who might look for a thief, or what a thief takes.",
+              "Write one sentence with the word. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: The police have not been able to find the **thief**."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Read the following definitions. Then use each word in a sentence. Hide: to put something/someone in a place so that nobody can find it or to go somewhere nobody can find you",
+            "mode": "self-check",
+            "answerKey": "We decided to **hide** our money under the bed when we left the house.",
+            "hint": "Read the meaning again. Think of something you would put where nobody can find it. Then write one sentence that uses the word.",
+            "solution": [
+              "‘Hide’ means: to put something/someone in a place so that nobody can find it or to go somewhere nobody can find you.",
+              "Think of something you would put where nobody can find it.",
+              "Write one sentence with the word. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: We decided to **hide** our money under the bed when we left the house."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Read the following definitions. Then use each word in a sentence. Timetable: a chart or list that gives information about when public transport (for example, a bus or train) leaves and arrives",
+            "mode": "self-check",
+            "answerKey": "The **timetable** at the bus station says we leave at noon.",
+            "hint": "Read the meaning again. Think of a bus or train station, where a timetable shows the times. Then write one sentence that uses the word.",
+            "solution": [
+              "‘Timetable’ means: a chart or list that gives information about when public transport (for example, a bus or train) leaves and arrives.",
+              "Think of a bus or train station, where a timetable shows the times.",
+              "Write one sentence with the word. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: The **timetable** at the bus station says we leave at noon."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Read the following definitions. Then use each word in a sentence. Agree: to have the same opinion",
+            "mode": "self-check",
+            "answerKey": "My mother and I usually **agree** on what to make for dinner.",
+            "hint": "Read the meaning again. Think of two people who think the same about something. Then write one sentence that uses the word.",
+            "solution": [
+              "‘Agree’ means: to have the same opinion.",
+              "Think of two people who think the same about something.",
+              "Write one sentence with the word. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: My mother and I usually **agree** on what to make for dinner."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q6",
+            "prompt": "Read the following definitions. Then use each word in a sentence. Fail: the opposite of succeed; to do something which does not have the result you want",
+            "mode": "self-check",
+            "answerKey": "I study hard because I do not want to **fail** my exams.",
+            "hint": "Read the meaning again. Think of something you do not want to go wrong, like a test. Then write one sentence that uses the word.",
+            "solution": [
+              "‘Fail’ means: the opposite of succeed; to do something which does not have the result you want.",
+              "Think of something you do not want to go wrong, like a test.",
+              "Write one sentence with the word. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: I study hard because I do not want to **fail** my exams."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-035 overview: Mr Fogg leaves London on ‘2nd October, 1872’; PHL-07-026 gave the same day as ‘1973’ and ‘1873’, which should be 1872. Corrected in PHL-07-026; this lesson is right.",
+      "PHL-07-035: the lesson title says ‘Chapters 2 and 3’ but the passage is headed ‘Part 3’, the same heading as the different passage in PHL-07-027. Kept as in the Word file.",
+      "PHL-07-035 passage: ‘‘We accept.’ said the other men’ should have a comma: ‘‘We accept,’ said the other men’. Kept as in the Word file.",
+      "PHL-07-035 Activity 1 is reading: the answer key has nothing for it, so it is practice steps without a question; Activity 2 refers back to the passage.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-035",
+    "title": "Chapters 2 and 3 of Prose Text",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify new words.",
+      "2. Answer short questions from the passage."
+    ],
+    "teachingAids": "1. Text at the end of the lesson plan\n2. Questions",
+    "preparation": "1. Write the text at the end of the lesson plan on the board.\n2. Practise reading the text at the end of the lesson plan.\n3. Write the questions in the Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to continue reading the story ‘Around the World in 80 Days’.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can remember where Mr Fogg was the last time we read? (Answer: He was at this club. He followed his usual routine. He had his lunch and read the newspaper.)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1433",
+          "b1434",
+          "b1435"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this question on the board: Which is the best title for this part of the story?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a. The bank robbery    b. Mr Fogg accepts a challenge     c. Mr Fogg goes by train"
+          },
+          {
+            "kind": "do",
+            "text": "Explain the word ‘challenge’.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s continue the story.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to read the story silently and think about the question on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish reading, ask them which title is the best. (Answer: b. Mr Fogg wants to prove you can travel round the world in 80 days. His friends don’t think it is possible but the timetables say you can. He believes in timetables.)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1436",
+          "b1437",
+          "b1438",
+          "b1439",
+          "b1440",
+          "b1441",
+          "b1442"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: robbery, thief, hide, timetable, agree, fail.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the meanings of the words on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "To have the same opinion",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The crime of taking money or other things of value which are not yours",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A chart or list that gives information about when public transport (e.g. bus, train) leaves and arrives",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The opposite of succeed; to do something which does not have the result you want",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A person who takes money or other things of value which are not his/hers",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "To put something/someone in a place so that nobody can find it or to go somewhere nobody can find you",
+            "label": "f)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the words in the text.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the first word as a class. Say: Robbery. What is a robbery? (Answer: b- the crime of taking money or other things of value which are not yours)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and match the words on the board to the correct meaning.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different groups to tell you the answers. (Answers: robbery-b, thief-e, hide-f, timetable-c, agree-a, fail-d)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1443",
+          "b1444",
+          "b1445",
+          "b1446",
+          "b1447",
+          "b1448",
+          "b1449",
+          "b1450",
+          "b1451",
+          "b1452",
+          "b1453",
+          "b1454",
+          "b1455"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why doesn’t Mr Fogg think the world is big enough to hide the thief? (Answer: He thinks it was in the past but now the word is smaller because we have railways and ships and can travel from one place to another quickly.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How long does Mr Fogg say it takes to travel around the world?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How long does it take to get from London to Suez?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What does Mr Fogg say he will do?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What will Mr Fogg do if he fails to go around the world in 80 days?",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When will Mr Fogg leave and return to London?",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and answer the questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, check answers with the class. (Answers: a. 80 days, b. 7 days, c. He will travel around the world in 80 days. d. He will give all of his money to his friends. e. He will leave this evening (Wednesday 2nd October) and return to London on Sunday 21st December.)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1456",
+          "b1457",
+          "b1458",
+          "b1459",
+          "b1460",
+          "b1461",
+          "b1462",
+          "b1463",
+          "b1464",
+          "b1465"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think Jean Passepartout will feel about the trip? Listen to pupils’ answers. (Answer: He probably will not be happy. He wants a quiet life.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are you enjoying the story? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT] Mr Fogg is at the club with his friends. They are talking about a bank robbery while they play cards."
+          },
+          {
+            "kind": "do",
+            "text": "Between rounds of cards, the conversation continued. They discussed where the thief might have gone. ‘He could be anywhere in the world,’ said one man. ‘The world is big enough to hide him.’"
+          },
+          {
+            "kind": "do",
+            "text": "‘In the past it was.’ said Mr. Fogg. The others agreed the world had grown smaller. Now with railways and steam-ships, you could go round the world in three months."
+          },
+          {
+            "kind": "do",
+            "text": "‘In 80 days,’ said Mr. Fogg. They all looked at the timetable printed in his newspaper. The exact times were given. London to Suez: 7 days, Suez to Bombay: 13 days… Then to Hong Kong, to San Francisco, to New York and back to London; the whole journey would take exactly 80 days."
+          },
+          {
+            "kind": "do",
+            "text": "‘I don’t believe it,’ said one of the players. ‘Such a journey is not possible.’"
+          },
+          {
+            "kind": "do",
+            "text": "‘I will go around world in 80 days,’ said Mr. Fogg. ‘If I fail, I will give you all the money I have.’"
+          },
+          {
+            "kind": "do",
+            "text": "‘We accept.’ said the other men. ‘Good,’ said Mr. Fogg. ‘The boat-train leaves for Dover at 8.45. I will catch that.’ ‘This evening?’ his friends asked, amazed. ‘This very evening.’ Mr. Fogg took out his pocket diary. ‘Today is Wednesday 2nd October. I shall be due back in London, at the Reform Club on Sunday 21st December at 8.45pm.’"
+          }
+        ],
+        "source": [
+          "b1466",
+          "b1467",
+          "b1468",
+          "b1469",
+          "b1470",
+          "b1471",
+          "b1472",
+          "b1473",
+          "b1474",
+          "b1475"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,712 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-015",
+  "code": "PHM-07-015",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 15,
+  "title": "Fractions with Different Denominators",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-015.png",
+    "alt": "Four equal bars cut into halves, thirds, quarters and fifths, with one part of each shaded, show 1/2 > 1/3 > 1/4 > 1/5."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to compare and order fractions with different denominators."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Same denominator",
+        "source": [
+          "b576",
+          "b577"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is simple to compare fractions if they have the same denominator. A larger numerator means the fraction is larger."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider fifths. We have $\\frac{4}{5}>\\frac{3}{5}>\\frac{2}{5}>\\frac{1}{5}$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image28.png",
+            "alt": "Four equal bars in fifths with 4, 3, 2 and 1 parts shaded"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Same numerator",
+        "source": [
+          "b578"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can also easily compare fractions with the same numerator. If the fractions have the same numerator, we just compare the denominators."
+          },
+          {
+            "kind": "tip",
+            "text": "The bigger the denominator, the smaller the fraction."
+          },
+          {
+            "kind": "text",
+            "text": "Note that a big denominator tells us that the fraction is divided into many small parts. The more parts the fraction is divided into, the smaller each part will be."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Fractions with numerator 1",
+        "source": [
+          "b579",
+          "b580",
+          "b581"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Consider the example below, where every fraction has a numerator of 1. Notice that the bigger the denominator the smaller the shaded part."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image29.png",
+            "alt": "Equal bars showing one half, one third, one quarter and one fifth shaded"
+          },
+          {
+            "kind": "text",
+            "text": "From this example, we have $\\frac{1}{2}> \\frac{1}{3}> \\frac{1}{4}> \\frac{1}{5}$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Ascending and descending order",
+        "source": [
+          "b582",
+          "b583"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that ascending order is from smallest to largest. Descending order is from largest to smallest."
+          },
+          {
+            "kind": "text",
+            "text": "If you have difficulty deciding which fraction is bigger or smaller, draw a picture! A picture can help us to understand fraction size."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b585",
+          "b586",
+          "b587",
+          "b588",
+          "b589"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a picture for each fraction. Then, write the fractions in ascending order: $\\frac{2}{5}$, $\\frac{2}{4}$, $\\frac{2}{6}$, $\\frac{2}{3}$."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. You can draw your pictures using any shape. It is helpful to use the same shape for all 4 fractions, and to make them the same size. These are examples:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image30.png",
+            "alt": "A shape in 5 equal parts with 2 parts shaded",
+            "caption": "$\\frac{2}{5}$"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image31.png",
+            "alt": "A shape in 4 equal parts with 2 parts shaded",
+            "caption": "$\\frac{2}{4}$"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image32.png",
+            "alt": "A shape in 6 equal parts with 2 parts shaded",
+            "caption": "$\\frac{2}{6}$"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image33.png",
+            "alt": "A shape in 3 equal parts with 2 parts shaded",
+            "caption": "$\\frac{2}{3}$"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Write the fractions in ascending order, from smallest to biggest: $\\frac{2}{6}$, $\\frac{2}{5}$, $\\frac{2}{4}$, $\\frac{2}{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b590",
+          "b591",
+          "b592"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Which fraction is bigger, $\\frac{3}{6}$ or $\\frac{3}{7}$?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "They have the same numerator, so we can compare the denominators.",
+              "The fraction with the smaller denominator is bigger.",
+              "$\\frac{3}{6}$ is bigger."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b593",
+          "b594",
+          "b595",
+          "b596"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Put this list of fractions in ascending order: $\\frac{1}{10}$, $\\frac{1}{13}$, $\\frac{1}{9}$, $\\frac{1}{4}$, $\\frac{1}{16}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "All of the fractions have the same numerator, so we can compare the denominators.",
+              "Ascending order means from smallest to biggest.",
+              "Write the fractions in order from biggest denominator to smallest denominator:",
+              "$\\frac{1}{16}$, $\\frac{1}{13}$, $\\frac{1}{10}$, $\\frac{1}{9}$, $\\frac{1}{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b597",
+          "b598",
+          "b599",
+          "b600"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Put this list of fractions in descending order: $\\frac{4}{5}$, $\\frac{4}{10}$, $\\frac{4}{8}$, $\\frac{4}{6}$, $\\frac{4}{12}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "All of the fractions have the same numerator, so we can compare the denominators.",
+              "Descending order means from biggest to smallest.",
+              "Write the fractions in order from smallest denominator to biggest denominator:",
+              "$\\frac{4}{5}$, $\\frac{4}{6}$, $\\frac{4}{8}$, $\\frac{4}{10}$, $\\frac{4}{12}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b602"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Which fraction is bigger, $\\frac{3}{8}$ or $\\frac{3}{4}$?",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{4}$",
+            "choices": [
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": true,
+                "feedback": "Yes. They have the same numerator, so compare the denominators. The fraction with the smaller denominator is bigger."
+              },
+              {
+                "text": "$\\frac{3}{8}$",
+                "correct": false,
+                "feedback": "Good try. 8 is the bigger number, but the bigger the denominator, the smaller the fraction."
+              }
+            ],
+            "hint": "The top numbers are the same. Think of one cake cut into 8 pieces and another cut into 4 pieces. Which pieces are bigger?",
+            "solution": [
+              "When two fractions have the same numerator (top number), look at the denominators (bottom numbers). The bigger the denominator, the smaller each piece, so the smaller the fraction.",
+              "Both fractions have numerator 3, so we compare the denominators 8 and 4.",
+              "A whole cut into 4 pieces has bigger pieces than a whole cut into 8 pieces.",
+              "So 3 big pieces ($\\frac{3}{4}$) are more than 3 small pieces ($\\frac{3}{8}$).",
+              "The bigger fraction is $\\frac{3}{4}$.",
+              "Do not choose $\\frac{3}{8}$ just because 8 is the bigger number."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b603"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Which fraction is smaller, $\\frac{2}{5}$ or $\\frac{2}{6}$?",
+            "mode": "choice",
+            "answerKey": "$\\frac{2}{6}$",
+            "choices": [
+              {
+                "text": "$\\frac{2}{6}$",
+                "correct": true,
+                "feedback": "Yes. They have the same numerator, so compare the denominators. The bigger the denominator, the smaller the fraction."
+              },
+              {
+                "text": "$\\frac{2}{5}$",
+                "correct": false,
+                "feedback": "Good try. 5 is the smaller number, but the fraction with the smaller denominator is bigger."
+              }
+            ],
+            "hint": "The top numbers are the same, so look at the bottom numbers. More pieces in the whole means each piece is smaller.",
+            "solution": [
+              "When two fractions have the same numerator (top number), look at the denominators (bottom numbers). The bigger the denominator, the smaller each piece, so the smaller the fraction.",
+              "Both fractions have numerator 2, so we compare the denominators 5 and 6.",
+              "A whole cut into 6 pieces has smaller pieces than a whole cut into 5 pieces.",
+              "So 2 pieces of sixths are less than 2 pieces of fifths.",
+              "The smaller fraction is $\\frac{2}{6}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b604"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Write the fractions in ascending order: $\\frac{1}{6}$, $\\frac{1}{9}$, $\\frac{1}{10}$, $\\frac{1}{3}$, $\\frac{1}{2}$",
+            "mode": "self-check",
+            "answerKey": "$\\frac{1}{10}$, $\\frac{1}{9}$, $\\frac{1}{6}$, $\\frac{1}{3}$, $\\frac{1}{2}$",
+            "hint": "Ascending means from smallest to biggest. All the top numbers are 1, so start with the fraction with the biggest bottom number.",
+            "solution": [
+              "Ascending order means from the smallest to the biggest.",
+              "When two fractions have the same numerator (top number), look at the denominators (bottom numbers). The bigger the denominator, the smaller each piece, so the smaller the fraction.",
+              "All the fractions have numerator 1. The denominators are 6, 9, 10, 3 and 2.",
+              "Put the denominators from biggest to smallest: 10, 9, 6, 3, 2. This puts the fractions from smallest to biggest.",
+              "The answer is $\\frac{1}{10}$, $\\frac{1}{9}$, $\\frac{1}{6}$, $\\frac{1}{3}$, $\\frac{1}{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b605"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Write the fractions in descending order: $\\frac{5}{6}$, $\\frac{5}{12}$, $\\frac{5}{20}$, $\\frac{5}{15}$, $\\frac{5}{9}$",
+            "mode": "self-check",
+            "answerKey": "$\\frac{5}{6}, \\frac{5}{9} \\frac{5}{12}$, $\\frac{5}{15},\\frac{5}{20}$",
+            "hint": "Descending means from biggest to smallest. All the top numbers are 5, so start with the fraction with the smallest bottom number.",
+            "solution": [
+              "Descending order means from the biggest to the smallest.",
+              "When two fractions have the same numerator (top number), look at the denominators (bottom numbers). The bigger the denominator, the smaller each piece, so the smaller the fraction.",
+              "All the fractions have numerator 5. The denominators are 6, 12, 20, 15 and 9.",
+              "Put the denominators from smallest to biggest: 6, 9, 12, 15, 20. This puts the fractions from biggest to smallest.",
+              "The answer is $\\frac{5}{6}$, $\\frac{5}{9}$, $\\frac{5}{12}$, $\\frac{5}{15}$, $\\frac{5}{20}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b606",
+          "b607"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Circle all of the fractions that are larger than $\\frac{3}{8}$: $\\frac{3}{4}$  $\\frac{3}{10}$  $\\frac{3}{5}$  $\\frac{3}{7}$  $\\frac{3}{12}$  $\\frac{3}{6}$  $\\frac{3}{9}$  $\\frac{3}{11}$",
+            "mode": "self-check",
+            "answerKey": "Circled fractions: $\\frac{3}{4}$, $\\frac{3}{5}$, $\\frac{3}{6}$, $\\frac{3}{7}$",
+            "hint": "All the top numbers are 3. A fraction is larger than the given one when its bottom number is smaller than 8.",
+            "solution": [
+              "When two fractions have the same numerator (top number), look at the denominators (bottom numbers). The bigger the denominator, the smaller each piece, so the smaller the fraction.",
+              "All the fractions have numerator 3, the same as $\\frac{3}{8}$. So compare each denominator with 8.",
+              "A fraction is larger than $\\frac{3}{8}$ when its denominator is smaller than 8.",
+              "The denominators are 4, 10, 5, 7, 12, 6, 9 and 11. The ones smaller than 8 are 4, 5, 6 and 7.",
+              "Denominators 9, 10, 11 and 12 are bigger than 8, so those fractions are smaller. Do not circle them.",
+              "Circle $\\frac{3}{4}$, $\\frac{3}{5}$, $\\frac{3}{6}$ and $\\frac{3}{7}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-015 Example 2: the handbook gives the answer \"$\\frac{3}{6}$ is bigger.\" first and then the reason; in the reveal the reason lines come first and the answer is the last line, as the rules ask.",
+      "PHM-07-015 Practice 4: the handbook answer key misses a comma (\"5/9 5/12\"); it should be $\\frac{5}{6}$, $\\frac{5}{9}$, $\\frac{5}{12}$, $\\frac{5}{15}$, $\\frac{5}{20}$. Corrected in Sensebod through the corrections file."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-015",
+    "title": "Fractions with Different Denominators",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to compare and order fractions with different denominators."
+    ],
+    "teachingAids": "None",
+    "preparation": "Draw the fraction pictures, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following fractions on the board: $\\frac{4}{7}, \\frac{1}{7}, \\frac{3}{7}, \\frac{5}{7}, \\frac{2}{7}$.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson we looked at fractions similar to the ones on the board. What do you notice about these fractions?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give a moment for pupils to respond. (Answer: they all have the same denominator)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We learnt how to put these types of fractions in order. I would like you to put the fractions in ascending order, from smallest to biggest. You have 1 minute.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board to put the fractions in order. (Answer: $\\frac{1}{7}, \\frac{2}{7}, \\frac{3}{7}, \\frac{4}{7}, \\frac{5}{7}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you notice now about the fractions?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide pupils to answer that if the fractions have the same denominator, we just compare the numerators. The bigger the numerator, the bigger the fraction.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to compare and order fractions with different denominators.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b684",
+          "b685",
+          "b686",
+          "b687",
+          "b688",
+          "b689",
+          "b690",
+          "b691",
+          "b692"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw the fraction shapes shown on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the fraction shapes on the board. Put the fractions in order starting with the largest.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them 2 minutes to discuss.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board. Ask him or her to put the fractions in descending order (largest to smallest). The class may help. (Answer:  $\\frac{1}{2}, \\frac{1}{3}, \\frac{1}{4}, \\frac{1}{5}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you notice about the fractions?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide pupils to give the answer that if the fractions have the same numerator, we just compare the denominators. The bigger the denominator, the smaller the fraction.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A big denominator tells us that the fraction is divided into many small parts. The more parts the fraction is divided into, the smaller each part will be.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the fraction shapes shown on the board.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils a few moments to think before selecting a pupil to answer the next two questions.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which fraction has been divided into more parts? (Answer: $\\frac{2}{5}$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it bigger or smaller than the other fraction? (Answer: smaller)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and put the fractions in ascending order (Answer: $\\frac{2}{5}, \\frac{2}{3}$).",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Clear up any misconceptions: For example, ascending order means smallest first, and descending order means largest first.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain that pupils can use diagrams to compare fractions.",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b693",
+          "b694",
+          "b695",
+          "b696",
+          "b697",
+          "b698",
+          "b699",
+          "b700",
+          "b701",
+          "b702",
+          "b703",
+          "b704",
+          "b705",
+          "b706",
+          "b707",
+          "b708"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to work in pairs for 3 minutes to answer the following questions.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the fractions for  $\\frac{3}{6} and \\frac{3}{4}$",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which fraction is bigger?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to draw the shapes on the board and show which fraction is bigger (Answer: Fraction shapes as shown: $\\frac{3}{4}$)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b709",
+          "b710",
+          "b711",
+          "b712",
+          "b713"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which fraction is bigger $\\frac{4}{5}$ or $\\frac{4}{6}$?",
+            "label": "i.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Put this list of fractions in ascending order (smallest first): $\\frac{3}{9}, \\frac{3}{11}, \\frac{3}{5}, \\frac{3}{7}$",
+            "label": "ii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Put this list of fractions in descending order (largest first): $\\frac{5}{6}, \\frac{5}{11}, \\frac{5}{8}, \\frac{5}{9}$",
+            "label": "iii.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work by yourselves to put the fractions on the board in order.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You may draw diagrams to help you with the first one only. You must do the others without drawing a diagram.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check answers and clear misconceptions about ordering fractions with the same numerator, but different denominators. (Answers: i.$\\frac{4}{5}$, ii. $\\frac{3}{11}, \\frac{3}{9}, \\frac{3}{7}, \\frac{3}{5}$, iii.$\\frac{5}{6}, \\frac{5}{8}, \\frac{5}{9}, \\frac{5}{11}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b714",
+          "b715",
+          "b716",
+          "b717",
+          "b718",
+          "b719",
+          "b720",
+          "b721"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are the main points we learnt in this lesson?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to give answers and acknowledge answers given.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If pupils do not give the answer below, guide them to look at the fraction shapes on the board and in their exercise books.\n(Answer: When fractions have the same numerator, we can just compare the denominators. The bigger the denominator, the smaller the fraction).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Tomorrow we will mark fractions on the number line. We will compare fractions with different numerators and denominators, such as $\\frac{3}{4}$ and $\\frac{2}{5}$",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b722",
+          "b723",
+          "b724",
+          "b725",
+          "b726"
+        ]
+      }
+    ]
+  }
+}

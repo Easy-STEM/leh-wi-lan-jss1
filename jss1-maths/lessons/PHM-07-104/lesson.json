@@ -1,0 +1,564 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-104",
+  "code": "PHM-07-104",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 104,
+  "title": "Construction of Perpendicular Lines",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-104.png",
+    "alt": "Line CD constructed perpendicular to line PQ at point T, with crossing arcs and a 90 degree mark."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use a pair of compasses to construct perpendicular lines."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What perpendicular means",
+        "source": [
+          "b2445",
+          "b2446"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Perpendicular means that two lines meet at a right angle, $90°$. A line is said to be perpendicular to another line if the two lines intersect at a right angle."
+          },
+          {
+            "kind": "text",
+            "text": "In the diagram below, $\\overline{MN}$ is perpendicular to $\\overline{AB}$. In symbols, this is written $\\overline{AB}⊥\\overline{MN}$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image231.png",
+            "alt": "Line MN perpendicular to line AB, with a small square on the right angle"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Checking for a right angle",
+        "source": [
+          "b2447"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Perpendicular lines are often shown with a small square on the right angle. You can measure the angle with a protractor to check if the measure is $90°$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Construct: mark P and Q",
+        "source": [
+          "b2448",
+          "b2449",
+          "b2450",
+          "b2451",
+          "b2452"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the diagram below, $\\overline{CD}$ is perpendicular to $\\overline{PQ}$ at point $T$. To do this construction, follow these steps:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "1. Draw a line, and mark point $T$ around the middle.",
+              "2. Draw arcs to cut the line segment at 2 points the same distance from $T$, and label these points $P$ and $Q$.",
+              "3. With point $P$ as centre, open your compass more than half way to point $Q$. Then draw an arc that intersects$\\overline{ PQ}$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image232.jpg",
+            "alt": "Line PQ with point T in the middle and an arc drawn from P"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Construct: arcs and line CD",
+        "source": [
+          "b2453",
+          "b2454",
+          "b2455",
+          "b2456"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "4. Using the same radius and point $Q$ as the centre, draw an arc that intersects the first arc. Label the points where the 2 arcs intersect as $C$ and $D$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image233.jpg",
+            "alt": "Arcs from P and Q crossing above and below the line at C and D"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "5. Draw $\\overline{CD}$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image234.jpg",
+            "alt": "Line CD drawn through T, perpendicular to PQ"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2458",
+          "b2459",
+          "b2460",
+          "b2461"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Construct perpendicular lines $XY$ and $MN$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Follow the steps described above.",
+              "It is not necessary to label the point of intersection, because a letter is not given for that point."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image235.jpg",
+            "alt": "Perpendicular lines XY and MN constructed with arcs"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2462",
+          "b2463",
+          "b2464",
+          "b2465"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Line $ST$ and $QR$ are perpendicular lines. Construct the 2 lines."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Either construction is correct:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image236.png",
+            "alt": "One construction of perpendicular lines ST and QR"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image237.png",
+            "alt": "Another construction of perpendicular lines ST and QR"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2467"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Draw a line segment $\\overline{PQ}$ with the centre at point O. Construct a perpendicular line at O.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t2/image28.png]",
+            "answerPictures": [
+              "answers-t2/image28.png"
+            ],
+            "hint": "Make two marks on the line the same distance from the middle point. Then draw arcs from each mark with the same radius, opened more than halfway between them. Join where the arcs cross.",
+            "solution": [
+              "Perpendicular lines meet at a right angle, which is $90°$, like the corner of a book.",
+              "Draw a straight line with a ruler. Mark point $O$ near the middle.",
+              "Put the compasses on $O$ and draw small arcs that cut the line on both sides, at the same distance from $O$. Label them $P$ and $Q$.",
+              "Open the compasses to more than half the distance from $P$ to $Q$. With the point on $P$, draw an arc above and below the line.",
+              "Keep the same radius. With the point on $Q$, draw arcs that cross the first arcs above and below the line.",
+              "Label the two crossing points $C$ (above) and $D$ (below). Join them with a ruler to draw the perpendicular line.",
+              "Check: use a protractor to measure the angle where the new line crosses $PQ$. It should be $90°$. Draw a small square to mark it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2468"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Construct perpendicular lines $BO$ and $SL$.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t2/image29.png]",
+            "answerPictures": [
+              "answers-t2/image29.png"
+            ],
+            "hint": "Draw one line first. Then use the arc method: from two points on it, draw crossing arcs above and below with the same radius, and join the crossing points. Check the angle with a protractor.",
+            "solution": [
+              "Perpendicular lines meet at a right angle, which is $90°$, like the corner of a book.",
+              "Draw a straight line with a ruler and mark two points on it, $B$ and $O$.",
+              "Open the compasses to more than half the distance from $B$ to $O$. With the point on $B$, draw an arc above and below the line.",
+              "Keep the same radius. With the point on $O$, draw arcs that cross the first arcs above and below the line.",
+              "Label the two crossing points $S$ (above) and $L$ (below). Join them with a ruler to draw line $SL$.",
+              "Check: use a protractor to measure the angle where $SL$ crosses $BO$. It should be $90°$. Draw a small square to mark it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2469"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Draw a line segment PQ with the centre at point T. Construct a perpendicular line CD at T.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t2/image30.jpg]",
+            "answerPictures": [
+              "answers-t2/image30.jpg"
+            ],
+            "hint": "Make two marks on the line the same distance from the middle point. Then draw arcs from each mark with the same radius, opened more than halfway between them. Join where the arcs cross.",
+            "solution": [
+              "Perpendicular lines meet at a right angle, which is $90°$, like the corner of a book.",
+              "Draw a straight line with a ruler. Mark point $T$ near the middle.",
+              "Put the compasses on $T$ and draw small arcs that cut the line on both sides, at the same distance from $T$. Label them $P$ and $Q$.",
+              "Open the compasses to more than half the distance from $P$ to $Q$. With the point on $P$, draw an arc above and below the line.",
+              "Keep the same radius. With the point on $Q$, draw arcs that cross the first arcs above and below the line.",
+              "Label the two crossing points $C$ (above) and $D$ (below). Join them with a ruler to draw line $CD$.",
+              "Check: use a protractor to measure the angle where $CD$ crosses $PQ$. It should be $90°$. Draw a small square to mark it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b2470"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Construct perpendicular lines XY and MN.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t2/image31.jpg]",
+            "answerPictures": [
+              "answers-t2/image31.jpg"
+            ],
+            "hint": "Draw one line first. Then use the arc method: from two points on it, draw crossing arcs above and below with the same radius, and join the crossing points. Check the angle with a protractor.",
+            "solution": [
+              "Perpendicular lines meet at a right angle, which is $90°$, like the corner of a book.",
+              "Draw a straight line with a ruler and mark two points on it, $X$ and $Y$.",
+              "Open the compasses to more than half the distance from $X$ to $Y$. With the point on $X$, draw an arc above and below the line.",
+              "Keep the same radius. With the point on $Y$, draw arcs that cross the first arcs above and below the line.",
+              "Label the two crossing points $M$ (above) and $N$ (below). Join them with a ruler to draw line $MN$.",
+              "Check: use a protractor to measure the angle where $MN$ crosses $XY$. It should be $90°$. Draw a small square to mark it.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-104 Practice 1-4: the answer key has no text at all, only one drawing per question (answers-t2/image28.png, image29.png, image30.jpeg, image31.jpeg). answerKey is the exact answers.json text, which is the picture reference (for example '[img:answers-t2/image28.png]'); the drawing is also shown under each question with the caption 'Answer key drawing'. The app needs to render that reference as a picture (or a person should decide what text to show).",
+      "PHM-07-104: the handbook writes line segments such as AB, MN and PQ with a hat (^), the angle mark; it should be a bar over the letters ($\\overline{AB}$), as the lesson itself says. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-104",
+    "title": "Construction of Perpendicular Lines",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to use a pair of compasses to construct perpendicular lines."
+    ],
+    "teachingAids": "Ruler and compass",
+    "preparation": "1. Find a ruler and a compass.\n2. Ask pupils to bring a mathematical set.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions on the last lesson, like: what tools are used to construct parallel lines (a compass and ruler).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are perpendicular lines?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: two lines that form a 90-degree angle)"
+          },
+          {
+            "kind": "draw",
+            "text": "Draw two perpendicular lines on the board. Example →",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that the lesson for today is how to construct a perpendicular at any point on a line.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b3033",
+          "b3034",
+          "b3035",
+          "b3036",
+          "b3037",
+          "b3038"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image52.jpg][img:plan-t2/image58.jpg]Draw a line segment on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to choose any point on the line, and label it T.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will construct a perpendicular line at point T.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain and show how to construct a perpendicular line at T. Say:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Using centre T and with a convenient radius, draw arcs to cut the line segment at P and Q (where  $\\overline{PT}= \\overline{TQ}$ ).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "With point P as centre, open your compass more than half way to point Q. Then draw an arc that intersects$\\overline{ PQ}$.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image53.jpg][img:plan-t2/image60.jpg]"
+          },
+          {
+            "kind": "do",
+            "text": "Using the same radius and point Q as centre, draw an arc that interests the first arc. Label the intersection points C and D",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "draw",
+            "text": "Draw $\\overline{CD}$.",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: $\\overline{CD}$ is perpendicular to $\\overline{PQ}$ at point T. Point T is the midpoint of $\\overline{PQ}$ .",
+            "label": "e.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image54.jpg][img:plan-t2/image62.jpg]Say: two lines are perpendicular when they are at right angles with each line $\\overline{PQ}$ is perpendicular to $\\overline{CD}$.",
+            "label": "f.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b3039",
+          "b3040",
+          "b3041",
+          "b3042",
+          "b3043",
+          "b3044",
+          "b3045",
+          "b3046",
+          "b3047",
+          "b3048",
+          "b3049",
+          "b3050"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Arrange pupils in small groups. Make sure that each group has at least 1 compass.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the groups to demonstrate the steps from Independent Practice on pieces of paper.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share ideas as to how to construct a perpendicular line at any point on a line.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Let pupils practise the steps (in groups) and review their work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "More round assisting pupils when necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b3051",
+          "b3052",
+          "b3053",
+          "b3054",
+          "b3055",
+          "b3056"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image54.jpg][img:plan-t2/image62.jpg]Ask pupils to do the following construction exercise individually.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw a line segment $\\overline{AB}$. Mark a point C on it. Construct line $\\overline{DE}$ perpendicular to $\\overline{AB}$.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b3057",
+          "b3058",
+          "b3059",
+          "b3060"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What tools are used to construct a perpendicular line at a given point?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: compass, ruler.)"
+          },
+          {
+            "kind": "do",
+            "text": "How do you know that two lines are perpendicular?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: when they are at right angles (900) to each other)."
+          }
+        ],
+        "source": [
+          "b3061",
+          "b3062",
+          "b3063",
+          "b3064",
+          "b3065",
+          "b3066"
+        ]
+      }
+    ]
+  }
+}

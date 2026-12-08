@@ -1,0 +1,644 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-002",
+  "code": "PHL-07-002",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 2,
+  "title": "Divisions of Language Arts",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-002.png",
+    "alt": "Four boxes for the four areas of Language Arts: listening and speaking, reading, writing and grammar."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to name and identify the four areas of study under Language Arts."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What Language Arts is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Language Arts** is the study of listening and speaking, reading, writing and grammar."
+          },
+          {
+            "kind": "text",
+            "text": "The study of Language Arts will help you improve your English."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The four areas of study",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below explains the four areas of study:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Language Arts"
+              ],
+              [
+                "Listening and Speaking",
+                "Listen and understand what you hear.\nSpeak clearly so people can understand you."
+              ],
+              [
+                "Reading",
+                "Read and understand what is written."
+              ],
+              [
+                "Writing",
+                "Write clearly so people can understand you."
+              ],
+              [
+                "Grammar",
+                "Grammar is the structure of a language.\nIt is how we build sentences to make them meaningful."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the examples below. Identify which of the areas of Language Arts that apply to each example (listening and speaking, reading, writing or grammar)."
+          },
+          {
+            "kind": "text",
+            "text": "Example: Phone call – listening and speaking"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify which of the areas of Language Arts apply to this example (listening and speaking, reading, writing or grammar): Text messages",
+            "mode": "choice",
+            "answerKey": "Reading, Writing",
+            "choices": [
+              {
+                "text": "Reading, Writing",
+                "correct": true,
+                "feedback": "Yes. Someone writes a text message and someone else reads it."
+              },
+              {
+                "text": "Listening and Speaking",
+                "correct": false,
+                "feedback": "Good try. Nobody speaks or listens in a text message: the words are written down. Think about who makes the words and who looks at them."
+              },
+              {
+                "text": "Grammar",
+                "correct": false,
+                "feedback": "Good try. Grammar is how we build sentences. A text message is something we do with written words: think about making it and looking at it."
+              }
+            ],
+            "hint": "Think about what happens to a text message: someone makes it with words, and someone else looks at those words.",
+            "solution": [
+              "Reading means you read and understand what is written. Writing means you write clearly so people can understand you.",
+              "A text message is written by one person and read by another person.",
+              "So text messages use Reading, Writing."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify which of the areas of Language Arts apply to this example (listening and speaking, reading, writing or grammar): Verbs",
+            "mode": "choice",
+            "answerKey": "Grammar",
+            "choices": [
+              {
+                "text": "Grammar",
+                "correct": true,
+                "feedback": "Yes. Verbs are a kind of word, and grammar is how we build sentences from words."
+              },
+              {
+                "text": "Writing",
+                "correct": false,
+                "feedback": "Good try. We use verbs when we write, but learning what a verb is belongs to the study of how sentences are built."
+              },
+              {
+                "text": "Reading",
+                "correct": false,
+                "feedback": "Good try. We meet verbs when we read, but learning what a verb is belongs to the study of how sentences are built."
+              }
+            ],
+            "hint": "Verbs are one kind of word. Which area of study is about how we build sentences?",
+            "solution": [
+              "Grammar is the structure of a language: how we build sentences to make them meaningful.",
+              "Verbs are action words. They are one of the kinds of words we use to build sentences.",
+              "So learning about verbs is Grammar."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify which of the areas of Language Arts apply to this example (listening and speaking, reading, writing or grammar): Job application",
+            "mode": "choice",
+            "answerKey": "Writing, Reading",
+            "choices": [
+              {
+                "text": "Writing, Reading",
+                "correct": true,
+                "feedback": "Yes. You write the application and the employer reads it."
+              },
+              {
+                "text": "Listening and Speaking",
+                "correct": false,
+                "feedback": "Good try. An application is not spoken: it is written down on paper. Think about making it and looking at it."
+              },
+              {
+                "text": "Grammar",
+                "correct": false,
+                "feedback": "Good try. You need good grammar in an application, but the application itself is something you make with written words and someone looks at."
+              }
+            ],
+            "hint": "A job application is a letter you send to ask for a job. Think about what you do to make it and what the employer does with it.",
+            "solution": [
+              "A job application is a letter or form you send to ask for a job.",
+              "You write it clearly so the employer can understand you, and the employer reads it.",
+              "So a job application uses Writing, Reading."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify which of the areas of Language Arts apply to this example (listening and speaking, reading, writing or grammar): Watching a movie",
+            "mode": "choice",
+            "answerKey": "Listening and Speaking",
+            "choices": [
+              {
+                "text": "Listening and Speaking",
+                "correct": true,
+                "feedback": "Yes. The people in the movie speak, and you listen to understand them."
+              },
+              {
+                "text": "Reading",
+                "correct": false,
+                "feedback": "Good try. In most movies nothing is written for you to read: you hear the people talking."
+              },
+              {
+                "text": "Writing",
+                "correct": false,
+                "feedback": "Good try. You do not write anything when you watch a movie. Think about how you understand the people in it."
+              }
+            ],
+            "hint": "In a movie, the people talk. What do you do to understand what they say?",
+            "solution": [
+              "Listening and speaking means you listen and understand what you hear, and you speak clearly.",
+              "In a movie, the people speak and you listen to understand them.",
+              "So watching a movie is Listening and Speaking."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify which of the areas of Language Arts apply to this example (listening and speaking, reading, writing or grammar): Introducing yourself",
+            "mode": "choice",
+            "answerKey": "Listening and Speaking",
+            "choices": [
+              {
+                "text": "Listening and Speaking",
+                "correct": true,
+                "feedback": "Yes. You speak clearly, and the other person listens and understands."
+              },
+              {
+                "text": "Writing",
+                "correct": false,
+                "feedback": "Good try. You can also write an introduction (you did that in the lesson ‘Introducing Myself’), but introducing yourself to someone is done out loud."
+              },
+              {
+                "text": "Grammar",
+                "correct": false,
+                "feedback": "Good try. You use grammar when you speak, but introducing yourself is something you do out loud to another person."
+              }
+            ],
+            "hint": "When you introduce yourself, you say your name out loud and the other person hears it.",
+            "solution": [
+              "When you introduce yourself, you speak: you say your name and other information about yourself.",
+              "The other person listens so they can understand you.",
+              "So introducing yourself is Listening and Speaking."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following paragraph. Answer the comprehension questions about it."
+          },
+          {
+            "kind": "text",
+            "text": "My mother has a small business selling fruit. I help her sometimes. She asks me to write the money she earns in a book. Sometimes she needs me to tell foreigners the price. When business is slow, I read to my mother from my book. I like helping her!"
+          },
+          {
+            "kind": "text",
+            "text": "Comprehension questions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "What business does the mother have?",
+            "mode": "choice",
+            "answerKey": "The mother sells fruit.",
+            "choices": [
+              {
+                "text": "The mother sells fruit.",
+                "correct": true,
+                "feedback": "Yes. The paragraph says she has a small business selling fruit."
+              },
+              {
+                "text": "The mother sells books.",
+                "correct": false,
+                "feedback": "Good try. The book in the paragraph is for writing down money and for reading. Read the first sentence again."
+              },
+              {
+                "text": "The mother is a teacher.",
+                "correct": false,
+                "feedback": "Good try. The paragraph does not say she teaches. Read the first sentence again."
+              }
+            ],
+            "hint": "Read the first sentence of the paragraph again: it tells you about her small business.",
+            "solution": [
+              "A business is the work someone does to earn money, such as selling things.",
+              "The first sentence says: ‘My mother has a small business selling fruit.’",
+              "So the mother sells fruit."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Which area of Language Arts is used when the child writes the money her mother earns in a book?",
+            "mode": "choice",
+            "answerKey": "Writing",
+            "choices": [
+              {
+                "text": "Writing",
+                "correct": true,
+                "feedback": "Yes. Putting the money down in a book is writing."
+              },
+              {
+                "text": "Reading",
+                "correct": false,
+                "feedback": "Good try. Later someone may read the book, but here the money is being put down in it."
+              },
+              {
+                "text": "Grammar",
+                "correct": false,
+                "feedback": "Good try. Grammar is how we build sentences. Here the money is being put down in a book."
+              }
+            ],
+            "hint": "Find the sentence about the book. What is done with the money in the book?",
+            "solution": [
+              "Find the sentence: ‘She asks me to write the money she earns in a book.’",
+              "Putting the money down in a book is writing: writing clearly so people can understand you.",
+              "So the area used is Writing."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Which area of Language Arts is used when the child tells foreigners the price?",
+            "mode": "choice",
+            "answerKey": "Listening and Speaking",
+            "choices": [
+              {
+                "text": "Listening and Speaking",
+                "correct": true,
+                "feedback": "Yes. The price is said out loud and the foreigners listen."
+              },
+              {
+                "text": "Writing",
+                "correct": false,
+                "feedback": "Good try. The price is told to them, not written down."
+              },
+              {
+                "text": "Reading",
+                "correct": false,
+                "feedback": "Good try. Nothing is read here: the price is told to the foreigners."
+              }
+            ],
+            "hint": "Telling someone a price is done out loud. What does the other person do to understand it?",
+            "solution": [
+              "Find the sentence: ‘Sometimes she needs me to tell foreigners the price.’",
+              "Telling someone the price means speaking clearly so they understand you, and they listen.",
+              "So the area used is Listening and Speaking."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Which area of Language Arts is used when the child reads to her mother?",
+            "mode": "choice",
+            "answerKey": "Reading, Listening and Speaking",
+            "choices": [
+              {
+                "text": "Reading, Listening and Speaking",
+                "correct": true,
+                "feedback": "Yes. The words are read from the book and said out loud, and the mother listens."
+              },
+              {
+                "text": "Reading",
+                "correct": false,
+                "feedback": "Good try. The book is read, but it is read out loud to the mother, who listens. That uses another area too."
+              },
+              {
+                "text": "Writing",
+                "correct": false,
+                "feedback": "Good try. Nothing is written here: the words are read from a book, out loud."
+              }
+            ],
+            "hint": "Reading to someone is more than one thing: you look at the words in the book, and you say them out loud for another person.",
+            "solution": [
+              "Find the sentence: ‘When business is slow, I read to my mother from my book.’",
+              "Reading from a book is Reading: reading and understanding what is written.",
+              "Reading to another person is also saying the words out loud, and the mother listens: that is Listening and Speaking.",
+              "So the areas used are Reading, Listening and Speaking."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-002: title. The Word file and the lesson plan say ‘Divisions of Language Arts’; the printed handbook (page 4) says ‘The Four Language Arts’. The Interactive version follows the Word file.",
+      "PHL-07-002 Activity 2 Q2-Q4: the handbook's questions call the child ‘she’ and also the mother ‘she’ (‘when she writes the money she earns in a book’, ‘when she tells foreigners the price’, ‘when she reads to her mother’), but in the paragraph it is the child (‘I’) who writes, tells and reads. They should be ‘when the child writes the money her mother earns in a book’, ‘when the child tells foreigners the price’, ‘when the child reads to her mother’. Corrected in Sensebod.",
+      "PHL-07-002 Activity 1 Q4: the key says ‘Watching a movie’ is Listening and Speaking; a viewer only listens, so some would say it should be Listening. Left as printed, because the area of study is called ‘Listening and Speaking’ and the key names that area."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-002",
+    "title": "Divisions of Language Arts",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to name and identify the four areas of study under Language Arts."
+    ],
+    "teachingAids": "Language Arts table",
+    "preparation": "Draw the blank Language Arts table, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How many languages do you know? What are they?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to tell the class which languages they know. Listen to pupils’ answers. (Example answers: English, Krio, Temne)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to look at the subject of Language Arts. We will name and identify the four different areas of study under Language Arts.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b108",
+          "b109",
+          "b110",
+          "b111"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the table on the board. Say: This class is called Language Arts.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Language Arts will help you improve your English. You will increase your knowledge and skills in the English language. Language Arts has 4 areas of study. Ask: Do you know what they are? Listen to pupils’ answers. (Answer: listening and speaking, reading, writing and grammar)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the different areas of study on the board in a table.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Language Arts"
+              ],
+              [
+                "Listening and Speaking",
+                "Reading",
+                "Writing",
+                "Grammar"
+              ]
+            ]
+          },
+          {
+            "kind": "say",
+            "text": "Say: To use a language well, you must have four skills. You must be able to: 1. Listen and understand what you hear. 2. Speak clearly so that people can understand you. 3. Read and understand what is written. 4. Write clearly so people can understand you.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We usually practise listening and speaking together. We put them in the same area of study. So, listening and speaking, reading and writing are three areas of study. The fourth is a bit different but it is very important. It is called grammar. You must know English grammar well so you can listen and understand well, so you can speak and communicate well, so you can read and understand well and so you can write and communicate well.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is grammar? Listen to pupils’ answers. Encourage them to share their ideas.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: Grammar is the system and structure of a language. It is how we build sentences and make them meaningful.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the sentences about grammar and the Language Arts table in their exercise books.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b112",
+          "b113",
+          "b114",
+          "b115",
+          "b116",
+          "b117",
+          "b118",
+          "b119",
+          "b120",
+          "b121"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give you one example for each of the four skills. Listen to pupils’ answers and write them in the correct column of the table on the board. (Example answers: Listening and speaking: listening to the radio, introducing yourself, Reading: reading books, reading newspapers, Writing: writing stories, writing letters, Grammar: verbs, nouns, plural words)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the following words/phrases on the board: informal letters, formal letters, poems, meeting a foreigner, dialogues/conversations, giving a presentation, copying from the board, tenses. Check pupils understand that an informal letter is a letter to a relative or friend and a formal letter is a letter to someone we don’t know. For example, an official letter. Check pupils understand that a foreigner is a person from another place.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that some might fit in 2 columns. For example, we can read an informal letter and we can write an informal letter.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the answers as a class and write the different words/phrases in the correct column on the board when pupils give the correct answer.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Language Arts"
+              ],
+              [
+                "Listening and speaking",
+                "Reading",
+                "Writing",
+                "Grammar"
+              ],
+              [
+                "dialogues/conversations\ngiving a presentation\nmeeting a foreigner",
+                "informal letters\nformal letters\npoems",
+                "informal letters\nformal letters\npoems\ncopying from the board",
+                "tenses"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b122",
+          "b123",
+          "b124",
+          "b125",
+          "b126",
+          "b127"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to get into pairs with someone sitting next to them.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with their partner to add more examples of their own to the table. Remind pupils to try to think of ideas for all of the columns. (Example answers: Listening and speaking: pronunciation, watching television, giving a speech, telephone conversations; Reading: text messages, stories, plays/drama, information on a notice board or in a brochure/leaflet, an official form (e.g. passport application), Writing: text messages, stories, plays/drama, completing a form, sentences; Grammar: parts of speech, punctuation, possessives, adjectives, adverbs.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pairs to give you examples of the different areas of study. Write pupils’ examples in the table on the board. Ask each pair to give no more than one or two examples so that you can include more pupils in the activity.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b128",
+          "b129",
+          "b130",
+          "b131"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: Language Arts has _____ areas of study. _____ ,",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "_____, _____ and _____.’ Ask: Can you all help me complete this sentence? Say the answers together as a class. (Answer: Language Arts has four areas of study. Listening and speaking, reading, writing and grammar.)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done! Now you can name and identify the four areas of study under Language Arts.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b132",
+          "b133",
+          "b134",
+          "b135"
+        ]
+      }
+    ]
+  }
+}

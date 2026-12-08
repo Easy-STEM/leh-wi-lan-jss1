@@ -1,0 +1,1011 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-147",
+  "code": "PHL-07-147",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 147,
+  "title": "Simple Future Tenses (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-147.png",
+    "alt": "The sentences I shall go and I will go joined by an equals sign, above the question Shall we dance?"
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use ‘shall’ and ‘will’ in sentences and to ask questions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What future tenses are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use the **future tenses** to talk about actions at a time later than now."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Will or shall",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are two ways to form the **simple future tense.** You can use the helping verb ‘will’ or ‘shall’ and the main verb (subject + will/shall + verb)."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Will and shall differ",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are some differences between will and shall:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "‘Shall’ is more formal than ‘will’.",
+              "‘Shall’ is more old-fashioned and is not as commonly used.",
+              "You can use ‘will’ with any subject, but you can only use ‘shall’ with ‘I’ and ‘we’."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples in a table",
+        "source": [
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the examples in the table below:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive Sentences",
+                "Negative Sentences",
+                "Questions"
+              ],
+              [
+                "I will go to Freetown.\nI shall go to Freetown.",
+                "I will not go to Freetown.\nI shall not go to Freetown.",
+                "Will I go to Freetown?\nShall I go to Freetown?"
+              ],
+              [
+                "He will win the contest.",
+                "He will not win the contest.",
+                "Will he win the contest?"
+              ],
+              [
+                "She will like this cake.",
+                "She will not like this cake.",
+                "Will she like this cake?"
+              ],
+              [
+                "It will be hot tomorrow.",
+                "It will not be hot tomorrow.",
+                "Will it be hot tomorrow?"
+              ],
+              [
+                "We will dance tonight.\nWe shall dance tonight.",
+                "We will not dance tonight.\nWe shall not dance tonight.",
+                "Will we dance tonight?\nShall we dance tonight?"
+              ],
+              [
+                "They will buy a new car.",
+                "They will not buy a new car.",
+                "Will they buy a new car?"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following questions into the simple future tense."
+          },
+          {
+            "kind": "text",
+            "text": "Example: Are you ready? Answer: **Will you be** ready?"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Change the following questions into the simple future tense. Is the room spacious?",
+            "mode": "choice",
+            "answerKey": "Will the room be spacious?",
+            "choices": [
+              {
+                "text": "Will the room be spacious?",
+                "correct": true,
+                "feedback": "Yes. It starts with ‘will’, then the subject, then the main verb."
+              },
+              {
+                "text": "Will the room is spacious?",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the verb is ‘be’, not ‘is’. Look at the example: ‘Are you ready?’ becomes ‘Will you be ready?’"
+              },
+              {
+                "text": "Is the room will be spacious?",
+                "correct": false,
+                "feedback": "Good try. A question in the simple future tense starts with ‘will’ (will + subject + verb), not with ‘is’."
+              }
+            ],
+            "hint": "Look at the example: ‘Are you ready?’ changes ‘are’ into ‘will … be’. Do the same with ‘is’.",
+            "solution": [
+              "To ask questions in the simple future tense, start with ‘will’ (will + subject + verb).",
+              "You can use ‘will’ with any subject, but you can only use ‘shall’ with ‘I’ and ‘we’.",
+              "‘Is’ is a form of the verb ‘be’. In the example, ‘Are you ready?’ becomes ‘Will you be ready?’: ‘will’ goes first, ‘be’ goes after the subject.",
+              "So the answer is: Will the room be spacious?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Change the following questions into the simple future tense. Do you have enough money to spend?",
+            "mode": "choice",
+            "answerKey": "Will you have enough money to spend?",
+            "choices": [
+              {
+                "text": "Will you have enough money to spend?",
+                "correct": true,
+                "feedback": "Yes. It starts with ‘will’, then the subject, then the main verb."
+              },
+              {
+                "text": "Do you will have enough money to spend?",
+                "correct": false,
+                "feedback": "Good try. A question in the simple future tense starts with ‘will’, and ‘do’ is not needed."
+              },
+              {
+                "text": "Will you having enough money to spend?",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘have’, not ‘having’."
+              }
+            ],
+            "hint": "Questions start with ‘will’ (will + subject + verb). ‘Do’ is not needed; the main verb is ‘have’.",
+            "solution": [
+              "To ask questions in the simple future tense, start with ‘will’ (will + subject + verb).",
+              "You can use ‘will’ with any subject, but you can only use ‘shall’ with ‘I’ and ‘we’.",
+              "‘Do’ is a helping verb for the present tense. In the future, ‘will’ takes its place at the start, and the main verb ‘have’ stays as it is.",
+              "So the answer is: Will you have enough money to spend?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Change the following questions into the simple future tense. Does the house have a large kitchen?",
+            "mode": "choice",
+            "answerKey": "Will the house have a large kitchen?",
+            "choices": [
+              {
+                "text": "Will the house have a large kitchen?",
+                "correct": true,
+                "feedback": "Yes. It starts with ‘will’, then the subject, then the main verb."
+              },
+              {
+                "text": "Will the house has a large kitchen?",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘have’, not ‘has’."
+              },
+              {
+                "text": "Does the house will have a large kitchen?",
+                "correct": false,
+                "feedback": "Good try. A question in the simple future tense starts with ‘will’, and ‘does’ is not needed."
+              }
+            ],
+            "hint": "Questions start with ‘will’ (will + subject + verb). ‘Does’ is not needed, and the main verb ‘have’ does not change.",
+            "solution": [
+              "To ask questions in the simple future tense, start with ‘will’ (will + subject + verb).",
+              "You can use ‘will’ with any subject, but you can only use ‘shall’ with ‘I’ and ‘we’.",
+              "‘Does’ is a helping verb for the present tense. In the future, ‘will’ takes its place at the start, and the main verb ‘have’ stays as it is.",
+              "So the answer is: Will the house have a large kitchen?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Change the following questions into the simple future tense. Does she have a car?",
+            "mode": "choice",
+            "answerKey": "Will she have a car?",
+            "choices": [
+              {
+                "text": "Will she have a car?",
+                "correct": true,
+                "feedback": "Yes. It starts with ‘will’, then the subject, then the main verb."
+              },
+              {
+                "text": "Will she has a car?",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘have’, not ‘has’."
+              },
+              {
+                "text": "Shall she have a car?",
+                "correct": false,
+                "feedback": "Good try. You can only use ‘shall’ with ‘I’ and ‘we’. The subject here is ‘she’."
+              }
+            ],
+            "hint": "Questions start with the helping verb. Which helping verb can you use with ‘she’: ‘will’ or ‘shall’?",
+            "solution": [
+              "To ask questions in the simple future tense, start with ‘will’ (will + subject + verb).",
+              "You can use ‘will’ with any subject, but you can only use ‘shall’ with ‘I’ and ‘we’.",
+              "‘Does’ is a helping verb for the present tense. In the future, ‘will’ takes its place at the start, and the main verb ‘have’ stays as it is.",
+              "So the answer is: Will she have a car?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Change the following questions into the simple future tense. Does he have a share in the profits?",
+            "mode": "choice",
+            "answerKey": "Will he have a share in the profits?",
+            "choices": [
+              {
+                "text": "Will he have a share in the profits?",
+                "correct": true,
+                "feedback": "Yes. It starts with ‘will’, then the subject, then the main verb."
+              },
+              {
+                "text": "Shall he have a share in the profits?",
+                "correct": false,
+                "feedback": "Good try. You can only use ‘shall’ with ‘I’ and ‘we’. The subject here is ‘he’."
+              },
+              {
+                "text": "Does he will have a share in the profits?",
+                "correct": false,
+                "feedback": "Good try. A question in the simple future tense starts with ‘will’, and ‘does’ is not needed."
+              }
+            ],
+            "hint": "Questions start with the helping verb. Which helping verb can you use with ‘he’: ‘will’ or ‘shall’? Then keep ‘have’ as it is.",
+            "solution": [
+              "To ask questions in the simple future tense, start with ‘will’ (will + subject + verb).",
+              "You can use ‘will’ with any subject, but you can only use ‘shall’ with ‘I’ and ‘we’.",
+              "‘Does’ is a helping verb for the present tense. In the future, ‘will’ takes its place at the start, and the main verb ‘have’ stays as it is.",
+              "So the answer is: Will he have a share in the profits?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 5)",
+        "source": [
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences."
+          },
+          {
+            "kind": "text",
+            "text": "Example: I ______ (not/help) you move tomorrow. Answer: I **will not help** you move tomorrow."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. The bus ______ at 3:00 p.m. (leave)",
+            "mode": "choice",
+            "answerKey": "The bus **will leave** at 3:00 p.m.",
+            "choices": [
+              {
+                "text": "will leave",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb: ‘will leave’."
+              },
+              {
+                "text": "left",
+                "correct": false,
+                "feedback": "Good try. ‘Left’ is the past tense. This action is at a time later than now, so use ‘will’ and the verb."
+              },
+              {
+                "text": "will leaving",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘leave’, not ‘leaving’."
+              }
+            ],
+            "hint": "The time 3:00 p.m. is later than now. Put the helping verb in front of the verb in brackets and keep the verb as it is.",
+            "solution": [
+              "We use the future tenses to talk about actions at a time later than now.",
+              "There are two ways to form the simple future tense: subject + will/shall + verb.",
+              "The subject is ‘The bus’ and the verb in brackets is ‘leave’. It stays as it is, with ‘will’ in front of it.",
+              "You can only use ‘shall’ with ‘I’ and ‘we’, so with ‘The bus’ use ‘will’.",
+              "So the answer is ‘will leave’: The bus will leave at 3:00 p.m."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. You ______ my friends next week. (not/ meet)",
+            "mode": "choice",
+            "answerKey": "You **will not meet** my friends next week.",
+            "choices": [
+              {
+                "text": "will not meet",
+                "correct": true,
+                "feedback": "Yes. Subject + will + not + verb: ‘will not meet’."
+              },
+              {
+                "text": "will meet",
+                "correct": false,
+                "feedback": "Good try. The brackets say ‘not’, so the sentence must be negative. Add ‘not’ between ‘will’ and the main verb."
+              },
+              {
+                "text": "not will meet",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes between ‘will’ and the main verb, not before ‘will’."
+              }
+            ],
+            "hint": "The brackets say ‘not’, so this is a negative sentence: subject + will + not + verb.",
+            "solution": [
+              "The simple future tense is subject + will/shall + verb.",
+              "To make it negative, add ‘not’ between ‘will’ and the main verb (subject + will + not + verb).",
+              "The verb in brackets is ‘meet’, and the brackets also say ‘not’.",
+              "So the answer is ‘will not meet’: You will not meet my friends next week."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. We ______ pictures in a few minutes. (take)",
+            "mode": "choice",
+            "answerKey": "We **will take** pictures in a few minutes.",
+            "choices": [
+              {
+                "text": "will take",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb: ‘will take’."
+              },
+              {
+                "text": "took",
+                "correct": false,
+                "feedback": "Good try. ‘Took’ is the past tense. This action is at a time later than now, so use ‘will’ and the verb."
+              },
+              {
+                "text": "will taking",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘take’, not ‘taking’."
+              }
+            ],
+            "hint": "‘In a few minutes’ is later than now. Put the helping verb in front of the verb in brackets and keep the verb as it is.",
+            "solution": [
+              "We use the future tenses to talk about actions at a time later than now.",
+              "There are two ways to form the simple future tense: subject + will/shall + verb.",
+              "The subject is ‘We’ and the verb in brackets is ‘take’. It stays as it is, with ‘will’ in front of it.",
+              "You can use ‘shall’ with ‘I’ and ‘we’, so ‘shall take’ is also correct; the answer key uses ‘will’.",
+              "So the answer is ‘will take’: We will take pictures in a few minutes."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. Tom ______ some flowers on the way home. (buy)",
+            "mode": "choice",
+            "answerKey": "Tom **will buy** some flowers on the way home.",
+            "choices": [
+              {
+                "text": "will buy",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb: ‘will buy’."
+              },
+              {
+                "text": "bought",
+                "correct": false,
+                "feedback": "Good try. ‘Bought’ is the past tense. This action is at a time later than now, so use ‘will’ and the verb."
+              },
+              {
+                "text": "will buying",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘buy’, not ‘buying’."
+              }
+            ],
+            "hint": "Tom has not bought them yet. Use subject + helping verb + main verb, and remember which helping verb goes with ‘Tom’.",
+            "solution": [
+              "We use the future tenses to talk about actions at a time later than now.",
+              "There are two ways to form the simple future tense: subject + will/shall + verb.",
+              "The subject is ‘Tom’ and the verb in brackets is ‘buy’. It stays as it is, with ‘will’ in front of it.",
+              "You can only use ‘shall’ with ‘I’ and ‘we’, so with ‘Tom’ use ‘will’.",
+              "So the answer is ‘will buy’: Tom will buy some flowers on the way home."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. Jane ______ to the party tonight. (not/ come)",
+            "mode": "choice",
+            "answerKey": "Jane **will not come** to the party tonight.",
+            "choices": [
+              {
+                "text": "will not come",
+                "correct": true,
+                "feedback": "Yes. Subject + will + not + verb: ‘will not come’."
+              },
+              {
+                "text": "will come",
+                "correct": false,
+                "feedback": "Good try. The brackets say ‘not’, so the sentence must be negative. Add ‘not’ between ‘will’ and the main verb."
+              },
+              {
+                "text": "not will come",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes between ‘will’ and the main verb, not before ‘will’."
+              }
+            ],
+            "hint": "The brackets say ‘not’, so this is a negative sentence: subject + will + not + verb.",
+            "solution": [
+              "The simple future tense is subject + will/shall + verb.",
+              "To make it negative, add ‘not’ between ‘will’ and the main verb (subject + will + not + verb).",
+              "The verb in brackets is ‘come’, and the brackets also say ‘not’.",
+              "So the answer is ‘will not come’: Jane will not come to the party tonight."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (6 to 10)",
+        "source": [
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. They ______ the movie with us. (not/ see)",
+            "mode": "choice",
+            "answerKey": "They **will not see** the movie with us.",
+            "choices": [
+              {
+                "text": "will not see",
+                "correct": true,
+                "feedback": "Yes. Subject + will + not + verb: ‘will not see’."
+              },
+              {
+                "text": "will see",
+                "correct": false,
+                "feedback": "Good try. The brackets say ‘not’, so the sentence must be negative. Add ‘not’ between ‘will’ and the main verb."
+              },
+              {
+                "text": "not will see",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes between ‘will’ and the main verb, not before ‘will’."
+              }
+            ],
+            "hint": "The brackets say ‘not’, so this is a negative sentence: subject + will + not + verb.",
+            "solution": [
+              "The simple future tense is subject + will/shall + verb.",
+              "To make it negative, add ‘not’ between ‘will’ and the main verb (subject + will + not + verb).",
+              "The verb in brackets is ‘see’, and the brackets also say ‘not’.",
+              "So the answer is ‘will not see’: They will not see the movie with us."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. The office ______ you an email on Monday. (send)",
+            "mode": "choice",
+            "answerKey": "The office **will send** you an email on Monday.",
+            "choices": [
+              {
+                "text": "will send",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb: ‘will send’."
+              },
+              {
+                "text": "sent",
+                "correct": false,
+                "feedback": "Good try. ‘Sent’ is the past tense. This action is at a time later than now, so use ‘will’ and the verb."
+              },
+              {
+                "text": "will sending",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘send’, not ‘sending’."
+              }
+            ],
+            "hint": "Monday is later than now. Put the helping verb in front of the verb in brackets and keep the verb as it is.",
+            "solution": [
+              "We use the future tenses to talk about actions at a time later than now.",
+              "There are two ways to form the simple future tense: subject + will/shall + verb.",
+              "The subject is ‘The office’ and the verb in brackets is ‘send’. It stays as it is, with ‘will’ in front of it.",
+              "You can only use ‘shall’ with ‘I’ and ‘we’, so with ‘The office’ use ‘will’.",
+              "So the answer is ‘will send’: The office will send you an email on Monday."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q8",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. I ______ the tools. (bring)",
+            "mode": "choice",
+            "answerKey": "I **will bring** the tools.",
+            "choices": [
+              {
+                "text": "will bring",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb: ‘will bring’."
+              },
+              {
+                "text": "brought",
+                "correct": false,
+                "feedback": "Good try. ‘Brought’ is the past tense. This action is at a time later than now, so use ‘will’ and the verb."
+              },
+              {
+                "text": "will bringing",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘bring’, not ‘bringing’."
+              }
+            ],
+            "hint": "Use subject + helping verb + main verb. Keep the verb in brackets as it is, with no ending.",
+            "solution": [
+              "We use the future tenses to talk about actions at a time later than now.",
+              "There are two ways to form the simple future tense: subject + will/shall + verb.",
+              "The subject is ‘I’ and the verb in brackets is ‘bring’. It stays as it is, with ‘will’ in front of it.",
+              "You can use ‘shall’ with ‘I’ and ‘we’, so ‘shall bring’ is also correct; the answer key uses ‘will’.",
+              "So the answer is ‘will bring’: I will bring the tools."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q9",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. Class ______ at 10.30 a.m. (not/ begin)",
+            "mode": "choice",
+            "answerKey": "Class **will not begin** at 10.30 a.m.",
+            "choices": [
+              {
+                "text": "will not begin",
+                "correct": true,
+                "feedback": "Yes. Subject + will + not + verb: ‘will not begin’."
+              },
+              {
+                "text": "will begin",
+                "correct": false,
+                "feedback": "Good try. The brackets say ‘not’, so the sentence must be negative. Add ‘not’ between ‘will’ and the main verb."
+              },
+              {
+                "text": "not will begin",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes between ‘will’ and the main verb, not before ‘will’."
+              }
+            ],
+            "hint": "The brackets say ‘not’, so this is a negative sentence: subject + will + not + verb.",
+            "solution": [
+              "The simple future tense is subject + will/shall + verb.",
+              "To make it negative, add ‘not’ between ‘will’ and the main verb (subject + will + not + verb).",
+              "The verb in brackets is ‘begin’, and the brackets also say ‘not’.",
+              "So the answer is ‘will not begin’: Class will not begin at 10.30 a.m."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q10",
+            "prompt": "Fill in the blanks with the verb in brackets in the simple future tense to complete the sentences. I ______ Amie about the accident. (tell)",
+            "mode": "choice",
+            "answerKey": "I **will tell** Amie about the accident.",
+            "choices": [
+              {
+                "text": "will tell",
+                "correct": true,
+                "feedback": "Yes. Subject + will + verb: ‘will tell’."
+              },
+              {
+                "text": "told",
+                "correct": false,
+                "feedback": "Good try. ‘Told’ is the past tense. This action is at a time later than now, so use ‘will’ and the verb."
+              },
+              {
+                "text": "will telling",
+                "correct": false,
+                "feedback": "Good try. After ‘will’ the main verb stays as it is: ‘tell’, not ‘telling’."
+              }
+            ],
+            "hint": "Use subject + helping verb + main verb. Keep the verb in brackets as it is, with no ending.",
+            "solution": [
+              "We use the future tenses to talk about actions at a time later than now.",
+              "There are two ways to form the simple future tense: subject + will/shall + verb.",
+              "The subject is ‘I’ and the verb in brackets is ‘tell’. It stays as it is, with ‘will’ in front of it.",
+              "You can use ‘shall’ with ‘I’ and ‘we’, so ‘shall tell’ is also correct; the answer key uses ‘will’.",
+              "So the answer is ‘will tell’: I will tell Amie about the accident."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b34",
+          "b35"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Example: This weekend I will meet my friends. We will go to the river and swim. Then we will try to catch some fish. After that, we will cook the fish and have a delicious meal."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Write a short paragraph of three to five sentences describing what you will do this weekend. Use the simple future tense.",
+            "mode": "self-check",
+            "answerKey": "This weekend I will meet my friends. We will go to the river and swim. Then we will try to catch some fish. After we will cook the fish and have a delicious meal.",
+            "hint": "First list what you plan to do on Saturday and Sunday. Then turn each plan into one sentence that starts with a person and has ‘will’ before the action.",
+            "solution": [
+              "The task asks for a short paragraph of three to five sentences about what you will do this weekend.",
+              "The weekend is later than now, so use the simple future tense: subject + will/shall + verb.",
+              "Remember you can only use ‘shall’ with ‘I’ and ‘we’. ‘Will’ works with any subject.",
+              "Write one sentence for each plan, for example where you will go, who you will meet and what you will eat.",
+              "Read your paragraph again and check that every sentence has ‘will’ or ‘shall’ before the main verb.",
+              "Your paragraph will be different. The handbook’s example: This weekend I will meet my friends. We will go to the river and swim. Then we will try to catch some fish."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-147 Activity 2 Q3, Q8 and Q10 have ‘We’ or ‘I’ as the subject, so ‘shall’ (‘shall take’, ‘shall bring’, ‘shall tell’) is also correct by the lesson’s own rule; the key gives ‘will’. The solutions say so, and no wrong choice uses ‘shall’.",
+      "PHL-07-147 Activity 3 example: the handbook says ‘After we will cook the fish’; it should be ‘After that, we will cook the fish’ (‘after’ alone needs a clause after it). Corrected in Sensebod (example, and answer key through jss1-english.corrections.json).",
+      "PHL-07-147 Activity 3 example has four sentences; the task asks for three to five, so it fits.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-147",
+    "title": "Simple Future Tenses (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to use ‘shall’ and ‘will’ in sentences and to ask questions."
+    ],
+    "teachingAids": "Table at the end of the lesson plan",
+    "preparation": "Write the table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson we talked about the future in 2050. Ask: Which verbs do we use to talk about the future? (Answer: will and shall)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the difference between ‘will’ and ‘shall’? (Answer: shall is formal, shall is only used with ‘we’ and ‘I’)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to practise using the verbs ‘shall’ and ‘will’.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1666",
+          "b1667",
+          "b1668",
+          "b1669"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Use the table to review how to make positive and negative sentences about the future using will and shall.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence using ‘will’\nNegative sentence using ‘will’",
+                "subject + will + verb\nsubject + will not + verb",
+                "She will become a doctor.\nIt will not rain tomorrow."
+              ],
+              [
+                "Positive sentence using ‘shall’\nNegative sentence using ‘shall’",
+                "subject + shall + verb\nsubject + shall not + verb",
+                "We shall be late.\nI shall not eat peas again."
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of positive sentences and negative sentences using ‘will’ and ‘shall’. Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I would like to talk to you about ways that we can use ‘will’ and ‘shall’ to ask questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If you see a lady coming into the room carrying a heavy bag and lots of books and you want to help her, what could you say?  (Example answer: Can I help you? Shall I help you?)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Did we know we were going to help before she came in? (Answer: No) Ask: Did we plan to help? (Answer: No) Ask: When did we decide? (Answer: when we saw her) Ask: Is this an offer for the future? (Answer: Yes, because we are not helping her yet.)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use ‘shall’ to make an offer to do something using ‘I’ or ‘we’. For example, ‘Shall I help you?’ or ‘Shall we help you?’ We do not say, ‘Will I help you?’ or ‘Will we help you?’",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use ‘will’ to ask questions about the future when we are uncertain what will happen. For example, ‘I am stick. When will I get better?’ or ‘Will they have enough money to go to the fair?’",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1670",
+          "b1671",
+          "b1672",
+          "b1673",
+          "b1674",
+          "b1675",
+          "b1676",
+          "b1677",
+          "b1678"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Your friend feels too hot.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Musa has lost his pen.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "George feels very ill.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Lucy has no money.",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Marie and Francis are lost.",
+            "label": "e)",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the 5 sentences on the board. I want you to write what you would offer to do to help in these situations. You can write more than one answer for each situation.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s do the first sentence together.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the sentence to pupils. Ask pupils what help they could offer a friend who was too hot. (Example answers: Shall I get you cold water to drink? Shall we go swimming together?)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to work in pairs to do the other 4 sentences.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room to make sure pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Example answers: b. Shall I lend you a pen? c. Shall I call the doctor? d. Shall I give you some money? e. Shall I show you the way?)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you all to write down 2-3 small problems. Nothing very big, just something small like, ‘I forgot my book’ or ‘I am cold’. They can be true or not true.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to think and write. Move around the classroom to make sure they understand the task and are doing it.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now you are going to tell us your small problems. Others in the class will offer to do something to solve the problem.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pupil to stand up and share one of their problems. Invite other pupils to offer help. Correct any mistakes you hear. Clap for pupils who participate.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Repeat this with different pupils.",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1679",
+          "b1680",
+          "b1681",
+          "b1682",
+          "b1683",
+          "b1684",
+          "b1685",
+          "b1686",
+          "b1687",
+          "b1688",
+          "b1689",
+          "b1690",
+          "b1691",
+          "b1692",
+          "b1693",
+          "b1694",
+          "b1695",
+          "b1696"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Imagine that you are at a fair. There is a fortune teller at the fair and she can see far into the future. What questions would you ask her? What would you like to know? For example, ‘Will I be rich?’ or ‘Will it ever snow in Sierra Leone?’",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write down 5 questions that they would ask a fortune teller. Give pupils time to write.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their questions.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1697",
+          "b1698",
+          "b1699",
+          "b1700"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to share their questions for the fortune teller with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence using ‘will’\nNegative sentence using ‘will’",
+                "subject + will + verb\nsubject + will not + verb",
+                "She will become a doctor.\nIt will not rain tomorrow."
+              ],
+              [
+                "Positive sentence using ‘shall’\nNegative sentence using ‘shall’",
+                "subject + shall + verb\nsubject + shall not + verb",
+                "We shall be late.\nI shall not eat peas again."
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1701",
+          "b1702",
+          "b1703",
+          "b1704"
+        ]
+      }
+    ]
+  }
+}

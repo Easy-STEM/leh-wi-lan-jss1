@@ -1,0 +1,1013 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-051",
+  "code": "PHM-07-051",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 51,
+  "title": "Simplification of Ratios",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-051.png",
+    "alt": "Six blue and four green squares grouped in pairs are divided by 2 to leave three blue and two green, showing 6 : 4 = 3 : 2."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify equivalent ratios.",
+      "2. Simplify a ratio to its lowest terms."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Simplifying fractions",
+        "source": [
+          "b297"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on simplifying ratios. Simplifying ratios is similar to simplifying fractions."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that to simplify fractions, we divide the numerator and denominator by the highest common factor (HCF)."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example, consider $\\frac{12}{42}$.",
+            "lines": [
+              "The HCF of 12 and 42 is 6, so divide by 6:",
+              "$\\frac{12}{42} = \\frac{12 ÷6}{42÷6} = \\frac{2}{7}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Simplifying ratios",
+        "source": [
+          "b298"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We follow the same process with ratios. To write a ratio to its simplest form, we must divide the numbers in the ratio by their HCF."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example, consider the ratio that is equivalent to $\\frac{12}{42}$.",
+            "lines": [
+              "It is $12 :42$.",
+              "Divide both parts of the ratio by the HCF of 12 and 42: $\\frac{12}{6}:\\frac{42}{6}=2 :7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Equivalent ratios",
+        "source": [
+          "b299"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We now have 2 equivalent ratios. We can write $12 :42=2 :7$."
+          },
+          {
+            "kind": "tip",
+            "text": "Any two ratios that are equal to one another are called equivalent ratios."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiplying to find more",
+        "source": [
+          "b300",
+          "b301",
+          "b302"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can also get equivalent ratios when we multiply the numbers in the ratio by the same amount."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Consider $2 :7$. Let’s find another equivalent ratio by multiplying both sides by 3:",
+            "lines": [
+              "$2×3 :7×3$",
+              "This gives $6 :21$."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "We now have 3 equivalent ratios, which we found by multiplying and dividing:"
+          },
+          {
+            "kind": "text",
+            "text": "$2 :7=6 :21=12 :42$"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b304",
+          "b305",
+          "b306",
+          "b307",
+          "b308",
+          "b309",
+          "b310",
+          "b311",
+          "b312",
+          "b313",
+          "b314",
+          "b315"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Reduce the following ratios to their lowest terms: a. $2 :10$, b. $15 :30$, c. $8 :12$, d. $18 :24$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Find the HCF for each ratio, then divide both sides of the ratio by it.",
+            "lines": [
+              "a. The HCF of 2 and 10 is 2.",
+              "Divide: $2 :10=\\frac{2}{2} :\\frac{10}{2}=1 :5$",
+              "b. The HCF of 15 and 30 is 15.",
+              "Divide: $15 :30=\\frac{15}{15} :\\frac{30}{15}=1 :2$",
+              "c. The HCF of 8 and 12 is 4.",
+              "Divide: $8 :12=\\frac{8}{4} :\\frac{12}{4}=2 :3$",
+              "d. The HCF of 18 and 24 is 6.",
+              "Divide: $18 :24=\\frac{18}{6} :\\frac{24}{6}=3 :4$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b316",
+          "b317",
+          "b318",
+          "b319"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the missing number in the set of equivalent ratios: 14 : 24 = 7 : __"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There is a missing number. We can find it because we know that these two ratios are equivalent.",
+              "Look at the first terms of the ratios, and notice that $14÷2=7$.",
+              "Divide 24 by 2 to find the missing number: $24÷2=12$.",
+              "The missing number is 12, and the equivalent ratios are 14 : 24 = 7 : 12."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b320",
+          "b321",
+          "b322",
+          "b323",
+          "b324",
+          "b325",
+          "b326",
+          "b327",
+          "b328",
+          "b329",
+          "b330",
+          "b331",
+          "b332",
+          "b333"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the missing number in each set of equivalent ratios:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. 2 : __ = 16 : 40",
+              "b. 6 : 8 = __ : 4",
+              "c. __ : 10 = 60 : 50",
+              "d. 24 : 36 = 8 : __"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Note that $2×8=16$, so we know that __ × 8 = 40",
+              "Divide to find the missing number: $40÷8=5$",
+              "b. Note that $8÷2=4$, so we know that 6 ÷ 2 = __",
+              "Divide to find the missing number: $6÷2=3$",
+              "c. Note that $10×5=50$, so we know that __ × 5 = 60",
+              "Divide to find the missing number: $60÷5=12$",
+              "d. Note that $24÷3=8$, so we know that 36 ÷ 3 = __",
+              "Divide to find the missing number: $36÷3=12$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b335",
+          "b336"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Reduce the following ratios to their lowest terms:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Reduce the following ratio to its lowest terms: $5 :35$",
+            "mode": "choice",
+            "answerKey": "1 : 7",
+            "choices": [
+              {
+                "text": "1 : 7",
+                "correct": true,
+                "feedback": "Yes. The HCF of 5 and 35 is 5. Divide both sides by 5 to get 1 : 7."
+              },
+              {
+                "text": "7 : 1",
+                "correct": false,
+                "feedback": "Good try. Keep the order: 5 is first, so its part comes first."
+              },
+              {
+                "text": "1 : 30",
+                "correct": false,
+                "feedback": "Good try. Divide both sides by the HCF, do not subtract. 35 divided by 5 is 7."
+              }
+            ],
+            "hint": "Find the biggest number that divides both 5 and 35 exactly. Divide both numbers by it, and keep them in the same order.",
+            "solution": [
+              "A ratio is in its lowest terms when its numbers have no common factor except 1. To get there, divide every number by their highest common factor (HCF).",
+              "5 divides itself, and it also divides 35, because $5\\times7=35$. Nothing bigger than 5 can divide 5. So the HCF of 5 and 35 is 5.",
+              "Divide the first number by 5: $5\\div5=1$.",
+              "Divide the second number by 5: $35\\div5=7$.",
+              "Keep the order: 5 came first, so its part comes first. 7 : 1 is the wrong way round.",
+              "The ratio in its lowest terms is 1 : 7."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Reduce the following ratio to its lowest terms: $20 :50$",
+            "mode": "choice",
+            "answerKey": "2 : 5",
+            "choices": [
+              {
+                "text": "4 : 10",
+                "correct": false,
+                "feedback": "Good try. 4 and 10 still have a common factor of 2. Divide by the HCF, which is 10."
+              },
+              {
+                "text": "2 : 5",
+                "correct": true,
+                "feedback": "Yes. The HCF of 20 and 50 is 10. Divide both sides by 10 to get 2 : 5."
+              },
+              {
+                "text": "5 : 2",
+                "correct": false,
+                "feedback": "Good try. Keep the order: 20 is first, so its part comes first."
+              }
+            ],
+            "hint": "Both numbers end in 0, so 10 divides both of them. Divide both by 10, then check if the new numbers still share a factor.",
+            "solution": [
+              "A ratio is in its lowest terms when its numbers have no common factor except 1. To get there, divide every number by their highest common factor (HCF).",
+              "Write each number as a product: $20=2\\times10$ and $50=5\\times10$.",
+              "2 and 5 have no common factor except 1. So the HCF of 20 and 50 is 10.",
+              "Divide the first number by 10: $20\\div10=2$.",
+              "Divide the second number by 10: $50\\div10=5$.",
+              "4 : 10 is not finished, because 4 and 10 can both still be divided by 2.",
+              "The ratio in its lowest terms is 2 : 5."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Reduce the following ratio to its lowest terms: $18 :4$",
+            "mode": "choice",
+            "answerKey": "9 : 2",
+            "choices": [
+              {
+                "text": "2 : 9",
+                "correct": false,
+                "feedback": "Good try. Keep the order: 18 is first, so its part comes first."
+              },
+              {
+                "text": "4 : 1",
+                "correct": false,
+                "feedback": "Good try. 4 does not divide 18 exactly. The HCF of 18 and 4 is 2."
+              },
+              {
+                "text": "9 : 2",
+                "correct": true,
+                "feedback": "Yes. The HCF of 18 and 4 is 2. Divide both sides by 2 to get 9 : 2."
+              }
+            ],
+            "hint": "Both numbers are even, so you can divide both by 2. Then check if the new numbers have any other common factor.",
+            "solution": [
+              "A ratio is in its lowest terms when its numbers have no common factor except 1. To get there, divide every number by their highest common factor (HCF).",
+              "The factors of 4 are 1, 2 and 4. 4 does not divide 18 exactly: $4\\times4=16$ and $4\\times5=20$.",
+              "2 divides both numbers, because both are even. So the HCF of 18 and 4 is 2.",
+              "Divide the first number by 2: $18\\div2=9$.",
+              "Divide the second number by 2: $4\\div2=2$.",
+              "9 and 2 have no common factor except 1, so we stop.",
+              "Keep the order: 18 came first. The ratio in its lowest terms is 9 : 2."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Reduce the following ratio to its lowest terms: $28 :14$",
+            "mode": "choice",
+            "answerKey": "2 : 1",
+            "choices": [
+              {
+                "text": "2 : 1",
+                "correct": true,
+                "feedback": "Yes. The HCF of 28 and 14 is 14. Divide both sides by 14 to get 2 : 1."
+              },
+              {
+                "text": "1 : 2",
+                "correct": false,
+                "feedback": "Good try. Keep the order: 28 is first, so its part comes first."
+              },
+              {
+                "text": "4 : 2",
+                "correct": false,
+                "feedback": "Good try. 4 and 2 still have a common factor. Divide by the HCF, which is 14."
+              }
+            ],
+            "hint": "Check whether the smaller number divides the larger number exactly. If it does, the smaller number is the HCF.",
+            "solution": [
+              "A ratio is in its lowest terms when its numbers have no common factor except 1. To get there, divide every number by their highest common factor (HCF).",
+              "14 divides 28 exactly, because $14\\times2=28$. 14 also divides itself. So the HCF of 28 and 14 is 14.",
+              "Divide the first number by 14: $28\\div14=2$.",
+              "Divide the second number by 14: $14\\div14=1$.",
+              "Keep the order: 28 came first, so its part comes first. 1 : 2 is the wrong way round.",
+              "The ratio in its lowest terms is 2 : 1."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b337",
+          "b338",
+          "b339",
+          "b340",
+          "b341",
+          "b342",
+          "b343"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the missing number in each set of equivalent ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Find the missing number in the set of equivalent ratios: 3 : __ = 18 : 54",
+            "mode": "choice",
+            "answerKey": "9",
+            "choices": [
+              {
+                "text": "9",
+                "correct": true,
+                "feedback": "Yes. Note that 3 × 6 = 18, so divide 54 by 6 to find the missing number: 9."
+              },
+              {
+                "text": "39",
+                "correct": false,
+                "feedback": "Good try. Equivalent ratios are found by multiplying or dividing, not subtracting. Find what 3 is multiplied by to give 18."
+              },
+              {
+                "text": "18",
+                "correct": false,
+                "feedback": "Good try. Find what 3 is multiplied by to give 18, then divide 54 by that number."
+              }
+            ],
+            "hint": "Equivalent ratios come from multiplying or dividing both numbers by the same number. Find what 3 is multiplied by to give 18, then undo that on 54.",
+            "solution": [
+              "Equivalent ratios are equal ratios. You get one from the other by multiplying (or dividing) both numbers by the same number.",
+              "Compare the first numbers, 3 and 18: $3\\times6=18$. So the second ratio is the first ratio multiplied by 6.",
+              "This means the missing number multiplied by 6 must give 54.",
+              "To undo multiplying by 6, divide by 6: $54\\div6=9$.",
+              "Check: $9\\times6=54$. Subtracting does not work for ratios, so 39 is wrong.",
+              "The missing number is 9. So 3 : 9 = 18 : 54."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Find the missing number in the set of equivalent ratios: 9 : 18 = __ : 6",
+            "mode": "choice",
+            "answerKey": "3",
+            "choices": [
+              {
+                "text": "27",
+                "correct": false,
+                "feedback": "Good try. 18 was divided by 3 to give 6, so divide 9 by 3 as well, not multiply."
+              },
+              {
+                "text": "3",
+                "correct": true,
+                "feedback": "Yes. Note that 18 ÷ 3 = 6, so 9 ÷ 3 = 3."
+              },
+              {
+                "text": "2",
+                "correct": false,
+                "feedback": "Good try. Find what 18 is divided by to give 6, then divide 9 by the same number."
+              }
+            ],
+            "hint": "Look at the second numbers, 18 and 6. Find what 18 is divided by to give 6, then divide 9 by the same number.",
+            "solution": [
+              "Equivalent ratios are equal ratios. You get one from the other by multiplying or dividing both numbers by the same number.",
+              "Compare the second numbers, 18 and 6: $18\\div3=6$. So the second ratio is the first ratio divided by 3.",
+              "Divide the first number by 3 too: $9\\div3=3$.",
+              "Check: $3\\times3=9$ and $6\\times3=18$, so the ratios are equal.",
+              "The missing number is 3. So 9 : 18 = 3 : 6."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Find the missing number in the set of equivalent ratios: __ : 32 = 60 : 64",
+            "mode": "choice",
+            "answerKey": "30",
+            "choices": [
+              {
+                "text": "120",
+                "correct": false,
+                "feedback": "Good try. 32 is multiplied by 2 to give 64, so the missing number times 2 is 60. Divide 60 by 2."
+              },
+              {
+                "text": "28",
+                "correct": false,
+                "feedback": "Good try. Equivalent ratios are found by multiplying or dividing, not subtracting."
+              },
+              {
+                "text": "30",
+                "correct": true,
+                "feedback": "Yes. Note that 32 × 2 = 64, so divide 60 by 2 to find the missing number: 30."
+              }
+            ],
+            "hint": "Compare the second numbers, 32 and 64, first. Whatever was done to 32 was also done to the missing number to give 60. Do the opposite to 60.",
+            "solution": [
+              "Equivalent ratios are equal ratios. You get one from the other by multiplying or dividing both numbers by the same number.",
+              "Compare the second numbers, 32 and 64: $32\\times2=64$. So the second ratio is the first ratio multiplied by 2.",
+              "This means the missing number multiplied by 2 must give 60.",
+              "To undo multiplying by 2, divide by 2: $60\\div2=30$.",
+              "Check: $30\\times2=60$ and $32\\times2=64$.",
+              "The missing number is 30. So 30 : 32 = 60 : 64."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Find the missing number in the set of equivalent ratios: 90 : 36 = 30 : __",
+            "mode": "choice",
+            "answerKey": "12",
+            "choices": [
+              {
+                "text": "12",
+                "correct": true,
+                "feedback": "Yes. Note that 90 ÷ 3 = 30, so 36 ÷ 3 = 12."
+              },
+              {
+                "text": "108",
+                "correct": false,
+                "feedback": "Good try. 90 was divided by 3 to give 30, so divide 36 by 3 as well, not multiply."
+              },
+              {
+                "text": "18",
+                "correct": false,
+                "feedback": "Good try. Find what 90 is divided by to give 30, then divide 36 by the same number."
+              }
+            ],
+            "hint": "Compare the first numbers, 90 and 30. Find what 90 is divided by to give 30, then do the same to 36.",
+            "solution": [
+              "Equivalent ratios are equal ratios. You get one from the other by multiplying or dividing both numbers by the same number.",
+              "Compare the first numbers, 90 and 30: $90\\div3=30$. So the second ratio is the first ratio divided by 3.",
+              "Divide the second number by 3 too: $36\\div3=12$.",
+              "Check: $12\\times3=36$ and $30\\times3=90$.",
+              "The missing number is 12. So 90 : 36 = 30 : 12."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2e",
+            "prompt": "Find the missing number in the set of equivalent ratios: 30 : 60 = 90 : __",
+            "mode": "choice",
+            "answerKey": "180",
+            "choices": [
+              {
+                "text": "120",
+                "correct": false,
+                "feedback": "Good try. Equivalent ratios are found by multiplying, not adding. 30 is multiplied by 3 to give 90."
+              },
+              {
+                "text": "180",
+                "correct": true,
+                "feedback": "Yes. Note that 30 × 3 = 90, so 60 × 3 = 180."
+              },
+              {
+                "text": "20",
+                "correct": false,
+                "feedback": "Good try. 30 was multiplied by 3 to give 90, so multiply 60 by 3 as well."
+              }
+            ],
+            "hint": "Find what 30 is multiplied by to give 90. Multiply 60 by the same number. Do not add.",
+            "solution": [
+              "Equivalent ratios are equal ratios. You get one from the other by multiplying or dividing both numbers by the same number.",
+              "Compare the first numbers, 30 and 90: $30\\times3=90$. So the second ratio is the first ratio multiplied by 3.",
+              "Multiply the second number by 3 too: $60\\times3=180$.",
+              "Adding 60 to 60 gives 120, but adding does not keep ratios equal, so 120 is wrong.",
+              "The missing number is 180. So 30 : 60 = 90 : 180."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2f",
+            "prompt": "Find the missing number in the set of equivalent ratios: __ : 300 =25 : 100",
+            "mode": "choice",
+            "answerKey": "75",
+            "choices": [
+              {
+                "text": "225",
+                "correct": false,
+                "feedback": "Good try. Equivalent ratios are found by multiplying, not adding. 100 is multiplied by 3 to give 300."
+              },
+              {
+                "text": "75",
+                "correct": true,
+                "feedback": "Yes. Note that 100 × 3 = 300, so 25 × 3 = 75."
+              },
+              {
+                "text": "8",
+                "correct": false,
+                "feedback": "Good try. 100 was multiplied by 3 to give 300, so multiply 25 by 3 as well."
+              }
+            ],
+            "hint": "Compare the second numbers, 300 and 100. Find how they are linked by multiplying, then do the same to 25.",
+            "solution": [
+              "Equivalent ratios are equal ratios. You get one from the other by multiplying or dividing both numbers by the same number.",
+              "Compare the second numbers, 100 and 300: $100\\times3=300$. So the first ratio is 25 : 100 multiplied by 3.",
+              "Multiply 25 by 3 too: $25\\times3=75$.",
+              "Check: $75\\div3=25$ and $300\\div3=100$, so the ratios are equal.",
+              "The missing number is 75. So 75 : 300 = 25 : 100."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-051 Examples 2 and 3 and Practice 2: the handbook's blank for the missing number did not come through in the source text (e.g. '2 :  = 16 : 40' and 'so we know that ×8=40'). It should be a blank: '__' was added in the questions and in the Example 3 solution lines (e.g. 'so we know that __ × 8 = 40', '6 ÷ 2 = __'). Corrected in the interactive version."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-051",
+    "title": "Simplification of Ratios",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify equivalent ratios.",
+      "2. Simplify a ratio to its lowest terms."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two sets of numbers on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "12 and 30",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "45 and 60",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Find the highest common factor of each set.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to discuss their answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a boy to give the HCF of 12 and 30. (Answer: 6)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a girl to give the HCF of 45 and 60. (Answer: 15)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to write ratios in their lowest form.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b300",
+          "b301",
+          "b302",
+          "b303",
+          "b304",
+          "b305",
+          "b306",
+          "b307",
+          "b308"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Rewrite the two sets of numbers on the board in a ratio format.  $a. 12:30 b. 45:60$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To write ratio to its simplest form, we must divide the numbers in the ratio by their HCF.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We already know the HCF of 12 and 30 to be 6",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{12}{6}:\\frac{30}{6}=2:5$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $12:30=2:5$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The ratio on the left hand side 12:30 is equal to the ratio on the right hand side 2:5",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $45:60$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and divide 45 and 60 by their HCF. (Answer: $\\frac{45}{15}:\\frac{60}{15}=3:4$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board. $45:60=3:4$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can also get equal ratios when we multiply the numbers in the ratio by the same amount. Two ratios that are equal to one another are called equivalent ratios.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2:5 on the board.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let us multiply both numbers by 6. ($2×6:5×6=12:30$)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $2:5=12:30$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Find an equivalent ratio for 5:7",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we multiply any number by both terms of the ratio, we will get an equivalent ratio. Let’s multiply both sides by 3",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $5:7=5×3:7×3=15:21$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 5:7 and 15:21 are equivalent ratios.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board. $4:10=8:$o",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a missing number. We can find it because we know that these two ratios are equivalent.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we multiply by 4 to get 8? (Answer: $2$)",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We should also multiply 10 by 2 to get the unknown value.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $4:10=4×2:10×2=8:20$",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The unknown value is 20.",
+            "label": "23.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b309",
+          "b310",
+          "b311",
+          "b312",
+          "b313",
+          "b314",
+          "b315",
+          "b316",
+          "b317",
+          "b318",
+          "b319",
+          "b320",
+          "b321",
+          "b322",
+          "b323",
+          "b324",
+          "b325",
+          "b326",
+          "b327",
+          "b328",
+          "b329",
+          "b330",
+          "b331",
+          "b332"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Reduce 25:100 to its lowest terms.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the missing number: 5:9 = 20:o",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round and check on their work. See if there is any misconception and clarify it.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point two pupils one after the other to read out their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: a) 25:100 = 1:4 b) 5:9 = 20:36)"
+          }
+        ],
+        "source": [
+          "b333",
+          "b334",
+          "b335",
+          "b336",
+          "b337",
+          "b338",
+          "b339",
+          "b340"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Let the pupils work individually.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Reduce 60:180 to its lowest terms.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the missing number: 13:15 = 26:o",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the missing number: o:12 = 3:4",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around and check for proper understanding. Assist pupils where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "For example, pupils might have difficulty with question c. Encourage them to use problem solving skills. Remind them that this is the same: 3:4 = o:12. We can see that the second term is multiplied by 3, so we multiply the first term by the same number ($3×3=9$).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to write their answers on the board. (Answers: a. 60:180 = 1:3; b. 30; c. 9)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b341",
+          "b342",
+          "b343",
+          "b344",
+          "b345",
+          "b346",
+          "b347",
+          "b348",
+          "b349"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Narrate a short story.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Mr. Sorie, a taxi driver, has 2 gallons of fuel in his car and he travelled for 36 miles.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can give me the ratio of gallons to miles in its simplest form? (Answer: 1:18)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone state this answer with ‘for every’?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: For every 1 gallon, he travelled 18 miles.)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b350",
+          "b351",
+          "b352",
+          "b353",
+          "b354",
+          "b355"
+        ]
+      }
+    ]
+  }
+}

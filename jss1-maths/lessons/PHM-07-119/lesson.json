@@ -1,0 +1,1160 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-119",
+  "code": "PHM-07-119",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 119,
+  "title": "Introduction to Linear Equations",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-119.png",
+    "alt": "A balance with x and 5 counters on one side and 7 counters on the other, showing x + 5 = 7 so x = 2."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify and solve linear equations in one variable that requires a single step."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Variables again",
+        "source": [
+          "b554"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that a variable is a letter in an algebraic expression, like $x$ or $y$. It is a letter that represents a number we do not know."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a linear equation is",
+        "source": [
+          "b555"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A linear equation in one variable is an equation with 1 variable, such as $x$. The variable may appear more than once."
+          },
+          {
+            "kind": "text",
+            "text": "The highest power of the variable in a linear equation is 1. For example, if the variable is squared ($x^{2}$), it is not a linear equation."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of linear equations",
+        "source": [
+          "b556",
+          "b557"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, these are all linear equations:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "$x+5=7$",
+              "$8=3x-7$",
+              "$7y=2y+20$",
+              "$4-7y=3y+4$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The balancing method",
+        "source": [
+          "b558"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The balancing method is used to solve for the variable in a linear equation."
+          },
+          {
+            "kind": "text",
+            "text": "To use the balancing method, apply the same operation to both sides of an equal to sign. For example, add 3 to both sides of the equation."
+          },
+          {
+            "kind": "text",
+            "text": "Our goal is to get the variable by itself."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The transposition method",
+        "source": [
+          "b559",
+          "b560"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The transposition method is another method to solve for the variable in a linear equation."
+          },
+          {
+            "kind": "text",
+            "text": "We transpose terms by bringing them to the opposite side of the equals sign and changing the sign."
+          },
+          {
+            "kind": "text",
+            "text": "For example, if you have $-5$ on the left-hand side, you may change it to $+5$ and move it to the right-hand side."
+          },
+          {
+            "kind": "text",
+            "text": "Both methods are shown in the Solved Examples section."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Check your answer",
+        "source": [
+          "b561"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is good practice to check the answer by substituting the solution into the equation."
+          },
+          {
+            "kind": "text",
+            "text": "The right-hand side (RHS) should be equal to the left-hand side (LHS). You will know when you have made a mistake if you do not get RHS = LHS."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b563",
+          "b564",
+          "b565",
+          "b566",
+          "b567",
+          "b568",
+          "b569",
+          "b570",
+          "b571"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve for $x$ in the equation $x+5=7$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Method 1.",
+              "To balance the equation, subtract 5 from both sides."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$x+5$",
+                "$=$",
+                "$7$",
+                ""
+              ],
+              [
+                "$x+5-5$",
+                "$=$",
+                "$7-5$",
+                "Subtract 5 from both sides"
+              ],
+              [
+                "$x+0$",
+                "$=$",
+                "$2$",
+                "Simplify"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$2$",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Method 2",
+            "lines": [
+              "We can also solve by transposing $+5$.",
+              "Remove $+5$ from the left-hand side, and write $-5$ on the right-hand side."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$x+5$",
+                "$=$",
+                "$7$",
+                ""
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$7-5$",
+                "Transpose 5"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$2$",
+                "Simplify"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Check your answer by substituting $x=2$ into the equation:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$x+5$",
+                "$=$",
+                "$7$"
+              ],
+              [
+                "$(2)+5$",
+                "$=$",
+                "$7$"
+              ],
+              [
+                "$7$",
+                "$=$",
+                "$7$"
+              ],
+              [
+                "$LHS$",
+                "$=$",
+                "$RHS$"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The answer is correct, because the LHS and RHS are equal."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b572",
+          "b573",
+          "b574",
+          "b575",
+          "b576",
+          "b577",
+          "b578",
+          "b579",
+          "b580"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve for $y$ in the equation $y-2=11$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Method 1.",
+              "To balance the equation, add 2 to both sides."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$y-2$",
+                "$=$",
+                "$11$",
+                ""
+              ],
+              [
+                "$y-2+2$",
+                "$=$",
+                "$11+2$",
+                "Add 2 to both sides"
+              ],
+              [
+                "$y$",
+                "$=$",
+                "$13$",
+                "Simplify"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Method 2",
+            "lines": [
+              "We can also solve by transposing $-2$.",
+              "Remove $-2$ from the left-hand side, and write $+2$ on the right-hand side."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$y-2$",
+                "$=$",
+                "$11$",
+                ""
+              ],
+              [
+                "$y$",
+                "$=$",
+                "$11+2$",
+                "Transpose $-2$"
+              ],
+              [
+                "$y$",
+                "$=$",
+                "$13$",
+                "Simplify"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Check your answer by substituting $y=13$ into the equation:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$y-2$",
+                "$=$",
+                "$11$"
+              ],
+              [
+                "$(13)-2$",
+                "$=$",
+                "$11$"
+              ],
+              [
+                "$11$",
+                "$=$",
+                "$11$"
+              ],
+              [
+                "$LHS$",
+                "$=$",
+                "$RHS$"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The answer is correct, because the LHS and RHS are equal."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 5",
+        "source": [
+          "b582",
+          "b583",
+          "b584",
+          "b585",
+          "b586",
+          "b587"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve for the variable in each equation. Check your answers."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Solve for the variable: $3+x=15$",
+            "mode": "choice",
+            "answerKey": "$x=12$",
+            "choices": [
+              {
+                "text": "$x=12$",
+                "correct": true,
+                "feedback": "Yes. Subtract 3 from both sides: $x=15-3$, so $x=12$."
+              },
+              {
+                "text": "$x=18$",
+                "correct": false,
+                "feedback": "Good try. You added 3 instead of subtracting it. Subtract 3 from both sides."
+              },
+              {
+                "text": "$x=5$",
+                "correct": false,
+                "feedback": "Good try. You divided by 3, but the 3 is added to $x$, not multiplied. Subtract 3 from both sides."
+              }
+            ],
+            "hint": "Ask: what number added to 3 makes 15? You can also take 3 away from both sides. Check by putting your answer back in.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "The 3 is added to $x$. To remove it, subtract 3 from both sides.",
+              "Left side: $3+x-3=x$.",
+              "Right side: $15-3=12$. So $x=12$.",
+              "Check: $3+12=15$. This is correct.",
+              "The answer is $x=12$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Solve for the variable: $z+12=-1$",
+            "mode": "choice",
+            "answerKey": "$z=-13$",
+            "choices": [
+              {
+                "text": "$z=-13$",
+                "correct": true,
+                "feedback": "Yes. Subtract 12 from both sides: $z=-1-12$, so $z=-13$."
+              },
+              {
+                "text": "$z=11$",
+                "correct": false,
+                "feedback": "Good try. You added 12 instead of subtracting it. Transpose $+12$ as $-12$."
+              },
+              {
+                "text": "$z=13$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. $-1$ take away 12 is negative."
+              }
+            ],
+            "hint": "Take 12 from both sides. Use a number line: start at $-1$ and move 12 steps to the left.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "The 12 is added to $z$. To remove it, subtract 12 from both sides.",
+              "Left side: $z+12-12=z$.",
+              "Right side: $-1-12=-13$. Start at $-1$ and move 12 steps down. So $z=-13$.",
+              "Check: $-13+12=-1$. This is correct.",
+              "The answer is $z=-13$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Solve for the variable: $x-5=-3$",
+            "mode": "choice",
+            "answerKey": "$x=2$",
+            "choices": [
+              {
+                "text": "$x=2$",
+                "correct": true,
+                "feedback": "Yes. Add 5 to both sides: $x=-3+5$, so $x=2$."
+              },
+              {
+                "text": "$x=-8$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 5 again. Transpose $-5$ as $+5$."
+              },
+              {
+                "text": "$x=8$",
+                "correct": false,
+                "feedback": "Good try. The right-hand side is $-3$, not 3. Work out $-3+5$."
+              }
+            ],
+            "hint": "To undo taking away 5, add 5 to both sides. On a number line, start at $-3$ and move 5 steps to the right.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "5 is taken away from $x$. To remove the $-5$, add 5 to both sides.",
+              "Left side: $x-5+5=x$.",
+              "Right side: $-3+5=2$. Start at $-3$ and move 5 steps up. So $x=2$.",
+              "Check: $2-5=-3$. This is correct.",
+              "The answer is $x=2$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Solve for the variable: $y+2=-14$",
+            "mode": "choice",
+            "answerKey": "$y=-16$",
+            "choices": [
+              {
+                "text": "$y=-16$",
+                "correct": true,
+                "feedback": "Yes. Subtract 2 from both sides: $y=-14-2$, so $y=-16$."
+              },
+              {
+                "text": "$y=-12$",
+                "correct": false,
+                "feedback": "Good try. You added 2 instead of subtracting it. Transpose $+2$ as $-2$."
+              },
+              {
+                "text": "$y=16$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. $-14$ take away 2 is negative."
+              }
+            ],
+            "hint": "Take 2 from both sides. Starting below zero and taking away more takes you further below zero.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "The 2 is added to $y$. To remove it, subtract 2 from both sides.",
+              "Left side: $y+2-2=y$.",
+              "Right side: $-14-2=-16$. Start at $-14$ and move 2 steps down. So $y=-16$.",
+              "Check: $-16+2=-14$. This is correct.",
+              "The answer is $y=-16$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Solve for the variable: $b+7=-2$",
+            "mode": "choice",
+            "answerKey": "$b=-9$",
+            "choices": [
+              {
+                "text": "$b=-9$",
+                "correct": true,
+                "feedback": "Yes. Subtract 7 from both sides: $b=-2-7$, so $b=-9$."
+              },
+              {
+                "text": "$b=5$",
+                "correct": false,
+                "feedback": "Good try. You added 7 instead of subtracting it. Transpose $+7$ as $-7$."
+              },
+              {
+                "text": "$b=-5$",
+                "correct": false,
+                "feedback": "Good try. Both $-2$ and $-7$ are negative, so the answer moves further below zero."
+              }
+            ],
+            "hint": "Take 7 from both sides. Start at $-2$ on a number line and count 7 steps to the left.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "The 7 is added to $b$. To remove it, subtract 7 from both sides.",
+              "Left side: $b+7-7=b$.",
+              "Right side: $-2-7=-9$. Start at $-2$ and move 7 steps down. So $b=-9$.",
+              "Check: $-9+7=-2$. This is correct.",
+              "The answer is $b=-9$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6 to 10",
+        "source": [
+          "b588",
+          "b589",
+          "b590",
+          "b591",
+          "b592"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Solve for the variable: $7+x=9+4$",
+            "mode": "choice",
+            "answerKey": "$x=6$",
+            "choices": [
+              {
+                "text": "$x=6$",
+                "correct": true,
+                "feedback": "Yes. Simplify the right-hand side: $7+x=13$. Subtract 7 from both sides: $x=6$."
+              },
+              {
+                "text": "$x=20$",
+                "correct": false,
+                "feedback": "Good try. You added 7 instead of subtracting it. Subtract 7 from both sides."
+              },
+              {
+                "text": "$x=2$",
+                "correct": false,
+                "feedback": "Good try. Do not forget the 4 on the right-hand side. Simplify $9+4$ first."
+              }
+            ],
+            "hint": "Work out the right-hand side first, so it is one number. Then take 7 from both sides.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "First add the numbers on the right: $9+4=13$. The equation becomes $7+x=13$.",
+              "The 7 is added to $x$. To remove it, subtract 7 from both sides.",
+              "Left side: $7+x-7=x$. Right side: $13-7=6$. So $x=6$.",
+              "Check: $7+6=13$, and $9+4=13$. This is correct.",
+              "The answer is $x=6$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Solve for the variable: $12=y+2$",
+            "mode": "choice",
+            "answerKey": "$y=10$",
+            "choices": [
+              {
+                "text": "$y=10$",
+                "correct": true,
+                "feedback": "Yes. Subtract 2 from both sides: $12-2=y$, so $y=10$."
+              },
+              {
+                "text": "$y=14$",
+                "correct": false,
+                "feedback": "Good try. You added 2 instead of subtracting it. Subtract 2 from both sides."
+              },
+              {
+                "text": "$y=6$",
+                "correct": false,
+                "feedback": "Good try. You divided by 2, but the 2 is added to $y$. Subtract 2 from both sides."
+              }
+            ],
+            "hint": "The letter is on the right this time. That is fine: take 2 from both sides, then read it as $y$ equals a number.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "The 2 is added to $y$. To remove it, subtract 2 from both sides.",
+              "Left side: $12-2=10$.",
+              "Right side: $y+2-2=y$. So $10=y$, which is the same as $y=10$.",
+              "Check: $10+2=12$. This is correct.",
+              "The answer is $y=10$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Solve for the variable: $-10=x-4$",
+            "mode": "choice",
+            "answerKey": "$x=-6$",
+            "choices": [
+              {
+                "text": "$x=-6$",
+                "correct": true,
+                "feedback": "Yes. Add 4 to both sides: $-10+4=x$, so $x=-6$."
+              },
+              {
+                "text": "$x=-14$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 4 again. Transpose $-4$ as $+4$."
+              },
+              {
+                "text": "$x=6$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. $-10$ plus 4 is still negative."
+              }
+            ],
+            "hint": "Add 4 to both sides to undo the $-4$. Start at $-10$ on a number line and move 4 steps to the right.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "4 is taken away from $x$. To remove the $-4$, add 4 to both sides.",
+              "Left side: $-10+4=-6$. Start at $-10$ and move 4 steps up.",
+              "Right side: $x-4+4=x$. So $-6=x$, which is the same as $x=-6$.",
+              "Check: $-6-4=-10$. This is correct.",
+              "The answer is $x=-6$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Solve for the variable: $x+14=25$",
+            "mode": "choice",
+            "answerKey": "$x=11$",
+            "choices": [
+              {
+                "text": "$x=11$",
+                "correct": true,
+                "feedback": "Yes. Subtract 14 from both sides: $x=25-14$, so $x=11$."
+              },
+              {
+                "text": "$x=39$",
+                "correct": false,
+                "feedback": "Good try. You added 14 instead of subtracting it. Subtract 14 from both sides."
+              },
+              {
+                "text": "$x=9$",
+                "correct": false,
+                "feedback": "Good try. Check your subtraction: 25 take away 14."
+              }
+            ],
+            "hint": "Take 14 from both sides. Check your subtraction by adding your answer to 14.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "The 14 is added to $x$. To remove it, subtract 14 from both sides.",
+              "Left side: $x+14-14=x$.",
+              "Right side: $25-14=11$. So $x=11$.",
+              "Check: $11+14=25$. This is correct.",
+              "The answer is $x=11$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Solve for the variable: $y-10=42$",
+            "mode": "choice",
+            "answerKey": "$y=52$",
+            "choices": [
+              {
+                "text": "$y=52$",
+                "correct": true,
+                "feedback": "Yes. Add 10 to both sides: $y=42+10$, so $y=52$."
+              },
+              {
+                "text": "$y=32$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 10 again. Transpose $-10$ as $+10$."
+              },
+              {
+                "text": "$y=42$",
+                "correct": false,
+                "feedback": "Good try. You still need to remove the $-10$ from the left-hand side. Add 10 to both sides."
+              }
+            ],
+            "hint": "To undo taking away 10, add 10 to both sides. Check by taking 10 from your answer.",
+            "solution": [
+              "To solve means to find the number the letter stands for. Get the letter on its own on one side. Do the same thing to both sides to keep the equation balanced.",
+              "10 is taken away from $y$. To remove the $-10$, add 10 to both sides.",
+              "Left side: $y-10+10=y$.",
+              "Right side: $42+10=52$. So $y=52$.",
+              "Check: $52-10=42$. This is correct.",
+              "The answer is $y=52$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-119",
+    "title": "Introduction to Linear Equations",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify and solve linear equations in one variable that require a single step."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $x+7=15$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the unknown variable. (Answer: $x$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of $x$?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work for 1 minute, and then ask them to call out their answers. (Answer: $x=8$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $x=8$ because when we add 8 plus 7, it gives us 15.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The lesson today is an introduction to linear equations.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b733",
+          "b734",
+          "b735",
+          "b736",
+          "b737",
+          "b738",
+          "b739"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: $x+7=15$ is an equation because it has an equals sign. An equation has two sides, separated by an equal sign (=).  We already know how to solve for a variable in simple equations.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write some more equations on the board: $2x=8$,    $3y+1=10$,    $10=z+2$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give their observations about the equations on the board. (Example answers: they each have one variable; some of them have coefficients; none of the variables have a power greater than 1).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are all linear equations. Linear equations can have 1 variable or 2 variables. They do not have any power on the variable. For now, we will discuss linear equations with 1 variable. A graph can be drawn for any linear equation, and this graph is always a straight line. Being able to solve linear equations will help us graph lines.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are two ways to solve a linear equation: the balancing method and the transposition method. You already know the balancing method. Let’s review.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the equation below with pupils using the balancing method:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$x-3=8$"
+          },
+          {
+            "kind": "do",
+            "text": "$x-3+3=8+3$     ← Add 3 to both sides"
+          },
+          {
+            "kind": "do",
+            "text": "$x=11$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that in balancing linear equations, you must take all the variables on one side of the equals sign and all the numbers on the other side.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The transposition method is new, but it is similar.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the equation with pupils using the transposition method:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$x-3=8$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=8+3$   ← Transpose 3 to the right side of the equation and change the sign"
+          },
+          {
+            "kind": "do",
+            "text": "$x=11$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: When using the transposition method you transpose number terms from one side to the other and change the sign.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Solve $t+4=7$ using both methods",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: First we are going to use the balancing method to solve the equation.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What will be our first step? (Answer: Subtract 4 from both sides of the equation)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board:",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$t+4=7$"
+          },
+          {
+            "kind": "do",
+            "text": "$t+4-4=7-4$"
+          },
+          {
+            "kind": "do",
+            "text": "$t=3$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let us use the transposition method.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone explain to the class the steps to follow? (Example answer: Move 4 to the right side of equation and change the sign)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board using transposition:",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$t+4=7$"
+          },
+          {
+            "kind": "do",
+            "text": "$t=7-4$"
+          },
+          {
+            "kind": "do",
+            "text": "$t=3$"
+          }
+        ],
+        "source": [
+          "b740",
+          "b741",
+          "b742",
+          "b743",
+          "b744",
+          "b745",
+          "b746",
+          "b747",
+          "b748",
+          "b749",
+          "b750",
+          "b751",
+          "b752",
+          "b753",
+          "b754",
+          "b755",
+          "b756",
+          "b757",
+          "b758",
+          "b759",
+          "b760",
+          "b761",
+          "b762",
+          "b763",
+          "b764",
+          "b765",
+          "b766",
+          "b767",
+          "b768",
+          "b769"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:$3+x =6+2$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the equation using both methods.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that sometimes we can simplify equations before solving them.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class checking for understanding and misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problems with the whole class and write the solutions on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $3+x =8$                 $3+x =8$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=8-3$     ← transposition           $3+x-3=8-3$   ← balancing"
+          },
+          {
+            "kind": "do",
+            "text": "$x=5$                                 $x=5$"
+          }
+        ],
+        "source": [
+          "b770",
+          "b771",
+          "b772",
+          "b773",
+          "b774",
+          "b775",
+          "b776",
+          "b777",
+          "b778"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:  (i)  $8=4+n$    (ii) $y-6=-12$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please work in pairs. One pupil from each pair should use the balancing method, and the other pupil should use the transposition method. After both pupils find the answers, compare your answers. They should be the same.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pair to solve the first problem on the board using both methods.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:   Transposition:        Balancing:"
+          },
+          {
+            "kind": "do",
+            "text": "$8=4+n$         $8=4+n$"
+          },
+          {
+            "kind": "do",
+            "text": "$8-4=n$           $8-4=4+n-4$"
+          },
+          {
+            "kind": "do",
+            "text": "$n=4$          $n=4$"
+          },
+          {
+            "kind": "do",
+            "text": "Call on another pair to solve the second problem on the board using both methods",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:  Transposition:        Balancing:"
+          },
+          {
+            "kind": "do",
+            "text": "$y-6=-12$                              $y-6=-12$"
+          },
+          {
+            "kind": "do",
+            "text": "$y=-12+6$        $y-6+6=-12+6$"
+          },
+          {
+            "kind": "do",
+            "text": "$y=-6$                                  $y=-6$"
+          }
+        ],
+        "source": [
+          "b779",
+          "b780",
+          "b781",
+          "b782",
+          "b783",
+          "b784",
+          "b785",
+          "b786",
+          "b787",
+          "b788",
+          "b789",
+          "b790",
+          "b791",
+          "b792"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain in their own words the difference between the two methods, transposition and balancing. Allow them to discuss.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The next class is also on solving linear equations. We will learn more steps that we can use to solve for variables.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b793",
+          "b794",
+          "b795"
+        ]
+      }
+    ]
+  }
+}

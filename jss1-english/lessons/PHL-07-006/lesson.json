@@ -1,0 +1,704 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-006",
+  "code": "PHL-07-006",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 6,
+  "title": "Reading Comprehension",
+  "theme": "Reading and Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-006.png",
+    "alt": "The reading marks from the lesson: a slash after water means let your voice go up and pause, a backslash after biscuits means let it fall and stop."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read fluently with appropriate voice modulation.",
+      "2. Learn new vocabulary words.",
+      "3. Answer questions from a short passage."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What voice modulation is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Voice modulation** is the way you change your voice. We do this when speaking or reading aloud."
+          },
+          {
+            "kind": "text",
+            "text": "For example, you can make your voice loud and harsh to show anger. Or you can speak softly to sound gentle. You can make your voice sound happy or sad."
+          },
+          {
+            "kind": "text",
+            "text": "This is normal when we speak naturally. But when we are reading, it is more difficult. You will have to think about what the text is saying so you know how to change your voice."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading fluently",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When reading aloud it is important to use proper voice modulation. This makes what you are reading more interesting for the listener. It is part of being able to read fluently."
+          },
+          {
+            "kind": "text",
+            "text": "It is also important to break up the story by pausing at commas (,) and stopping at full stops (.). This is another part of fluent reading."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following text. Use the reading guide to practise how to use voice modulation."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Symbol",
+                "Example",
+                "Where it is used",
+                "How to use your voice"
+              ],
+              [
+                "/",
+                "hungry and thirsty/",
+                "In the middle of a sentence, after a noun phrase",
+                "Let your voice go up. Pause."
+              ],
+              [
+                "\\",
+                "…as a passenger like me.\\",
+                "At the end of a sentence",
+                "Let your voice fall. Stop."
+              ],
+              [
+                "\\\\",
+                "…for a disaster.\\\\",
+                "At the end of a paragraph",
+                "Let your voice fall. Stop for longer."
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The Island of Dr. Moreau"
+          },
+          {
+            "kind": "text",
+            "text": "We had only two small bottles of water / and some biscuits / with us.\\ The third person in our small boat / was a sailor.\\ I don’t know his name.\\ He was a short, / fat man, / who stammered when he spoke. \\\\"
+          },
+          {
+            "kind": "text",
+            "text": "We drifted, / hungry and thirsty, / for three days. \\ After the first day, / we did not talk. \\ We lay in our place in the boat / and stared at the horizon. \\ We finished all the biscuits / and the first bottle of water / on the second day.\\ We thought strange things, / but said them only with our eyes. \\\\"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the text."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the comprehension questions about the text: What was the name of the sailor?",
+            "mode": "choice",
+            "answerKey": "We do not know.",
+            "choices": [
+              {
+                "text": "We do not know.",
+                "correct": true,
+                "feedback": "Yes. The storyteller says, ‘I don’t know his name.’"
+              },
+              {
+                "text": "Dr. Moreau",
+                "correct": false,
+                "feedback": "Good try. Dr. Moreau is in the title of the story, but the text never says he is the sailor. Look at what the storyteller says about the sailor’s name."
+              },
+              {
+                "text": "He stammered.",
+                "correct": false,
+                "feedback": "Good try. The sailor stammered when he spoke, but that is not a name. Look at what the storyteller says about his name."
+              }
+            ],
+            "hint": "Find the sentences about the sailor in the first paragraph. Read them carefully: does the storyteller ever say what he was called?",
+            "solution": [
+              "This is a factual question: the answer must come from the text.",
+              "The text tells us about the sailor: he was short and fat, and he stammered when he spoke.",
+              "The storyteller says, ‘I don’t know his name.’",
+              "So the answer is: We do not know."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the comprehension questions about the text: What did they have to eat and drink on the boat?",
+            "mode": "choice",
+            "answerKey": "Two small bottles of water and some biscuits.",
+            "choices": [
+              {
+                "text": "Two small bottles of water and some biscuits.",
+                "correct": true,
+                "feedback": "Yes. The first sentence says they had only two small bottles of water and some biscuits."
+              },
+              {
+                "text": "Two small bottles of water only.",
+                "correct": false,
+                "feedback": "Good try. They had the water, but read the first sentence again: there was some food too."
+              },
+              {
+                "text": "Some fish and some biscuits.",
+                "correct": false,
+                "feedback": "Good try. The text does not talk about fish. Read the first sentence again to see what they had to drink."
+              }
+            ],
+            "hint": "Look at the very first sentence of the text. It tells you what they had with them.",
+            "solution": [
+              "This is a factual question: the answer is written in the text.",
+              "The first sentence says: ‘We had only two small bottles of water and some biscuits with us.’",
+              "So they had two small bottles of water and some biscuits."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the comprehension questions about the text: What happened after the first day?",
+            "mode": "self-check",
+            "answerKey": "They did not talk. They lay in their place in the boat and stared at the horizon.",
+            "hint": "Find the words ‘After the first day’ in the second paragraph. Read that sentence and the one after it.",
+            "solution": [
+              "This is a factual question: the answer is in the second paragraph.",
+              "The text says: ‘After the first day, we did not talk.’",
+              "The next sentence says: ‘We lay in our place in the boat and stared at the horizon.’",
+              "So: They did not talk. They lay in their place in the boat and stared at the horizon."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the comprehension questions about the text: How many days were they in the boat?",
+            "mode": "choice",
+            "answerKey": "Three days.",
+            "choices": [
+              {
+                "text": "Three days.",
+                "correct": true,
+                "feedback": "Yes. ‘We drifted, hungry and thirsty, for three days.’"
+              },
+              {
+                "text": "Two days.",
+                "correct": false,
+                "feedback": "Good try. They finished the biscuits on the second day, but they drifted for longer than that."
+              },
+              {
+                "text": "One day.",
+                "correct": false,
+                "feedback": "Good try. ‘After the first day’ they stopped talking, but they drifted for longer than that."
+              }
+            ],
+            "hint": "Look at the first sentence of the second paragraph. It says how long they drifted.",
+            "solution": [
+              "This is a factual question: the answer is in the text.",
+              "The second paragraph begins: ‘We drifted, hungry and thirsty, for three days.’",
+              "So they were in the boat for three days."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3 (1 and 2)",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Choose the best definition for each word."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Choose the best definition for each word. Stammer: a. to make a loud noise; b. to repeat the first sound of a word; c. to hit hard with a hammer",
+            "mode": "choice",
+            "answerKey": "1. b.",
+            "choices": [
+              {
+                "text": "b.",
+                "correct": true,
+                "feedback": "Yes. To stammer is to repeat the first sound of a word. The sailor did this when he spoke."
+              },
+              {
+                "text": "a.",
+                "correct": false,
+                "feedback": "Good try. The sailor stammered when he spoke, but a stammer is not just a loud noise. Look for the meaning about the sounds of words."
+              },
+              {
+                "text": "c.",
+                "correct": false,
+                "feedback": "Good try. The word sounds a little like ‘hammer’, but it is about the way a person speaks."
+              }
+            ],
+            "hint": "Find the word in the first paragraph: the sailor ‘stammered when he spoke’. Which meaning is about the way a person speaks?",
+            "solution": [
+              "In the text, the sailor ‘stammered when he spoke’, so to stammer is something you do when you speak.",
+              "‘To make a loud noise’ is not only about speaking, and ‘to hit hard with a hammer’ is not about speaking at all.",
+              "To stammer is to repeat the first sound of a word, like ‘b-b-boat’.",
+              "So the answer is b: to repeat the first sound of a word."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Choose the best definition for each word. Disaster: a. an event that happens quickly and has bad results; b. an event that has good results; c. a type of large boat",
+            "mode": "choice",
+            "answerKey": "2. a.",
+            "choices": [
+              {
+                "text": "a.",
+                "correct": true,
+                "feedback": "Yes. A disaster is an event that happens quickly and has bad results."
+              },
+              {
+                "text": "b.",
+                "correct": false,
+                "feedback": "Good try. A disaster is the opposite of good. Think of how bad things were for the men in the boat."
+              },
+              {
+                "text": "c.",
+                "correct": false,
+                "feedback": "Good try. The story is about a boat, but a disaster is not a type of boat. It is a bad event."
+              }
+            ],
+            "hint": "Think about how things were going for the men lost at sea in the boat: well or badly?",
+            "solution": [
+              "The men were lost at sea with very little food and water. Things were going badly for them.",
+              "A disaster is not good and it is not a boat: it is an event with bad results.",
+              "So the answer is a: an event that happens quickly and has bad results."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3 (3 and 4)",
+        "source": [
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33",
+          "b34",
+          "b35",
+          "b36"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Choose the best definition for each word. Horizon: a. a type of tool in the boat; b. where the sea and sky meet; c. the feeling of being hungry and thirsty",
+            "mode": "choice",
+            "answerKey": "3. b.",
+            "choices": [
+              {
+                "text": "b.",
+                "correct": true,
+                "feedback": "Yes. The horizon is where the sea and sky meet. The men stared at it from the boat."
+              },
+              {
+                "text": "a.",
+                "correct": false,
+                "feedback": "Good try. The men stared at the horizon from the boat, so it is far away, not a tool in the boat."
+              },
+              {
+                "text": "c.",
+                "correct": false,
+                "feedback": "Good try. The men were hungry and thirsty, but you cannot stare at a feeling. Think of what you see far away at sea."
+              }
+            ],
+            "hint": "In the text the men lay in the boat and ‘stared at the horizon’. When you are in a boat far out at sea, what can you see far away?",
+            "solution": [
+              "The men lay in the boat and stared at the horizon, so the horizon is something you can look at from a boat.",
+              "A tool would be in the boat, and a feeling cannot be looked at.",
+              "Far out at sea, you see the line where the sea and sky meet. That is the horizon.",
+              "So the answer is b: where the sea and sky meet."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Choose the best definition for each word. Stare: a. to become sleepy; b. to see things that are not there; c. to look at something for a long time",
+            "mode": "choice",
+            "answerKey": "4. c.",
+            "choices": [
+              {
+                "text": "c.",
+                "correct": true,
+                "feedback": "Yes. To stare is to look at something for a long time, like the men looking at the horizon."
+              },
+              {
+                "text": "a.",
+                "correct": false,
+                "feedback": "Good try. The men lay in the boat, but staring is not about being sleepy. It is about looking."
+              },
+              {
+                "text": "b.",
+                "correct": false,
+                "feedback": "Good try. Staring is a way of looking, but it is looking at something that is really there for a long time."
+              }
+            ],
+            "hint": "The men lay in the boat for days and ‘stared at the horizon’. Which meaning is about looking?",
+            "solution": [
+              "In the text the men ‘stared at the horizon’, so to stare is a way of looking.",
+              "Becoming sleepy is not looking, and seeing things that are not there is not what the men did.",
+              "To stare is to look at something for a long time.",
+              "So the answer is c: to look at something for a long time."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-006 Activity 1 (reading aloud with the reading guide) has nothing to check in the answer key: kept as a practice step with the guide table and the text, and no question block.",
+      "PHL-07-006 Activity 1 passage: the handbook has ‘He was a short, / fat, / man,’; the comma after ‘fat’ is wrong, it should be ‘He was a short, / fat man,’ (no comma between the last adjective and the noun). Corrected in the passage."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-006",
+    "title": "Reading Comprehension",
+    "theme": "Reading and Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read fluently with appropriate voice modulation.",
+      "2. Learn new vocabulary words.",
+      "3. Answer questions from a short passage."
+    ],
+    "teachingAids": "Story at the end of the lesson plan.",
+    "preparation": "1. Write the story at the end of the lesson plan on the board. Do not include the reading guide marks.\n2. Practise reading the story at the end of the lesson plan with voice modulation (see reading guide at the end of the lesson plan).",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Who likes stories? Say: Tell me the names of some stories you like. Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read the beginning of a story and answer questions about it. We will learn some new words too.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b244",
+          "b245",
+          "b246"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What does ‘title’ mean? (Answer: The name of the story.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Listen to the story. After we read the story, you can tell me which is the best title.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the story at the end of the lesson plan. Make your voice go up and down, louder and softer, faster and slower. Do not forget to pause when you reach a full stop (.) or comma (,). This will help pupils enjoy the story.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When you finish reading, Ask: Which is the best title?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Travelling by boat",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Helmar and his friends",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "In trouble at sea (explain that trouble means problems)",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: In trouble at sea)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils comprehension questions about the story. (Example questions: Why do you think they are in a small boat? Answer: There was a disaster with the ship they were on. How many people are there in the boat? Answer: There are 3 people. Who are they? Answer: the storyteller, a passenger called Helmar, a sailor)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s look at some new words and find out what they mean. When we do not know what a word means the words around it can give us clues.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline these words in the passage on the board: disaster, stammer.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which words help us find out the meaning of disaster? (Answer: not prepared) Ask: Which word means an event that happens quickly and has bad results? (Answer: disaster)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which words help us find out the meaning of stammer? (Answer: spoke) Ask: Which word means to have difficulty saying words, often repeating the first sound of a word? (Answer: stammer)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b247",
+          "b248",
+          "b249",
+          "b250",
+          "b251",
+          "b252",
+          "b253",
+          "b254",
+          "b255",
+          "b256",
+          "b257",
+          "b258",
+          "b259",
+          "b260"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Do you remember how to read aloud? It is very important to break up the story by pausing at commas (,) and stopping at full stops (.). Some sentences are long and have a lot of information. It is a good to find more places to stop inside the sentence. Listen as I read the passage.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the passage aloud (see the reading guide at the end of the lesson plan).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the passage again. Pause at the end of each sentence. Ask pupils to listen and repeat the sentence. Ask pupils to try to copy your voice. Be sure to speak slowly, clearly and with expression.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b261",
+          "b262",
+          "b263",
+          "b264"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell them to read the story to each other. While pupils are reading to each other, write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which word means to look at something for a long time?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which word means where the sea and sky meet?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How does the storyteller describe the sailor?",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When did the people on the boat finish the food and drink?",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "After both pupils have had a turn reading the story, ask pupils to answer the questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which word means to look at something for a long time? (Answer: stare)",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which word means where the sea and sky meet? (Answer: horizon)",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How does the storyteller describe the sailor? (Answer: a short, fat man who stammered)",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When did the people on the boat finish the food and drink? (Answer: on the second day)",
+            "label": "d)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b265",
+          "b266",
+          "b267",
+          "b268",
+          "b269",
+          "b270",
+          "b271",
+          "b272",
+          "b273",
+          "b274",
+          "b275"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 1 or 2 pupils to read part of the story to the class. Ask them to read fluently. Remind them to use their voice (up and down) to make the story interesting.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Thank pupils who read to the class and encourage pupils to practise reading aloud at home.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT] (Adapted from The Island of Dr Moreau by H. G. Wells)"
+          },
+          {
+            "kind": "do",
+            "text": "We had only two small bottles of water / and some biscuits / with us.\\ The ship was not prepared / for a disaster.\\\\"
+          },
+          {
+            "kind": "do",
+            "text": "Two other men escaped with me.\\ One man, / Helmar, / was a passenger like me.\\ The third person in our small boat / was a sailor.\\ I don’t know his name.\\ He was a short, / fat, /man, /who stammered when he spoke.\\\\"
+          },
+          {
+            "kind": "do",
+            "text": "We drifted, / hungry and thirsty, / for three days.\\ After the first day, / we did not talk.\\ We lay in our places in the boat / and stared at the horizon.\\ We finished all the biscuits / and the first bottle of water / on the second day.\\ We thought strange things, / but said them only with our eyes.\\\\"
+          },
+          {
+            "kind": "do",
+            "text": "[READING GUIDE]"
+          }
+        ],
+        "source": [
+          "b276",
+          "b277",
+          "b278",
+          "b279",
+          "b280",
+          "b281",
+          "b282",
+          "b283"
+        ]
+      }
+    ]
+  }
+}

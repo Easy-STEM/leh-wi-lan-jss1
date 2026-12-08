@@ -1,0 +1,736 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-113",
+  "code": "PHM-07-113",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 113,
+  "title": "Like Terms",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-113.png",
+    "alt": "Two groups of like terms: 2a, 3a and 5a in a blue group, and 4b, b and 7b in a green group."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify like terms as those with the same variable and power."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What like terms are",
+        "source": [
+          "b315"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In maths, terms with the same variable and power are called like terms."
+          },
+          {
+            "kind": "text",
+            "text": "Like terms are the same type, and they can be combined together. You will combine them in the next lesson."
+          },
+          {
+            "kind": "text",
+            "text": "Unlike terms are different and cannot be combined together."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of like terms",
+        "source": [
+          "b316"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, $2a, 3a, 5a$ are all like terms, with the variable $a$ to the power 1."
+          },
+          {
+            "kind": "text",
+            "text": "As another example, $5p^{2}$ and $8p^{2}$ are like terms."
+          },
+          {
+            "kind": "tip",
+            "text": "The coefficients can be different, but the rest of the terms must be exactly the same."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Integers are like terms",
+        "source": [
+          "b317"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Integers are also like terms. If you see 2 or more integers in an expression, they can be combined."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b319",
+          "b320",
+          "b321",
+          "b322"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the list below, circle the terms that are like terms of $x$."
+          },
+          {
+            "kind": "text",
+            "text": "$2y 6 7y -7x 12 z 5x -10z y -x$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Terms must have the same variable and the same power to be like terms.",
+              "All of the terms with $x$ to the power 1 are like terms.",
+              "The following terms should be circled: $-7x, 5x,-x$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b323",
+          "b324",
+          "b325",
+          "b326"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the list below, circle the terms that are like terms of $- y^{2}$."
+          },
+          {
+            "kind": "text",
+            "text": "$-3y 6x^{2} 6y^{2} -7y^{3} 2y y^{2} -3x^{2} -10y^{2} y -y^{3}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Terms must have the same variable and the same power to be like terms.",
+              "All of the terms with $y$ to the power 2 are like terms.",
+              "The following terms should be circled: $6y^{2}, y^{2}, -10y^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b327",
+          "b328",
+          "b329"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write 5 terms that are like terms of $y$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "You may write any terms with $y$ to the power of 1. The coefficient can be any number.",
+              "These are 5 examples: $y, -y, 2y, 25y, -4y$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b330",
+          "b331",
+          "b332",
+          "b333"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify all of the like terms in the expression $2a-5+b-6a+7$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The terms with a ‘to the power of 1’ are like terms: $2a$ and $-6a$",
+              "The integers are like terms: $-5$ and $7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b335",
+          "b336"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "In the list below, circle the terms that are like terms of $y$. $2y -z 7y -11x 13 -13y 5x -10z y -x$",
+            "mode": "self-check",
+            "answerKey": "Circled terms: $2y, 7y, -13y, y$",
+            "hint": "Like terms have exactly the same letter with the same power. The number in front does not matter. Look for terms with only $y$ in them.",
+            "solution": [
+              "Like terms have the same variable (letter) with the same power. Their coefficients (numbers in front) can be different.",
+              "We want terms that have only the letter $y$, with no power written (power 1).",
+              "Go through the list. $2y$, $7y$, $-13y$ and $y$ each have only $y$.",
+              "$-z$ and $-10z$ have $z$. $-11x$, $5x$ and $-x$ have $x$. $13$ has no letter. None of these are like terms of $y$.",
+              "Answer: Circled terms: $2y, 7y, -13y, y$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b337",
+          "b338"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "In the list below, circle the terms that are like terms of $x^{3}$. $-3x 6x^{2} 6y^{2} -7x^{3} 2y x^{2} -3x^{2} 10x^{3} y -x^{3}$",
+            "mode": "self-check",
+            "answerKey": "Circled terms: $-7x^{3}, 10x^{3}, -x^{3}$",
+            "hint": "Look at both the letter and the small power number. Only terms with $x$ and the power 3 count. $x^{2}$ and $x$ are not the same as $x^{3}$.",
+            "solution": [
+              "Like terms have the same variable (letter) with the same power. Their coefficients can be different.",
+              "We want terms with the letter $x$ and the power 3.",
+              "$-7x^{3}$, $10x^{3}$ and $-x^{3}$ each have $x$ with power 3.",
+              "$6x^{2}$, $x^{2}$ and $-3x^{2}$ have power 2, so they are not like terms of $x^{3}$. $-3x$ has power 1.",
+              "$6y^{2}$, $2y$ and $y$ have a different letter, so they do not count.",
+              "Answer: Circled terms: $-7x^{3}, 10x^{3}, -x^{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b339",
+          "b340",
+          "b341",
+          "b342"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write 5 terms that are like terms for each of the following. Work in your exercise book, then check your answer. Your answers may be different from the example answers."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Write 5 terms that are like terms for $x^{2}$.",
+            "mode": "self-check",
+            "answerKey": "$-x^{2}, 3x^{2}, -2x^{2}, 2x^{2}, -x^{2}$",
+            "hint": "Keep the letter and the power exactly the same. Only change the number in front. You can use positive or negative numbers.",
+            "solution": [
+              "Like terms have the same variable with the same power. Only the coefficient (number in front) changes.",
+              "So every term must have $x^{2}$ in it: the letter $x$ with power 2.",
+              "Put any number in front of $x^{2}$, for example 3 or $-2$.",
+              "One possible answer: $-x^{2}, 3x^{2}, -2x^{2}, 2x^{2}, 5x^{2}$. Any 5 terms with $x^{2}$ are correct."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Write 5 terms that are like terms for $z$.",
+            "mode": "self-check",
+            "answerKey": "$2z, -z, 9z, 10z, -3z$",
+            "hint": "Keep the same letter with no power. Only change the number in front of it.",
+            "solution": [
+              "Like terms have the same variable with the same power. Only the coefficient (number in front) changes.",
+              "So every term must have only the letter $z$, with no power written.",
+              "Put any number in front of $z$, for example 2 or $-3$.",
+              "One possible answer: $2z, -z, 9z, 10z, -3z$. Any 5 terms with only $z$ are correct."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Write 5 terms that are like terms for $-y$.",
+            "mode": "self-check",
+            "answerKey": "$y, 4y, 7y, -2y, -21y$",
+            "hint": "The minus sign belongs to the coefficient, not the letter. So like terms of $-y$ are any terms with only the letter $y$.",
+            "solution": [
+              "Like terms have the same variable with the same power. Only the coefficient changes.",
+              "In $-y$ the coefficient is $-1$ and the variable is $y$.",
+              "So every term must have only the letter $y$. The number in front can be positive or negative.",
+              "One possible answer: $y, 4y, 7y, -2y, -21y$. Any 5 terms with only $y$ are correct."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b343"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Identify all of the like terms in the expression $18+x^{3}+6x^{2}-x+9+7x-x^{2}$.",
+            "mode": "self-check",
+            "answerKey": "$18$ and $9$; $6x^{2}$ and $-x^{2}$; $-x$ and $7x$.",
+            "hint": "Sort the terms into groups: plain numbers, terms with $x$, terms with $x^{2}$, and terms with $x^{3}$. A group with two or more terms gives like terms.",
+            "solution": [
+              "Like terms have the same variable with the same power. Numbers with no letter (constants) are also like terms of each other.",
+              "The terms are $18$, $x^{3}$, $6x^{2}$, $-x$, $9$, $7x$ and $-x^{2}$.",
+              "Constants (no letter): $18$ and $9$.",
+              "Terms with $x^{2}$: $6x^{2}$ and $-x^{2}$.",
+              "Terms with $x$ (power 1): $-x$ and $7x$.",
+              "Only one term has $x^{3}$, so it has no like term here.",
+              "Answer: $18$ and $9$; $6x^{2}$ and $-x^{2}$; $-x$ and $7x$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-113 Practice 3a: the answer key lists $-x^{2}$ twice, so it gives only 4 different like terms; it should be five different terms, e.g. $-x^{2}, 3x^{2}, -2x^{2}, 2x^{2}, 5x^{2}$. Corrected in the corrections file and the worked solution.",
+      "PHM-07-113 Practice 3: the answer key gives example answers only; any 5 terms with the same variable and power are correct. The sentence \"Your answers may be different from the example answers\" was added to the instruction so learners are not marked wrong."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-113",
+    "title": "Like Terms",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify like terms as those with the same variable and power."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the first questions, in the Opening and Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $2c+5d$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the terms in the expression?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1 pupil to come to the board and write the terms. ($2c$ and $5d$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The lesson today is to identify like terms.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b415",
+          "b416",
+          "b417",
+          "b418",
+          "b419",
+          "b420"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at this on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$Bananas-5 Bananas+2 Apples+3 Apples$",
+            "label": "2",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you notice about the expression?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to think and share ideas. (For example, there are two types of fruit.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are 2 types of terms in this expression: banana terms and apple terms. The two banana terms are like terms. The two apple terms are also like terms. Like terms are the same, and they can be combined together.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Unlike terms are different and cannot be combined together. For example, 10 bananas and 3 apples are unlike terms.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In maths, terms with the same variable and power are called like terms.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a list of terms on the board: $2x 6 3y 10y 12 z 5x 10z y$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a list of terms. There are some like terms among them. Like terms share the same variable. They do not need to share the same coefficient. Like terms also share the same power. For example, $x$ and $x^{2}$ are not like terms. Today we are not discussing variables with powers, but this is important to remember. Any numbers without variables are also like terms.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another term on the board: $5y$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the like terms of 5y in the list. Underline each like term as pupils say them. (Answer: $2x 6 \\overline{3y} \\overline{10y } 12 z 5x 10z \\overline{y}$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Clear any misconceptions. (For example, pupils might think that $5x$ and $5y$ are like terms. This is not true. Tell them that only the variable matters in like terms, not the coefficient.)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another term on the board: $6x$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Using the same list in step 10, ask pupils to identify the like terms for 6x. Tell the pupils to draw a box around the like terms in their exercise books. Give the pupils 1 minute to complete this question.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for a volunteer to list the answers and draw a box around the term as it is named.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $2x 6 \\overline{3y} \\overline{10y } 12 z 5x 10z \\overline{y}$)"
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process with $12z$. Ask pupils to draw a line above each like term.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $2x 6 \\overline{3y} \\overline{10y } 12 \\overline{z} 5x \\overline{10z } \\overline{y}$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the terms in the list that we have not found like terms for? (Answer: 6 and 12)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are 6 and 12 like terms? (Answer: yes)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out some other like terms for 6 and 12",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers can be any number without a variable, for example: 10, 3, 16)"
+          },
+          {
+            "kind": "do",
+            "text": "Now write some expressions on the board.  For example:",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$a. 3a+7b+5a+2b b. 8p+6r+7r+2p$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can identify the like terms from the expressions on the board?",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give them a minute to discuss with a partner.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the like terms in a. (Answer:  $3a$ and $5a$ $7b$ and $2b$)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the like terms in b. (Answer:  $8p$ and $2p$ $6r$ and $7r$)",
+            "label": "23.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b421",
+          "b422",
+          "b423",
+          "b424",
+          "b425",
+          "b426",
+          "b427",
+          "b428",
+          "b429",
+          "b430",
+          "b431",
+          "b432",
+          "b433",
+          "b434",
+          "b435",
+          "b436",
+          "b437",
+          "b438",
+          "b439",
+          "b440",
+          "b441",
+          "b442",
+          "b443",
+          "b444",
+          "b445",
+          "b446",
+          "b447",
+          "b448",
+          "b449"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write and ask pupils to identify the like terms from the expressions:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$a. 2p+5-5p-11 b. 6m+3n-8m+2n$"
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to think and share ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come on the board and write the answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: a. $2p$ and $-5p$ 5 and 11 b. $6m$ and $-8m$ $3n$ and $2n$)"
+          }
+        ],
+        "source": [
+          "b450",
+          "b451",
+          "b452",
+          "b453",
+          "b454",
+          "b455",
+          "b456",
+          "b457"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: For this exercise you will first work independently, then you will work with a partner sitting next to you.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please write 2 expressions of your own in your exercise books. Each expression should have at least 2 different types of like terms.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils a few minutes to write their expressions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around checking for understanding. Give a few example expressions on the board if pupils need help. (For example: $5a+3b-2a+2b+3$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with a partner.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Identify all of the like terms in the expressions written by your partner. Write them near the expression.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one or two pairs to share their example expression and like terms on the board.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example: $5a+3b-2a+2b+3$ like terms are $5a$ and $-2a$ $3b$ and $2b$)"
+          }
+        ],
+        "source": [
+          "b458",
+          "b459",
+          "b460",
+          "b461",
+          "b462",
+          "b463",
+          "b464",
+          "b465",
+          "b466"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Identify the like terms. $6p-5-6p+3$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they should complete it before leaving the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check their work quickly before leaving class. Make sure they understand like terms.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $6p$ and $-6p$ $-5$ and $3$)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Our next topic will be combining like terms.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b467",
+          "b468",
+          "b469",
+          "b470",
+          "b471",
+          "b472"
+        ]
+      }
+    ]
+  }
+}

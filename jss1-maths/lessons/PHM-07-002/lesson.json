@@ -1,0 +1,853 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-002",
+  "code": "PHM-07-002",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 2,
+  "title": "Multiples of Whole Numbers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-002.png",
+    "alt": "A number line from 0 to 15 with jumps of +3 landing on the multiples 3, 6, 9, 12 and 15."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify multiples of given numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a multiple is",
+        "source": [
+          "b43"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A multiple of a given number can be divided exactly by that number."
+          },
+          {
+            "kind": "text",
+            "text": "It is a number you get when you multiply a given number by any other whole number."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiples of 3",
+        "source": [
+          "b44",
+          "b45"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, the first five multiples of 3 are 3, 6, 9, 12, 15. Multiples of 3 can be found by multiplying 3 by whole numbers:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$3×1=3$",
+              "$3×2=6$",
+              "$3×3=9$",
+              "$3×4=12$",
+              "$3×5=15$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Facts about multiples",
+        "source": [
+          "b46",
+          "b47",
+          "b48",
+          "b49",
+          "b50"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following are facts about multiples:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Each number is a multiple of itself.",
+              "Every number is a multiple of 1.",
+              "A multiple of a number cannot be less than the number.",
+              "The list of multiples of any number is infinite, meaning it can continue on and on."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Skip counting",
+        "source": [
+          "b51"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Note that the multiples of a number are the same numbers that you find when skip counting by that number."
+          },
+          {
+            "kind": "text",
+            "text": "In other words, you may add the number to find the next multiple."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use the multiplication table",
+        "source": [
+          "b52"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Try to recall the multiples of numbers from memory."
+          },
+          {
+            "kind": "tip",
+            "text": "If needed, a multiplication table can be used to identify the multiples."
+          },
+          {
+            "kind": "text",
+            "text": "For example, find the row or column for 3 in a multiplication table. Each number in that row or column is a multiple of 3."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b54",
+          "b55",
+          "b56",
+          "b57",
+          "b58",
+          "b59",
+          "b60",
+          "b61",
+          "b62"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the first 5 multiples of the following numbers: a. 2, b. 5, c. 10"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. These multiples can be found by simply skip counting:",
+            "lines": [
+              "a. Multiples of 2: 2, 4, 6, 8, 10",
+              "b. Multiples of 5: 5, 10, 15, 20, 25",
+              "c. Multiples of 10: 10, 20, 30, 40, 50"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2a: multiples of 15",
+        "source": [
+          "b63",
+          "b64",
+          "b65",
+          "b66",
+          "b67",
+          "b68",
+          "b69",
+          "b70",
+          "b71",
+          "b72",
+          "b73",
+          "b74",
+          "b75",
+          "b76"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the first 5 multiples of the following numbers: a. 15, b. 30"
+          },
+          {
+            "kind": "text",
+            "text": "Solutions. In these examples, it may be difficult to skip count. You may multiply or add to find the multiples. Both methods are shown below."
+          },
+          {
+            "kind": "reveal",
+            "intro": "a. Method 1. Multiply 15 by the numbers 1 through 5 to find the first 5 multiples:",
+            "lines": [
+              "$15×1=15$",
+              "$15×2=30$",
+              "$15×3=45$",
+              "$15×4=60$",
+              "$15×5=75$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Method 2. Add 15 to find each multiple:",
+            "lines": [
+              "15",
+              "$15 + 15 = 30$",
+              "$30 + 15 = 45$",
+              "$45 + 15 = 60$",
+              "$60 + 15 = 75$",
+              "Answer: 15, 30, 45, 60, 75"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2b: multiples of 30",
+        "source": [
+          "b77",
+          "b78",
+          "b79",
+          "b80",
+          "b81",
+          "b82",
+          "b83",
+          "b84",
+          "b85"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "b. Method 1. Multiply 30 by the numbers 1 through 5 to find the first 5 multiples:",
+            "lines": [
+              "$30×1=30$",
+              "$30×2=60$",
+              "$30×3=90$",
+              "$30×4=120$",
+              "$30×5=150$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Method 2. Add 30 to find each multiple:",
+            "lines": [
+              "30",
+              "$30 + 30 = 60$",
+              "$60 + 30 = 90$",
+              "$90 + 30 = 120$",
+              "$120 + 30 = 150$",
+              "Answer: 30, 60, 90, 120, 150"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b86",
+          "b87",
+          "b88",
+          "b89",
+          "b90",
+          "b91"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Circle the numbers that are multiples of 9:"
+          },
+          {
+            "kind": "text",
+            "text": "3     9     19     27     45     49     81     89     90     100     900"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Try to recall the multiples of 9 from memory. If needed, use a multiplication table or write them down in a list.",
+              "The first 12 multiples of 9 are: 9, 18, 27, 36, 45, 54, 63, 72, 81, 90, 99, 108.",
+              "Note that 900 is a multiple of 9 because $9×100=900$.",
+              "Answer: 9, 27, 45, 81, 90, 900"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b92",
+          "b93",
+          "b94",
+          "b95"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write down all multiples of 8 greater than 20 but less than 50."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Recall the multiples of 8: 8, 16, 24, 32, 40, 48, 56, 64, and so on.",
+              "Multiples greater than 20 but less than 50 are: 24, 32, 40, 48."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b97",
+          "b98",
+          "b99",
+          "b100",
+          "b101"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the first 5 multiples of the following numbers. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the first 5 multiples of 6.",
+            "mode": "self-check",
+            "answerKey": "6, 12, 18, 24, 30",
+            "hint": "A multiple is the number times 1, then times 2, then times 3, and so on. You can also start at the number and keep adding it again.",
+            "solution": [
+              "A multiple of a number is that number times a whole number (1, 2, 3 and so on). It is the number's times table.",
+              "The first 5 multiples use 1, 2, 3, 4 and 5.",
+              "$6\\times1=6$ and $6\\times2=12$ and $6\\times3=18$.",
+              "$6\\times4=24$ and $6\\times5=30$.",
+              "So the first 5 multiples of 6 are 6, 12, 18, 24, 30."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the first 5 multiples of 7.",
+            "mode": "self-check",
+            "answerKey": "7, 14, 21, 28, 35",
+            "hint": "Say the times table for this number, starting from times 1. Or start at the number and keep adding it again.",
+            "solution": [
+              "A multiple of a number is that number times a whole number (1, 2, 3 and so on). It is the number's times table.",
+              "The first 5 multiples use 1, 2, 3, 4 and 5.",
+              "$7\\times1=7$ and $7\\times2=14$ and $7\\times3=21$.",
+              "$7\\times4=28$ and $7\\times5=35$.",
+              "So the first 5 multiples of 7 are 7, 14, 21, 28, 35."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Find the first 5 multiples of 25.",
+            "mode": "self-check",
+            "answerKey": "25, 50, 75, 100, 125",
+            "hint": "Count up in 25s. Each step adds 25 to the one before.",
+            "solution": [
+              "A multiple of a number is that number times a whole number (1, 2, 3 and so on). It is the number's times table.",
+              "The first 5 multiples use 1, 2, 3, 4 and 5.",
+              "$25\\times1=25$ and $25\\times2=50$ and $25\\times3=75$.",
+              "$25\\times4=100$ and $25\\times5=125$.",
+              "So the first 5 multiples of 25 are 25, 50, 75, 100, 125."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Find the first 5 multiples of 40.",
+            "mode": "self-check",
+            "answerKey": "40, 80, 120, 160, 200",
+            "hint": "Use the 4 times table and put a 0 on the end of each answer, because 40 is 4 tens.",
+            "solution": [
+              "A multiple of a number is that number times a whole number (1, 2, 3 and so on). It is the number's times table.",
+              "The first 5 multiples use 1, 2, 3, 4 and 5.",
+              "$40\\times1=40$ and $40\\times2=80$ and $40\\times3=120$.",
+              "$40\\times4=160$ and $40\\times5=200$.",
+              "So the first 5 multiples of 40 are 40, 80, 120, 160, 200."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b102"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Write down all multiples of 3 greater than 20 but less than 40.",
+            "mode": "self-check",
+            "answerKey": "21, 24, 27, 30, 33, 36, 39",
+            "hint": "Use the 3 times table. Find the first answer that is bigger than 20, then keep adding 3. Stop before you reach 40.",
+            "solution": [
+              "A multiple of a number is that number times a whole number (1, 2, 3 and so on). It is the number's times table.",
+              "\"Greater than 20 but less than 40\" means we want the multiples that lie between 20 and 40.",
+              "$3\\times6=18$, which is too small. $3\\times7=21$, which is the first one greater than 20.",
+              "Keep adding 3: 21, 24, 27, 30, 33, 36, 39.",
+              "The next one is $39+3=42$, which is more than 40, so stop.",
+              "So the multiples of 3 greater than 20 but less than 40 are 21, 24, 27, 30, 33, 36, 39."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b103",
+          "b104"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Circle the numbers that are multiples of 4: 1     4     8     14     18     20     24     28     34     40     44     400",
+            "mode": "self-check",
+            "answerKey": "The circled numbers are: 4, 8, 20, 24, 28, 40, 44, 400",
+            "hint": "Check each number: does 4 divide it with no remainder? For a big number, look only at its last two digits: if they make a multiple of 4, the whole number is a multiple of 4.",
+            "solution": [
+              "A multiple of 4 is a number in the 4 times table. 4 divides it exactly, with no remainder.",
+              "1 is smaller than 4, so it is not a multiple of 4.",
+              "$4\\times1=4$, $4\\times2=8$, $4\\times5=20$, $4\\times6=24$, $4\\times7=28$. So 4, 8, 20, 24 and 28 are multiples.",
+              "14 is not: $4\\times3=12$ and $4\\times4=16$. 18 is not: $4\\times4=16$ and $4\\times5=20$.",
+              "34 is not: $4\\times8=32$ and $4\\times9=36$.",
+              "$4\\times10=40$, $4\\times11=44$ and $4\\times100=400$. So 40, 44 and 400 are multiples.",
+              "So the circled numbers are: 4, 8, 20, 24, 28, 40, 44, 400."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b105"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Write down the multiples of 25 greater than 50 but less than 160.",
+            "mode": "self-check",
+            "answerKey": "75,100,125,150",
+            "hint": "Count up in 25s. Take care: a number equal to 50 is not greater than 50, so do not include it.",
+            "solution": [
+              "A multiple of a number is that number times a whole number (1, 2, 3 and so on). It is the number's times table.",
+              "\"Greater than 50 but less than 160\" means we want the multiples between 50 and 160, not counting 50 itself.",
+              "$25\\times2=50$, which is equal to 50, not greater. So start with $25\\times3=75$.",
+              "$25\\times4=100$, $25\\times5=125$ and $25\\times6=150$.",
+              "$25\\times7=175$, which is more than 160, so stop.",
+              "So the multiples of 25 greater than 50 but less than 160 are 75, 100, 125, 150."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-002 Example 1c: the handbook says \"Multiplies of 10\"; it should be \"Multiples of 10\". Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-002",
+    "title": "Multiples of Whole Numbers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify multiples of given numbers."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:  List all factors of 15 and 38",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the factors in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils one at a time to give one of the factors, and list their answers on the board. (Answers: 15: 1, 3, 5, 15, 38: 1, 2, 19, 38)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Our lesson today is how to identify multiples of given numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b101",
+          "b102",
+          "b103",
+          "b104",
+          "b105"
+        ]
+      },
+      {
+        "name": "Introduction to New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a multiple?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share ideas. (Example answer: A multiple of a given number can be divided exactly by that number; it is a number you get when you multiply a given number by any other whole number).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A multiple of a number is formed by multiplying it with another number.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $3×4=12$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 12 is a multiple of 3, because we can multiply 3 by another number to get 12.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:$4×3=12$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 12 is also a multiple of 4. This is because 4 times another number gives 12.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $12÷3=4$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 12 can be divided exactly by 3. There is no remainder on the answer. This is another way to identify that 12 is a multiple of 3.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Write down the first 3 multiples of 5.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils how to find multiples of a number. Start to multiply the number by 1, then 2, 3, 4, and so on.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $5×1=5, 5×2=10, 5×3=15$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the first 3 multiples of 5? (Answer: $5, 10, 15$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each number has unlimited multiples. Let’s consider more multiples of 5.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Multiples of 5: 5, 10, 15, 20, 25, 30, 35, 40…",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This list can go on forever because the multiples of 5 are unlimited.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Here are some facts about multiples:",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Each number is a multiple of itself.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Every number is a multiple of 1.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A multiple of a number cannot be less than the number.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The list of multiples of any number is infinite, means it can continue on and on.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another question on the board: Write down all multiples of 4 greater than 10 but less than 30.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the question with pupils.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We consider only the answers between 10 and 30 which are multiples of 4. Let’s make a list, and then choose the ones between 10 and 30.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the multiples of 4 and write them on the board: 4, 8, 12, 16, 20, 24, 28, 32, 36",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to go to the board and underline the multiples of 4 greater than 10 but less than 30. Ask all other pupils to do the task in their exercise books. (Answer: $12, 16, 20, 24, 28$)",
+            "label": "22.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b106",
+          "b107",
+          "b108",
+          "b109",
+          "b110",
+          "b111",
+          "b112",
+          "b113",
+          "b114",
+          "b115",
+          "b116",
+          "b117",
+          "b118",
+          "b119",
+          "b120",
+          "b121",
+          "b122",
+          "b123",
+          "b124",
+          "b125",
+          "b126",
+          "b127",
+          "b128",
+          "b129",
+          "b130",
+          "b131",
+          "b132"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down the first 5 multiples of 9.",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down all multiples of 7 greater than 20 but less than 45.",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class; help them to work with each other, check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Select two pairs to come to the board to present their answers. (Answers: (i) 9, 18, 27, 36, 45 (ii) 21, 28, 35, 42)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b133",
+          "b134",
+          "b135",
+          "b136",
+          "b137",
+          "b138",
+          "b139"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down the first 5 multiples of 11.",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down all multiples of 8 greater than 30 but less than 50.",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class, check whether they are working correctly and clear misconceptions",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call 2 pupils to stand and give the answers. (Answers: (i) 11, 22, 33, 44, 55   (ii) 32, 40, 48)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check the answers in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they notice about the answer to (i). Encourage them to notice the pattern of 2 digit numbers, where the tens and ones digits are the same as the number the 11 is multiplied by. (The 2nd multiple of 11 is 22, the 3rd multiple is 33, the 4th multiple is 44 and so on.)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b140",
+          "b141",
+          "b142",
+          "b143",
+          "b144",
+          "b145",
+          "b146",
+          "b147",
+          "b148"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupil few questions to review. Allow them to share their ideas with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What are multiples? (Example answer: A multiple of any number is a number which can be divided exactly by that number.)",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How do we determine multiples of a number? (Multiples of a number can be determined by multiplying the given number by any other whole number.)",
+            "label": "(ii)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b149",
+          "b150",
+          "b151",
+          "b152"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,986 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-149",
+  "code": "PHM-07-149",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 149,
+  "title": "Solving Probability Story Problems",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-149.png",
+    "alt": "Eight family members (2 parents, 4 sisters and 2 brothers) with the sisters circled, giving a probability of 4/8 = 1/2."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems involving probability of an event happening."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Probability story problems",
+        "source": [
+          "b1645",
+          "b1646"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will practise solving story problems involving probability."
+          },
+          {
+            "kind": "text",
+            "text": "You will use the probability skills that you have learned in the previous lessons."
+          },
+          {
+            "kind": "tip",
+            "text": "Give your answers as fractions unless you are asked to give your answers as percentages."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1648",
+          "b1649",
+          "b1650",
+          "b1651",
+          "b1652",
+          "b1653"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mohamed has 2 tickets to a football match. He will choose one of his family members to go to the match with him. He has a mother, father, 4 sisters and 2 brothers. Find the probability that he will choose:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. His mother",
+              "b. One of his parents",
+              "c. One of his sisters",
+              "d. One of his brothers",
+              "e. A female family member"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1 solutions",
+        "source": [
+          "b1654",
+          "b1655",
+          "b1656",
+          "b1657",
+          "b1658",
+          "b1659",
+          "b1660"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "Solutions. First, find the total number of family members Mohamed has. This will be the denominator.",
+            "lines": [
+              "Family members $=1+1+4+2=8$ people.",
+              "a. The probability of choosing his mother is  $\\frac{1}{8}$.",
+              "b. Add the probability of choosing his mother and the probability of choosing his father: $\\frac{1}{8}+\\frac{1}{8}=\\frac{2}{8}=\\frac{1}{4}$.",
+              "c. The probability of choosing one of his sisters is  $\\frac{4}{8}=\\frac{1}{2}$.",
+              "d. The probability of choosing one of his brothers is  $\\frac{2}{8}=\\frac{1}{4}$.",
+              "e. Add the probability of choosing his mother to the probability of choosing one of his sisters: $\\frac{1}{8}+\\frac{4}{8}=\\frac{5}{8}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1661",
+          "b1662",
+          "b1663",
+          "b1664",
+          "b1665"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu went to the store to buy a new exercise book. At the store there are 3 blue exercise books, 8 red exercise books, 9 black exercise books and 5 yellow exercise books. She will choose an exercise book at random."
+          },
+          {
+            "kind": "text",
+            "text": "Find the probability that she will choose the following. Give your answer as a percentage."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. A blue exercise book",
+              "b. A black exercise book",
+              "c. Either a blue or red exercise book",
+              "d. Either a black or yellow exercise book"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2 solutions",
+        "source": [
+          "b1666",
+          "b1667",
+          "b1668",
+          "b1669",
+          "b1670",
+          "b1671"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "Solutions. First, find the total number of exercise books. This will be the denominator.",
+            "lines": [
+              "Exercise books $=3+8+9+5=25$",
+              "a. The probability of choosing a blue exercise book is  $\\frac{3}{25}=\\frac{3}{25}×100\\%=\\frac{300\\%}{25}=12\\%$.",
+              "b. The probability of choosing a black exercise book is  $\\frac{9}{25}=\\frac{9}{25}×100\\%=\\frac{900\\%}{25}=36\\%$.",
+              "c. Add the probability of choosing a blue exercise book and the probability of choosing a red exercise book:",
+              "$\\frac{3}{25}+\\frac{8}{25}=\\frac{11}{25}=\\frac{11}{25}×100\\%=\\frac{1100\\%}{25}=44\\%$.",
+              "d. Add the probability of choosing a black exercise book and the probability of choosing a yellow exercise book:",
+              "$\\frac{9}{25}+\\frac{5}{25}=\\frac{14}{25}=\\frac{14}{25}×100\\%=\\frac{1400\\%}{25}=56\\%$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1673",
+          "b1674",
+          "b1675",
+          "b1676",
+          "b1677",
+          "b1678"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a classroom, there are 3 male teachers and 2 female teachers. There are also 23 male pupils and 22 female pupils. The principal will choose 1 person at random to help her move a desk. Find the probability that she will choose:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "There are 3 male teachers, 2 female teachers, 23 male pupils and 22 female pupils. The principal will choose 1 person at random. Find the probability that she will choose a teacher.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{10}$",
+                "correct": true,
+                "feedback": "Yes. Add the teachers: 3 + 2 = 5. Put 5 over the total number of people (teachers and pupils) and simplify to get $\\frac{1}{10}$."
+              },
+              {
+                "text": "$\\frac{5}{45}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of people, teachers and pupils together, not just the pupils."
+              },
+              {
+                "text": "$\\frac{3}{50}$",
+                "correct": false,
+                "feedback": "Good try. That counts only the male teachers. A teacher can be male or female, so add both."
+              }
+            ],
+            "hint": "Add all four groups of people for the total. Teachers can be male or female, so add both kinds of teacher for the top.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add everyone: $3+2+23+22=50$.",
+              "Teachers are the male and female teachers: $3+2=5$.",
+              "So the probability is $\\frac{5}{50}$.",
+              "Both 5 and 50 can be divided by 5: $5\\div5=1$ and $50\\div5=10$.",
+              "The answer is $\\frac{1}{10}$. The bottom must be all 50 people, not only the 45 pupils."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "There are 3 male teachers, 2 female teachers, 23 male pupils and 22 female pupils. The principal will choose 1 person at random. Find the probability that she will choose a pupil.",
+            "mode": "choice",
+            "answerKey": "$\\frac{9}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{10}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of choosing a teacher. Use the number of pupils on top."
+              },
+              {
+                "text": "$\\frac{9}{10}$",
+                "correct": true,
+                "feedback": "Yes. Add the pupils: 23 + 22. Put this over the total number of people and simplify to get $\\frac{9}{10}$."
+              },
+              {
+                "text": "$\\frac{23}{50}$",
+                "correct": false,
+                "feedback": "Good try. That counts only the male pupils. Add the female pupils too."
+              }
+            ],
+            "hint": "Add everyone for the total. Pupils can be male or female, so add both kinds of pupil for the top. Check with the teacher answer: the two should add to 1.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add everyone: $3+2+23+22=50$.",
+              "Pupils are the male and female pupils: $23+22=45$.",
+              "So the probability is $\\frac{45}{50}$.",
+              "Both 45 and 50 can be divided by 5: $45\\div5=9$ and $50\\div5=10$.",
+              "The answer is $\\frac{9}{10}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "There are 3 male teachers, 2 female teachers, 23 male pupils and 22 female pupils. The principal will choose 1 person at random. Find the probability that she will choose a male.",
+            "mode": "choice",
+            "answerKey": "$\\frac{13}{25}$",
+            "choices": [
+              {
+                "text": "$\\frac{13}{25}$",
+                "correct": true,
+                "feedback": "Yes. Add the male teachers and male pupils: 3 + 23. Put this over the total number of people and simplify to get $\\frac{13}{25}$."
+              },
+              {
+                "text": "$\\frac{12}{25}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of choosing a female. Use the number of males on top."
+              },
+              {
+                "text": "$\\frac{23}{50}$",
+                "correct": false,
+                "feedback": "Good try. That counts only the male pupils. Add the male teachers too."
+              }
+            ],
+            "hint": "A male can be a teacher or a pupil. Add the male teachers and the male pupils for the top, and use everyone for the bottom.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add everyone: $3+2+23+22=50$.",
+              "Males are the male teachers and male pupils: $3+23=26$.",
+              "So the probability is $\\frac{26}{50}$.",
+              "Both 26 and 50 can be divided by 2: $26\\div2=13$ and $50\\div2=25$.",
+              "The answer is $\\frac{13}{25}$. Do not forget the 3 male teachers."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "There are 3 male teachers, 2 female teachers, 23 male pupils and 22 female pupils. The principal will choose 1 person at random. Find the probability that she will choose a female.",
+            "mode": "choice",
+            "answerKey": "$\\frac{12}{25}$",
+            "choices": [
+              {
+                "text": "$\\frac{13}{25}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of choosing a male. Use the number of females on top."
+              },
+              {
+                "text": "$\\frac{12}{25}$",
+                "correct": true,
+                "feedback": "Yes. Add the female teachers and female pupils: 2 + 22. Put this over the total number of people and simplify to get $\\frac{12}{25}$."
+              },
+              {
+                "text": "$\\frac{11}{25}$",
+                "correct": false,
+                "feedback": "Good try. That counts only the female pupils. Add the female teachers too."
+              }
+            ],
+            "hint": "A female can be a teacher or a pupil. Add both groups of females for the top, and use everyone for the bottom.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add everyone: $3+2+23+22=50$.",
+              "Females are the female teachers and female pupils: $2+22=24$.",
+              "So the probability is $\\frac{24}{50}$.",
+              "Both 24 and 50 can be divided by 2: $24\\div2=12$ and $50\\div2=25$.",
+              "The answer is $\\frac{12}{25}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "There are 3 male teachers, 2 female teachers, 23 male pupils and 22 female pupils. The principal will choose 1 person at random. Find the probability that she will choose either a male teacher or a female pupil.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{2}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": true,
+                "feedback": "Yes. Add the probability of choosing a male teacher and the probability of choosing a female pupil: 3 + 22 people out of the total. This simplifies to $\\frac{1}{2}$."
+              },
+              {
+                "text": "$\\frac{3}{50}$",
+                "correct": false,
+                "feedback": "Good try. That is only the male teachers. ‘Or’ tells us to add the female pupils too."
+              },
+              {
+                "text": "$\\frac{11}{25}$",
+                "correct": false,
+                "feedback": "Good try. That is only the female pupils. ‘Or’ tells us to add the male teachers too."
+              }
+            ],
+            "hint": "\"Either … or\" means both groups count. Add the male teachers and the female pupils for the top, then compare the top with the total.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add everyone: $3+2+23+22=50$.",
+              "Either a male teacher or a female pupil means both groups count: $3+22=25$.",
+              "So the probability is $\\frac{25}{50}$.",
+              "Both 25 and 50 can be divided by 25: $25\\div25=1$ and $50\\div25=2$.",
+              "The answer is $\\frac{1}{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1679",
+          "b1680",
+          "b1681",
+          "b1682",
+          "b1683"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa has a farm. On her farm, she has a pen of chickens, with 10 brown chickens, 12 white chickens and 18 black chickens. She will choose one at random to cook. Find the probability that she will choose the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Hawa has 10 brown chickens, 12 white chickens and 18 black chickens. She will choose one at random to cook. Find the probability that she will choose a brown chicken.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{4}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": true,
+                "feedback": "Yes. Put the 10 brown chickens over the total number of chickens (10 + 12 + 18) and simplify to get $\\frac{1}{4}$."
+              },
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": false,
+                "feedback": "Good try. There are 3 colours, but not the same number of each. Use the number of brown chickens over the total."
+              },
+              {
+                "text": "$\\frac{10}{30}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of chickens, including the brown ones."
+              }
+            ],
+            "hint": "Add all the chickens for the total. Put the brown chickens on top, then divide top and bottom by the same number.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the chickens: $10+12+18=40$.",
+              "There are 10 brown chickens. So the probability is $\\frac{10}{40}$.",
+              "Both 10 and 40 can be divided by 10: $10\\div10=1$ and $40\\div10=4$.",
+              "The answer is $\\frac{1}{4}$. The bottom must be all 40 chickens, not only the other 30."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Hawa has 10 brown chickens, 12 white chickens and 18 black chickens. She will choose one at random to cook. Find the probability that she will choose a white chicken.",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{3}{10}$",
+                "correct": true,
+                "feedback": "Yes. Put the 12 white chickens over the total number of chickens (10 + 12 + 18) and simplify to get $\\frac{3}{10}$."
+              },
+              {
+                "text": "$\\frac{12}{28}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of chickens, including the white ones."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of a brown chicken. Use the number of white chickens on top."
+              }
+            ],
+            "hint": "Find the total number of chickens. Put the white chickens on top, then look for a number that divides both.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the chickens: $10+12+18=40$.",
+              "There are 12 white chickens. So the probability is $\\frac{12}{40}$.",
+              "Both 12 and 40 can be divided by 4: $12\\div4=3$ and $40\\div4=10$.",
+              "The answer is $\\frac{3}{10}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Hawa has 10 brown chickens, 12 white chickens and 18 black chickens. She will choose one at random to cook. Find the probability that she will choose a brown chicken or a white chicken.",
+            "mode": "choice",
+            "answerKey": "$\\frac{11}{20}$",
+            "choices": [
+              {
+                "text": "$\\frac{11}{20}$",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a brown chicken and the probability of a white chicken: $\\frac{1}{4}+\\frac{3}{10}=\\frac{11}{20}$."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. That is only the brown chickens. ‘Or’ tells us to add the white chickens too."
+              },
+              {
+                "text": "$\\frac{4}{14}$",
+                "correct": false,
+                "feedback": "Good try. Do not add the tops and the bottoms. Use the same denominator, the total number of chickens, then add the tops."
+              }
+            ],
+            "hint": "Brown or white means either colour counts. Add those two numbers for the top, and use all the chickens for the bottom.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the chickens: $10+12+18=40$.",
+              "Brown or white means either colour is fine. Add them: $10+12=22$.",
+              "So the probability is $\\frac{22}{40}$.",
+              "Both 22 and 40 can be divided by 2: $22\\div2=11$ and $40\\div2=20$.",
+              "The answer is $\\frac{11}{20}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Hawa has 10 brown chickens, 12 white chickens and 18 black chickens. She will choose one at random to cook. Find the probability that she will choose a white chicken or a black chicken.",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{4}$",
+            "choices": [
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a white chicken and the probability of a black chicken. 12 + 18 chickens over the total simplifies to $\\frac{3}{4}$."
+              },
+              {
+                "text": "$\\frac{3}{10}$",
+                "correct": false,
+                "feedback": "Good try. That is only the white chickens. ‘Or’ tells us to add the black chickens too."
+              },
+              {
+                "text": "$\\frac{11}{20}$",
+                "correct": false,
+                "feedback": "Good try. That is brown or white. This question asks for white or black."
+              }
+            ],
+            "hint": "Add the white and black chickens together for the top. The bottom is still every chicken.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the chickens: $10+12+18=40$.",
+              "White or black means either colour is fine. Add them: $12+18=30$.",
+              "So the probability is $\\frac{30}{40}$.",
+              "Both 30 and 40 can be divided by 10: $30\\div10=3$ and $40\\div10=4$.",
+              "The answer is $\\frac{3}{4}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1684",
+          "b1685",
+          "b1686",
+          "b1687",
+          "b1688"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Martin will randomly select a necktie to wear to his graduation ceremony. In a box, he has 3 red neckties, 8 blue neckties, 4 green neckties and 5 orange neckties. Find the probability that he will select each of the following. Give your answer as a percentage:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "In a box, Martin has 3 red neckties, 8 blue neckties, 4 green neckties and 5 orange neckties. Find the probability that he will select a red necktie. Give your answer as a percentage.",
+            "mode": "choice",
+            "answerKey": "15%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "Yes. Write the 3 red neckties as a fraction of all the neckties, then multiply by 100%."
+              },
+              {
+                "text": "3%",
+                "correct": false,
+                "feedback": "Good try. 3 is the number of red neckties. Write it as a fraction of all the neckties first, then multiply by 100%."
+              },
+              {
+                "text": "25%",
+                "correct": false,
+                "feedback": "Good try. There are 4 colours, but not the same number of each. Use the number of red neckties over the total."
+              }
+            ],
+            "hint": "Add all the neckties for the total. Write the fraction, then multiply top and bottom so the bottom becomes 100.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the neckties: $3+8+4+5=20$.",
+              "There are 3 red neckties. So the probability is $\\frac{3}{20}$.",
+              "To make the bottom 100, multiply by 5, because $20\\times5=100$. Then the top is $3\\times5=15$.",
+              "So $\\frac{3}{20}=\\frac{15}{100}$, and that is 15%.",
+              "The answer is 15%. Do not just write 3%: the total is 20 neckties, not 100."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "In a box, Martin has 3 red neckties, 8 blue neckties, 4 green neckties and 5 orange neckties. Find the probability that he will select either a red or a blue necktie. Give your answer as a percentage.",
+            "mode": "choice",
+            "answerKey": "55%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": false,
+                "feedback": "Good try. That is only the red neckties. ‘Or’ tells us to add the blue neckties too."
+              },
+              {
+                "text": "55%",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a red necktie and the probability of a blue necktie, then multiply by 100%."
+              },
+              {
+                "text": "11%",
+                "correct": false,
+                "feedback": "Good try. 11 is the number of red and blue neckties. Write it as a fraction of all the neckties, then multiply by 100%."
+              }
+            ],
+            "hint": "Red or blue means either colour counts, so add them for the top. Then change the bottom number to 100.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the neckties: $3+8+4+5=20$.",
+              "Red or blue means either colour is fine. Add them: $3+8=11$.",
+              "So the probability is $\\frac{11}{20}$.",
+              "To make the bottom 100, multiply by 5, because $20\\times5=100$. Then the top is $11\\times5=55$.",
+              "So $\\frac{11}{20}=\\frac{55}{100}$. The answer is 55%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "In a box, Martin has 3 red neckties, 8 blue neckties, 4 green neckties and 5 orange neckties. Find the probability that he will select either a blue or a green necktie. Give your answer as a percentage.",
+            "mode": "choice",
+            "answerKey": "60%",
+            "choices": [
+              {
+                "text": "40%",
+                "correct": false,
+                "feedback": "Good try. That is only the blue neckties. ‘Or’ tells us to add the green neckties too."
+              },
+              {
+                "text": "60%",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a blue necktie and the probability of a green necktie, then multiply by 100%."
+              },
+              {
+                "text": "12%",
+                "correct": false,
+                "feedback": "Good try. 12 is the number of blue and green neckties. Write it as a fraction of all the neckties, then multiply by 100%."
+              }
+            ],
+            "hint": "Add the blue and green neckties for the top and all the neckties for the bottom. Then change the bottom to 100.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the neckties: $3+8+4+5=20$.",
+              "Blue or green means either colour is fine. Add them: $8+4=12$.",
+              "So the probability is $\\frac{12}{20}$.",
+              "To make the bottom 100, multiply by 5, because $20\\times5=100$. Then the top is $12\\times5=60$.",
+              "So $\\frac{12}{20}=\\frac{60}{100}$. The answer is 60%."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "In a box, Martin has 3 red neckties, 8 blue neckties, 4 green neckties and 5 orange neckties. Find the probability that he will select either a green or an orange necktie. Give your answer as a percentage.",
+            "mode": "choice",
+            "answerKey": "45%",
+            "choices": [
+              {
+                "text": "45%",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a green necktie and the probability of an orange necktie, then multiply by 100%."
+              },
+              {
+                "text": "9%",
+                "correct": false,
+                "feedback": "Good try. 9 is the number of green and orange neckties. Write it as a fraction of all the neckties, then multiply by 100%."
+              },
+              {
+                "text": "55%",
+                "correct": false,
+                "feedback": "Good try. That is red or blue. This question asks for green or orange."
+              }
+            ],
+            "hint": "Add the green and orange neckties for the top. Find what the total must be multiplied by to make 100, and do the same to the top.",
+            "solution": [
+              "Probability as a fraction is: number of ways to get what you want, over the total number of things. Percent means out of 100.",
+              "Add all the neckties: $3+8+4+5=20$.",
+              "Green or orange means either colour is fine. Add them: $4+5=9$.",
+              "So the probability is $\\frac{9}{20}$.",
+              "To make the bottom 100, multiply by 5, because $20\\times5=100$. Then the top is $9\\times5=45$.",
+              "So $\\frac{9}{20}=\\frac{45}{100}$. The answer is 45%."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-149 Practice 1: the handbook says the principal will choose someone 'to help him move a desk' and then 'she will choose'; it should be 'help her' to match. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-149",
+    "title": "Solving Probability Story Problems",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve story problems involving probability of an events happening."
+    ],
+    "teachingAids": "Problems",
+    "preparation": "Write the problem, in the Introduction to the New Material Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review probability. Allow pupils to respond in their own words:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What does a probability of zero mean? (Answer: Impossible for the event to occur)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What does a probability of one mean? (Answer: Certain that the event will occur)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What does it mean if the probability of an event equals half? (Answer: There is an even chance that it will occur or will not occur, it is neither likely nor unlikely)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will practise solving story problems involving probability.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2291",
+          "b2292",
+          "b2293",
+          "b2294",
+          "b2295",
+          "b2296"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:\nThere are 20 teachers working in a school, and 11 of them are female. The principal will choose one teacher at random to lead a faculty meeting.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that she will choose a female?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that she will choose a male?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain how to find the answer to (a). (Answer: Find the fraction of female teachers over the total number of teachers)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain how to find the answer to (b). (Answer: Find the fraction of male teachers over the total number of teachers. The number of male teachers can be found by subtracting the number of female teachers from the total number of teachers)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answers to the two questions in their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to write the 2 answers on the board and explain their work. (Answers: (a) $\\frac{11}{20}$; (b) $20-11=9$ → $\\frac{9}{20}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to convert both answers to percentages in their exercise books. Ask 2 pupils to show their work on the board. (Answers: (a) $\\frac{11}{20}=11÷20=0.55$→ $0.55×100=55\\%$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(b) $\\frac{9}{20}=9÷20=0.45$→ $0.45×100=45\\%$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the percentage probability that she will choose a female? (Answer: 55%)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the percentage probability that she will choose a male? (Answer: 45%)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it more likely that the principal will choose a male or a female?",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answer: It is more likely that she will choose a female than a male.)"
+          }
+        ],
+        "source": [
+          "b2297",
+          "b2298",
+          "b2299",
+          "b2300",
+          "b2301",
+          "b2302",
+          "b2303",
+          "b2304",
+          "b2305",
+          "b2306",
+          "b2307",
+          "b2308",
+          "b2309",
+          "b2310"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the probability problem on the board:\nBendu has 2 tickets for a football match at the national stadium. She will randomly choose one of her family members to go to the match with her. She has a mother, father, 2 sisters, and 3 brothers. What is the probability that she will choose:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Her mother?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "One of her sisters?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "One of her siblings?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A male family member?",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please work in pairs to find the answers. Write your answers as fractions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils work and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 different pairs to stand and each give one of the 4 answers. (Answers: (a) $\\frac{1}{7}$ (b) $\\frac{2}{7}$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(c) $\\frac{2}{7}+\\frac{3}{7}=\\frac{2+3}{7}=\\frac{5}{7}$; (d) $\\frac{1}{7}+\\frac{3}{7}=\\frac{1+3}{7}=\\frac{4}{7}$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it more likely that Bendu will choose a male or female family member? (Answer: It is more likely that she will choose a male, because there are more males and the probability of choosing a male is more than half ($\\frac{4}{7}>\\frac{1}{2}$))",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2311",
+          "b2312",
+          "b2313",
+          "b2314",
+          "b2315",
+          "b2316",
+          "b2317",
+          "b2318",
+          "b2319",
+          "b2320",
+          "b2321"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read this problem on a board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sam will buy a new kitten. He found someone with a mother cat, and there were 2 black kittens, 3 grey kittens, and 1 white kitten. Of the kittens, 4 were male. He will choose one at random. What is the probability that he will choose:"
+          },
+          {
+            "kind": "do",
+            "text": "A black kitten?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Either a black or grey kitten?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A brown kitten?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A female kitten?",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to do the work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 pupils to stand and each give one of the 4 answers. (Answers: (a) $\\frac{2}{6}=\\frac{1}{3}$ (b) $\\frac{2}{6}+\\frac{3}{6}=\\frac{5}{6}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "0, there are no brown kittens; (d) $\\frac{2}{6}=\\frac{1}{3}$)",
+            "label": "(d)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2322",
+          "b2323",
+          "b2324",
+          "b2325",
+          "b2326",
+          "b2327",
+          "b2328",
+          "b2329",
+          "b2330",
+          "b2331",
+          "b2332",
+          "b2333"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions about the answers in the independent practice problem to review likely and unlikely events:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Is it likely that Sam will choose a black kitten? Why or why not? (Answer: No, it is unlikely that he will choose a black kitten because the fraction for black kittens is less than half)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Is it likely that Sam will choose either a black or grey kitten? Why or why not? (Answer: Yes, it is likely that he will choose either a black or grey kitten because the fraction for choosing a black or grey kitten is more than half.)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2334",
+          "b2335",
+          "b2336",
+          "b2337"
+        ]
+      }
+    ]
+  }
+}

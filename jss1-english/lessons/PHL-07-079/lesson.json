@@ -1,0 +1,737 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-079",
+  "code": "PHL-07-079",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 79,
+  "title": "Adjectives",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-079.png",
+    "alt": "The sentence I have a red bicycle, with red labelled as the adjective describing the noun bicycle."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define adjectives.",
+      "2. Give examples of adjectives."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What adjectives are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Adjectives** are words that modify nouns and pronouns."
+          },
+          {
+            "kind": "text",
+            "text": "We also use adjectives to describe people, places and things."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Using adjectives",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can use adjectives in different ways in a sentence. You can say, ‘I have a red bicycle’ or you can say, ‘My bicycle is red’."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of adjectives",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following are examples of sentences that use adjectives. The adjectives are in **bold**."
+          },
+          {
+            "kind": "text",
+            "text": "The nouns they are describing are underlined."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "The **long**, **green** grass needs to be cut.",
+              "The rain has made the day **grey**.",
+              "Sierra Leone is **beautiful**.",
+              "Mary’s **bright** eyes sparkled in the sun."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the adjectives in the following sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the adjectives in the following sentences: The spotted, brown cow swished its tail as I walked by.",
+            "mode": "choice",
+            "answerKey": "spotted, brown",
+            "choices": [
+              {
+                "text": "spotted, brown",
+                "correct": true,
+                "feedback": "Yes. The nouns are ‘cow’ and ‘tail’. ‘Spotted’ and ‘brown’ tell us what the cow looks like."
+              },
+              {
+                "text": "spotted",
+                "correct": false,
+                "feedback": "Good try. ‘Spotted’ is an adjective, but there is another word describing the cow."
+              },
+              {
+                "text": "cow, tail",
+                "correct": false,
+                "feedback": "Good try. ‘Cow’ and ‘tail’ are nouns. Look for the words that describe the cow."
+              }
+            ],
+            "hint": "An adjective describes a noun. First find the nouns, then look for the words that tell you more about them. Some adjectives come after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives are words that modify nouns and pronouns. They describe people, places and things.",
+              "The nouns are ‘cow’ and ‘tail’. ‘Spotted’ and ‘brown’ tell us what the cow looks like.",
+              "So the adjectives are spotted, brown."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the adjectives in the following sentences: Her shirt was torn and dirty.",
+            "mode": "choice",
+            "answerKey": "torn, dirty",
+            "choices": [
+              {
+                "text": "torn, dirty",
+                "correct": true,
+                "feedback": "Yes. The noun is ‘shirt’. ‘Torn’ and ‘dirty’ come after ‘was’ and tell us what the shirt was like, as in ‘My bicycle is red’."
+              },
+              {
+                "text": "dirty",
+                "correct": false,
+                "feedback": "Good try. ‘Dirty’ is an adjective, but there is another word describing the shirt."
+              },
+              {
+                "text": "shirt",
+                "correct": false,
+                "feedback": "Good try. ‘Shirt’ is a noun. Look for the words that describe it."
+              }
+            ],
+            "hint": "An adjective describes a noun. First find the nouns, then look for the words that tell you more about them. Some adjectives come after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives are words that modify nouns and pronouns. They describe people, places and things.",
+              "The noun is ‘shirt’. ‘Torn’ and ‘dirty’ come after ‘was’ and tell us what the shirt was like, as in ‘My bicycle is red’.",
+              "So the adjectives are torn, dirty."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the adjectives in the following sentences: The cold water felt good on my throat.",
+            "mode": "choice",
+            "answerKey": "cold",
+            "choices": [
+              {
+                "text": "cold",
+                "correct": true,
+                "feedback": "Yes. The nouns are ‘water’ and ‘throat’. ‘Cold’ tells us what the water was like."
+              },
+              {
+                "text": "water",
+                "correct": false,
+                "feedback": "Good try. ‘Water’ is a noun. Look for the word that describes it."
+              },
+              {
+                "text": "throat",
+                "correct": false,
+                "feedback": "Good try. ‘Throat’ is a noun. Look for the word that describes the water."
+              }
+            ],
+            "hint": "An adjective describes a noun. First find the nouns, then look for the words that tell you more about them. Some adjectives come after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives are words that modify nouns and pronouns. They describe people, places and things.",
+              "The nouns are ‘water’ and ‘throat’. ‘Cold’ tells us what the water was like.",
+              "So the adjective is cold."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the adjectives in the following sentences: The bananas smelled sweet and delicious.",
+            "mode": "choice",
+            "answerKey": "sweet, delicious",
+            "choices": [
+              {
+                "text": "sweet, delicious",
+                "correct": true,
+                "feedback": "Yes. The noun is ‘bananas’. ‘Sweet’ and ‘delicious’ tell us how the bananas smelled."
+              },
+              {
+                "text": "sweet",
+                "correct": false,
+                "feedback": "Good try. ‘Sweet’ is an adjective, but there is another word describing the bananas."
+              },
+              {
+                "text": "bananas, smelled",
+                "correct": false,
+                "feedback": "Good try. ‘Bananas’ is a noun and ‘smelled’ is a verb. Look for the words that describe the bananas."
+              }
+            ],
+            "hint": "An adjective describes a noun. First find the nouns, then look for the words that tell you more about them. Some adjectives come after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives are words that modify nouns and pronouns. They describe people, places and things.",
+              "The noun is ‘bananas’. ‘Sweet’ and ‘delicious’ tell us how the bananas smelled.",
+              "So the adjectives are sweet, delicious."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the adjectives in the following sentences: The wings of the bird were blue, green and red.",
+            "mode": "choice",
+            "answerKey": "blue, green, red",
+            "choices": [
+              {
+                "text": "blue, green, red",
+                "correct": true,
+                "feedback": "Yes. The nouns are ‘wings’ and ‘bird’. ‘Blue’, ‘green’ and ‘red’ tell us what colour the wings were."
+              },
+              {
+                "text": "blue, red",
+                "correct": false,
+                "feedback": "Good try. ‘Blue’ and ‘red’ are adjectives, but there is one more colour describing the wings."
+              },
+              {
+                "text": "wings, bird",
+                "correct": false,
+                "feedback": "Good try. ‘Wings’ and ‘bird’ are nouns. Look for the words that describe the wings."
+              }
+            ],
+            "hint": "An adjective describes a noun. First find the nouns, then look for the words that tell you more about them. Some adjectives come after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives are words that modify nouns and pronouns. They describe people, places and things.",
+              "The nouns are ‘wings’ and ‘bird’. ‘Blue’, ‘green’ and ‘red’ tell us what colour the wings were.",
+              "So the adjectives are blue, green, red."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the following adjectives in a sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Use the following adjectives in a sentence: loud",
+            "mode": "self-check",
+            "answerKey": "The loud pupil yelled in the hall.",
+            "hint": "First choose a noun that can be loud: something that makes a lot of noise, like a person or a radio. Then put ‘loud’ before the noun, or after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "First choose a noun that ‘loud’ can describe: something that makes a lot of noise, like a person or a radio.",
+              "Then put ‘loud’ before the noun (‘I have a red bicycle’) or after ‘is’ or ‘was’ (‘My bicycle is red’).",
+              "Your sentence will be different. The handbook’s example: The loud pupil yelled in the hall."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Use the following adjectives in a sentence: small",
+            "mode": "self-check",
+            "answerKey": "A small spider made its web in the corner.",
+            "hint": "First choose a noun that can be small: something little, like an animal or an insect. Then put ‘small’ before the noun, or after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "First choose a noun that ‘small’ can describe: something little, like an animal or an insect.",
+              "Then put ‘small’ before the noun (‘I have a red bicycle’) or after ‘is’ or ‘was’ (‘My bicycle is red’).",
+              "Your sentence will be different. The handbook’s example: A small spider made its web in the corner."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Use the following adjectives in a sentence: soft",
+            "mode": "self-check",
+            "answerKey": "The fabric for my dress was soft.",
+            "hint": "First choose a noun that can be soft: something nice to touch, like cloth or a pillow. Then put ‘soft’ before the noun, or after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "First choose a noun that ‘soft’ can describe: something nice to touch, like cloth or a pillow.",
+              "Then put ‘soft’ before the noun (‘I have a red bicycle’) or after ‘is’ or ‘was’ (‘My bicycle is red’).",
+              "Your sentence will be different. The handbook’s example: The fabric for my dress was soft."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Use the following adjectives in a sentence: deep",
+            "mode": "self-check",
+            "answerKey": "The river was deep.",
+            "hint": "First choose a noun that can be deep: something that goes a long way down, like water or a hole. Then put ‘deep’ before the noun, or after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "First choose a noun that ‘deep’ can describe: something that goes a long way down, like water or a hole.",
+              "Then put ‘deep’ before the noun (‘I have a red bicycle’) or after ‘is’ or ‘was’ (‘My bicycle is red’).",
+              "Your sentence will be different. The handbook’s example: The river was deep."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Use the following adjectives in a sentence: colourful",
+            "mode": "self-check",
+            "answerKey": "The wedding was very colourful.",
+            "hint": "First choose a noun that can be colourful: something with many colours, like clothes, flowers or a party. Then put ‘colourful’ before the noun, or after ‘is’ or ‘was’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "First choose a noun that ‘colourful’ can describe: something with many colours, like clothes, flowers or a party.",
+              "Then put ‘colourful’ before the noun (‘I have a red bicycle’) or after ‘is’ or ‘was’ (‘My bicycle is red’).",
+              "Your sentence will be different. The handbook’s example: The wedding was very colourful."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the following nouns to create a sentence. Include adjectives to describe them."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Use the following nouns to create a sentence. Include adjectives to describe them: moon",
+            "mode": "self-check",
+            "answerKey": "The yellow moon was high in the sky.",
+            "hint": "Think about its colour, its shape or its size. Choose one or two describing words, then build your sentence around ‘moon’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "Think about ‘moon’: its colour, its shape or its size. Choose one or two adjectives for it.",
+              "Put the adjectives before the noun, or after ‘is’ or ‘was’. If you use two, put a comma or ‘and’ between them.",
+              "Your sentence will be different. The handbook’s example: The yellow moon was high in the sky."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Use the following nouns to create a sentence. Include adjectives to describe them: my mother",
+            "mode": "self-check",
+            "answerKey": "My kind mother is always helping me.",
+            "hint": "Think about what she is like as a person, or what she looks like. Choose one or two describing words, then build your sentence around ‘my mother’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "Think about ‘my mother’: what she is like as a person, or what she looks like. Choose one or two adjectives for it.",
+              "Put the adjectives before the noun, or after ‘is’ or ‘was’. If you use two, put a comma or ‘and’ between them.",
+              "Your sentence will be different. The handbook’s example: My kind mother is always helping me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Use the following nouns to create a sentence. Include adjectives to describe them: my uniform",
+            "mode": "self-check",
+            "answerKey": "My uniform is blue and gold.",
+            "hint": "Think about its colours, or whether it is new or old. Choose one or two describing words, then build your sentence around ‘my uniform’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "Think about ‘my uniform’: its colours, or whether it is new or old. Choose one or two adjectives for it.",
+              "Put the adjectives before the noun, or after ‘is’ or ‘was’. If you use two, put a comma or ‘and’ between them.",
+              "Your sentence will be different. The handbook’s example: My uniform is blue and gold."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Use the following nouns to create a sentence. Include adjectives to describe them: my house",
+            "mode": "self-check",
+            "answerKey": "My small, old house is comfortable.",
+            "hint": "Think about its size, its age or how it feels to live there. Choose one or two describing words, then build your sentence around ‘my house’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "Think about ‘my house’: its size, its age or how it feels to live there. Choose one or two adjectives for it.",
+              "Put the adjectives before the noun, or after ‘is’ or ‘was’. If you use two, put a comma or ‘and’ between them.",
+              "Your sentence will be different. The handbook’s example: My small, old house is comfortable."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Use the following nouns to create a sentence. Include adjectives to describe them: tree",
+            "mode": "self-check",
+            "answerKey": "The tree in the yard is tall and green.",
+            "hint": "Think about its height, its colour or its age. Choose one or two describing words, then build your sentence around ‘tree’.",
+            "solution": [
+              "Adjectives describe people, places and things. They modify nouns.",
+              "Think about ‘tree’: its height, its colour or its age. Choose one or two adjectives for it.",
+              "Put the adjectives before the noun, or after ‘is’ or ‘was’. If you use two, put a comma or ‘and’ between them.",
+              "Your sentence will be different. The handbook’s example: The tree in the yard is tall and green."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-079 overview: the handbook underlines the nouns the adjectives describe (grass, day, Sierra Leone, eyes), but the source text has no underline marks, so the app cannot show them. A person should check whether underlining can be added.",
+      "PHL-07-079 Activity 1 Q3: ‘good’ in ‘felt good’ could be argued to be an adjective too; it is not offered as a choice. The key gives only ‘cold’.",
+      "PHL-07-079 Activities 2 and 3 are self-check: the key gives example sentences."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-079",
+    "title": "Adjectives",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define adjectives.",
+      "2. Give examples of adjectives."
+    ],
+    "teachingAids": "Phrases and jumbled sentences at the end of the lesson plan",
+    "preparation": "Write the phrases and jumbled sentences at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of words to describe people. (Example answers: tall, friendly, funny, smart, handsome)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The words that we use to describe people are called adjectives. Today we will learn more about adjectives and how to use them.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1113",
+          "b1114",
+          "b1115"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write ‘Adjectives’ at the top of the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use adjectives to describe nouns. Remember a noun is a person, place or thing.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to imagine a city. Ask: What words can we use to describe the city? Listen to pupils’ answers. Write some answers on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to imagine their grandmother. Ask: What words can we use to describe a grandmother? Listen to pupils’ answers. Write some answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to imagine a motorcycle. Ask: What words can we use to describe the motorcycle? Listen to pupils’ answers. Write some answers on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can use adjectives in different ways. I can say, ‘I have a red bicycle’ or I can say, ‘My bicycle is red’.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1116",
+          "b1117",
+          "b1118",
+          "b1119",
+          "b1120",
+          "b1121",
+          "b1122"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the phrases on the board (found at the end of the lesson plan). Ask pupils to identify the adjectives in the phrases.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to find the adjectives. Let me show you how to do the first one. Say: A tall boy. Tall is the adjective. It describes the boy (underline the word tall on the board).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "As a class, identify the adjectives in all of the phrases. Underline the adjectives when pupils identify them.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to practise using adjectives in sentences.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the mixed up sentences on the board (found at the end of the lesson plan).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to organise the words to make sentences and write them in their exercise book. Remind them to use a full stop at the end of each sentence.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: 1. She has a noisy baby. 2. They have a thin dog. 3. We have a clean car. 4. She has a dirty t-shirt.)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the sentences and underline the adjectives. (Answers: noisy, thin, clean, dirty)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1123",
+          "b1124",
+          "b1125",
+          "b1126",
+          "b1127",
+          "b1128",
+          "b1129",
+          "b1130",
+          "b1131",
+          "b1132"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 4 headings on the board: me, my home, bus, lion.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the headings and write as many adjectives as they can to describe each of the nouns.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 2 minutes for each word then tell them to stop and move on to the next noun. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pupils have finished writing ask them to work in pairs to share and compare their adjectives.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write descriptive sentences for the different nouns using the adjectives they wrote down.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1133",
+          "b1134",
+          "b1135",
+          "b1136",
+          "b1137",
+          "b1138"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite different pupils to share their sentences with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[PHRASES]"
+          },
+          {
+            "kind": "do",
+            "text": "a tall boy      7.  a fast motorbike",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a thin woman      8.  a noisy baby",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a short man      9.  a clean car",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "an old man      10. a slow bus",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a young child      11. a dirty car",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "a quiet corner      12. a fat dog",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "a/She/has/baby/noisy",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "thin/a/dog/They/have",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "clean/a/We/car/have",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "t-shirt/dirty/She/has/a",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1139",
+          "b1140",
+          "b1141",
+          "b1142",
+          "b1143",
+          "b1144",
+          "b1145",
+          "b1146",
+          "b1147",
+          "b1148",
+          "b1149",
+          "b1150",
+          "b1151",
+          "b1152"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,897 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-117",
+  "code": "PHM-07-117",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 117,
+  "title": "Dividing Algebraic Expressions",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-117.png",
+    "alt": "Six x tiles shared into 2 equal groups of 3 x tiles, showing 6x ÷ 2 = 3x."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to divide algebraic expressions by a constant."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Dividing by a constant",
+        "source": [
+          "b465"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will divide algebraic expressions by a constant."
+          },
+          {
+            "kind": "text",
+            "text": "When we divide an algebraic expression by a constant, we divide the coefficient by that constant."
+          },
+          {
+            "kind": "text",
+            "text": "The result will have the same variables as the dividend (the expression you are dividing)."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Dividing negative numbers",
+        "source": [
+          "b466",
+          "b467",
+          "b468",
+          "b469"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The dividend or the divisor can be negative numbers."
+          },
+          {
+            "kind": "text",
+            "text": "Divide the coefficient by the divisor, and follow the rules for dividing negative numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Negative ÷ Positive = Negative",
+              "Positive ÷ Negative = Negative",
+              "Negative ÷ Negative = Positive"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Checking a division",
+        "source": [
+          "b470"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that you can always check the answer to a division problem by multiplying the quotient and divisor."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b472",
+          "b473",
+          "b474",
+          "b475",
+          "b476",
+          "b477",
+          "b478"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $6x÷2$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Divide the coefficient (6) by 2. The answer will have $x$, the same variable as the dividend.",
+              "$6x÷2=\\frac{6}{2}x=3x$",
+              "Check your answer by multiplying the answer by the divisor:",
+              "$3x×2=(3×2)x=6x$",
+              "The result is the dividend, so our answer is correct. The answer is $3x$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b479",
+          "b480",
+          "b481",
+          "b482"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $12xy÷4$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Divide the coefficient (12) by 4.",
+              "$12xy÷4=\\frac{12}{4}xy=3xy$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b483",
+          "b484",
+          "b485",
+          "b486"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide $20y÷-5$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Divide the coefficient (20) by $-5$.",
+              "The result will be negative because of the rules for dividing negative numbers.",
+              "$20y÷-5=\\frac{20}{-5}y=-4y$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b487",
+          "b488",
+          "b489",
+          "b490"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $-48ab÷6$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Divide the coefficient ($-48$) by $6$.",
+              "The result will be negative because of the rules for dividing negative numbers.",
+              "$-48ab÷6=\\frac{-48}{6}ab=-8ab$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 5",
+        "source": [
+          "b492",
+          "b493",
+          "b494",
+          "b495",
+          "b496",
+          "b497"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Divide: $14a÷7$",
+            "mode": "choice",
+            "answerKey": "$2a$",
+            "choices": [
+              {
+                "text": "$2a$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient (14) by 7 to get 2. The answer keeps the same variable, $a$."
+              },
+              {
+                "text": "$7a$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 7. Divide the coefficient by 7 instead."
+              },
+              {
+                "text": "$2$",
+                "correct": false,
+                "feedback": "Good try. The result will have the same variable as the dividend, so keep the $a$."
+              }
+            ],
+            "hint": "Divide only the number in front of $a$. The letter stays in the answer. Check: multiply your answer by 7 to get back $14a$.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $14$ and the letters are $a$. We divide by $7$.",
+              "Signs first: Positive ÷ Positive = Positive.",
+              "Numbers: $14\\div7=2$.",
+              "So $14\\div7=2$. Keep the letters $a$.",
+              "The answer is $2a$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Divide: $-5x÷-5$",
+            "mode": "choice",
+            "answerKey": "$x$",
+            "choices": [
+              {
+                "text": "$x$",
+                "correct": true,
+                "feedback": "Yes. Negative ÷ Negative = Positive, and 5 divided by 5 is 1. One $x$ is written $x$."
+              },
+              {
+                "text": "$-x$",
+                "correct": false,
+                "feedback": "Good try. Negative ÷ Negative = Positive."
+              },
+              {
+                "text": "$1$",
+                "correct": false,
+                "feedback": "Good try. The result will have the same variable as the dividend, so keep the $x$."
+              }
+            ],
+            "hint": "Look at the signs first: both are negative. Then divide the numbers. Remember that $1x$ is written as just $x$.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $-5$ and the letters are $x$. We divide by $-5$.",
+              "Signs first: Negative ÷ Negative = Positive.",
+              "Numbers: $5\\div5=1$.",
+              "So $(-5)\\div(-5)=1$, and $1x$ is written as $x$.",
+              "The answer is $x$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Divide: $-12y÷2$",
+            "mode": "choice",
+            "answerKey": "$-6y$",
+            "choices": [
+              {
+                "text": "$-6y$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient ($-12$) by 2. Negative ÷ Positive = Negative, so the answer is $-6y$."
+              },
+              {
+                "text": "$6y$",
+                "correct": false,
+                "feedback": "Good try. Negative ÷ Positive = Negative."
+              },
+              {
+                "text": "$-10y$",
+                "correct": false,
+                "feedback": "Good try. You added 2 to $-12$. Divide the coefficient by 2 instead."
+              }
+            ],
+            "hint": "Decide the sign first: one number is negative and one is positive. Then divide 12 by 2 and keep the letter.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $-12$ and the letters are $y$. We divide by $2$.",
+              "Signs first: Negative ÷ Positive = Negative.",
+              "Numbers: $12\\div2=6$.",
+              "So $(-12)\\div2=-6$. Keep the letters $y$.",
+              "The answer is $-6y$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Divide: $36xy÷-12$",
+            "mode": "choice",
+            "answerKey": "$-3xy$",
+            "choices": [
+              {
+                "text": "$-3xy$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient (36) by $-12$. Positive ÷ Negative = Negative, so the answer is $-3xy$."
+              },
+              {
+                "text": "$3xy$",
+                "correct": false,
+                "feedback": "Good try. Positive ÷ Negative = Negative."
+              },
+              {
+                "text": "$-3$",
+                "correct": false,
+                "feedback": "Good try. The result will have the same variables as the dividend, so keep $xy$."
+              }
+            ],
+            "hint": "Decide the sign first: one number is positive and one is negative. Then divide 36 by 12. Both letters stay in the answer.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $36$ and the letters are $xy$. We divide by $-12$.",
+              "Signs first: Positive ÷ Negative = Negative.",
+              "Numbers: $36\\div12=3$.",
+              "So $36\\div(-12)=-3$. Keep the letters $xy$.",
+              "The answer is $-3xy$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Divide: $-4ab÷-1$",
+            "mode": "choice",
+            "answerKey": "$4ab$",
+            "choices": [
+              {
+                "text": "$4ab$",
+                "correct": true,
+                "feedback": "Yes. Negative ÷ Negative = Positive, and 4 divided by 1 is 4, so the answer is $4ab$."
+              },
+              {
+                "text": "$-4ab$",
+                "correct": false,
+                "feedback": "Good try. Negative ÷ Negative = Positive."
+              },
+              {
+                "text": "$4$",
+                "correct": false,
+                "feedback": "Good try. The result will have the same variables as the dividend, so keep $ab$."
+              }
+            ],
+            "hint": "Dividing by 1 does not change the number. So only think about the sign: both numbers are negative.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $-4$ and the letters are $ab$. We divide by $-1$.",
+              "Signs first: Negative ÷ Negative = Positive.",
+              "Numbers: $4\\div1=4$.",
+              "So $(-4)\\div(-1)=4$. Keep the letters $ab$.",
+              "The answer is $4ab$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6 to 10",
+        "source": [
+          "b498",
+          "b499",
+          "b500",
+          "b501",
+          "b502"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Divide: $100x÷-2$",
+            "mode": "choice",
+            "answerKey": "$-50x$",
+            "choices": [
+              {
+                "text": "$-50x$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient (100) by $-2$. Positive ÷ Negative = Negative, so the answer is $-50x$."
+              },
+              {
+                "text": "$50x$",
+                "correct": false,
+                "feedback": "Good try. Positive ÷ Negative = Negative."
+              },
+              {
+                "text": "$98x$",
+                "correct": false,
+                "feedback": "Good try. You took 2 away from 100. Divide the coefficient by $-2$ instead."
+              }
+            ],
+            "hint": "Decide the sign first: positive divided by negative. Then halve 100 and keep the letter.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $100$ and the letters are $x$. We divide by $-2$.",
+              "Signs first: Positive ÷ Negative = Negative.",
+              "Numbers: $100\\div2=50$.",
+              "So $100\\div(-2)=-50$. Keep the letters $x$.",
+              "The answer is $-50x$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Divide: $-15xy÷5$",
+            "mode": "choice",
+            "answerKey": "$-3xy$",
+            "choices": [
+              {
+                "text": "$-3xy$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient ($-15$) by 5. Negative ÷ Positive = Negative, so the answer is $-3xy$."
+              },
+              {
+                "text": "$3xy$",
+                "correct": false,
+                "feedback": "Good try. Negative ÷ Positive = Negative."
+              },
+              {
+                "text": "$-10xy$",
+                "correct": false,
+                "feedback": "Good try. You added 5 to $-15$. Divide the coefficient by 5 instead."
+              }
+            ],
+            "hint": "Decide the sign first: negative divided by positive. Then divide 15 by 5 and keep both letters.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $-15$ and the letters are $xy$. We divide by $5$.",
+              "Signs first: Negative ÷ Positive = Negative.",
+              "Numbers: $15\\div5=3$.",
+              "So $(-15)\\div5=-3$. Keep the letters $xy$.",
+              "The answer is $-3xy$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Divide: $16xyz÷2$",
+            "mode": "choice",
+            "answerKey": "$8xyz$",
+            "choices": [
+              {
+                "text": "$8xyz$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient (16) by 2 to get 8. The answer keeps the same variables, $xyz$."
+              },
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. The result will have the same variables as the dividend, so keep $xyz$."
+              },
+              {
+                "text": "$14xyz$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 2. Divide the coefficient by 2 instead."
+              }
+            ],
+            "hint": "Divide only the number in front. All three letters stay in the answer. Check by multiplying your answer by 2.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $16$ and the letters are $xyz$. We divide by $2$.",
+              "Signs first: Positive ÷ Positive = Positive.",
+              "Numbers: $16\\div2=8$.",
+              "So $16\\div2=8$. Keep the letters $xyz$.",
+              "The answer is $8xyz$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Divide: $-20z÷4$",
+            "mode": "choice",
+            "answerKey": "$-5z$",
+            "choices": [
+              {
+                "text": "$-5z$",
+                "correct": true,
+                "feedback": "Yes. Divide the coefficient ($-20$) by 4. Negative ÷ Positive = Negative, so the answer is $-5z$."
+              },
+              {
+                "text": "$5z$",
+                "correct": false,
+                "feedback": "Good try. Negative ÷ Positive = Negative."
+              },
+              {
+                "text": "$-16z$",
+                "correct": false,
+                "feedback": "Good try. You added 4 to $-20$. Divide the coefficient by 4 instead."
+              }
+            ],
+            "hint": "Decide the sign first: negative divided by positive. Then divide 20 by 4 and keep the letter.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $-20$ and the letters are $z$. We divide by $4$.",
+              "Signs first: Negative ÷ Positive = Negative.",
+              "Numbers: $20\\div4=5$.",
+              "So $(-20)\\div4=-5$. Keep the letters $z$.",
+              "The answer is $-5z$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Divide: $-6p÷-2$",
+            "mode": "choice",
+            "answerKey": "$3p$",
+            "choices": [
+              {
+                "text": "$3p$",
+                "correct": true,
+                "feedback": "Yes. Negative ÷ Negative = Positive, and 6 divided by 2 is 3, so the answer is $3p$."
+              },
+              {
+                "text": "$-3p$",
+                "correct": false,
+                "feedback": "Good try. Negative ÷ Negative = Positive."
+              },
+              {
+                "text": "$-4p$",
+                "correct": false,
+                "feedback": "Good try. You added 2 to $-6$. Divide the coefficient by $-2$ instead."
+              }
+            ],
+            "hint": "Both numbers are negative, so think about what sign that gives. Then divide 6 by 2 and keep the letter.",
+            "solution": [
+              "To divide a term by a number, divide the number in front (the coefficient) by it. The letters stay the same. Signs: same signs give positive, different signs give negative.",
+              "The coefficient is $-6$ and the letters are $p$. We divide by $-2$.",
+              "Signs first: Negative ÷ Negative = Positive.",
+              "Numbers: $6\\div2=3$.",
+              "So $(-6)\\div(-2)=3$. Keep the letters $p$.",
+              "The answer is $3p$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-117: in the handbook's list of rules for dividing negative numbers, the division sign is a Symbol-font character (U+F0B8) that would not display; it was written as ÷. Please confirm.",
+      "PHM-07-117 Learn, dividing by a constant: the handbook says \"the dividend that you are dividing by\"; this is wrong, because the dividend is the expression being divided. It should be \"the dividend (the expression you are dividing)\". Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-117",
+    "title": "Dividing Algebraic Expressions",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to divide algebraic expressions by a constant."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board. $3y+2(3x-y)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupils to first clear the bracket from the expression. (Answer: $3y+6x-2y$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to add the like terms. (Answer: $6x+y$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: today, we will learn how to divide algebraic expressions.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b635",
+          "b636",
+          "b637",
+          "b638",
+          "b639"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: In the last class we learned how to multiply a constant by an algebraic expression. Today we will do the opposite. We will divide an algebraic expression by a constant.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a multiplication problem on the board: $2(3x)$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come write the answer: $2(3x)=6x$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Now write the opposite (division) problem on the board: $6x÷2$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm for a moment and share ideas about the answer. (They may realise that the answer is $3x$ because they just solved the related multiplication problem.)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we divide an algebraic expression by a constant, we divide the coefficient by that constant. In this problem, divide 6 by 2",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $6x÷2=\\frac{6}{2}x=3x$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board:$12xy÷4$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain how to solve the problem. (Answer: divide the coefficient 12 by 4)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $12xy÷4=\\frac{12}{4}xy=3xy$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a problem on the board with a negative number: $20y÷-5$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We apply the rules for dividing negative numbers to algebraic expressions.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we get when we divide a positive number by a negative number?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: a negative number)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is positive 20 divided by negative 5? (Answer: $-4$)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board. (Answer: $20y÷-5=-4y)$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $-48ab÷6$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is a negative number divided by a positive number? (Answer: A negative number.)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about the problem for a moment, then call one of them to the board to solve the problem. (Answer: $-48ab÷6=-8ab$)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that you can always check the answer to a division problem by multiplying the quotient and divisor.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the last answer on the board using multiplication: $-8ab × 6=-48ab$",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b640",
+          "b641",
+          "b642",
+          "b643",
+          "b644",
+          "b645",
+          "b646",
+          "b647",
+          "b648",
+          "b649",
+          "b650",
+          "b651",
+          "b652",
+          "b653",
+          "b654",
+          "b655",
+          "b656",
+          "b657",
+          "b658",
+          "b659",
+          "b660",
+          "b661"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two different problems on the board. Simplify the following:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$24xy÷12$        (ii) $5ab÷5$",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to go on the board and solve the problems. (Answers: (i) $24xy÷12=\\frac{24}{12}xy=2xy$       (ii) $5ab÷5=\\frac{5}{5}ab=ab$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b662",
+          "b663",
+          "b664",
+          "b665",
+          "b666",
+          "b667",
+          "b668"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board: (i) $14xy÷7$     (ii) $2ab÷-2$     (iii) $-100z÷25$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check on pupils’ work. For example, maybe they did not apply the rules for dividing negative numbers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call 3 pupils to stand and give their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (i) $14xy÷7=2xy$ (ii) $2ab÷-2=-ab$ (iii) $-100z÷25=-4z$)"
+          }
+        ],
+        "source": [
+          "b669",
+          "b670",
+          "b671",
+          "b672",
+          "b673",
+          "b674"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a question on the board: $12a÷2+4a$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work the problem in your exercise books. Remember to apply BODMAS. Do division before addition.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils work before they exit. (Answer: $12a÷2+4a=6a+4a=10a$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Inform pupils that the topic for the next lesson is factorisation. We will use the division we learned today to factorise expressions.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b675",
+          "b676",
+          "b677",
+          "b678",
+          "b679",
+          "b680"
+        ]
+      }
+    ]
+  }
+}

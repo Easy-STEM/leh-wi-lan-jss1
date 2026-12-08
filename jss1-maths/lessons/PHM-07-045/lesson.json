@@ -1,0 +1,729 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-045",
+  "code": "PHM-07-045",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 45,
+  "title": "Story Problems with Percentages",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-045.png",
+    "alt": "A 500 litre water tank: 150 litres used at the top and 350 litres left, which is 70% left."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems with percentages."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Percentage story problems",
+        "source": [
+          "b1775"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will practise what you have learned in the previous lessons on percentages. You will apply these skills to story problems."
+          },
+          {
+            "kind": "text",
+            "text": "The story problems in this lesson are similar to the story problems on the BECE exam."
+          },
+          {
+            "kind": "tip",
+            "text": "Review the information in Lessons 39 to 43 if needed."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1777",
+          "b1778",
+          "b1779",
+          "b1780",
+          "b1781",
+          "b1782"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sia gets 85% correct on a test of 40 questions. Calculate the number of questions in the test she got wrong."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Calculate how many questions she got correct:",
+              "$\\frac{85}{100}×40=\\frac{85}{10}×4=\\frac{340}{10}=34$ questions",
+              "Step 2. Calculate how many questions she got wrong:",
+              "If she got 34 questions correct, then she got $40-34=6$ questions wrong"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1783",
+          "b1784",
+          "b1785",
+          "b1786",
+          "b1787",
+          "b1788"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A tank contains 500 litres of water. If 150 litres are used, what percentage is left?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find the number of litres left:",
+              "$500-150=350$ litres",
+              "Step 2. Find the percentage that is left. Calculate 350 as a percentage of 500:",
+              "$\\frac{350}{500}×100\\%=\\frac{350}{5}\\%=70\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1789",
+          "b1790",
+          "b1791",
+          "b1792"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Abu is 12% heavier than Yusuf. If Yusuf weighs 20 kg, what is Abu’s weight?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Use the formula for percentage increase to find Abu’s weight, because he weighs more than Yusuf:",
+            "lines": [
+              "New number $=$ $\\frac{100+percentage increase}{100}×\\frac{the given number}{1}$",
+              "Abu’s weight $=$ $\\frac{100+12}{100}×\\frac{20}{1}$",
+              "Abu’s weight $=$ $\\frac{112}{100}×\\frac{20}{1}$",
+              "Abu’s weight $=$ $\\frac{112}{5}×\\frac{1}{1}$",
+              "Abu’s weight $=$ $22\\frac{2}{5}$ kg or $22.4$ kg"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1793",
+          "b1794",
+          "b1795",
+          "b1796",
+          "b1797",
+          "b1798"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Kwame bought a car for GHc 60,000.00. He sold the same car for GHc 63,000.00. What was the percentage increase in the price?"
+          },
+          {
+            "kind": "tip",
+            "text": "On the BECE exam, you may see currencies that are not Leones. Treat the problem the same as you would treat Leones. Write the correct unit on the answer."
+          },
+          {
+            "kind": "text",
+            "text": "This problem handles Ghanaian cedi, which has the symbol GHc. You may also see dollars (\\$)."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find the change in quantity: $63,000-60,000=3,000$",
+              "Step 2. Use the formula to find the percentage increase:",
+              "Percentage change $=$ $\\frac{change in quantity}{original quantity}×100$",
+              "Percentage change $=$ $\\frac{3,000}{60,000}× 100$",
+              "Percentage change $=$ $\\frac{3,000}{600}$",
+              "Percentage change $=$ $5\\%$ increase"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1800"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Aminata bought a car for Le 10,000,000.00 and sold it a year later for Le 7,500,000.00. What was the percentage decrease in the value of the car?",
+            "mode": "choice",
+            "answerKey": "25%",
+            "choices": [
+              {
+                "text": "25%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity (original – new), express it as a fraction of the original quantity, Le 10,000,000.00, and multiply by 100."
+              },
+              {
+                "text": "75%",
+                "correct": false,
+                "feedback": "Good try. That is the new value as a percentage of the old value. Use the change in quantity on top of the fraction."
+              },
+              {
+                "text": "33.33%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new value. Express the change as a fraction of the original quantity, Le 10,000,000.00."
+              }
+            ],
+            "hint": "The price she paid is the original. Subtract the selling price to find the drop, divide by the original, and multiply by 100.",
+            "solution": [
+              "Percentage decrease means how much smaller a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original value is Le 10,000,000.00. The new value is Le 7,500,000.00.",
+              "Change: $10000000-7500000=2500000$, so Le 2,500,000.00.",
+              "Fraction of the original: $\\frac{2500000}{10000000}=\\frac{25}{100}=\\frac{1}{4}$.",
+              "Multiply by 100: $\\frac{1}{4}\\times100=25$.",
+              "Choosing 75% is wrong: that is the new value as a part of the old value, not the drop.",
+              "The percentage decrease is 25%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1801"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "In a classroom of 50 pupils, 27 are girls. What percentage of the pupils are boys?",
+            "mode": "choice",
+            "answerKey": "46%",
+            "choices": [
+              {
+                "text": "46%",
+                "correct": true,
+                "feedback": "Yes. First subtract to find the number of boys. Then write it as a fraction of 50 and multiply by 100%."
+              },
+              {
+                "text": "54%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage of girls. The question asks about the boys."
+              },
+              {
+                "text": "23%",
+                "correct": false,
+                "feedback": "Good try. 23 is the number of boys, not the percentage. Write it as a fraction of 50, then multiply by 100%."
+              }
+            ],
+            "hint": "Everyone is either a girl or a boy. Find the number of boys first, then write it as a fraction of all the pupils and multiply by 100.",
+            "solution": [
+              "A percentage is a number out of 100. To change a fraction to a percentage, multiply it by 100.",
+              "There are 50 pupils and 27 are girls. The rest are boys.",
+              "Number of boys: $50-27=23$.",
+              "Fraction of boys: $\\frac{23}{50}$.",
+              "Multiply by 100: $\\frac{23}{50}\\times100=\\frac{2300}{50}=46$.",
+              "Choosing 54% is wrong: $\\frac{27}{50}\\times100=54$ is the percentage of girls.",
+              "46% of the pupils are boys."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1802"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Mary is 15% taller than Ama. If Ama is 140 cm tall, what is Mary’s height?",
+            "mode": "choice",
+            "answerKey": "161 cm",
+            "choices": [
+              {
+                "text": "161 cm",
+                "correct": true,
+                "feedback": "Yes. Mary is taller, so use the formula for percentage increase with the given number 140 cm."
+              },
+              {
+                "text": "119 cm",
+                "correct": false,
+                "feedback": "Good try. You used the formula for a decrease. Mary is taller than Ama, so use percentage increase."
+              },
+              {
+                "text": "21 cm",
+                "correct": false,
+                "feedback": "Good try. That is how much taller Mary is. Add it to Ama’s height."
+              }
+            ],
+            "hint": "Mary is taller, so this is an increase on Ama's height. Add the percentage to 100, then find that percentage of 140 cm. Tip: 10% of 140 is 14.",
+            "solution": [
+              "15% taller than Ama means Ama's height plus 15% more. So this is a percentage increase on 140 cm.",
+              "Rule for an increase: new amount $=\\frac{100+\\text{percentage}}{100}\\times\\text{original}$.",
+              "The original is Ama's height, 140 cm, and the percentage is 15%.",
+              "New percentage: $100+15=115$.",
+              "Mary's height: $\\frac{115}{100}\\times140=\\frac{16100}{100}=161$.",
+              "Check: 15% of 140 is $\\frac{15}{100}\\times140=21$, and $140+21=161$.",
+              "Mary is 161 cm tall."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1803"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Mark got 92% of his answers correct on a test of 50 questions. Calculate the number of questions in the test he got wrong.",
+            "mode": "choice",
+            "answerKey": "4 questions",
+            "choices": [
+              {
+                "text": "4 questions",
+                "correct": true,
+                "feedback": "Yes. First calculate how many questions he got correct. Then subtract from 50 to find how many he got wrong."
+              },
+              {
+                "text": "46 questions",
+                "correct": false,
+                "feedback": "Good try. That is the number he got correct. Subtract it from 50 to find how many he got wrong."
+              },
+              {
+                "text": "8 questions",
+                "correct": false,
+                "feedback": "Good try. 8% of the questions were wrong, but the test has 50 questions, not 100. Find 8% of 50."
+              }
+            ],
+            "hint": "Every answer is either correct or wrong, so the two percentages add up to 100. Find the wrong percentage, then find that percentage of the number of questions.",
+            "solution": [
+              "Percent means out of 100. All of the questions together make 100%.",
+              "Correct answers are 92%, so wrong answers are $100-92=8$, which is 8%.",
+              "The test has 50 questions. To find 8% of 50, multiply: $\\frac{8}{100}\\times50$.",
+              "$\\frac{8}{100}\\times50=\\frac{400}{100}=4$.",
+              "Check: correct answers are $\\frac{92}{100}\\times50=46$, and $50-46=4$.",
+              "He got 4 questions wrong."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1804",
+          "b1805",
+          "b1806"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A doctor treated 250 patients in a week. A total of 32% of them were children, and the rest were adults."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5a",
+            "prompt": "How many children did the doctor treat?",
+            "mode": "choice",
+            "answerKey": "80 children",
+            "choices": [
+              {
+                "text": "80 children",
+                "correct": true,
+                "feedback": "Yes. Express 32% as a fraction, $\\frac{32}{100}$, and multiply it by 250."
+              },
+              {
+                "text": "32 children",
+                "correct": false,
+                "feedback": "Good try. 32 is the percentage, not the number of children. Find 32% of 250."
+              },
+              {
+                "text": "170 children",
+                "correct": false,
+                "feedback": "Good try. That is the number of adults. Find 32% of 250 for the children."
+              }
+            ],
+            "hint": "To find a percentage of a number, write the percentage as a fraction over 100 and multiply by the number. Tip: 1% of 250 is 2.5.",
+            "solution": [
+              "Percent means out of 100, so 32% is the fraction $\\frac{32}{100}$.",
+              "To find 32% of 250 patients, multiply: $\\frac{32}{100}\\times250$.",
+              "Multiply the top: $32\\times250=8000$.",
+              "Divide by 100: $8000\\div100=80$.",
+              "The doctor treated 80 children."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5b",
+            "prompt": "How many adults did the doctor treat?",
+            "mode": "choice",
+            "answerKey": "170 adults",
+            "choices": [
+              {
+                "text": "170 adults",
+                "correct": true,
+                "feedback": "Yes. The rest were adults, so subtract the number of children from 250."
+              },
+              {
+                "text": "218 adults",
+                "correct": false,
+                "feedback": "Good try. You subtracted 32 from 250. Subtract the number of children, not the percentage."
+              },
+              {
+                "text": "80 adults",
+                "correct": false,
+                "feedback": "Good try. That is the number of children. Subtract it from 250 to find the adults."
+              }
+            ],
+            "hint": "Every patient is either a child or an adult. Use the number of children you found and take it away from the total number of patients.",
+            "solution": [
+              "The patients are children and adults. The rest means everyone who is not a child.",
+              "Number of children: 32% of 250 is $\\frac{32}{100}\\times250=80$.",
+              "Number of adults: $250-80=170$.",
+              "Do not take 32 from 250: 32 is a percentage, not a number of people.",
+              "The doctor treated 170 adults."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-045",
+    "title": "Story Problems with Percentages",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve story problems with percentages."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We have been studying percentage for several lessons now.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What types of percentage problems do we know how to solve?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to respond. Encourage them to look at their notes in their exercise books and describe the types of problems they have solved so far. (Examples: converting decimals and fractions to percentages, finding the percentage of a given quantity, expressing one quantity as a percentage of another, percentage increase and decrease, percentage money problems)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will practise solving story problems. You will need to identify how to solve each one based on what you have already studied.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2151",
+          "b2152",
+          "b2153",
+          "b2154",
+          "b2155"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are 1200 pupils in a school, and 20% of them are enrolled in JSS 1. How many of the pupils are enrolled in JSS 1?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The college fee of Le500,000 per term was increased by 20%. How much was the fee after the increase?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at each problem and describe the process to solve it. Discuss each one as a class. For example:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In question (a) we need to find the percentage of a number, so we multiply the number (1200) by the percentage written as a fraction ($\\frac{20}{100}$).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Question (b) is a percentage increase problem, so we need to use the formula to find the fee pupils pay after the increase.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve question (a) in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the solution on the board and explain. Ask all other pupils to check their own answers. (Answer: $1200×\\frac{20}{100}=240$ pupils)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 240 of the pupils in the school are enrolled in JSS 1.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve question (b) in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the solution on the board and explain. Ask all other pupils to check their own answers. (Answer:$\\frac{120}{100}×\\frac{500,000}{1}=Le600,000$).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The college fee is Le600,000 after the increase.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2156",
+          "b2157",
+          "b2158",
+          "b2159",
+          "b2160",
+          "b2161",
+          "b2162",
+          "b2163",
+          "b2164",
+          "b2165",
+          "b2166",
+          "b2167",
+          "b2168"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "25 pupils took a test in mathematics, and 23 of them passed. What percentage failed the test?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to observe, check, and guide the pupils where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to share their answer on the board and explain. Other pupils should check their own answers. (Answer: If 23 pupils passed the test, then 2 pupils failed ($25-23=2$). The percentage that failed is $\\frac{2}{25}×\\frac{100}{1}=\\frac{200}{25}=8\\%)$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 8% of pupils failed the test.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2169",
+          "b2170",
+          "b2171",
+          "b2172",
+          "b2173",
+          "b2174",
+          "b2175"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abass gets 80% correct in a test of 20 questions. Calculate the number of questions in the test he got wrong.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A man bought a car for Le8,000,000 and sold it a year later at Le6,000,000. What was the percentage decrease in the value of the car?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the questions independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to review their answers with a neighbour if they finish.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two pupils to write their answers on the board and explain.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If Abass got 80% correct, then he got 20% wrong ($100\\%-80\\%=20\\%$). The number of questions he got wrong is $\\frac{20}{100}×\\frac{20}{1}=\\frac{400}{100}=4$ questions.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the amount of the decrease: $8,000,000-6,000,000=Le2,000,000$. Divide the amount decrease by the original quantity and multiply by 100: $\\frac{2,000,000}{8,000,000}×\\frac{100}{1}=\\frac{200}{8}=25\\%$.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Abass got 4 questions wrong on the test. The value of the car decreased by 25%.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2176",
+          "b2177",
+          "b2178",
+          "b2179",
+          "b2180",
+          "b2181",
+          "b2182",
+          "b2183",
+          "b2184",
+          "b2185",
+          "b2186"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: You have now seen many ways that percentages can help us in our everyday lives.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are some times when it is useful to understand percentages?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answers: to run a successful business, to understand tax, to calculate interest at a bank, to calculate profit or loss, to compare amounts of different things in the community)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t1/image19.png]"
+          }
+        ],
+        "source": [
+          "b2187",
+          "b2188",
+          "b2189",
+          "b2190",
+          "b2191"
+        ]
+      }
+    ]
+  }
+}

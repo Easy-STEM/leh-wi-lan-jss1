@@ -1,0 +1,1016 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-030",
+  "code": "PHL-07-030",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 30,
+  "title": "Simple Present Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-030.png",
+    "alt": "Two sentences, I sing and He sings, with the added s marked +s for he, she and it."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define simple present tense.",
+      "2. Construct sentences in the simple present tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Things that happen regularly",
+        "source": [
+          "b3",
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **simple present tense** is used to discuss activities or events that happen regularly."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "I **brush** my teeth in the morning.",
+              "I **do not wash** my hair everyday."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Things that are always true",
+        "source": [
+          "b7",
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The simple present tense is also used to describe things which are always true and do not change."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Kenya **is** in East Africa.",
+              "The sun **rises** in the East."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "I, you, we, they",
+        "source": [
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The verb form usually stays the same when using the simple present tense. Examples: I sing. You sing. We sing. They sing."
+          },
+          {
+            "kind": "text",
+            "text": "If it is a negative sentence, use ‘do not’ before the verb. Example: I do not sing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "He, she, it",
+        "source": [
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember to add ‘s’ to the verb when the verb refers to ‘he’ or ‘she’ or ‘it’. Examples: He sings. My mother sings. The bird sings."
+          },
+          {
+            "kind": "text",
+            "text": "If it is a negative sentence, use ‘does not’ before the verb. Example: He does not sing. It doesn’t sing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rules for he/she/it",
+        "source": [
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Not all verbs are regular. Here are some rules for the simple present tense in 3rd person singular (he/she/it)."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Verb",
+                "Example",
+                "Rule",
+                "He/She/It"
+              ],
+              [
+                "Most verbs",
+                "make",
+                "add ‘s’",
+                "makes"
+              ],
+              [
+                "Verbs ending in a vowel + ‘-y’",
+                "play",
+                "add ‘s’",
+                "plays"
+              ],
+              [
+                "Verbs ending in consonant + ‘-y’",
+                "study",
+                "change ‘y’ to ‘i’ and add ‘es’",
+                "studies"
+              ],
+              [
+                "Verbs ending in ‘-ch’, ‘-sh’, ‘-ss’, ‘-x’",
+                "watch/wash/\npass/fix",
+                "add ‘es’",
+                "watches/washes/passes/fixes"
+              ],
+              [
+                "Verbs ending in ‘-o’",
+                "go",
+                "add ‘es’",
+                "goes"
+              ],
+              [
+                "Exceptions",
+                "have\nam/are",
+                "",
+                "has\nis"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blank using the correct form of the verb in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blank using the correct form of the verb in brackets: She __________ (run) home after school every day.",
+            "mode": "choice",
+            "answerKey": "runs",
+            "choices": [
+              {
+                "text": "runs",
+                "correct": true,
+                "feedback": "Yes. ‘Run’ is in the ‘Most verbs’ row of the table: add ‘s’."
+              },
+              {
+                "text": "run",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ we add ‘s’ to the verb."
+              },
+              {
+                "text": "running",
+                "correct": false,
+                "feedback": "Good try. The simple present does not use ‘-ing’. With ‘she’, add ‘s’."
+              }
+            ],
+            "hint": "First ask who does the action. Is it ‘he’, ‘she’ or ‘it’, or is it I, you, we or they? Then use the table.",
+            "solution": [
+              "The simple present tense is used for things that happen regularly.",
+              "The verb usually stays the same with I, you, we and they. Add ‘s’ when the verb refers to ‘he’ or ‘she’ or ‘it’.",
+              "Who does the action here? ‘She’, so we change the verb.",
+              "‘Run’ is in the ‘Most verbs’ row of the table: add ‘s’.",
+              "So the answer is ‘runs’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blank using the correct form of the verb in brackets: I ________(sit) in the front row.",
+            "mode": "choice",
+            "answerKey": "sit",
+            "choices": [
+              {
+                "text": "sit",
+                "correct": true,
+                "feedback": "Yes. With ‘I’ the verb stays the same."
+              },
+              {
+                "text": "sits",
+                "correct": false,
+                "feedback": "Good try. We add ‘s’ only for he, she or it. With ‘I’ the verb stays the same."
+              },
+              {
+                "text": "sat",
+                "correct": false,
+                "feedback": "Good try. ‘Sat’ is the past. The simple present with ‘I’ keeps the verb the same."
+              }
+            ],
+            "hint": "First ask who does the action. Is it ‘he’, ‘she’ or ‘it’, or is it I, you, we or they? Then use the table.",
+            "solution": [
+              "The simple present tense is used for things that happen regularly.",
+              "The verb usually stays the same with I, you, we and they. Add ‘s’ when the verb refers to ‘he’ or ‘she’ or ‘it’.",
+              "Who does the action here? ‘I’, so the verb stays the same.",
+              "With ‘I’ the verb stays the same.",
+              "So the answer is ‘sit’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blank using the correct form of the verb in brackets: They _________(eat) in the cafeteria.",
+            "mode": "choice",
+            "answerKey": "eat",
+            "choices": [
+              {
+                "text": "eat",
+                "correct": true,
+                "feedback": "Yes. With ‘they’ the verb stays the same."
+              },
+              {
+                "text": "eats",
+                "correct": false,
+                "feedback": "Good try. We add ‘s’ only for he, she or it, not for ‘they’."
+              },
+              {
+                "text": "ate",
+                "correct": false,
+                "feedback": "Good try. ‘Ate’ is the past. In the simple present, ‘they’ keeps the verb the same."
+              }
+            ],
+            "hint": "First ask who does the action. Is it ‘he’, ‘she’ or ‘it’, or is it I, you, we or they? Then use the table.",
+            "solution": [
+              "The simple present tense is used for things that happen regularly.",
+              "The verb usually stays the same with I, you, we and they. Add ‘s’ when the verb refers to ‘he’ or ‘she’ or ‘it’.",
+              "Who does the action here? ‘They’, so the verb stays the same.",
+              "With ‘they’ the verb stays the same.",
+              "So the answer is ‘eat’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blank using the correct form of the verb in brackets: Ibrahim ___________(study) alone.",
+            "mode": "choice",
+            "answerKey": "studies",
+            "choices": [
+              {
+                "text": "studies",
+                "correct": true,
+                "feedback": "Yes. ‘Study’ ends in a consonant + ‘-y’: change ‘y’ to ‘i’ and add ‘es’."
+              },
+              {
+                "text": "studys",
+                "correct": false,
+                "feedback": "Good try. ‘Study’ ends in a consonant (d) + ‘y’, so change the ‘y’ before adding the ending."
+              },
+              {
+                "text": "study",
+                "correct": false,
+                "feedback": "Good try. Ibrahim is a ‘he’, so the verb must change."
+              }
+            ],
+            "hint": "First ask who does the action. Is it ‘he’, ‘she’ or ‘it’, or is it I, you, we or they? Then use the table.",
+            "solution": [
+              "The simple present tense is used for things that happen regularly.",
+              "The verb usually stays the same with I, you, we and they. Add ‘s’ when the verb refers to ‘he’ or ‘she’ or ‘it’.",
+              "Who does the action here? ‘Ibrahim’ is a ‘he’, so we change the verb.",
+              "‘Study’ ends in a consonant + ‘-y’: change ‘y’ to ‘i’ and add ‘es’.",
+              "So the answer is ‘studies’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blank using the correct form of the verb in brackets: The ball ____________(roll) when I kick it.",
+            "mode": "choice",
+            "answerKey": "rolls",
+            "choices": [
+              {
+                "text": "rolls",
+                "correct": true,
+                "feedback": "Yes. ‘Roll’ is in the ‘Most verbs’ row of the table: add ‘s’."
+              },
+              {
+                "text": "roll",
+                "correct": false,
+                "feedback": "Good try. The ball is an ‘it’, so we add ‘s’."
+              },
+              {
+                "text": "rolles",
+                "correct": false,
+                "feedback": "Good try. ‘Roll’ does not end in ‘-ch’, ‘-sh’, ‘-ss’, ‘-x’ or ‘-o’, so just add ‘s’."
+              }
+            ],
+            "hint": "First ask who does the action. Is it ‘he’, ‘she’ or ‘it’, or is it I, you, we or they? Then use the table.",
+            "solution": [
+              "The simple present tense is used for things that happen regularly.",
+              "The verb usually stays the same with I, you, we and they. Add ‘s’ when the verb refers to ‘he’ or ‘she’ or ‘it’.",
+              "Who does the action here? ‘The ball’ is an ‘it’, so we change the verb.",
+              "‘Roll’ is in the ‘Most verbs’ row of the table: add ‘s’.",
+              "So the answer is ‘rolls’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the blank using the correct form of the verb in brackets: My father __________(garden) in the afternoon.",
+            "mode": "choice",
+            "answerKey": "gardens",
+            "choices": [
+              {
+                "text": "gardens",
+                "correct": true,
+                "feedback": "Yes. ‘Garden’ is in the ‘Most verbs’ row of the table: add ‘s’."
+              },
+              {
+                "text": "garden",
+                "correct": false,
+                "feedback": "Good try. My father is a ‘he’, so we add ‘s’."
+              },
+              {
+                "text": "gardenes",
+                "correct": false,
+                "feedback": "Good try. ‘Garden’ does not end in ‘-ch’, ‘-sh’, ‘-ss’, ‘-x’ or ‘-o’, so just add ‘s’."
+              }
+            ],
+            "hint": "First ask who does the action. Is it ‘he’, ‘she’ or ‘it’, or is it I, you, we or they? Then use the table.",
+            "solution": [
+              "The simple present tense is used for things that happen regularly.",
+              "The verb usually stays the same with I, you, we and they. Add ‘s’ when the verb refers to ‘he’ or ‘she’ or ‘it’.",
+              "Who does the action here? ‘My father’ is a ‘he’, so we change the verb.",
+              "‘Garden’ is in the ‘Most verbs’ row of the table: add ‘s’.",
+              "So the answer is ‘gardens’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 3)",
+        "source": [
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the sentences in Activity 1 to negative sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Change the sentences in Activity 1 to negative sentences: She runs home after school every day.",
+            "mode": "choice",
+            "answerKey": "She does not run home after school every day.",
+            "choices": [
+              {
+                "text": "She does not run home after school every day.",
+                "correct": true,
+                "feedback": "Yes. Put ‘does not’ before the verb, and the verb goes back to its plain form."
+              },
+              {
+                "text": "She do not run home after school every day.",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ we use ‘does not’, not ‘do not’."
+              },
+              {
+                "text": "She does not runs home after school every day.",
+                "correct": false,
+                "feedback": "Good try. After ‘does not’ the verb has no ‘s’."
+              }
+            ],
+            "hint": "Use ‘do not’ for I, you, we and they, and ‘does not’ for he, she and it. After it, use the plain verb with no ‘s’.",
+            "solution": [
+              "A negative sentence says that something does not happen.",
+              "Use ‘do not’ before the verb with I, you, we and they. Use ‘does not’ (or ‘doesn’t’) with he, she or it.",
+              "Here we need ‘does not’. After ‘does not’ or ‘do not’ the verb has no ‘s’.",
+              "So: She does not run home after school every day."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Change the sentences in Activity 1 to negative sentences: I sit in the front row.",
+            "mode": "choice",
+            "answerKey": "I do not sit in the front row.",
+            "choices": [
+              {
+                "text": "I do not sit in the front row.",
+                "correct": true,
+                "feedback": "Yes. Put ‘do not’ before the verb, and the verb goes back to its plain form."
+              },
+              {
+                "text": "I does not sit in the front row.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘do not’."
+              },
+              {
+                "text": "I do not sits in the front row.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ the verb never takes ‘s’."
+              }
+            ],
+            "hint": "Use ‘do not’ for I, you, we and they, and ‘does not’ for he, she and it. After it, use the plain verb with no ‘s’.",
+            "solution": [
+              "A negative sentence says that something does not happen.",
+              "Use ‘do not’ before the verb with I, you, we and they. Use ‘does not’ (or ‘doesn’t’) with he, she or it.",
+              "Here we need ‘do not’. After ‘does not’ or ‘do not’ the verb has no ‘s’.",
+              "So: I do not sit in the front row."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Change the sentences in Activity 1 to negative sentences: They eat in the cafeteria.",
+            "mode": "choice",
+            "answerKey": "They do not eat in the cafeteria.",
+            "choices": [
+              {
+                "text": "They do not eat in the cafeteria.",
+                "correct": true,
+                "feedback": "Yes. Put ‘do not’ before the verb, and the verb goes back to its plain form."
+              },
+              {
+                "text": "They does not eat in the cafeteria.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ we use ‘do not’."
+              },
+              {
+                "text": "They do not eats in the cafeteria.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ the verb never takes ‘s’."
+              }
+            ],
+            "hint": "Use ‘do not’ for I, you, we and they, and ‘does not’ for he, she and it. After it, use the plain verb with no ‘s’.",
+            "solution": [
+              "A negative sentence says that something does not happen.",
+              "Use ‘do not’ before the verb with I, you, we and they. Use ‘does not’ (or ‘doesn’t’) with he, she or it.",
+              "Here we need ‘do not’. After ‘does not’ or ‘do not’ the verb has no ‘s’.",
+              "So: They do not eat in the cafeteria."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (4 to 6)",
+        "source": [
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Change the sentences in Activity 1 to negative sentences: Ibrahim studies alone.",
+            "mode": "choice",
+            "answerKey": "Ibrahim does not study alone.",
+            "choices": [
+              {
+                "text": "Ibrahim does not study alone.",
+                "correct": true,
+                "feedback": "Yes. Put ‘does not’ before the verb, and the verb goes back to its plain form."
+              },
+              {
+                "text": "Ibrahim does not studies alone.",
+                "correct": false,
+                "feedback": "Good try. After ‘does not’ the verb goes back to its plain form."
+              },
+              {
+                "text": "Ibrahim do not study alone.",
+                "correct": false,
+                "feedback": "Good try. Ibrahim is a ‘he’, so we use ‘does not’."
+              }
+            ],
+            "hint": "Use ‘do not’ for I, you, we and they, and ‘does not’ for he, she and it. After it, use the plain verb with no ‘s’.",
+            "solution": [
+              "A negative sentence says that something does not happen.",
+              "Use ‘do not’ before the verb with I, you, we and they. Use ‘does not’ (or ‘doesn’t’) with he, she or it.",
+              "Here we need ‘does not’. After ‘does not’ or ‘do not’ the verb has no ‘s’.",
+              "So: Ibrahim does not study alone."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Change the sentences in Activity 1 to negative sentences: The ball rolls when I kick it.",
+            "mode": "choice",
+            "answerKey": "The ball does not roll when I kick it.",
+            "choices": [
+              {
+                "text": "The ball does not roll when I kick it.",
+                "correct": true,
+                "feedback": "Yes. Put ‘does not’ before the verb, and the verb goes back to its plain form."
+              },
+              {
+                "text": "The ball does not rolls when I kick it.",
+                "correct": false,
+                "feedback": "Good try. After ‘does not’ the verb has no ‘s’."
+              },
+              {
+                "text": "The ball do not roll when I kick it.",
+                "correct": false,
+                "feedback": "Good try. The ball is an ‘it’, so we use ‘does not’."
+              }
+            ],
+            "hint": "Use ‘do not’ for I, you, we and they, and ‘does not’ for he, she and it. After it, use the plain verb with no ‘s’.",
+            "solution": [
+              "A negative sentence says that something does not happen.",
+              "Use ‘do not’ before the verb with I, you, we and they. Use ‘does not’ (or ‘doesn’t’) with he, she or it.",
+              "Here we need ‘does not’. After ‘does not’ or ‘do not’ the verb has no ‘s’.",
+              "So: The ball does not roll when I kick it."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Change the sentences in Activity 1 to negative sentences: My father gardens in the afternoon.",
+            "mode": "choice",
+            "answerKey": "My father doesn’t garden in the afternoon.",
+            "choices": [
+              {
+                "text": "My father doesn’t garden in the afternoon.",
+                "correct": true,
+                "feedback": "Yes. Put ‘doesn’t’ before the verb, and the verb goes back to its plain form."
+              },
+              {
+                "text": "My father doesn’t gardens in the afternoon.",
+                "correct": false,
+                "feedback": "Good try. After ‘doesn’t’ the verb has no ‘s’."
+              },
+              {
+                "text": "My father don’t garden in the afternoon.",
+                "correct": false,
+                "feedback": "Good try. My father is a ‘he’, so we use ‘doesn’t’ (does not)."
+              }
+            ],
+            "hint": "Use ‘do not’ for I, you, we and they, and ‘does not’ for he, she and it. After it, use the plain verb with no ‘s’.",
+            "solution": [
+              "A negative sentence says that something does not happen.",
+              "Use ‘do not’ before the verb with I, you, we and they. Use ‘does not’ (or ‘doesn’t’) with he, she or it.",
+              "Here we need ‘doesn’t’. After ‘does not’ or ‘do not’ the verb has no ‘s’.",
+              "So: My father doesn’t garden in the afternoon."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write sentences for the verbs below using the simple present tense for he/she/it. Write three positive and three negative sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write sentences for the verbs below using the simple present tense for he/she/it. Write a positive sentence: study",
+            "mode": "self-check",
+            "answerKey": "My brother studies every day.",
+            "hint": "Choose ‘he’, ‘she’, ‘it’ or a person’s name. For a positive sentence, use the table to change the verb. For a negative one, use ‘does not’ and the plain verb.",
+            "solution": [
+              "With he, she or it the verb changes: most verbs add ‘s’, and the table shows the other rules.",
+              "A negative sentence uses ‘does not’ before the plain verb.",
+              "‘Study’ ends in a consonant + ‘-y’: change ‘y’ to ‘i’ and add ‘es’.",
+              "Your sentence will be different. Example (positive): My brother studies every day."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write sentences for the verbs below using the simple present tense for he/she/it. Write a negative sentence: wash",
+            "mode": "self-check",
+            "answerKey": "Suzan does not have to wash the dishes.",
+            "hint": "Choose ‘he’, ‘she’, ‘it’ or a person’s name. For a positive sentence, use the table to change the verb. For a negative one, use ‘does not’ and the plain verb.",
+            "solution": [
+              "With he, she or it the verb changes: most verbs add ‘s’, and the table shows the other rules.",
+              "A negative sentence uses ‘does not’ before the plain verb.",
+              "For a negative sentence: ‘does not’ + the plain verb. In the example below, the plain verb after ‘does not’ is ‘have’, and ‘to wash’ comes after it. (Positive: ‘wash’ ends in ‘-sh’, so add ‘es’.)",
+              "Your sentence will be different. Example (negative): Suzan does not have to wash the dishes."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write sentences for the verbs below using the simple present tense for he/she/it. Write a positive sentence: go",
+            "mode": "self-check",
+            "answerKey": "The car goes fast.",
+            "hint": "Choose ‘he’, ‘she’, ‘it’ or a person’s name. For a positive sentence, use the table to change the verb. For a negative one, use ‘does not’ and the plain verb.",
+            "solution": [
+              "With he, she or it the verb changes: most verbs add ‘s’, and the table shows the other rules.",
+              "A negative sentence uses ‘does not’ before the plain verb.",
+              "‘Go’ ends in ‘-o’: add ‘es’.",
+              "Your sentence will be different. Example (positive): The car goes fast."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Write sentences for the verbs below using the simple present tense for he/she/it. Write a positive sentence: have",
+            "mode": "self-check",
+            "answerKey": "My father has to go to work early every day.",
+            "hint": "Choose ‘he’, ‘she’, ‘it’ or a person’s name. For a positive sentence, use the table to change the verb. For a negative one, use ‘does not’ and the plain verb.",
+            "solution": [
+              "With he, she or it the verb changes: most verbs add ‘s’, and the table shows the other rules.",
+              "A negative sentence uses ‘does not’ before the plain verb.",
+              "‘Have’ is an exception: with he, she or it it becomes ‘has’.",
+              "Your sentence will be different. Example (positive): My father has to go to work early every day."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Write sentences for the verbs below using the simple present tense for he/she/it. Write a negative sentence: stay",
+            "mode": "self-check",
+            "answerKey": "Yvette does not stay in Bo.",
+            "hint": "Choose ‘he’, ‘she’, ‘it’ or a person’s name. For a positive sentence, use the table to change the verb. For a negative one, use ‘does not’ and the plain verb.",
+            "solution": [
+              "With he, she or it the verb changes: most verbs add ‘s’, and the table shows the other rules.",
+              "A negative sentence uses ‘does not’ before the plain verb.",
+              "For a negative sentence: ‘does not’ + the plain verb ‘stay’. (Positive: ‘stay’ ends in a vowel + ‘-y’, so add ‘s’.)",
+              "Your sentence will be different. Example (negative): Yvette does not stay in Bo."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q6",
+            "prompt": "Write sentences for the verbs below using the simple present tense for he/she/it. Write a negative sentence: read",
+            "mode": "self-check",
+            "answerKey": "He does not read yet.",
+            "hint": "Choose ‘he’, ‘she’, ‘it’ or a person’s name. For a positive sentence, use the table to change the verb. For a negative one, use ‘does not’ and the plain verb.",
+            "solution": [
+              "With he, she or it the verb changes: most verbs add ‘s’, and the table shows the other rules.",
+              "A negative sentence uses ‘does not’ before the plain verb.",
+              "For a negative sentence: ‘does not’ + the plain verb ‘read’. (Positive: most verbs add ‘s’.)",
+              "Your sentence will be different. Example (negative): He does not read yet."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-030 table: ‘change ‘y’ to ‘I’ and add ‘es’’ should be a small ‘i’ (study → studies). Corrected in Sensebod.",
+      "PHL-07-030 overview: ‘The verb tense usually stays the same’ should be ‘The verb form usually stays the same’ (the tense is simple present either way; it is the verb’s form that does not change). Corrected in Sensebod.",
+      "PHL-07-030 table: the Exceptions row (‘have / am/are’ → ‘has / is’) is laid out on two lines in one cell but is right. Kept as in the Word file.",
+      "PHL-07-030 Activity 3 Q2: the key’s example ‘Suzan does not have to wash the dishes’ puts ‘does not’ before ‘have’, not ‘wash’; a plain negative with ‘wash’ should be like ‘Suzan does not wash the dishes’. Kept as in the answer key; the worked solution explains it.",
+      "PHL-07-030 Activity 3: the handbook asks for ‘three positive and three negative sentences’ for the six verbs; the key gives positive examples for study, go, have and negative ones for wash, stay, read, so each item’s prompt says which kind to write.",
+      "PHL-07-030 overview: ‘I do not wash my hair everyday’ should be ‘every day’ (two words). Kept as in the Word file.",
+      "PHL-07-030 Activity 2 has no items of its own; each question gives the Activity 1 sentence (filled in with the key’s answer) to change.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-030",
+    "title": "Simple Present Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define simple present tense.",
+      "2. Construct sentences in the simple present tense."
+    ],
+    "teachingAids": "Present Tense table at the end of the lesson plan",
+    "preparation": "Write the Present Tense table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Before I come to school, I …",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I know many of you are very busy. Tell me something you do before you come to school. Do not repeat what somebody has already said.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write pupils’ answers on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Things we usually do are talked about in the simple present tense. Today we are going to learn more about the simple present tense.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1227",
+          "b1228",
+          "b1229",
+          "b1230",
+          "b1231"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: I drink tea before I come to school. I do not drink coffee. Underline the verbs drink and do not drink. Ask: What tense is this? (Answer: simple present) Ask: When do we use it? (Answer: to discuss activities or events which happen regularly)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: Sierra Leone is in West Africa. Underline the verb ‘is’. Ask: What tense is this? (Answer: simple present) Say: We also use the simple present to describe things which are always true and do not change.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: We use the simple present to speak about things which happen regularly and to speak about things which are always true. Ask pupils to copy the sentence in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do we use simple present to speak about activities we do every day? (Answer: Yes) Ask: Do we use simple present to speak about something which does not change? (Answer: Yes) Ask: Do we use simple present to speak about something which happened yesterday? (Answer: No)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The simple present tense is quite easy to use. The verb usually stays the same. It does not have any endings. Say: I sing. You sing. We sing. They sing. Say: And if it is negative we use do not before the verb: I do not sing. Point to yourself for ‘I’. Point to the class for ‘you’. Include yourself and the class for ‘we’. Point to a group of pupils for ‘they’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The most common mistake in English is to forget the ‘s’. Ask: When do we add ‘s’ in the simple present? Listen to pupils’ answers. Say: We add ‘s’ to the verb when the verb refers to ‘he’ or ‘she’ or ‘it’. Say: He sings. She sings. It sings. Emphasise the ‘s’ at the end of the verb when you say the word.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (table at the end of the lesson plan). Say: The rules for adding ‘s’ to the verb in the simple present are similar to the rules for adding ‘s’ to nouns to make plurals.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to help you complete the table. Point to the first verb ‘make’ and Say: He/She/It …? Pupils Say: makes. Write ‘makes’ in column 4. Repeat this for all the verbs. (Answers: makes, plays, studies, watches, washes, passes, fixes, goes, has, is)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain to pupils that if we want to make a negative sentence, we do not need to add ‘s’ to the verb. We need to put ‘does not’ or ‘doesn’t’ before the verb.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "As a class, say all of the verbs in the negative. (Answers: does not make, does not play, does not study, does not watch, does not wash, does not pass, does not fix, does not go, does not have, is not)",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1232",
+          "b1233",
+          "b1234",
+          "b1235",
+          "b1236",
+          "b1237",
+          "b1238",
+          "b1239",
+          "b1240",
+          "b1241",
+          "b1242"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table in their exercise books. While they are copying the table, write these sentences on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I _____ (get) up at 6 a.m. every morning.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My mother _____ (go) to the market every Saturday.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We _____ (come) to school on weekdays.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My older sister _____ (study) in the evenings.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask pupils to write the sentences using the verb in brackets ().",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, invite pupils to read their sentences. (Answer: get, goes, come, studies)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1243",
+          "b1244",
+          "b1245",
+          "b1246",
+          "b1247",
+          "b1248",
+          "b1249",
+          "b1250"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and to make the 4 sentences they just wrote negative. When they finish, invite pupils to read their sentences. (Answers: I do not (don’t) get up at 6 a.m. every morning. My mother does not (doesn’t) go the market every Saturday. We do not (don’t) come to school on weekdays. My older sister does not (doesn’t) study in the evenings.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their own sentences using the simple present tense. They can use the verbs in the table or choose their own verbs. They must write three positive and three negative sentences. The sentences should be about things they or their family members or friends usually do during the week. (Example answer: I go to school. The baby does not go to school. We play football. They do not play football.) Move around the room to make sure pupils understand the task and are doing the work.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, have pupils share and compare their sentences in pairs.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1251",
+          "b1252",
+          "b1253",
+          "b1254"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I will say ‘I’ and the verb in the simple present tense. Then I want you to say ‘he’ and the same verb in the simple present tense. Say: I wash. Pupils Say: He washes. Say: I play. Pupils Say: He plays. Say: I like. Pupils Say: He likes.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s do the same using ‘she’. Say: I study. Pupils Say: She studies. Say: I make. Pupils Say: She makes. Say: I fix. Pupils Say: She fixes.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good work! Now we can construct sentences in the simple present tense.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "do",
+            "text": "Rules for Simple Present Tense: 3rd person singular (He/She/It …)"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Verb",
+                "Example",
+                "Rule",
+                "He/She/It"
+              ],
+              [
+                "Most verbs",
+                "make",
+                "add: s",
+                ""
+              ],
+              [
+                "Verbs ending in a vowel + -y",
+                "play",
+                "add: s",
+                ""
+              ],
+              [
+                "Verbs ending in consonant + -y",
+                "study",
+                "change y to i and add: es",
+                ""
+              ],
+              [
+                "Verbs ending in -ch,- sh, -ss,- x",
+                "watch/wash/pass/fix",
+                "add: es",
+                ""
+              ],
+              [
+                "Verbs ending in -o",
+                "go",
+                "add: es",
+                ""
+              ],
+              [
+                "Exceptions",
+                "have\nam/are",
+                "…",
+                ""
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1255",
+          "b1256",
+          "b1257",
+          "b1258",
+          "b1259",
+          "b1260",
+          "b1261"
+        ]
+      }
+    ]
+  }
+}

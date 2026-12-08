@@ -1,0 +1,714 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-133",
+  "code": "PHM-07-133",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 133,
+  "title": "Comparing Graphs and Charts",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-133.png",
+    "alt": "Three small charts side by side: a bar chart, a line graph and a pie chart."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that bar charts and line graphs are used to compare different amounts and pie charts are used to compare parts of the whole.",
+      "2. Create an appropriate chart for a set of data."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Three types of chart",
+        "source": [
+          "b1056",
+          "b1057",
+          "b1058",
+          "b1059"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will practise the previous lessons on bar charts, line graphs, and pie charts."
+          },
+          {
+            "kind": "text",
+            "text": "Remember that these are used to show different types of data. Review their definitions:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "A bar chart is used to compare different amounts.",
+              "A line graph is used to display and compare information that changes over time.",
+              "A pie chart is a type of graph in which a circle is divided into sectors that each represents a proportion of the whole."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Choosing the best chart",
+        "source": [
+          "b1060"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will be given data in a table."
+          },
+          {
+            "kind": "text",
+            "text": "You will decide which type of graph or chart is the best for representing the data."
+          },
+          {
+            "kind": "tip",
+            "text": "Use the definition of each type of chart above to help you decide."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Drawing pie charts",
+        "source": [
+          "b1061"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You have not learned how to exactly draw a pie chart. Do your best to draw pie charts with the sectors in the correct sizes."
+          },
+          {
+            "kind": "text",
+            "text": "For example, a sector of 60% would be twice as large as a sector with 30%."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1063",
+          "b1064",
+          "b1065",
+          "b1066"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below shows the humidity level recorded in Freetown for 7 days. Construct a graph which best demonstrates the humidity level for each day."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "HUMIDITY LEVELS IN FREETOWN"
+              ],
+              [
+                "Day",
+                "Humidity Level (%)"
+              ],
+              [
+                "1",
+                "51"
+              ],
+              [
+                "2",
+                "59"
+              ],
+              [
+                "3",
+                "65"
+              ],
+              [
+                "4",
+                "68"
+              ],
+              [
+                "5",
+                "70"
+              ],
+              [
+                "6",
+                "67"
+              ],
+              [
+                "7",
+                "72"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Humidity tells us the amount of water vapour, or moisture, in the air.",
+              "We want to compare different values, and we can see that the data is changing over time.",
+              "A line graph would be the best choice for displaying this data."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-133-humidity-freetown.png",
+            "alt": "Line graph titled Humidity Levels in Freetown: days 1 to 7, humidity 51, 59, 65, 68, 70, 67 and 72 per cent"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1067",
+          "b1068",
+          "b1069",
+          "b1070",
+          "b1071"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Martin took a survey of his classmates to understand what field they want to work in when they finish school. He found that 25% want to work in education, 20% chose health, 30% chose agriculture, 15% chose law, and the rest chose other fields. Display this information in a chart or graph."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "We are dealing with percentages as parts of a whole.",
+              "We will use a pie chart to represent all of Martin’s survey participants.",
+              "There will be 5 sectors: education, health, agriculture, law and other.",
+              "Find the size of ‘other’ by subtracting the known percentages from 100%:",
+              "$100-25-20-30-15=10\\%$",
+              "Draw the sectors of your circle according to the size of the percentage. You will estimate the size, but make sure it looks accurate.",
+              "Agriculture is the largest sector, and ‘other’ is the smallest."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-133-career-choices.png",
+            "alt": "Pie chart titled Career Choices: education 25%, health 20%, agriculture 30%, law 15%, other 10%"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1072",
+          "b1073",
+          "b1074",
+          "b1075"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Dr. Bangura wants to create a chart or graph to show the patients admitted to the hospital this week. This week there were 9 men, 8 women, 11 boys and 12 girls admitted to the hospital. Display this information for her."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Dr. Bangura wants to compare different amounts. A bar chart is the best option.",
+              "A pie chart could also be used to show parts of the whole. We would need to calculate percentages for each type of patient.",
+              "The bar chart is shown below:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image55.png",
+            "alt": "Bar chart of patients admitted: men 9, women 8, boys 11, girls 12"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1077"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "David kept track of his spending this month. He found that he spent 20% on transportation, 30% on food, 35% on rent, and the rest on entertainment. Draw a graph or chart to show David’s spending.",
+            "mode": "self-check",
+            "answerKey": "Pie chart:",
+            "hint": "The numbers are parts of a whole that add up to 100%. Find the missing part by taking the given percentages away from 100%. Think about which chart shows parts of a whole.",
+            "solution": [
+              "A pie chart is a circle cut into sectors. It shows parts of a whole. The whole circle is 100%.",
+              "David's data is percentages of all his spending, so a pie chart is the best choice.",
+              "Find the part for entertainment by taking the others from 100%: $100-20-30-35=15$, so entertainment is 15%.",
+              "Check that the parts add to the whole: $20+30+35+15=100$.",
+              "Draw a circle. Rent (35%) is the biggest sector, a bit more than one third. Food (30%) is a little smaller.",
+              "Transportation (20%) is one fifth of the circle. Entertainment (15%) is the smallest sector.",
+              "Label each sector with its name and percentage, and give the chart a title such as “David's Spending”.",
+              "The answer is a pie chart with 4 sectors: rent 35%, food 30%, transportation 20% and entertainment 15%. Compare your drawing with the answer picture."
+            ],
+            "answerPictures": [
+              "answers-t3/phm07-133-davids-spending.png"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1078",
+          "b1079"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Pupil Population"
+              ],
+              [
+                "Class",
+                "Number of Pupils"
+              ],
+              [
+                "JSS 1",
+                "35"
+              ],
+              [
+                "JSS 2",
+                "40"
+              ],
+              [
+                "JSS 3",
+                "38"
+              ],
+              [
+                "SSS 1",
+                "34"
+              ],
+              [
+                "SSS 2",
+                "30"
+              ],
+              [
+                "SSS 3",
+                "28"
+              ],
+              [
+                "SSS 4",
+                "25"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The principal of a secondary school collected the data in the table below. Help him display his data in a graph or chart.",
+            "mode": "self-check",
+            "answerKey": "Bar chart: [img:answers-t3/image29.png]",
+            "answerPictures": [
+              "answers-t3/image29.png"
+            ],
+            "hint": "Ask yourself: is this data changing over time, or is it different amounts to compare? Choose your chart from that. Pick a scale that counts in 5s.",
+            "solution": [
+              "A bar chart is used to compare different amounts. Each bar's height shows one amount.",
+              "The table gives the number of pupils in each class. These are different amounts to compare, so a bar chart is best.",
+              "Draw the x-axis across the bottom. Write the 7 classes along it: JSS 1, JSS 2, JSS 3, SSS 1, SSS 2, SSS 3 and SSS 4.",
+              "Draw the y-axis up the side for the number of pupils. The biggest number is 40, so count up in 5s from 0 to 40.",
+              "Draw each bar to its height: JSS 1 35, JSS 2 40, JSS 3 38, SSS 1 34, SSS 2 30, SSS 3 28, SSS 4 25.",
+              "Make all bars the same width, leave equal gaps, and add a title such as “Pupil Population”.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1080",
+          "b1081"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Date",
+                "8 May",
+                "9 May",
+                "10 May",
+                "11 May",
+                "12 May",
+                "13 May"
+              ],
+              [
+                "Temperature (C)",
+                "30",
+                "31",
+                "33",
+                "29",
+                "30",
+                "35"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Hawa is interested in studying the weather. She measured the temperature in her village for 6 days and recorded it in the table below. Help her display her data in a graph or chart.",
+            "mode": "self-check",
+            "answerKey": "Line graph:",
+            "hint": "The temperature is measured day after day. Which chart shows how something changes over time? Mark each day's point, then join the points.",
+            "solution": [
+              "A line graph is used to show information that changes over time.",
+              "Hawa measured the temperature on 6 days in a row. The data changes over time, so a line graph is best.",
+              "Draw the x-axis across the bottom. Write the dates along it: 8 May to 13 May.",
+              "Draw the y-axis up the side for temperature (C). The values go from 29 to 35, so a scale from 28 to 36, counting by 1s, works well.",
+              "Mark a point above each date: 8 May 30, 9 May 31, 10 May 33, 11 May 29, 12 May 30, 13 May 35.",
+              "Join the points in order with straight lines, and add a title such as “Temperature in Hawa's Village”.",
+              "The answer is a line graph of the temperature for the 6 days. Compare your drawing with the answer picture."
+            ],
+            "answerPictures": [
+              "answers-t3/phm07-133-hawas-village-temperature.png"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-133: the Example 1 line graph and Example 2 pie chart (Word charts missing from the source) are redrawn from page-080 as redraws/pupil-t3/phm07-133-*.svg; the answer charts for Practice 1 and 3 (missing from the answer key) are drawn from the question data as redraws/answers-t3/phm07-133-*.svg.",
+      "PHM-07-133 Practice 2: the answer key answer is a picture, so answerKey is copied as \"Bar chart:\" followed by [img:answers-t3/image29.png]. The app must show that picture when the answer is revealed."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-133",
+    "title": "Comparing Graphs and Charts",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupil will be able to:",
+      "1. Identify that bar charts and line graphs are used to compare different amounts and pie charts are used to compare parts of the whole.",
+      "2. Create an appropriate chart for a set of data."
+    ],
+    "teachingAids": "1. Table\n2. Questions",
+    "preparation": "1. Draw the tables, in the Introduction to the New Material and Guided Practice, on the board.\n2. Write the questions, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review charts and graphs:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a bar chart?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: A chart with rectangular bars of equal width that interpret statistical information)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When do we use a bar chart? (Answer: when trying to compare different amounts)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a line graphs?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer:  they are used to display data or information that changes continuously over time)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a pie chart? (Answer: A pie chart is a type of graph in which a circle is divided into sectors that each represents a proportion of the whole).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When do we use a pie chart? (Answer: A pie chart is used to compare parts of the whole).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn how to create an appropriate chart for a set of data.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1445",
+          "b1446",
+          "b1447",
+          "b1448",
+          "b1449",
+          "b1450",
+          "b1451",
+          "b1452",
+          "b1453",
+          "b1454"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Bar chart and line graph are used to compare different amounts.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Pie charts are used when you are trying to compare a whole. They do not show changes over time.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the question on the board: The table below shows the humidity level recorded in Freetown for 7 days. Construct a graph which best demonstrates the humidity level for each day.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is humidity?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to come out with their ideas. (Example: it tells us the amount of water vapour, or moisture, in the air)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the appropriate graph for this data?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to come out with their ideas. (Example: Bar chart, Pie chart and line graph).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The table does not indicate any parts in relation to a whole, so a circle graph is not the right choice.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We want to compare different values, and we can see that the data is changing over time. A line graph would be the best choice for displaying this data.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Together with pupils, draw the line graph on the board as shown below.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1455",
+          "b1456",
+          "b1457",
+          "b1458",
+          "b1459",
+          "b1460",
+          "b1461",
+          "b1462",
+          "b1463",
+          "b1464",
+          "b1465"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at this table on the board →",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This table shows subjects enrolled in by pupils in a class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or with a partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Draw the graph or chart that best shows the number of pupils enrolled in each subject.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check for understanding and clear misconceptions. If they have difficulty deciding which graph or chart to use, guide them to use a bar chart. Encourage them to count by 5’s on the y-axis.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the empty graph on the board, and ask different pairs to come draw the 5 bars.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1466",
+          "b1467",
+          "b1468",
+          "b1469",
+          "b1470",
+          "b1471",
+          "b1472"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a question on the board: The table below shows the scores of 20 pupils in a Mathematics test marked over 50. Draw the graph or chart which best shows the marks scored by pupils.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Scores",
+                "25",
+                "30",
+                "35",
+                "40",
+                "45",
+                "50"
+              ],
+              [
+                "No of pupils",
+                "2",
+                "1",
+                "3",
+                "5",
+                "7",
+                "2"
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check for understanding. For example, make sure pupils understand that bar chart is the best way to represent the data.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to a neighbour and compare answers for a minute",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and present their answer. Do corrections where necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1473",
+          "b1474",
+          "b1475",
+          "b1476",
+          "b1477",
+          "b1478",
+          "b1479"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions about the graph drawn in independent practice. Ask pupils to look at the bar chart and give the answers:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which score was achieved by the most pupils? (Answer: 45)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many pupils scored 35? (Answer: 3)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Did more pupils score 40 or 45? (Answer: 45)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many more pupils scored 45 than 35? (Answer: 4)",
+            "label": "d.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1480",
+          "b1481",
+          "b1482",
+          "b1483",
+          "b1484",
+          "b1485"
+        ]
+      }
+    ]
+  }
+}

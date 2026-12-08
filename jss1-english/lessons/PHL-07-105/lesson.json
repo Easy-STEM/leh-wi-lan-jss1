@@ -1,0 +1,778 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-105",
+  "code": "PHL-07-105",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 105,
+  "title": "Prepositions",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-105.png",
+    "alt": "A day timeline from sunrise to night with the phrases up early and slept at 11, showing an adverb and a preposition of time."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify adverbs and prepositions of time in a text.",
+      "2. Use prepositions and adverbs of time to describe everyday actions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Prepositions of time",
+        "source": [
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Prepositions of time** are used when you talk about time. Today you will learn more about prepositions and adverbs to talk about time."
+          },
+          {
+            "kind": "text",
+            "text": "The three most common prepositions of time are: in, at, on."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "We pray **on** Fridays.",
+              "He does his chores **in** the morning.",
+              "I study **at** night."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What they show",
+        "source": [
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use prepositions of time to show the relationship between things."
+          },
+          {
+            "kind": "text",
+            "text": "For example, ‘I slept at 11 o’clock.’ ‘At’ shows the connection between slept and the time."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Adverbs of time",
+        "source": [
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use adverbs to describe an action. **Adverbs of time** tell you when an action happened. They also describe for how long and how often."
+          },
+          {
+            "kind": "text",
+            "text": "For example, ‘I got up early.’ Early describes when I got up."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of adverbs of time",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, these adverbs are used to talk about time: early, before, after, late, still."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "I got up **early** and ate **before** I went to school.",
+              "I brush my teeth **after** I have breakfast.",
+              "Sometimes I arrive **late** to school.",
+              "He **still** works at the bank."
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "tip",
+            "text": "Note: in these sentences ‘before’ and ‘after’ come in front of a time or an action (‘before I went to school’, ‘after I have breakfast’). Strictly, they are then conjunctions or prepositions of time, not adverbs. They still tell you when, so in the activities below count them as time words."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 3)",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the adverbs of time in the following sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the adverbs of time in the following sentences. I had to stop by the store before I went home.",
+            "mode": "choice",
+            "answerKey": "before",
+            "choices": [
+              {
+                "text": "before",
+                "correct": true,
+                "feedback": "Yes. ‘Before’ tells us when I stopped by the store: earlier than going home."
+              },
+              {
+                "text": "store",
+                "correct": false,
+                "feedback": "Good try. ‘Store’ names a place: it is a noun. Look for the word that tells when."
+              },
+              {
+                "text": "home",
+                "correct": false,
+                "feedback": "Good try. ‘Home’ tells where, not when."
+              }
+            ],
+            "hint": "Two things happen: stopping by the store and going home. Find the word that tells when the first one happened.",
+            "solution": [
+              "Adverbs of time tell you when an action happened. The lesson’s examples are: early, before, after, late, still.",
+              "‘Before’ tells us when I stopped by the store: earlier than going home.",
+              "Here ‘before’ joins ‘I went home’ to the action, so strictly it is a conjunction of time. The lesson counts it with the adverbs of time.",
+              "So the answer is: before."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the adverbs of time in the following sentences. I want to leave for school early so that I will not be late.",
+            "mode": "choice",
+            "answerKey": "early, late",
+            "choices": [
+              {
+                "text": "early, late",
+                "correct": true,
+                "feedback": "Yes. ‘Early’ tells us when I want to leave. ‘Late’ is about time too: it is when I do not want to arrive. There are two adverbs of time."
+              },
+              {
+                "text": "early",
+                "correct": false,
+                "feedback": "Good try. ‘Early’ is right, but there is one more word about time at the end of the sentence."
+              },
+              {
+                "text": "leave, school",
+                "correct": false,
+                "feedback": "Good try. ‘Leave’ is the action (a verb) and ‘school’ is a place (a noun). Look for words that tell when."
+              }
+            ],
+            "hint": "There are two words that tell about time here. Check each word against the lesson’s list.",
+            "solution": [
+              "Adverbs of time tell you when an action happened. The lesson’s examples are: early, before, after, late, still.",
+              "‘Early’ tells us when I want to leave.",
+              "‘Late’ is about time too: it is when I do not want to arrive.",
+              "After ‘be’ (‘I am late’, ‘I will not be late’), ‘late’ describes the person, so strictly it is an adjective there; ‘I arrive late’ is the adverb use.",
+              "There are two adverbs of time.",
+              "So the answer is: early, late."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the adverbs of time in the following sentences. After breakfast, I need to quickly do my homework.",
+            "mode": "choice",
+            "answerKey": "after",
+            "choices": [
+              {
+                "text": "after",
+                "correct": true,
+                "feedback": "Yes. ‘After’ tells us when I do my homework: once breakfast is finished. ‘Quickly’ tells how, not when, so it is not an adverb of time."
+              },
+              {
+                "text": "quickly",
+                "correct": false,
+                "feedback": "Good try. ‘Quickly’ tells how I do my homework, not when."
+              },
+              {
+                "text": "breakfast",
+                "correct": false,
+                "feedback": "Good try. ‘Breakfast’ is a meal: it is a noun. Look for the word that tells when."
+              }
+            ],
+            "hint": "One word tells when I do my homework, and one tells how. Which one is about time?",
+            "solution": [
+              "Adverbs of time tell you when an action happened. The lesson’s examples are: early, before, after, late, still.",
+              "‘After’ tells us when I do my homework: once breakfast is finished.",
+              "‘Quickly’ tells how, not when, so it is not an adverb of time.",
+              "Here ‘after’ comes in front of ‘breakfast’, so strictly it is a preposition of time. The lesson counts it with the adverbs of time.",
+              "So the answer is: after."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (4 and 5)",
+        "source": [
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the adverbs of time in the following sentences. Even though I have a lot to do, I still try to make it to practice on time.",
+            "mode": "choice",
+            "answerKey": "still",
+            "choices": [
+              {
+                "text": "still",
+                "correct": true,
+                "feedback": "Yes. Look for a word from the lesson’s list: early, before, after, late, still. ‘Still’ tells us that I keep on trying, even though I am busy: it is about time (for how long)."
+              },
+              {
+                "text": "even",
+                "correct": false,
+                "feedback": "Good try. ‘Even though’ joins two ideas. Look for a word from the lesson’s list."
+              },
+              {
+                "text": "practice",
+                "correct": false,
+                "feedback": "Good try. ‘Practice’ names a thing: it is a noun. Look for a word from the lesson’s list."
+              }
+            ],
+            "hint": "The writer is busy but keeps on trying. Find the word that tells you the trying goes on.",
+            "solution": [
+              "Adverbs of time tell you when an action happened. The lesson’s examples are: early, before, after, late, still.",
+              "Look for a word from the lesson’s list: early, before, after, late, still.",
+              "‘Still’ tells us that I keep on trying, even though I am busy: it is about time (for how long).",
+              "So the answer is: still."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the adverbs of time in the following sentences. Let’s get to the movie early so we can buy popcorn before it starts.",
+            "mode": "choice",
+            "answerKey": "early, before",
+            "choices": [
+              {
+                "text": "early, before",
+                "correct": true,
+                "feedback": "Yes. ‘Early’ tells us when we want to get to the movie. ‘Before’ tells us when we will buy popcorn: earlier than the start. There are two adverbs of time."
+              },
+              {
+                "text": "early",
+                "correct": false,
+                "feedback": "Good try. ‘Early’ is right, but there is another word about time later in the sentence."
+              },
+              {
+                "text": "movie, popcorn",
+                "correct": false,
+                "feedback": "Good try. ‘Movie’ and ‘popcorn’ name things: they are nouns. Look for words that tell when."
+              }
+            ],
+            "hint": "There are two words from the lesson’s list here. Find both.",
+            "solution": [
+              "Adverbs of time tell you when an action happened. The lesson’s examples are: early, before, after, late, still.",
+              "‘Early’ tells us when we want to get to the movie.",
+              "‘Before’ tells us when we will buy popcorn: earlier than the start.",
+              "Here ‘before’ joins ‘it starts’ to the action, so strictly it is a conjunction of time. The lesson counts it with the adverbs of time.",
+              "There are two adverbs of time.",
+              "So the answer is: early, before."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use either a preposition of time or an adverb of time to fill in the blanks below."
+          },
+          {
+            "kind": "text",
+            "text": "Every day I am (1) ________ for school. I try so hard to be on time, but there is always so much to do  (2)_________ the morning! I get up (3)________ 6.00 a.m. and eat breakfast. (4)_______ eating, I quickly wash and get ready. (5)___________ I can leave for school, I must do all my chores. That takes the longest! I wish every day was the weekend. (6)________ the weekend I can finally relax!"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Use either a preposition of time or an adverb of time to fill in the blanks below. Every day I am (1) ________ for school. I try so hard to be on time, but there is always so much to do…",
+            "mode": "choice",
+            "answerKey": "late",
+            "choices": [
+              {
+                "text": "late",
+                "correct": true,
+                "feedback": "Yes. The writer tries hard to be on time but has too much to do, so the writer is usually not on time."
+              },
+              {
+                "text": "early",
+                "correct": false,
+                "feedback": "Good try. The writer tries hard to be on time but has too much to do, so they are not early."
+              },
+              {
+                "text": "still",
+                "correct": false,
+                "feedback": "Good try. ‘I am still for school’ does not make sense. The writer is not on time."
+              }
+            ],
+            "hint": "Read the next sentence: the writer tries hard to be on time but has too much to do. So what usually happens?",
+            "solution": [
+              "Prepositions of time (in, at, on) come before a time. Adverbs of time (early, before, after, late, still) tell when an action happened.",
+              "The next sentence says ‘I try so hard to be on time, but there is always so much to do’.",
+              "So the writer is usually not on time. The time word for this is in the lesson’s list.",
+              "After ‘be’ (‘I am late’, ‘I will not be late’), ‘late’ describes the person, so strictly it is an adjective there; ‘I arrive late’ is the adverb use.",
+              "So the answer is ‘late’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Use either a preposition of time or an adverb of time to fill in the blanks below. …there is always so much to do (2)_________ the morning!",
+            "mode": "choice",
+            "answerKey": "in",
+            "choices": [
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "Yes. ‘The morning’ is a time of day. Times of day take ‘in’ (‘in the morning’)."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates. The morning is a time of day."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Good try. ‘At’ is for clock times. The morning is a time of day."
+              }
+            ],
+            "hint": "‘The morning’ is a time of day. Which preposition of time goes with times of day?",
+            "solution": [
+              "Prepositions of time (in, at, on) come before a time. Adverbs of time (early, before, after, late, still) tell when an action happened.",
+              "‘The morning’ is a time of day.",
+              "Times of day take ‘in’ (‘in the morning’).",
+              "So the answer is ‘in’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Use either a preposition of time or an adverb of time to fill in the blanks below. I get up (3)________ 6.00 a.m. and eat breakfast.",
+            "mode": "choice",
+            "answerKey": "at",
+            "choices": [
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "Yes. 6.00 a.m. is a clock time. Clock times take ‘at’, like ‘I slept at 11 o’clock’."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. ‘In’ is for months, years and times of day. 6.00 a.m. is a clock time."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates. 6.00 a.m. is a clock time."
+              }
+            ],
+            "hint": "6.00 a.m. is a time on the clock. Which preposition of time goes with clock times?",
+            "solution": [
+              "Prepositions of time (in, at, on) come before a time. Adverbs of time (early, before, after, late, still) tell when an action happened.",
+              "6.00 a.m. is a clock time.",
+              "Clock times take ‘at’, like ‘I slept at 11 o’clock’.",
+              "So the answer is ‘at’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Use either a preposition of time or an adverb of time to fill in the blanks below. (4)_______ eating, I quickly wash and get ready.",
+            "mode": "choice",
+            "answerKey": "After",
+            "choices": [
+              {
+                "text": "After",
+                "correct": true,
+                "feedback": "Yes. Eating breakfast comes first, then washing and getting ready."
+              },
+              {
+                "text": "On",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is a preposition for days and dates, not for an action like eating."
+              },
+              {
+                "text": "Still",
+                "correct": false,
+                "feedback": "Good try. ‘Still eating, I quickly wash’ does not fit. Eating comes first, then washing."
+              }
+            ],
+            "hint": "The writer eats breakfast first, in the sentence before. Then comes washing. Which adverb of time tells you what comes later?",
+            "solution": [
+              "Prepositions of time (in, at, on) come before a time. Adverbs of time (early, before, after, late, still) tell when an action happened.",
+              "The sentence before says ‘I get up … and eat breakfast’. So eating comes first.",
+              "Washing and getting ready come once eating is finished. The time word for this is in the lesson’s list (strictly, ‘after’ here is a preposition of time).",
+              "So the answer is ‘After’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Use either a preposition of time or an adverb of time to fill in the blanks below. (5)___________ I can leave for school, I must do all my chores.",
+            "mode": "choice",
+            "answerKey": "Before",
+            "choices": [
+              {
+                "text": "Before",
+                "correct": true,
+                "feedback": "Yes. The chores come first, and then the writer can leave for school."
+              },
+              {
+                "text": "After",
+                "correct": false,
+                "feedback": "Good try. The writer must do the chores first, so leaving comes later, not earlier."
+              },
+              {
+                "text": "Late",
+                "correct": false,
+                "feedback": "Good try. ‘Late I can leave for school’ does not make sense here."
+              }
+            ],
+            "hint": "The chores must be done first, and then the writer can leave. Which adverb of time tells you what comes earlier?",
+            "solution": [
+              "Prepositions of time (in, at, on) come before a time. Adverbs of time (early, before, after, late, still) tell when an action happened.",
+              "‘I must do all my chores’ first, and then I can leave for school.",
+              "So leaving comes later than the chores. The time word for this is in the lesson’s list (strictly, ‘before’ here is a conjunction of time).",
+              "So the answer is ‘Before’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Use either a preposition of time or an adverb of time to fill in the blanks below. I wish every day was the weekend. (6)________ the weekend I can finally relax!",
+            "mode": "self-check",
+            "answerKey": "On",
+            "hint": "‘The weekend’ is Saturday and Sunday. Look at the last lesson’s table: find the row for days of the week, and also look at the exceptions.",
+            "solution": [
+              "Prepositions of time (in, at, on) come before a time. Adverbs of time (early, before, after, late, still) tell when an action happened.",
+              "‘The weekend’ is Saturday and Sunday: days of the week.",
+              "Days of the week take ‘on’, like ‘We pray on Fridays’.",
+              "The last lesson’s table also lists ‘at the weekend’ under Exceptions, so ‘At’ is right too.",
+              "So the answer is ‘On’ or ‘At’."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-105 Activity 2 Q6: the answer key gives only ‘On’, but PHL-07-104’s table lists ‘at the weekend’ as an exception; the key should accept ‘On’ or ‘At’. Corrected in Sensebod.",
+      "PHL-07-105 Adverbs of time: the handbook calls ‘before’ and ‘after’ adverbs of time in ‘ate before I went to school’, ‘after I have breakfast’ and in the keys for Activity 1 Q1, Q3, Q5 and Activity 2 Q4, Q5; this is wrong, because there they join a clause or come in front of a noun, so they are conjunctions or prepositions of time. Keys kept (the words do tell when); a note explaining this was added to the lesson and its solutions in Sensebod.",
+      "PHL-07-105 outcome 1 says ‘Identify adverbs and prepositions of time in a text’, but Activity 1 asks only for adverbs of time. Kept as printed.",
+      "PHL-07-105 Activity 1 Q2 and Activity 2 Q1: the keys call ‘late’ an adverb of time in ‘I will not be late’ and ‘I am late’; after ‘be’, ‘late’ is an adjective, so this is wrong. Keys kept; the solutions now say so in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-105",
+    "title": "Prepositions",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify adverbs and prepositions of time in a text.",
+      "2. Use prepositions and adverbs of time to describe everyday actions."
+    ],
+    "teachingAids": "1. Sentences at the end of the lesson plan\n2. Text at the end of the lesson plan",
+    "preparation": "1. Write the sentences at the end of the lesson plan on the board.\n2. Write the text at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What did we study in our last lesson? (Answer: prepositions of time - in, on, at)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use prepositions of time? (Answer: to talk about time in a sentence)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn more about prepositions and adverbs to talk about time.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2208",
+          "b2209",
+          "b2210",
+          "b2211"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let’s practise using prepositions of time. I am going to read 6 sentences. Listen carefully and tell me which word is missing.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read each of the sentences (found at the end of the lesson plan). Pause at the end of each sentence and ask pupils to tell you which word is missing. (Answers: 1. in, 2. on, 3. at, 4. in, 5. on, 6. in)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to listen to a girl talking about her normal routine at home.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the text on the board (found at the end of the lesson plan). Say: Listen to me as I read the text. Write down the missing words in your exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text slowly, clearly and with expression. Ask pupils to check their answers in pairs.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text again.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers with the whole class (Answers: 1. early, 2. before, 3. after, 4. on, 5. late, 6. still, 7. at)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain the meanings of early, before, after, late and still if pupils do not already know.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Some of these words are prepositions of time and others are adverbs of time. We use prepositions of time to show the relationship between things. For example, ‘I slept at 11 o’clock.’ At shows the connection between slept and the time. We use adverbs to describe an action. For example, ‘I got up early.’ Early describes when I got up.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which of the words are adverbs of time? Which of these words are prepositions of time? (Answer: adverbs of time – early, before, after, late, still; prepositions of time – on, at)",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2212",
+          "b2213",
+          "b2214",
+          "b2215",
+          "b2216",
+          "b2217",
+          "b2218",
+          "b2219",
+          "b2220",
+          "b2221",
+          "b2222"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the text into their exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to circle the adverbs of time and underline the prepositions of time.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "While pupils are working, circle and underline the correct words in the text on the board.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2223",
+          "b2224",
+          "b2225",
+          "b2226"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: before, after, late, early, still, in, on, at.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write a short dialogue between 2 friends about everyday activities using 5 of these words.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to practise their dialogue when they have finished.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2227",
+          "b2228",
+          "b2229",
+          "b2230",
+          "b2231",
+          "b2232"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite pairs of pupils to perform their dialogues in front of the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "My birthday is _____September.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My birthday is _____ September 23rd.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I like to ride my bicycle ____ the weekend.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I was born ____ 2005.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I am going to see my grandma _____ Saturday afternoon.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I play with my friends _____ the holidays.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "I get up ___(1)_____ because I have a lot of things to do in the morning. ____(2)_____ helping my mum get breakfast I have to help my brothers and sisters get dressed. ___(3)____ breakfast I pack my school bag and leave our house. ___(4)____ Fridays I am sometimes ____(5)_____ because I have other jobs to do at home. I ___(6)____ try to get to school on time as I do not like to make our teacher angry! At least ____(7)____ the weekend I can relax."
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image16.png][img:plan-t2/image17.png][img:plan-t2/image18.png][img:plan-t2/image19.png][img:plan-t2/image20.png][img:plan-t2/image21.png]"
+          }
+        ],
+        "source": [
+          "b2233",
+          "b2234",
+          "b2235",
+          "b2236",
+          "b2237",
+          "b2238",
+          "b2239",
+          "b2240",
+          "b2241",
+          "b2242",
+          "b2243",
+          "b2244"
+        ]
+      }
+    ]
+  }
+}

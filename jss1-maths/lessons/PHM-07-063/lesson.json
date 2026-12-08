@@ -1,0 +1,933 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-063",
+  "code": "PHM-07-063",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 63,
+  "title": "Multiplication of Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-063.png",
+    "alt": "A sign table for multiplying integers: same signs give plus and different signs give minus."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to apply rules for multiplying integers to multiply any two positive or negative integers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Rules for multiplying integers",
+        "source": [
+          "b800",
+          "b801"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve multiplication problems without using a number line. Use the rules:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive × Positive = Positive",
+                "$(+)×(+)=+$"
+              ],
+              [
+                "Negative × Negative = Positive",
+                "$(-)×(-)=+$"
+              ],
+              [
+                "Positive × Negative = Negative",
+                "$(+)×(-)=-$"
+              ],
+              [
+                "Negative × Positive = Negative",
+                "$(-)×(+)=-$"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Same or different signs",
+        "source": [
+          "b802"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the two integers have the same sign, their product will carry a positive sign."
+          },
+          {
+            "kind": "text",
+            "text": "If the two integers have different signs, their product will carry a negative sign."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Give the correct sign",
+        "source": [
+          "b803"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply the numbers using normal multiplication facts, and make sure you give the correct sign to the answer."
+          },
+          {
+            "kind": "text",
+            "text": "We can use the same multiplication table when multiplying negative numbers. We just need to make sure we use the correct sign on the product."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Use the multiplication table",
+        "source": [
+          "b804",
+          "b805"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Try to use multiplication facts that you have memorised. If you need help, locate the product using the multiplication table:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image30.png",
+            "alt": "A multiplication table"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b807",
+          "b808",
+          "b809",
+          "b810",
+          "b811",
+          "b812",
+          "b813",
+          "b814",
+          "b815",
+          "b816"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply the following numbers: a. $(-3)×(-7)$, b. $(-10)×(-4)$, c. $(-5)×(-9)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Each problem is multiplication of 2 negative integers.",
+              "Use the rule $(-)×(-)=+$. The answers will all be positive.",
+              "To find the answers, multiply positive numbers using the multiplication table.",
+              "For example, $3×7=21$. This means $(-3)×(-7)=21$.",
+              "a. $(-3)×(-7)=21$",
+              "b. $(-10)×(-4)=40$",
+              "c. $(-5)×(-9)=45$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b817",
+          "b818",
+          "b819",
+          "b820",
+          "b821",
+          "b822",
+          "b823",
+          "b824",
+          "b825",
+          "b826",
+          "b827",
+          "b828"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply the following numbers: a. $(-7)×8$, b. $6×(-3)$, c. $(-10)×9$, d. $4×(-8)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Each problem is multiplication of a positive and negative integer.",
+              "Use the rules $(+)×(-)=-$ and $(-)×(+)=-$. The answers will all be negative.",
+              "To find the answers, multiply positive numbers using the multiplication table. Then, change the answer to a negative number.",
+              "For example, $7×8=56$. This means $(-7)×8=-56$.",
+              "a. $(-7)×8=-56$",
+              "b. $6×(-3)=-18$",
+              "c. $(-10)×9=-90$",
+              "d. $4×(-8)=-32$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b830",
+          "b831"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply the numbers."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Multiply the numbers: $-4×9$",
+            "mode": "choice",
+            "answerKey": "$-36$",
+            "choices": [
+              {
+                "text": "$-36$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the product is negative."
+              },
+              {
+                "text": "$36$",
+                "correct": false,
+                "feedback": "Good try. The two integers have different signs, so the product carries a negative sign."
+              },
+              {
+                "text": "$5$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the numbers without their signs first. Then look: are the two signs the same or different?",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $4×9=36$.",
+              "$-4$ is negative and 9 is positive. The signs are different.",
+              "Different signs give a negative product: $-4×9=-36$.",
+              "The answer is $-36$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b832"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Multiply the numbers: $-3×(-5)$",
+            "mode": "choice",
+            "answerKey": "$15$",
+            "choices": [
+              {
+                "text": "$15$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the product is positive: $(-)×(-)=+$."
+              },
+              {
+                "text": "$-15$",
+                "correct": false,
+                "feedback": "Good try. The two integers have the same sign, so the product carries a positive sign."
+              },
+              {
+                "text": "$-8$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the sizes first. Then remember that two signs that are the same give a positive answer.",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $3×5=15$.",
+              "$-3$ and $-5$ are both negative. The signs are the same.",
+              "Same signs give a positive product: $-3×(-5)=15$.",
+              "The answer is $15$. It is not $-15$: two negatives give a positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b833"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Multiply the numbers: $4×(-7)$",
+            "mode": "choice",
+            "answerKey": "$-28$",
+            "choices": [
+              {
+                "text": "$-28$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the product is negative: $(+)×(-)=-$."
+              },
+              {
+                "text": "$28$",
+                "correct": false,
+                "feedback": "Good try. The two integers have different signs, so the product carries a negative sign."
+              },
+              {
+                "text": "$-3$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the sizes first, using your times tables. Then compare the two signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $4×7=28$.",
+              "4 is positive and $-7$ is negative. The signs are different.",
+              "Different signs give a negative product: $4×(-7)=-28$.",
+              "The answer is $-28$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b834"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Multiply the numbers: $-1×(-1)$",
+            "mode": "choice",
+            "answerKey": "$1$",
+            "choices": [
+              {
+                "text": "$1$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the product is positive: $(-)×(-)=+$."
+              },
+              {
+                "text": "$-1$",
+                "correct": false,
+                "feedback": "Good try. The two integers have the same sign, so the product carries a positive sign."
+              },
+              {
+                "text": "$-2$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the sizes first, as if there were no signs. Then decide the sign: same signs or different signs?",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $1×1=1$.",
+              "$-1$ and $-1$ are both negative. The signs are the same.",
+              "Same signs give a positive product: $-1×(-1)=1$.",
+              "The answer is $1$. It is not $-1$: two negatives give a positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b835"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Multiply the numbers: $-1×9$",
+            "mode": "choice",
+            "answerKey": "$-9$",
+            "choices": [
+              {
+                "text": "$-9$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the product is negative: $(-)×(+)=-$."
+              },
+              {
+                "text": "$9$",
+                "correct": false,
+                "feedback": "Good try. The two integers have different signs, so the product carries a negative sign."
+              },
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiplying by a size of one keeps the other number's size. Then decide the sign from the two signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $1×9=9$.",
+              "$-1$ is negative and 9 is positive. The signs are different.",
+              "Different signs give a negative product: $-1×9=-9$.",
+              "The answer is $-9$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b836"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Multiply the numbers: $-10×0$",
+            "mode": "choice",
+            "answerKey": "$0$",
+            "choices": [
+              {
+                "text": "$0$",
+                "correct": true,
+                "feedback": "Yes. Any number multiplied by 0 gives 0."
+              },
+              {
+                "text": "$-10$",
+                "correct": false,
+                "feedback": "Good try. Multiplying by 0 always gives 0."
+              },
+              {
+                "text": "$10$",
+                "correct": false,
+                "feedback": "Good try. Multiplying by 0 always gives 0, whatever the sign."
+              }
+            ],
+            "hint": "Think of 10 groups with nothing in each group. How much is there in total? A negative sign does not change that.",
+            "solution": [
+              "Rule: any number multiplied by 0 gives 0. It does not matter if the number is positive or negative.",
+              "Here the numbers are $-10$ and 0.",
+              "So $-10×0=0$.",
+              "0 has no sign, so it is neither positive nor negative.",
+              "The answer is $0$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b837"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Multiply the numbers: $4×(-10)$",
+            "mode": "choice",
+            "answerKey": "$-40$",
+            "choices": [
+              {
+                "text": "$-40$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the product is negative: $(+)×(-)=-$."
+              },
+              {
+                "text": "$40$",
+                "correct": false,
+                "feedback": "Good try. The two integers have different signs, so the product carries a negative sign."
+              },
+              {
+                "text": "$-6$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiplying by ten is easy: write a zero after the number. Then decide the sign.",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $4×10=40$.",
+              "4 is positive and $-10$ is negative. The signs are different.",
+              "Different signs give a negative product: $4×(-10)=-40$.",
+              "The answer is $-40$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b838"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Multiply the numbers: $3×(-9)$",
+            "mode": "choice",
+            "answerKey": "$-27$",
+            "choices": [
+              {
+                "text": "$-27$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the product is negative: $(+)×(-)=-$."
+              },
+              {
+                "text": "$27$",
+                "correct": false,
+                "feedback": "Good try. The two integers have different signs, so the product carries a negative sign."
+              },
+              {
+                "text": "$-6$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the sizes first, using the 9 times table. Then compare the two signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $3×9=27$.",
+              "3 is positive and $-9$ is negative. The signs are different.",
+              "Different signs give a negative product: $3×(-9)=-27$.",
+              "The answer is $-27$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b839"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Multiply the numbers: $-6×(-8)$",
+            "mode": "choice",
+            "answerKey": "$48$",
+            "choices": [
+              {
+                "text": "$48$",
+                "correct": true,
+                "feedback": "Yes. The signs are the same, so the product is positive: $(-)×(-)=+$."
+              },
+              {
+                "text": "$-48$",
+                "correct": false,
+                "feedback": "Good try. The two integers have the same sign, so the product carries a positive sign."
+              },
+              {
+                "text": "$-14$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the sizes first. You can use $6×8=6×4×2$ if you need help. Then compare the signs.",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $6×8=48$.",
+              "$-6$ and $-8$ are both negative. The signs are the same.",
+              "Same signs give a positive product: $-6×(-8)=48$.",
+              "The answer is $48$. It is not $-48$: two negatives give a positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 10",
+        "source": [
+          "b840"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Multiply the numbers: $-5×7$",
+            "mode": "choice",
+            "answerKey": "$-35$",
+            "choices": [
+              {
+                "text": "$-35$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so the product is negative: $(-)×(+)=-$."
+              },
+              {
+                "text": "$35$",
+                "correct": false,
+                "feedback": "Good try. The two integers have different signs, so the product carries a negative sign."
+              },
+              {
+                "text": "$2$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply them, then give the correct sign."
+              }
+            ],
+            "hint": "Multiply the sizes first, using the 5 times table. Then decide: same signs or different signs?",
+            "solution": [
+              "Rule: when two integers have the same sign, the product is positive. When they have different signs, the product is negative.",
+              "Multiply the sizes without the signs: $5×7=35$.",
+              "$-5$ is negative and 7 is positive. The signs are different.",
+              "Different signs give a negative product: $-5×7=-35$.",
+              "The answer is $-35$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-063: the source writes the × in the rules table with Symbol-font characters (U+F0B4, U+F0E0) that a phone cannot show; they are written here as the real × and → symbols."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-063",
+    "title": "Multiplication of Integers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to apply rules for multiplying integers to multiply any two positive or negative integers."
+    ],
+    "teachingAids": "1. Number line\n2. Problems",
+    "preparation": "1. Draw the number line, in the Opening, on the board.\n2. Write the problems Introduction to the New Material and Guide Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a multiplication problem on the board: $5×(-2)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem using a number line in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to solve the problem using the number line on the board. (Answer: $5×(-2)=-10$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you will learn to apply rules for multiplying integers to multiply any two positive or negative integers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b886",
+          "b887",
+          "b888",
+          "b889",
+          "b890"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:\npositive × positive = __________  negative × negative = __________",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "positive × negative = __________  negative × positive = __________"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they think the answer to each will be (What is a positive times a positive?). Encourage them to recall what they learnt in the previous lesson.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the correct answers in the spaces on the board:\npositive × positive = positive    negative × negative = positive",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "positive × negative = negative    negative × positive = negative"
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the two integers have the same sign, their product will carry a positive sign. If the two integers have different signs, their product will carry a negative sign.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can use the same multiplication table when multiplying negative numbers. We just need to make sure we use the correct sign on the product.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the following problems on the board:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(+3) $×$ (+8)     (b) (+4) $×$ (-6)    (c) (-9) $×$ (-2)",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve (a) in their exercise books.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to give their answer. (Answer: 24)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why is the answer positive? (Answer: because the two numbers multiplied are positive)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve (b) in their exercise books.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to give their answer. (Answer: -24)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why is the answer negative? (Answer: because one of the factors is negative)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve (c) in their exercise books.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to give their answer. (Answer: 18)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why is the answer positive? (Answer: because the two numbers being multiplied are both negative)",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b891",
+          "b892",
+          "b893",
+          "b894",
+          "b895",
+          "b896",
+          "b897",
+          "b898",
+          "b899",
+          "b900",
+          "b901",
+          "b902",
+          "b903",
+          "b904",
+          "b905",
+          "b906",
+          "b907",
+          "b908",
+          "b909"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 9,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the following problems, applying the rules for multiplying integers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these problems on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(-4) $×$ (+3)     (b) (-100) $×$ (-3)    (c) (+92) $×$ (-3)",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils to apply the usual rules for multiplying two numbers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the room to check for understanding. Check whether they are applying the rules and writing the correct signs on the products.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask three pupils to present their answers on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) -12 (b) 300 (c) -276)"
+          }
+        ],
+        "source": [
+          "b910",
+          "b911",
+          "b912",
+          "b913",
+          "b914",
+          "b915",
+          "b916",
+          "b917"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with a partner. Each pupil will write problems for their partner to solve.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please write down 2 multiplication problems with integers. Let some of the integers be positive and some of them be negative.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: After you write the problems, find the answers and write them on the back of your sheet of paper (or the next page of an exercise book).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: After you have found the answers, exchange your paper (or exercise book) with your partner. Solve the problems written by your partner.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When you are both finished, check your answers with each other.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Example: Pupil A writes: $(-2)×30$ and$(-10)×(-5)$; He/she writes the answers on the back ($-60$ and $50$). He/she then exchanges papers with Pupil B. Pupil B finds the same answers ($-60$ and $50$). They compare answers. Pupil B also writes 2 problems for Pupil A to solve."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pair of pupils to write their problems and answers on the board if there is enough time.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b918",
+          "b919",
+          "b920",
+          "b921",
+          "b922",
+          "b923",
+          "b924",
+          "b925"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review the rules for multiplying integers. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When we multiply two negative integers, what sign will the answer have? (Answer: positive)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When we multiply two positive integers, what sign will the answer have? (Answer: positive)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When we multiply a negative integer by a positive integer, what sign will the answer have? (Answer: negative)",
+            "label": "c.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b926",
+          "b927",
+          "b928",
+          "b929",
+          "b930"
+        ]
+      }
+    ]
+  }
+}

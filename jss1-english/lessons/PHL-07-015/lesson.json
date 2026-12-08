@@ -1,0 +1,795 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-015",
+  "code": "PHL-07-015",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 15,
+  "title": "Nouns: Collective Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-015.png",
+    "alt": "Eight birds inside one ring with an arrow to the collective noun flock: many birds, one flock."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Explain the meaning of collective nouns.",
+      "2. Use collective nouns in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What collect means",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Collect means bringing together lots of the same types of things. Some people collect books. Some people collect music."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Collective nouns",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Collective nouns** name a group of things or a group of people. Collective nouns are a single group with many members."
+          },
+          {
+            "kind": "tip",
+            "text": "Most collective nouns are singular. They do not end in ‘s’."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "A group of football players is a **team**. (There are many players, but only one team.)",
+              "A group of birds is a **flock**. (There are many birds, but only one flock.)",
+              "A group of musicians is a **band**. (There are many musicians, but only one band.)"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the word bank to match the collective noun with the noun."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "crowd",
+                "herd",
+                "library",
+                "flock",
+                "class"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Noun",
+                "Collective Noun"
+              ],
+              [
+                "books",
+                ""
+              ],
+              [
+                "sheep",
+                ""
+              ],
+              [
+                "spectators, people",
+                ""
+              ],
+              [
+                "birds",
+                ""
+              ],
+              [
+                "pupils",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (books)",
+            "prompt": "Use the word bank to match the collective noun with the noun (crowd, herd, library, flock, class): books",
+            "mode": "choice",
+            "answerKey": "library",
+            "choices": [
+              {
+                "text": "library",
+                "correct": true,
+                "feedback": "Yes. A large collection of books kept together is a library."
+              },
+              {
+                "text": "class",
+                "correct": false,
+                "feedback": "Good try. A class is a group of pupils, not books."
+              },
+              {
+                "text": "crowd",
+                "correct": false,
+                "feedback": "Good try. A crowd is a group of people. Books are kept in a different kind of group."
+              }
+            ],
+            "hint": "Where do you find a lot of books kept together?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "A large collection of books kept together is a library.",
+              "So the collective noun for books is ‘library’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (sheep)",
+            "prompt": "Use the word bank to match the collective noun with the noun (crowd, herd, library, flock, class): sheep",
+            "mode": "choice",
+            "answerKey": "herd",
+            "choices": [
+              {
+                "text": "herd",
+                "correct": true,
+                "feedback": "Yes. A group of sheep can be called a herd. It is also often called a flock, but in this word bank ‘flock’ goes with the birds."
+              },
+              {
+                "text": "class",
+                "correct": false,
+                "feedback": "Good try. A class is a group of pupils, not animals."
+              },
+              {
+                "text": "crowd",
+                "correct": false,
+                "feedback": "Good try. A crowd is a group of people, not animals."
+              }
+            ],
+            "hint": "Think of a farmer moving many animals together across a field. What is that group called?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "A group of sheep can be called a herd or a flock. Each word in the bank is used once, and ‘flock’ is needed for the birds.",
+              "So the collective noun for sheep is ‘herd’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (spectators, people)",
+            "prompt": "Use the word bank to match the collective noun with the noun (crowd, herd, library, flock, class): spectators, people",
+            "mode": "choice",
+            "answerKey": "crowd",
+            "choices": [
+              {
+                "text": "crowd",
+                "correct": true,
+                "feedback": "Yes. A large group of people, such as spectators at a match, is a crowd."
+              },
+              {
+                "text": "class",
+                "correct": false,
+                "feedback": "Good try. A class is a group of pupils learning together. Spectators are people watching."
+              },
+              {
+                "text": "herd",
+                "correct": false,
+                "feedback": "Good try. A herd is a group of animals, not people."
+              }
+            ],
+            "hint": "Think of all the people watching a football match together. What do we call them?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "A large group of people, such as spectators at a match, is a crowd.",
+              "So the collective noun for spectators, people is ‘crowd’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (birds)",
+            "prompt": "Use the word bank to match the collective noun with the noun (crowd, herd, library, flock, class): birds",
+            "mode": "choice",
+            "answerKey": "flock",
+            "choices": [
+              {
+                "text": "flock",
+                "correct": true,
+                "feedback": "Yes. In the lesson: a group of birds is a flock."
+              },
+              {
+                "text": "herd",
+                "correct": false,
+                "feedback": "Good try. A herd is a group of animals that walk, such as sheep or elephants. Look at the lesson’s example for birds."
+              },
+              {
+                "text": "crowd",
+                "correct": false,
+                "feedback": "Good try. A crowd is a group of people."
+              }
+            ],
+            "hint": "Look back at the examples in the lesson: one of them is a group of birds.",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "In the lesson: a group of birds is a flock.",
+              "So the collective noun for birds is ‘flock’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (pupils)",
+            "prompt": "Use the word bank to match the collective noun with the noun (crowd, herd, library, flock, class): pupils",
+            "mode": "choice",
+            "answerKey": "class",
+            "choices": [
+              {
+                "text": "class",
+                "correct": true,
+                "feedback": "Yes. A group of pupils who learn together is a class."
+              },
+              {
+                "text": "crowd",
+                "correct": false,
+                "feedback": "Good try. A crowd is a group of people, but pupils who learn together have their own word."
+              },
+              {
+                "text": "library",
+                "correct": false,
+                "feedback": "Good try. A library is a collection of books, not pupils."
+              }
+            ],
+            "hint": "Think of the group of pupils you learn with every day at school.",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "A group of pupils who learn together is a class.",
+              "So the collective noun for pupils is ‘class’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the collective noun in each sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Identify the collective noun in each sentence: The flock of birds flew south.",
+            "mode": "choice",
+            "answerKey": "flock",
+            "choices": [
+              {
+                "text": "flock",
+                "correct": true,
+                "feedback": "Yes. ‘Flock’ names the group; ‘birds’ are the many members."
+              },
+              {
+                "text": "birds",
+                "correct": false,
+                "feedback": "Good try. ‘Birds’ are the members of the group. Look for the word that names the whole group."
+              },
+              {
+                "text": "south",
+                "correct": false,
+                "feedback": "Good try. ‘South’ tells us the direction. Look for the word that names the group."
+              }
+            ],
+            "hint": "Which word names the whole group, not the members of the group?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "In ‘a … of …’, the first noun is often the group and the second names the members.",
+              "‘Flock’ names the group; ‘birds’ are the many members.",
+              "So the collective noun is ‘flock’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Identify the collective noun in each sentence: The bunch of bananas was piled high.",
+            "mode": "choice",
+            "answerKey": "bunch",
+            "choices": [
+              {
+                "text": "bunch",
+                "correct": true,
+                "feedback": "Yes. ‘Bunch’ names the group; the ‘bananas’ are the members."
+              },
+              {
+                "text": "bananas",
+                "correct": false,
+                "feedback": "Good try. ‘Bananas’ are the members. Look for the word that names them as one group."
+              },
+              {
+                "text": "high",
+                "correct": false,
+                "feedback": "Good try. ‘High’ tells us how they were piled. Look for the word that names the group."
+              }
+            ],
+            "hint": "The bananas are the members. Which word names them all together as one group?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "In ‘a … of …’, the first noun is often the group and the second names the members.",
+              "‘Bunch’ names the group; the ‘bananas’ are the members.",
+              "So the collective noun is ‘bunch’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Identify the collective noun in each sentence: That is a tall flight of stairs.",
+            "mode": "choice",
+            "answerKey": "flight",
+            "choices": [
+              {
+                "text": "flight",
+                "correct": true,
+                "feedback": "Yes. ‘Flight’ names the group; the ‘stairs’ are the members."
+              },
+              {
+                "text": "stairs",
+                "correct": false,
+                "feedback": "Good try. ‘Stairs’ are the members. Look for the word that names them as one group."
+              },
+              {
+                "text": "tall",
+                "correct": false,
+                "feedback": "Good try. ‘Tall’ describes the group. Look for the word that names it."
+              }
+            ],
+            "hint": "The stairs are the members. Which word names them as one group?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "In ‘a … of …’, the first noun is often the group and the second names the members.",
+              "‘Flight’ names the group; the ‘stairs’ are the members.",
+              "So the collective noun is ‘flight’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Identify the collective noun in each sentence: I helped my dad move a pile of stones.",
+            "mode": "choice",
+            "answerKey": "pile",
+            "choices": [
+              {
+                "text": "pile",
+                "correct": true,
+                "feedback": "Yes. ‘Pile’ names the group; the ‘stones’ are the members."
+              },
+              {
+                "text": "stones",
+                "correct": false,
+                "feedback": "Good try. ‘Stones’ are the members. Look for the word that names them all together."
+              },
+              {
+                "text": "dad",
+                "correct": false,
+                "feedback": "Good try. ‘Dad’ is a person, not a group. Look for the word that names the stones as one group."
+              }
+            ],
+            "hint": "The stones are the members. Which word names them all together?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "In ‘a … of …’, the first noun is often the group and the second names the members.",
+              "‘Pile’ names the group; the ‘stones’ are the members.",
+              "So the collective noun is ‘pile’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Identify the collective noun in each sentence: A herd of elephants walked slowly across the savannah.",
+            "mode": "choice",
+            "answerKey": "herd",
+            "choices": [
+              {
+                "text": "herd",
+                "correct": true,
+                "feedback": "Yes. ‘Herd’ names the group; the ‘elephants’ are the members."
+              },
+              {
+                "text": "elephants",
+                "correct": false,
+                "feedback": "Good try. ‘Elephants’ are the members. Look for the word that names them as one group."
+              },
+              {
+                "text": "savannah",
+                "correct": false,
+                "feedback": "Good try. The savannah is a place. Look for the word that names the group."
+              }
+            ],
+            "hint": "The elephants are the members. Which word names them as one group?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "In ‘a … of …’, the first noun is often the group and the second names the members.",
+              "‘Herd’ names the group; the ‘elephants’ are the members.",
+              "So the collective noun is ‘herd’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a sentence for each of the collective nouns below."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write a sentence for each of the collective nouns below: choir (a group of singers)",
+            "mode": "self-check",
+            "answerKey": "1. A **choir** sang at the end of the school performance.",
+            "hint": "Think of where you might hear a group of singers, such as at church or at school.",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "Use the meaning given: a choir is a group of singers.",
+              "Most collective nouns are singular, so use a singular verb, like ‘the team is’.",
+              "Write a sentence that uses ‘choir’ with this meaning, with a capital letter at the start and a full stop at the end.",
+              "Your sentence will be different. The handbook’s example: A choir sang at the end of the school performance."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write a sentence for each of the collective nouns below: government (a group of politicians)",
+            "mode": "self-check",
+            "answerKey": "2. The **government** called an election.",
+            "hint": "Think of what the group of politicians who run a country does.",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "Use the meaning given: a government is a group of politicians.",
+              "Most collective nouns are singular, so use a singular verb, like ‘the team is’.",
+              "Write a sentence that uses ‘government’ with this meaning, with a capital letter at the start and a full stop at the end.",
+              "Your sentence will be different. The handbook’s example: The government called an election."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write a sentence for each of the collective nouns below: school (a group of fish)",
+            "mode": "self-check",
+            "answerKey": "3. The **school** of fish swam up the river.",
+            "hint": "Here the word means a group of fish, not the place where you learn. Where might you see many fish together?",
+            "solution": [
+              "Collective nouns name a group of things or a group of people. They are a single group with many members.",
+              "Use the meaning given: here a school is a group of fish.",
+              "Most collective nouns are singular, so use a singular verb, like ‘the team is’.",
+              "Write a sentence that uses ‘school’ with this meaning, with a capital letter at the start and a full stop at the end.",
+              "Your sentence will be different. The handbook’s example: The school of fish swam up the river."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-015 Activity 1: the key gives sheep → ‘herd’ and birds → ‘flock’. A checker said sheep should be ‘flock’, the usual word. Kept as in the key: ‘a herd of sheep’ is also correct, and each word in the bank is used once, with ‘flock’ needed for the birds. Our feedback and solution now say both words are used for sheep."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-015",
+    "title": "Nouns: Collective Nouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Explain the meaning of collective nouns.",
+      "2. Use collective nouns in sentences."
+    ],
+    "teachingAids": "Noun table",
+    "preparation": "Write the Noun table, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the word ‘collect’ on the board. Ask pupils to raise their hands if they know what the word means.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Collect means bringing together lots of the same types of things. Some people collect books. Some people collect music.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you collect anything? Listen to pupils’ answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Change the word ‘collect’ on the board to ‘collective nouns’. Say: Can anyone guess what type of nouns these are? Listen to pupils’ answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Collective nouns name a group of things or a group of people. Today we are going to learn about collective nouns and use them in sentences.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b614",
+          "b615",
+          "b616",
+          "b617",
+          "b618",
+          "b619"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: choir, class, army, band, team.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the pupils. Say: You are all pupils. We use a special word when we talk about pupils as a group. Point to the words on the board and Ask: Which of these words do we use? Listen to pupils’ answers. (Answer: class) Say: Yes, a group of pupils is a class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which word do we use for a group of football players? Listen to pupils’ answers. (Answer: team) Say: Yes, a group of football players is a team.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which word do we use for a group of singers? Listen to pupils’ answers. (Answer: choir) Say: Yes, a group of singers is a choir.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which word do we use for a group of musicians? Listen to pupils’ answers. (Answer: band) Say: Yes, a group of musicians is a band.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which word do we use for a large group of soldiers? Listen to pupils’ answers. (Answer: army) Say: Yes, a large group of soldiers is an army.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the table on the board and ask pupils to copy it in their exercise books.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "class  army  choir  band  team"
+              ],
+              [
+                "Noun",
+                "Collective noun"
+              ],
+              [
+                "pupils\nfootball players\nsoldiers\nsingers\nmusicians",
+                ""
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b620",
+          "b621",
+          "b622",
+          "b623",
+          "b624",
+          "b625",
+          "b626",
+          "b627",
+          "b628"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils to look at the table on the board. Ask: What is column 1 for? (Answer: nouns) Ask: What is column 2 for? (Answer: collective nouns) Ask: What are the nouns at the top of the table? (Answer: collective nouns)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to put the nouns at the top of the table in column 2 next to the correct word in the column 1. Do the first one as an example on the board. Write ‘class’ in column 2, next to the word ‘pupils’.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and complete the table. Mover around the classroom to make sure they understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: football players – team, soldiers – army, singers – choir, musicians - band)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to look at the nouns in the first column. Ask: Are they singular or plural? (Answer: plural) Ask: What about the nouns in the second column? (Answer: singular) Say: Yes, they are singular. They do not end in‘s’. There are many people but they are 1 group. We usually use a singular verb with a collective noun.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these 3 sentences on the board. Ask pupils to copy them in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The class is working hard now because they have a test next week.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The army is fighting to protect the country.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The band is playing and we are enjoying the music.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "7. Tell pupils to underline the collective nouns in each sentence. Underline the collective nouns on the board. (Answers: class, army, band)"
+          }
+        ],
+        "source": [
+          "b629",
+          "b630",
+          "b631",
+          "b632",
+          "b633",
+          "b634",
+          "b635",
+          "b636",
+          "b637",
+          "b638",
+          "b639"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write 5 sentences using a collective noun in each sentence. Remind pupils to make sure they use a singular verb, because collective nouns are usually singular not plural. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, invite different pairs to read 1 of their sentences. Write 2-3 good example sentences on the board. Ask pupils to name the collective nouns in the sentences.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b640",
+          "b641",
+          "b642",
+          "b643"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a collective noun? (Answer: a noun we use for a group of people or things)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which collective nouns have you learned today? (Answer: class, band, team, choir, army)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find more collective nouns and write sentences using them in their exercise books at home.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b644",
+          "b645",
+          "b646",
+          "b647"
+        ]
+      }
+    ]
+  }
+}

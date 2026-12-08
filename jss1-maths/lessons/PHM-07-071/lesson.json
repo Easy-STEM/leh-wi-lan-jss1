@@ -1,0 +1,848 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-071",
+  "code": "PHM-07-071",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 71,
+  "title": "Units of Measurements",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-071.png",
+    "alt": "Three panels: a ruler for length in metres, a weight for mass in kilogrammes, and a beaker of liquid for volume in litres."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify the units of measurement for length, mass and volume.",
+      "2. Compare mass and volume."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Units of measurement",
+        "source": [
+          "b1118"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This is the first lesson on units of measurement."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will identify the units of measurement and understand the difference between mass and volume. In the following lessons, you will convert between units of measurement."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What length is",
+        "source": [
+          "b1119"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Length is how long or short something is, or the distance between 2 points."
+          },
+          {
+            "kind": "text",
+            "text": "Length is used by tailors to take measurements and make clothes. It is used by carpenters to build furniture, and by builders to build houses."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What mass is",
+        "source": [
+          "b1120"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mass is the quantity of matter an object contains. It is related to the weight of the object."
+          },
+          {
+            "kind": "text",
+            "text": "It is used to measure the amount of rice, or the size of our bodies."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What volume is",
+        "source": [
+          "b1121"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Volume is the capacity or space a substance occupies."
+          },
+          {
+            "kind": "text",
+            "text": "We measure liquids in volume. For example, petrol and oil are sold by volume."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Metric units",
+        "source": [
+          "b1122",
+          "b1123",
+          "b1124",
+          "b1125"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use the metric system of measurement. Common units and their abbreviations are:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Length: millimetre (mm), centimetre (cm), metre (m), kilometre (km).",
+              "Mass: milligramme (mg), gramme (g), kilogramme (kg), tonne (t).",
+              "Volume: millilitre (ml), decilitre (dl), litre (l), kilolitre (kl)."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Mass and volume compared",
+        "source": [
+          "b1126",
+          "b1127"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To understand the difference between mass and volume, imagine that you have 2 bottles of the same size. Each holds 1 litre of liquid. One is full of water, the other one is full of palm oil."
+          },
+          {
+            "kind": "text",
+            "text": "You place them on a scale to find their mass. One litre of water has a mass of 1,000 g. One litre of palm oil has a mass of 890 g."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image32.png",
+            "alt": "A 1 litre bottle of liquid; the handbook shows one for water and one for palm oil"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "1 litre water\n1,000 g water",
+                "1 litre palm oil\n890 g palm oil"
+              ]
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "They have the same volume but different mass."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1129",
+          "b1130",
+          "b1131",
+          "b1132",
+          "b1133",
+          "b1134",
+          "b1135",
+          "b1136",
+          "b1137",
+          "b1138",
+          "b1139",
+          "b1140",
+          "b1141",
+          "b1142",
+          "b1143"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "From the list of items, choose the items that are measurements of mass, and the items that are measurements of volume. Write the letters that match each type of measurement in the table."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. A person’s weight (kg)",
+              "b. Palm oil (l)",
+              "c. Gold (mg)",
+              "d. A bottle of cola (ml)",
+              "e. A bag of cassava (kg)",
+              "f. A pile of pepper (g)",
+              "g. Water in a lake (kl)",
+              "h. A vaccine (ml)",
+              "i. A bottle of water (l)"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Mass",
+                "Volume"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that the following are units of mass: kg, mg, and g. Any item with these units belongs in the box for mass.",
+              "The following are units of volume: l, ml, and kl. Any item with these units belongs in the box for volume.",
+              "The answers are:",
+              "Mass: a, c, e, f",
+              "Volume: b, d, g, h, i"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1144",
+          "b1145",
+          "b1146",
+          "b1147",
+          "b1148",
+          "b1149",
+          "b1150",
+          "b1151",
+          "b1152",
+          "b1153"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "List all of the units that can be used to measure the size of the following:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The length of your classroom.",
+              "b. The distance from Foday’s house to school.",
+              "c. The amount of juice in a bottle.",
+              "d. The size of a newborn baby."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Length can be measured in mm, cm, m, or km.",
+              "b. Distance and length are the same. Correct answers are mm, cm, m, or km.",
+              "c. The amount of a liquid is volume. Correct answers are ml, dl, l, kl.",
+              "d. The size of a newborn baby is its mass. Correct answers are mg, g, kg, and t."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1155",
+          "b1156",
+          "b1157",
+          "b1158",
+          "b1159",
+          "b1160",
+          "b1161",
+          "b1162",
+          "b1163",
+          "b1164",
+          "b1165"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. A farmer’s eggplant harvest (kg)",
+              "b. Water in a cup (ml)",
+              "c. A diamond (mg)",
+              "d. Water in a river (dl)",
+              "e. Petrol in a car (l)",
+              "f. A bag of coal (kg)",
+              "g. A bag of salt (g)",
+              "h. Water in a coconut (ml)",
+              "i. Size of a goat (kg)"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Mass",
+                "Volume"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "From the list of items, choose the items that are measurements of mass, and the items that are measurements of volume. Write the letters that match each type of measurement in the table.",
+            "mode": "self-check",
+            "answerKey": "Mass | Volume\na, c, f, g, i | b, d, e, h",
+            "hint": "Look at the unit in brackets after each item. Units that end in 'g', and the tonne (t), measure how heavy something is. Units that end in 'l' measure how much space a liquid takes.",
+            "solution": [
+              "Mass is how heavy something is. Units of mass are mg, g, kg and t.",
+              "Volume is how much space something takes, like a liquid in a container. Units of volume are ml, dl, l and kl.",
+              "Look at the unit in brackets for each item: a (kg), c (mg), f (kg), g (g) and i (kg). These are all units of mass.",
+              "Now the others: b (ml), d (dl), e (l) and h (ml). These are all units of volume.",
+              "So the answer is: Mass: a, c, f, g, i. Volume: b, d, e, h."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1166",
+          "b1167",
+          "b1168",
+          "b1169"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "List all of the units that can be used to measure the size of the following. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "List all of the units that can be used to measure the size of the following: The size of a chicken.",
+            "mode": "self-check",
+            "answerKey": "mg, g, kg, t",
+            "hint": "First decide what is being measured: length, mass or volume. For a chicken, think about weighing it on a scale. Then list every unit of that kind, from the smallest to the largest.",
+            "solution": [
+              "The size of a chicken means how heavy it is. How heavy something is is its mass.",
+              "Mass is measured in milligrammes (mg), grammes (g), kilogrammes (kg) and tonnes (t).",
+              "We would usually weigh a chicken in kg or g, but any unit of mass can be used.",
+              "So the units are: mg, g, kg, t."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "List all of the units that can be used to measure the size of the following: The amount of water in a bucket.",
+            "mode": "self-check",
+            "answerKey": "ml, dl, l, kl",
+            "hint": "First decide what is being measured: length, mass or volume. Water is a liquid, and we measure liquids by the space they take. Then list every unit of that kind, from the smallest to the largest.",
+            "solution": [
+              "The amount of water in a bucket is the space the water takes. The amount of a liquid is its volume.",
+              "Volume is measured in millilitres (ml), decilitres (dl), litres (l) and kilolitres (kl).",
+              "We would usually measure a bucket of water in litres, but any unit of volume can be used.",
+              "So the units are: ml, dl, l, kl."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "List all of the units that can be used to measure the size of the following: The distance from your house to the nearest health clinic.",
+            "mode": "self-check",
+            "answerKey": "mm, cm, m, km",
+            "hint": "First decide what is being measured: length, mass or volume. A distance is how far it is between 2 points. Then list every unit of that kind, from the smallest to the largest.",
+            "solution": [
+              "A distance is how far it is between 2 points. Distance and length are the same kind of measurement.",
+              "Length is measured in millimetres (mm), centimetres (cm), metres (m) and kilometres (km).",
+              "We would usually measure the distance to a clinic in km or m, but any unit of length can be used.",
+              "So the units are: mm, cm, m, km."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-071",
+    "title": "Units of Measurements",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify the units of measurement for length, mass and volume.",
+      "2. Compare mass and volume."
+    ],
+    "teachingAids": "1. Metric system\n2. Questions\n3. List and table",
+    "preparation": "1. Write the Metric System, in the Introduction to the New Material, on the board.\n2. Write the questions, in the\nGuided Practice, on the board.\n3. Write the list and table, in the\nIndependent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Length, Weight, Volume",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss each type of measurement by asking questions:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When might we need to measure length? (Example answers: tailors take our measurements to make clothes, we measure our height, shoe size)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When might we need to measure mass, or weight? (Example answers: to measure our own body mass, the mass of rice, the mass of gold being mined)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When might we need to measure volume? (Example answers: when buying petrol, buying or selling water)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: You learnt measurement of length, weight, and volume in primary school. They are also used in everyday life. Today we will review the units of measurement that we use.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1325",
+          "b1326",
+          "b1327",
+          "b1328",
+          "b1329",
+          "b1330",
+          "b1331"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Can anyone give me an example of a unit used to measure length?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to give examples. If they have difficulty, list 1-2 and ask them to give more. (Example answers: centimetres, metres, kilometres, feet, miles)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process for mass (kilograms, grams, pounds) and volume (litres, millilitres, gallons).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have different systems of measurement in the world. The metric system of measurement is the internationally agreed system of measuring quantities. It is the system that we will discuss today.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the Metric System on the board:\nMetric System",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Length: Millimetre (mm), Centimetre (cm), Metre (m), Kilometre(km).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mass:  Milligram (mg), Gram (g), Kilogramme (kg), Tonne (t).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Volume: Millilitre (ml), Decilitre (dl), Litre (l), Kilolitre (kl).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: After each unit of measurement is its abbreviation. The abbreviation is the short way of writing each one.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is mass?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share ideas about mass. (Example answer: Mass is the quantity of matter an object contains. It is related to the weight of the object)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is volume?",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share ideas. (Example answer: Volume is the capacity or space a substance occupies, we measure liquids in volume)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "From their ideas, discuss with pupils the relationship between mass and volume.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of instrument used for measuring volume. (Answer: cups, pints, gallons, tanks, measuring cylinder)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name some instruments used for measuring mass. (Answer: measuring scale, balance)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Mass refers to quantity, while volume refers to capacity.",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1332",
+          "b1333",
+          "b1334",
+          "b1335",
+          "b1336",
+          "b1337",
+          "b1338",
+          "b1339",
+          "b1340",
+          "b1341",
+          "b1342",
+          "b1343",
+          "b1344",
+          "b1345",
+          "b1346",
+          "b1347",
+          "b1348",
+          "b1349"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these 3 questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "List 3 items whose length can be measured.",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "List 3 items whose mass can be measured.",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "List 3 items whose volume can be measured.",
+            "label": "(iii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class, check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils from different pairs to go to the board and present their answers in lists.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: (i) Length – road, a person’s height, football field; (ii) Mass – bag of rice, humans, gold, (iii) Volume – water, kerosene, petrol)"
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss their answers with the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1350",
+          "b1351",
+          "b1352",
+          "b1353",
+          "b1354",
+          "b1355",
+          "b1356",
+          "b1357",
+          "b1358",
+          "b1359"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the list, and the empty table, on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A bag of cement (kg)",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Amount of syrup in a bottle (ml)",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A pebble (g)",
+            "label": "(iii)",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Mass",
+                "Volume"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "A baby’s weight (kg)",
+            "label": "(iv)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tablets of medicine (mg)",
+            "label": "(v)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Drip in hospital (l)",
+            "label": "(vi)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Water flowing over Guma dam (l)",
+            "label": "(vii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A pile of books (g)",
+            "label": "(viii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Juice in a carton (ml)",
+            "label": "(ix)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A bottle of petrol (l)",
+            "label": "(x)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: From the list of items, choose the items that we can measure the mass and the items that we can measure the volume. Write your answers in the table. When you finish writing these things, write your own ideas in the table. Add as many rows as you need.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Work around the class, check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come one at a time to the board to present answers for each.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss any additional answers that they wrote themselves.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Mass",
+                "Volume"
+              ],
+              [
+                "A bag of rice (kg)",
+                "Amount of syrup in a bottle (ml)"
+              ],
+              [
+                "A pebble (g)",
+                "Drip in hospital (l)"
+              ],
+              [
+                "Tablets of medicine (mg)",
+                "Water flowing over Guma dam (l)"
+              ],
+              [
+                "Pile of books (g)",
+                "Juice in a carton (ml)"
+              ],
+              [
+                "A baby’s weight (kg)",
+                "A bottle of petrol (l)"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1360",
+          "b1361",
+          "b1362",
+          "b1363",
+          "b1364",
+          "b1365",
+          "b1366",
+          "b1367",
+          "b1368",
+          "b1369",
+          "b1370",
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374",
+          "b1375",
+          "b1376",
+          "b1377",
+          "b1378",
+          "b1379"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils the following questions to review:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Name 2 units for measuring lengths.",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: metres, centimetres, kilometres, inches, yards)"
+          },
+          {
+            "kind": "do",
+            "text": "Name 2 units for measuring mass. (Example answers: gram, kilogramme, pound)",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Name 2 units for measuring volume. (Example answers: millilitres, litres)",
+            "label": "(iii)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1380",
+          "b1381",
+          "b1382",
+          "b1383",
+          "b1384",
+          "b1385"
+        ]
+      }
+    ]
+  }
+}

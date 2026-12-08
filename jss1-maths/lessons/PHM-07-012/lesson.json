@@ -1,0 +1,752 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-012",
+  "code": "PHM-07-012",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 12,
+  "title": "Dividing Two Indices",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-012.png",
+    "alt": "Six squares of 3 over two squares of 3, with two pairs crossed out, show that 3 to the power 6 divided by 3 squared is 3 to the power 4."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to simplify division of two indices less than 10."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Same base: subtract the powers",
+        "source": [
+          "b487"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To divide two or more indices with the same base, subtract the powers."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example,",
+            "lines": [
+              "$2^{5}÷2^{2}=2^{5-2}=2^{3}$."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "This is the second law of indices, which has the general formula $a^{m}÷a^{n}=a^{m-n}$. Here $m$ and $n$ are the powers of $a$, and $a$ is the base."
+          },
+          {
+            "kind": "tip",
+            "text": "This rule only works if the bases are the same."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Why subtracting works",
+        "source": [
+          "b488",
+          "b489"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To see why this rule for indices is true, write the division as a fraction. Then, write each index in its expanded form and cancel:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Write as a fraction: $3^{5}÷3^{2}$ $=$ $\\frac{3^{5}}{3^{2}}$",
+              "Expand the indices: $=$ $\\frac{3×3×3×3×3}{3×3}$",
+              "Cancel two 3’s: $=$ $\\frac{3×3×3×1×1}{1×1}$",
+              "Now $=$ $3×3×3$",
+              "Simplify: $=$ $3^{3}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The quick way",
+        "source": [
+          "b490"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We do not need to write the indexes in their expanded form each time, we simply subtract the powers:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$3^{5}÷3^{2}=3^{5-2}=3^{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b492",
+          "b493",
+          "b494"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $3^{6}÷3^{2}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the powers:",
+            "lines": [
+              "$3^{6}÷3^{2}=3^{6-2}=3^{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b495",
+          "b496",
+          "b497",
+          "b498"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $\\frac{p^{7}}{p^{5}}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Fractions are the same as division. Follow the second law of indices and subtract the indices.",
+            "lines": [
+              "$\\frac{p^{7}}{p^{5}}=p^{7}÷p^{5}=p^{7-5}=p^{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b499",
+          "b500",
+          "b501",
+          "b502"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $7^{6}÷7$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that $7=7^{1}$.",
+              "Subtract the powers: $7^{6}÷7=7^{6}÷7^{1}=7^{6-1}=7^{5}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 3",
+        "source": [
+          "b504",
+          "b505",
+          "b506",
+          "b507"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Simplify: $5^{9}÷5^{3}$",
+            "mode": "choice",
+            "answerKey": "$5^{6}$",
+            "choices": [
+              {
+                "text": "$5^{6}$",
+                "correct": true,
+                "feedback": "Yes. The bases are the same, so subtract the powers: $5^{9-3}=5^{6}$."
+              },
+              {
+                "text": "$5^{3}$",
+                "correct": false,
+                "feedback": "Good try. You divided the powers. To divide indices with the same base, subtract the powers."
+              },
+              {
+                "text": "$5^{12}$",
+                "correct": false,
+                "feedback": "Good try. You added the powers. Adding is for multiplication; for division, subtract the powers."
+              }
+            ],
+            "hint": "The bases are the same, so keep the base 5. For division, take away the second power from the first. Do not divide the powers.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you divide indices with the same base, keep the base and subtract the powers.",
+              "Both bases are 5, so the rule works here. Keep the base 5.",
+              "Subtract the powers, top power take away bottom power: $9-3=6$.",
+              "The answer is $5^{6}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Simplify: $a^{10}÷a$",
+            "mode": "choice",
+            "answerKey": "$a^{9}$",
+            "choices": [
+              {
+                "text": "$a^{9}$",
+                "correct": true,
+                "feedback": "Yes. Remember that $a=a^{1}$. Subtract the powers: $a^{10-1}=a^{9}$."
+              },
+              {
+                "text": "$a^{10}$",
+                "correct": false,
+                "feedback": "Good try. A letter without a power has the power 1. Subtract that power too."
+              },
+              {
+                "text": "$a^{11}$",
+                "correct": false,
+                "feedback": "Good try. You added the powers. For division, subtract the powers."
+              }
+            ],
+            "hint": "The second $a$ has no power written. That means its power is 1. Keep the base and subtract.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you divide indices with the same base, keep the base and subtract the powers.",
+              "A number or letter with no power written has the power 1. So $a=a^{1}$.",
+              "Both bases are a, so the rule works here. Keep the base a.",
+              "Subtract the powers, top power take away bottom power: $10-1=9$.",
+              "The answer is $a^{9}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Simplify: $2^{30}÷2^{5}$",
+            "mode": "choice",
+            "answerKey": "$2^{25}$",
+            "choices": [
+              {
+                "text": "$2^{25}$",
+                "correct": true,
+                "feedback": "Yes. The bases are the same, so subtract the powers: $2^{30-5}=2^{25}$."
+              },
+              {
+                "text": "$2^{6}$",
+                "correct": false,
+                "feedback": "Good try. You divided the powers. To divide indices with the same base, subtract the powers."
+              },
+              {
+                "text": "$1^{25}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Keep the base 2 and subtract the powers."
+              }
+            ],
+            "hint": "Keep the base 2. Take the second power away from the first power. You can check by adding your answer back on to 5.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you divide indices with the same base, keep the base and subtract the powers.",
+              "Both bases are 2, so the rule works here. Keep the base 2.",
+              "Subtract the powers, top power take away bottom power: $30-5=25$.",
+              "The answer is $2^{25}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4 to 6",
+        "source": [
+          "b508",
+          "b509",
+          "b510"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Simplify: $\\frac{4^{13}}{4^{3}}$",
+            "mode": "choice",
+            "answerKey": "$4^{10}$",
+            "choices": [
+              {
+                "text": "$4^{10}$",
+                "correct": true,
+                "feedback": "Yes. Fractions are the same as division, so subtract the powers: $4^{13-3}=4^{10}$."
+              },
+              {
+                "text": "$4^{16}$",
+                "correct": false,
+                "feedback": "Good try. You added the powers. A fraction is a division, so subtract the powers."
+              },
+              {
+                "text": "$1^{10}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Keep the base 4 and subtract the powers."
+              }
+            ],
+            "hint": "A fraction is the same as a division. Keep the base 4 and subtract the bottom power from the top power.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you divide indices with the same base, keep the base and subtract the powers.",
+              "A fraction line means divide. The top is divided by the bottom.",
+              "Both bases are 4, so the rule works here. Keep the base 4.",
+              "Subtract the powers, top power take away bottom power: $13-3=10$.",
+              "The answer is $4^{10}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Simplify: $\\frac{b^{9}}{b}$",
+            "mode": "choice",
+            "answerKey": "$b^{8}$",
+            "choices": [
+              {
+                "text": "$b^{8}$",
+                "correct": true,
+                "feedback": "Yes. Remember that $b=b^{1}$. Subtract the powers: $b^{9-1}=b^{8}$."
+              },
+              {
+                "text": "$b^{9}$",
+                "correct": false,
+                "feedback": "Good try. A letter without a power has the power 1. Subtract that power too."
+              },
+              {
+                "text": "$b^{10}$",
+                "correct": false,
+                "feedback": "Good try. You added the powers. A fraction is a division, so subtract the powers."
+              }
+            ],
+            "hint": "The fraction line means divide. The $b$ on the bottom is $b^{1}$. Keep the base and subtract.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you divide indices with the same base, keep the base and subtract the powers.",
+              "A fraction line means divide. The top is divided by the bottom.",
+              "A number or letter with no power written has the power 1. So $b=b^{1}$.",
+              "Both bases are b, so the rule works here. Keep the base b.",
+              "Subtract the powers, top power take away bottom power: $9-1=8$.",
+              "The answer is $b^{8}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Simplify: $8^{10}÷8$",
+            "mode": "choice",
+            "answerKey": "$8^{9}$",
+            "choices": [
+              {
+                "text": "$8^{9}$",
+                "correct": true,
+                "feedback": "Yes. Remember that $8=8^{1}$. Subtract the powers: $8^{10-1}=8^{9}$."
+              },
+              {
+                "text": "$8^{10}$",
+                "correct": false,
+                "feedback": "Good try. A number without a power has the power 1. Subtract that power too."
+              },
+              {
+                "text": "$1^{10}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Keep the base 8 and subtract the powers."
+              }
+            ],
+            "hint": "The 8 on its own is $8^{1}$. Keep the base 8 and subtract the powers.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you divide indices with the same base, keep the base and subtract the powers.",
+              "A number or letter with no power written has the power 1. So $8=8^{1}$.",
+              "Both bases are 8, so the rule works here. Keep the base 8.",
+              "Subtract the powers, top power take away bottom power: $10-1=9$.",
+              "The answer is $8^{9}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-012",
+    "title": "Dividing Two Indices",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to simplify division of two indices with base less than 10."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the problem in the opening on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a multiplication problem on the board: Simplify $5^{5}×5^{2}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn and talk about the problem in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on a pupil from the back to give the answer. (Answer: $5^{5}×5^{2}=5^{5+2}=5^{7}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say:  The topic today is dividing two indices.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b554",
+          "b555",
+          "b556",
+          "b557",
+          "b558"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $3^{5}÷3^{2}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that we can rewrite division problems as fractions:  $3^{5}÷3^{2}=\\frac{3^{5}}{3^{2}}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you think of any other way to rewrite this?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Expand each index on the board:$3^{5}÷3^{2}=\\frac{3^{5}}{3^{2}}=\\frac{3×3×3×3×3}{3×3}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you notice anything about this fraction? Can we make more changes?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils the 3’s that can be cancelled: $3^{5}÷3^{2}=\\frac{3^{5}}{3^{2}}=\\frac{③×③×3×3×3}{③×③}$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can cancel two 3’s from the numerator and two 3’s from the denominator. This leaves $3×3×3$.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $3^{5}÷3^{2}=\\frac{3^{5}}{3^{2}}=\\frac{③×③×3×3×3}{③×③}=\\frac{3×3×3}{1}=3×3×3=3^{3}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the problem and the answer: $3^{5}÷3^{2}=3^{3}$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you notice?",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: when we divide two indices, we subtract the powers to get the answer. This is the second law of indices.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the second law of indices on the board:$a^{m}÷a^{n}=a^{m-n}$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $m$ and $n$ are the powers of $a$, and $a$ is the base. This rule only works if two bases are the same.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another example on the board: $7^{3}÷7$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: when a number is without an index or power, it has a power of 1.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $7= 7^{1}$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $7^{3}÷7=: 7^{3}÷7^{1}=7^{3-1}=7^{2}$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  $y^{3}÷y$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem and make sure pupils understand. For example, tell them to write the same variable in the base of the answer. (Answer:  $y^{3}÷y=y^{3-1}=y^{2}$)",
+            "label": "21.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b559",
+          "b560",
+          "b561",
+          "b562",
+          "b563",
+          "b564",
+          "b565",
+          "b566",
+          "b567",
+          "b568",
+          "b569",
+          "b570",
+          "b571",
+          "b572",
+          "b573",
+          "b574",
+          "b575",
+          "b576",
+          "b577",
+          "b578",
+          "b579",
+          "b580"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write and ask pupils to solve two problems:  (i) $8^{5}÷8$         (ii) $z^{4}÷z^{3}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on one pair to write the answer to question (i) on the board. (Answer: $8^{5}÷8=8^{5-1}=8^{4}$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pair to write the answer to question (ii). (Answer:$z^{4}÷z^{3}=z^{4-3}=z^{1}=z$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b581",
+          "b582",
+          "b583",
+          "b584",
+          "b585",
+          "b586"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:  (i) $2^{4}$÷$2^{2}$       (ii) $\\frac{t^{6}}{t^{3}}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to simplify.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss with their seatmates if needed.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write the answer on the board for question (i) (Answer:$2^{4}$÷$2^{2}$=$2^{4-2}$=$2^{2}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to write the answer on the board for question (ii) (Answer:$\\frac{t^{6}}{t^{3}}=t^{6}÷t^{3}=t^{6-3}=t^{3})$",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b587",
+          "b588",
+          "b589",
+          "b590",
+          "b591",
+          "b592",
+          "b593"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils an exit ticket (a problem to complete before leaving class).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $4^{5}÷4^{o}=4^{2}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the missing power?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they should complete it and show you before leaving class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to discuss with seatmates.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check their work as they exit the class. (Answer: The missing power is 3 because $5-3=2$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: simplify the following (a) $x^{7}$÷$x^{5}$    (b) $\\frac{6^{4}}{6^{2}}$    (Answers:  (a)$x^{7}÷x^{5}=x^{7-5}=x^{2}$;   (b) $\\frac{6^{4}}{6^{2}}=6^{4}÷6^{2}=6^{4-2}=6^{2}$)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b594",
+          "b595",
+          "b596",
+          "b597",
+          "b598",
+          "b599",
+          "b600",
+          "b601"
+        ]
+      }
+    ]
+  }
+}

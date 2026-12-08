@@ -1,0 +1,1032 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-059",
+  "code": "PHM-07-059",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 59,
+  "title": "Addition of Integers Using a Number Line",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-059.png",
+    "alt": "A number line from −8 to 1 with three jumps to the left from −4 landing on −7, showing −4 + (−3) = −7."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to add any two positive and negative integers using a number line."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Adding on a number line",
+        "source": [
+          "b607",
+          "b608",
+          "b609",
+          "b610"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The number line can be used to add or subtract positive and negative numbers. In this lesson, you will be adding numbers."
+          },
+          {
+            "kind": "text",
+            "text": "Recall how the number line is used for addition of positive numbers. The first integer in the problem tells us where to start and the second integer tells us the number of steps to move."
+          },
+          {
+            "kind": "text",
+            "text": "For example, 3 + 4 = 7 is shown on the number line:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image17.png",
+            "alt": "A number line with a start at 3 and 4 jumps to the right, landing on 7."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Adding a negative number",
+        "source": [
+          "b611",
+          "b612",
+          "b613",
+          "b614"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "To add positive numbers, we move to the right the given number of steps. However, to add negative numbers, we move to the left the given number of steps."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider the problem $-4+(-3)$. This is read “negative four plus negative three”."
+          },
+          {
+            "kind": "text",
+            "text": "To solve this problem with a number line, start at −4 and move to the left 3 steps:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image18.png",
+            "alt": "A number line from -10 to 10 with -4 circled and 3 jumps to the left, landing on -7."
+          },
+          {
+            "kind": "text",
+            "text": "The answer is $-4+(-3)=-7$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Same as subtracting",
+        "source": [
+          "b615"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Note that adding a negative number is the same as subtracting the number."
+          },
+          {
+            "kind": "text",
+            "text": "We can rewrite this problem: $-4+(-3)=-4-3=-7$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Sign of the answer",
+        "source": [
+          "b616"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Note that any time you add a negative and positive integer, the answer will take the sign of the bigger number (the number that is bigger when you ignore its sign, so it is further from 0)."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "A big negative and a small positive will give a negative answer.",
+              "A big positive and a small negative will give a positive answer."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b618",
+          "b619",
+          "b620",
+          "b621",
+          "b622",
+          "b623"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to solve $-9+2$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image19.png",
+            "alt": "A number line marked with the integers from -10 to 10."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Start at $-9$ and move to the right 2 places.",
+              "Answer: $-9+2=-7$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image20.png",
+            "alt": "The number line with -9 circled and 2 jumps to the right, landing on -7."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b624",
+          "b625",
+          "b626",
+          "b627",
+          "b628",
+          "b629"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to solve $-4+8$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image19.png",
+            "alt": "A number line marked with the integers from -10 to 10."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Start at $-4$ and move to the right 8 places.",
+              "Answer: $-4+8=4$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image21.png",
+            "alt": "The number line with -4 circled and 8 jumps to the right, landing on 4."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b630",
+          "b631",
+          "b632",
+          "b633",
+          "b634",
+          "b635"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to solve $7+(-3)$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image19.png",
+            "alt": "A number line marked with the integers from -10 to 10."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Start at 7 and move to the left 3 places.",
+              "Answer: $7+(-3)=4$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image22.png",
+            "alt": "The number line with 7 circled and 3 jumps to the left, landing on 4."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b636",
+          "b637",
+          "b638",
+          "b639",
+          "b640",
+          "b641"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to solve $-2+(-5)$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image19.png",
+            "alt": "A number line marked with the integers from -10 to 10."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Start at $-2$ and move to the left 5 places.",
+              "Answer: $-2+(-5)=-7$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image23.png",
+            "alt": "The number line with -2 circled and 5 jumps to the left, landing on -7."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b642",
+          "b643",
+          "b644",
+          "b645",
+          "b646",
+          "b647"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to solve $4+(-6)$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image19.png",
+            "alt": "A number line marked with the integers from -10 to 10."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Start at 4 and move to the left 6 places.",
+              "Answer: $4+(-6)=-2$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image24.png",
+            "alt": "The number line with 4 circled and 6 jumps to the left, landing on -2."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b649",
+          "b650"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a number line and use it to solve each of the following problems:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Draw a number line and use it to solve: $-8+2$",
+            "mode": "choice",
+            "answerKey": "$-6$",
+            "choices": [
+              {
+                "text": "$-6$",
+                "correct": true,
+                "feedback": "Yes. Start at −8 and move to the right 2 places. You land on −6."
+              },
+              {
+                "text": "$-10$",
+                "correct": false,
+                "feedback": "Good try. You moved left. To add a positive number, move to the right."
+              },
+              {
+                "text": "$6$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. A big negative and a small positive give a negative answer."
+              }
+            ],
+            "hint": "Start at the first number. Adding a positive number means moving to the right.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $-8$.",
+              "The number you add is $2$, so move 2 steps to the right.",
+              "You land on $-6$.",
+              "So $-8+2=-6$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b651"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw a number line and use it to solve: $10+(-5)$",
+            "mode": "choice",
+            "answerKey": "$5$",
+            "choices": [
+              {
+                "text": "$15$",
+                "correct": false,
+                "feedback": "Good try. You moved right. To add a negative number, move to the left."
+              },
+              {
+                "text": "$5$",
+                "correct": true,
+                "feedback": "Yes. Start at 10 and move to the left 5 places. You land on 5."
+              },
+              {
+                "text": "$-5$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. A big positive and a small negative give a positive answer."
+              }
+            ],
+            "hint": "Start at 10. Adding a negative number means moving to the left.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $10$.",
+              "The number you add is $(-5)$, so move 5 steps to the left.",
+              "You land on $5$.",
+              "So $10+(-5)=5$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b652"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Draw a number line and use it to solve: $-4+(-3)$",
+            "mode": "choice",
+            "answerKey": "$-7$",
+            "choices": [
+              {
+                "text": "$-1$",
+                "correct": false,
+                "feedback": "Good try. You moved right. To add a negative number, move to the left."
+              },
+              {
+                "text": "$7$",
+                "correct": false,
+                "feedback": "Good try. You moved the right number of steps, but both numbers are negative, so the answer is to the left of 0."
+              },
+              {
+                "text": "$-7$",
+                "correct": true,
+                "feedback": "Yes. Start at −4 and move to the left 3 steps. You land on −7."
+              }
+            ],
+            "hint": "Start at −4. Adding a negative number means moving to the left, further away from 0.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $-4$.",
+              "The number you add is $(-3)$, so move 3 steps to the left.",
+              "Count the steps: $-5$, $-6$, $-7$.",
+              "You land on $-7$.",
+              "So $-4+(-3)=-7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b653"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Draw a number line and use it to solve: $3+(-7)$",
+            "mode": "choice",
+            "answerKey": "$-4$",
+            "choices": [
+              {
+                "text": "$-4$",
+                "correct": true,
+                "feedback": "Yes. Start at 3 and move to the left 7 places. You land on −4."
+              },
+              {
+                "text": "$4$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. A big negative and a small positive give a negative answer."
+              },
+              {
+                "text": "$10$",
+                "correct": false,
+                "feedback": "Good try. You moved right. To add a negative number, move to the left."
+              }
+            ],
+            "hint": "Start at 3 and count steps to the left. You will pass 0 on the way.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $3$.",
+              "The number you add is $(-7)$, so move 7 steps to the left.",
+              "Count the steps: $2, 1, 0, -1, -2, -3, -4$. You pass $0$ after 3 steps.",
+              "You land on $-4$.",
+              "So $3+(-7)=-4$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b654"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Draw a number line and use it to solve: $-5+12$",
+            "mode": "choice",
+            "answerKey": "$7$",
+            "choices": [
+              {
+                "text": "$-7$",
+                "correct": false,
+                "feedback": "Good try. Check the sign. A big positive and a small negative give a positive answer."
+              },
+              {
+                "text": "$7$",
+                "correct": true,
+                "feedback": "Yes. Start at −5 and move to the right 12 places. You land on 7."
+              },
+              {
+                "text": "$-17$",
+                "correct": false,
+                "feedback": "Good try. You moved left. To add a positive number, move to the right."
+              }
+            ],
+            "hint": "Start at −5 and count steps to the right. It takes 5 steps to reach 0; then keep going.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $-5$.",
+              "The number you add is $12$, so move 12 steps to the right.",
+              "It takes 5 steps to reach $0$. You still have $12-5=7$ steps to go to the right of $0$.",
+              "You land on $7$.",
+              "So $-5+12=7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b655"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Draw a number line and use it to solve: $-1+(-7)$",
+            "mode": "choice",
+            "answerKey": "$-8$",
+            "choices": [
+              {
+                "text": "$-8$",
+                "correct": true,
+                "feedback": "Yes. Start at −1 and move to the left 7 places. You land on −8."
+              },
+              {
+                "text": "$6$",
+                "correct": false,
+                "feedback": "Good try. You moved right. To add a negative number, move to the left."
+              },
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. You moved the right number of steps, but both numbers are negative, so the answer is to the left of 0."
+              }
+            ],
+            "hint": "Start at −1. Adding a negative number means moving to the left.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $-1$.",
+              "The number you add is $(-7)$, so move 7 steps to the left.",
+              "You land on $-8$.",
+              "So $-1+(-7)=-8$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b656"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Draw a number line and use it to solve: $0+(-3)$",
+            "mode": "choice",
+            "answerKey": "$-3$",
+            "choices": [
+              {
+                "text": "$3$",
+                "correct": false,
+                "feedback": "Good try. You moved right. To add a negative number, move to the left."
+              },
+              {
+                "text": "$-3$",
+                "correct": true,
+                "feedback": "Yes. Start at 0 and move to the left 3 places. You land on −3."
+              },
+              {
+                "text": "$0$",
+                "correct": false,
+                "feedback": "Good try. Start at 0, then move 3 steps to the left."
+              }
+            ],
+            "hint": "Start at 0. Adding a negative number means moving to the left.",
+            "solution": [
+              "Draw a number line with $0$ in the middle and numbers on both sides with equal spaces.",
+              "To add a positive number, move to the right. To add a negative number, move to the left.",
+              "Put your finger on the first number, $0$.",
+              "The number you add is $(-3)$, so move 3 steps to the left.",
+              "You land on $-3$.",
+              "So $0+(-3)=-3$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-059 step 2: the source text says 'start at 4 and move to the left 3 steps'; the handbook's Word file has a Symbol-font minus sign there that the extractor dropped. It was put back: 'start at −4'.",
+      "PHM-07-059 Sign of the bigger number: the handbook says the answer 'will take the sign of the bigger number'. That is wrong as written: in 3 + (−7) the bigger number is 3, but the answer −4 is negative. It should say the number that is bigger when you ignore its sign (further from 0). Corrected in the interactive version by adding '(the number that is bigger when you ignore its sign, so it is further from 0)'."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-059",
+    "title": "Addition of Integers Using a Number Line",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to add any two positive and negative integers using a number line."
+    ],
+    "teachingAids": "1. Sets of integers\n2. Number lines",
+    "preparation": "1. Write the sets of integers in the Opening on the board.\n2. Draw the number line, in the Introduction to the New Material and Guided Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the sets of integers on the board and ask pupils to compare them. For example: (a) 7 and – 25 (b) -15 and -4 (Answers: (a) 7 is greater than -25 (b) -15 is less than -4.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 4 numbers on the board. (Example: -1, 3, -3, and 1).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write them in order in their exercise books, starting with the least.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a minute, ask pupils to read out their answer. (Answer: -3, -1, 1, 3).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to add integers using a number line.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b672",
+          "b673",
+          "b674",
+          "b675",
+          "b676",
+          "b677"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Lok at the number line from -10 to 10 on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will use this to add positive and negative numbers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write example problems on the board:$-4+(-3) -3+(+5)$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The first integers in the problem tell us where to start and the second integer tell us the number of steps to move.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To add negative integers, we move a number of steps to the left. To add positive integers, we move a number of steps to the right.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the first example problem: $-4+(-3)$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read it out loud and ask pupils to repeat: ‘negative four plus negative three’",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle $-4$ on the number line.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which direction do I move to add negative 3? (Answer: to the left)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw arrows 3 spaces to the left, to $-7$ (see diagram above)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is the answer. Negative 4 plus negative 3 equals negative 7.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $-4+(-3)=-7$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call a pupil to the board and ask him/her to circle$-3$.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class to tell him/her which direction to move. (Answer: Right)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class to tell him/her how many spaces to move. (Answer: 5 spaces)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupil to show the answer on the number line:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $-3+(+5) =+2$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can rewrite each of these problems in a different way. Adding a negative is the same as subtracting. Adding a positive is just simple addition.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Rewrite the problems on the board: $-4+(-3)=-4-3$   and    $-3+(+5)=-3+5$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 more problems on the board:   (a) $-2+6$    (b) $-1-5$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at problem a.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What type of integers are there in problem a? (Answer: positive and negative).",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we do when we add a positive integer to a negative? (Answer: We locate the first, negative integer on the number line, we move to the right to add the positive integer).",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come and point to $-2$ on the number line.",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class to tell him/her which direction to move. (Answer: Right)",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class to tell him/her how many spaces to move. (Answer: 6 spaces)",
+            "label": "26.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupil to move to the correct space on the number line and give the answer. (Answer: $-2+6=4$)",
+            "label": "27.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process for problem b. (Answer: $-1-5=-6$)",
+            "label": "28.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is one more rule I want you to remember. Any time you add a negative and positive integer, the answer will take the sign of the bigger number. A big negative and a small positive will give a negative answer. A big positive and a small negative will give a positive answer.",
+            "label": "29.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b678",
+          "b679",
+          "b680",
+          "b681",
+          "b682",
+          "b683",
+          "b684",
+          "b685",
+          "b686",
+          "b687",
+          "b688",
+          "b689",
+          "b690",
+          "b691",
+          "b692",
+          "b693",
+          "b694",
+          "b695",
+          "b696",
+          "b697",
+          "b698",
+          "b699",
+          "b700",
+          "b701",
+          "b702",
+          "b703",
+          "b704",
+          "b705",
+          "b706",
+          "b707"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: Draw a number line and solve (a) $-5+4$       (b) $3-8$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss with their seatmates on how to solve the problems and work them in their exercise book.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come to the board and show how to find each answer on the number line that is already drawn on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers: (a) $-5+4=-1$"
+          },
+          {
+            "kind": "do",
+            "text": "(b) $3-8=-5$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare the answer you got to the answer on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b708",
+          "b709",
+          "b710",
+          "b711",
+          "b712",
+          "b713",
+          "b714",
+          "b715"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw a number line and solve (a) $-1-7$(b) $4+6$    (c) $-3+9$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Do the problems in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check pupils’ work and help where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils each to present a problem on the number line on the board one at a time.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer: (a)$-1-7=-8$"
+          },
+          {
+            "kind": "do",
+            "text": "(b)$4+6=10$"
+          },
+          {
+            "kind": "do",
+            "text": "(b)$-3+9=6$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers to the ones on the board."
+          }
+        ],
+        "source": [
+          "b716",
+          "b717",
+          "b718",
+          "b719",
+          "b720",
+          "b721",
+          "b722",
+          "b723",
+          "b724"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Solve$2-7.$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Will the answer be positive or negative? (Answer: negative because the negative number (7) is bigger than the positive number (2))",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answer in their exercise books as quickly as they can.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the answer and explain.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $2-7=-5$ if we start at $+2$ and count 7 spaces to the left, we end at $-5$)"
+          }
+        ],
+        "source": [
+          "b725",
+          "b726",
+          "b727",
+          "b728",
+          "b729",
+          "b730"
+        ]
+      }
+    ]
+  }
+}

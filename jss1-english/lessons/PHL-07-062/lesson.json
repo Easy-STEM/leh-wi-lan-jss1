@@ -1,0 +1,645 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-062",
+  "code": "PHL-07-062",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 62,
+  "title": "Reading of Newspapers or Magazines",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-062.png",
+    "alt": "A magazine page showing the sun melting Arctic ice, a rising thermometer, and three new words from the article: global, melt and habitat."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Be introduced to other reading materials apart from text books.",
+      "2. Learn to spell and pronounce new words."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a magazine article is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A magazine is similar to a newspaper. It has stories and pictures that are interesting to the people who buy it."
+          },
+          {
+            "kind": "text",
+            "text": "But magazines are usually focused on a topic, like sports or news or environment. A **magazine article** is a story that is printed in a magazine."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Global warming",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you are going to read a magazine article about global warming. Global warming is the process that causes the Earth's temperature to rise and makes the Earth warmer."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Words to help you read",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following definitions will help you in your reading:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "global – related to the whole planet",
+              "habitat – the natural environment of an animal or plant",
+              "hibernate – to sleep through the winter in a den or burrow to save energy",
+              "suffering – to be hurting in some way",
+              "melt – to change from a solid to a liquid",
+              "coastal – near a coast"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: read the article",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following magazine article."
+          },
+          {
+            "kind": "text",
+            "text": "Arctic Winters are Warming"
+          },
+          {
+            "kind": "text",
+            "text": "It is wintertime in the north. In many places around the world, this is the coldest time of the year. But, global temperatures are rising. The north is not as cold as it used to be. The Arctic ice is melting, which means trouble for everyone. Animals in the north are losing their habitat. Some animals need ice. Mother polar bears hibernate in ice caves to have their cubs, but with warmer weather the ice caves are collapsing. This leaves polar bears with nowhere to go. Other animals like whales, caribou and seals are suffering too."
+          },
+          {
+            "kind": "text",
+            "text": "Melting ice is a problem everywhere, not just in the north. When the Arctic ice on land melts the sea level rises. Over the past 100 years the sea level has risen by 10-20cm around the world. This may be dangerous for people living on islands or by the ocean. Some scientists think that if enough ice melts then entire islands and coastal cities could disappear under the water."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the magazine article."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the magazine article: What is happening to the Arctic ice?",
+            "mode": "choice",
+            "answerKey": "The Arctic ice is melting.",
+            "choices": [
+              {
+                "text": "The Arctic ice is melting.",
+                "correct": true,
+                "feedback": "Yes. The article says ‘The Arctic ice is melting, which means trouble for everyone.’"
+              },
+              {
+                "text": "The Arctic ice is getting colder.",
+                "correct": false,
+                "feedback": "Good try. The article says the north is not as cold as it used to be."
+              },
+              {
+                "text": "The Arctic ice is hibernating.",
+                "correct": false,
+                "feedback": "Good try. Mother polar bears hibernate, not ice. Read the sentence with ‘Arctic ice’ in it."
+              }
+            ],
+            "hint": "Find the words ‘Arctic ice’ in the first paragraph and read what comes straight after them.",
+            "solution": [
+              "The first paragraph says global temperatures are rising and the north is not as cold as it used to be.",
+              "Then it says: ‘The Arctic ice is melting, which means trouble for everyone.’",
+              "Melt means to change from a solid to a liquid. So the Arctic ice is melting."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the magazine article: What is happening to animals in the north?",
+            "mode": "choice",
+            "answerKey": "Animals in the north are losing their habitat.",
+            "choices": [
+              {
+                "text": "losing their habitat",
+                "correct": true,
+                "feedback": "Yes. The article says ‘Animals in the north are losing their habitat.’"
+              },
+              {
+                "text": "moving to coastal cities",
+                "correct": false,
+                "feedback": "Good try. The article talks about coastal cities only for people, in the second paragraph."
+              },
+              {
+                "text": "getting more ice",
+                "correct": false,
+                "feedback": "Good try. The ice is melting, so the animals have less ice, not more."
+              }
+            ],
+            "hint": "Look for the sentence that starts with ‘Animals in the north’. Habitat means the natural environment of an animal.",
+            "solution": [
+              "The article says: ‘Animals in the north are losing their habitat.’",
+              "A habitat is the natural environment of an animal or plant, so the animals are losing the place where they live.",
+              "So animals in the north are losing their habitat."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the magazine article: Why do the polar bears have nowhere to go?",
+            "mode": "choice",
+            "answerKey": "Polar bears have nowhere to go because the warmer weather causes ice caves to collapse and they like to hibernate in ice caves.",
+            "choices": [
+              {
+                "text": "the warmer weather causes ice caves to collapse",
+                "correct": true,
+                "feedback": "Yes. Mother polar bears hibernate in ice caves, and with warmer weather the ice caves are collapsing."
+              },
+              {
+                "text": "the sea level is rising over their caves",
+                "correct": false,
+                "feedback": "Good try. The article talks about sea level for people on islands. For polar bears, look at what happens to the ice caves."
+              },
+              {
+                "text": "other animals take their caves",
+                "correct": false,
+                "feedback": "Good try. The article does not say this. Read the sentence about the polar bears again."
+              }
+            ],
+            "hint": "Find where mother polar bears sleep through the winter, and what the warmer weather does to that place.",
+            "solution": [
+              "Hibernate means to sleep through the winter in a den or burrow to save energy.",
+              "The article says: ‘Mother polar bears hibernate in ice caves to have their cubs, but with warmer weather the ice caves are collapsing.’",
+              "Without their ice caves, the polar bears have nowhere to go.",
+              "So: because the warmer weather causes ice caves to collapse, and they hibernate in ice caves."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the magazine article: Which other animals are suffering besides the polar bears?",
+            "mode": "choice",
+            "answerKey": "Whales, caribou and seals are also suffering.",
+            "choices": [
+              {
+                "text": "Whales, caribou and seals",
+                "correct": true,
+                "feedback": "Yes. The article says ‘Other animals like whales, caribou and seals are suffering too.’"
+              },
+              {
+                "text": "Whales and seals",
+                "correct": false,
+                "feedback": "Good try. These two are right, but the article names one more animal."
+              },
+              {
+                "text": "Polar bears and seals",
+                "correct": false,
+                "feedback": "Good try. The question asks for the animals beside the polar bears."
+              }
+            ],
+            "hint": "Read the last sentence of the first paragraph. It starts with ‘Other animals’.",
+            "solution": [
+              "Suffering means to be hurting in some way.",
+              "The last sentence of the first paragraph says: ‘Other animals like whales, caribou and seals are suffering too.’",
+              "So whales, caribou and seals are also suffering."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the magazine article: What happens when the Arctic ice on land melts?",
+            "mode": "self-check",
+            "answerKey": "When the Arctic ice melts, the sea level rises.",
+            "hint": "Look at the second paragraph. Find the sentence that starts with ‘When the Arctic ice on land’.",
+            "solution": [
+              "The second paragraph says melting ice is a problem everywhere.",
+              "It says: ‘When the Arctic ice on land melts the sea level rises.’",
+              "Ice on land, such as the thick ice that covers Greenland, adds new water to the sea when it melts. Ice that already floats on the sea does not raise it much.",
+              "So when the Arctic ice on land melts, the sea level rises."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions about the magazine article: Why might it be dangerous for people living on islands or by the ocean?",
+            "mode": "choice",
+            "answerKey": "It might be dangerous because some scientists think that if enough ice melts then entire islands and cities could disappear under the water.",
+            "choices": [
+              {
+                "text": "entire islands and cities could disappear under the water",
+                "correct": true,
+                "feedback": "Yes. Some scientists think that if enough ice melts, entire islands and coastal cities could disappear under the water."
+              },
+              {
+                "text": "the polar bears could come to their homes",
+                "correct": false,
+                "feedback": "Good try. The article does not say this. Read the last sentence about what scientists think."
+              },
+              {
+                "text": "the ice caves could fall on them",
+                "correct": false,
+                "feedback": "Good try. The ice caves are where mother polar bears hibernate, in the north."
+              }
+            ],
+            "hint": "Read the last sentence of the article, about what some scientists think.",
+            "solution": [
+              "Coastal means near a coast. Islands and coastal cities are next to the sea.",
+              "The article says the sea level rises when ice on land melts.",
+              "The last sentence says: ‘Some scientists think that if enough ice melts then entire islands and coastal cities could disappear under the water.’",
+              "So it might be dangerous because entire islands and cities could disappear under the water."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Summarise the article on global warming in 3-5 sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Summarise the article on global warming in 3-5 sentences.",
+            "mode": "self-check",
+            "answerKey": "Global warming is a problem for everyone. In the north, when the Arctic ice melts, it affects many animals. Sea levels are rising as the Arctic ice melts. Because of this, scientists also think that people who live near the water might be in danger.",
+            "hint": "Write one sentence for the main idea, then one for each paragraph: what happens to animals, and what happens to the sea and people. Use your own words.",
+            "solution": [
+              "A summary gives only the most important ideas, in your own words and in a few sentences.",
+              "Main idea: global warming is a problem for everyone.",
+              "First paragraph: the Arctic ice is melting, and animals in the north are losing their habitat.",
+              "Second paragraph: the sea level rises, and people on islands or by the ocean might be in danger.",
+              "Put these ideas into 3 to 5 sentences.",
+              "Your summary will be different. Example: Global warming is a problem for everyone. In the north, melting Arctic ice affects many animals. Sea levels are rising, so people near the water might be in danger."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-062 article title: the Word file has ‘Artic Winters are Warming’; the article itself spells it ‘Arctic’. It should be ‘Arctic Winters are Warming’. Corrected in Sensebod.",
+      "PHL-07-062 article and Activity 2 Q5: ‘When the Arctic ice melts the sea level rises.’ is wrong as a science fact: most Arctic ice floats on the sea and adds almost nothing when it melts; the sea rises when ice on land (Greenland, glaciers) melts. It should be ‘When the Arctic ice on land melts the sea level rises.’ Corrected in Sensebod in the article, the Q5 question and its answer.",
+      "PHL-07-062 article: ‘Polar bears hibernate in ice caves’ is wrong for most polar bears: only mother polar bears stay in snow and ice dens through the winter, to have their cubs. It should be ‘Mother polar bears hibernate in ice caves to have their cubs’. Corrected in Sensebod in the article; the Activity 2 Q3 answer key (‘they like to hibernate in ice caves’) is kept as printed, since its main point (the ice caves collapse) is right.",
+      "PHL-07-062 Activity 2 Q4: ‘suffering beside the polar bears’ should be ‘besides’ (as well as). Corrected in Sensebod.",
+      "PHL-07-062 Activity 3: the answer key’s example summary says ‘Sea levels are rising as the Arctic ice melts.’; strictly it is the ice on land that raises the sea. Kept as printed: it is only an example summary, and the worked solution’s example does not repeat it."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-062",
+    "title": "Reading of Newspapers or Magazines",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Be introduced to other reading materials apart from text books.",
+      "2. Learn to spell and pronounce new words."
+    ],
+    "teachingAids": "1. Text at the end of lesson plan\n2. Statements\n3. Definitions",
+    "preparation": "1. Write the text at the end of the lesson plan on the board.\n2. Write the 3 statements at the end of the lesson plan on the board.\n3. Write the definitions in the Introduction to the New Material on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we read a newspaper article about the future. Today we are going to read a magazine article about global warming.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you know about global warming? What do you think global warming could be? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b315",
+          "b316",
+          "b317"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: A magazine is similar to a newspaper. It has stories and pictures that are interesting to the people who buy it. But magazines are usually focused on a topic, like sports or news or the environment. A magazine article is a story that is printed in a magazine.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read a magazine article about global warming. Before we read the article, we are going to look at some new vocabulary words.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these words on the board: global, habitat, hibernate, suffering, melt, coastal.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say each of the new words slowly and clearly. Have pupils repeat each word after you, focusing on pronouncing each word correctly.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these definitions on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "to sleep through the winter in a den or burrow to save energy",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "the natural environment of an animal or plant",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "to change from a solid to a liquid",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "related to the whole planet",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "near a coast",
+            "label": "e)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "to be hurting in some way",
+            "label": "f)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Work as a class to match the vocabulary words and their definitions. Look at the entire sentence in the text to get clues about the meaning. (Answers: global-d, habitat-b, hibernate-a, suffering-f, melt-c, coastal-e)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b318",
+          "b319",
+          "b320",
+          "b321",
+          "b322",
+          "b323",
+          "b324",
+          "b325",
+          "b326",
+          "b327",
+          "b328",
+          "b329",
+          "b330"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to read a magazine article about global warming.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the 3 statements on the board (found at the end of the lesson plan).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Think about these 3 statements while we read the article. After we finish reading the article I want your tell me which statement matches the main idea in the article.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the magazine article aloud to the class. Read slowly and clearly with expression to make the article interesting.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which statement matches the main idea in the magazine article? (Answer: c)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to read the article yourselves and think about the message. What is the main idea of the article?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to read the article.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why is global warming dangerous? Listen to pupils’ answers. (Answers: ice melts and sea level rises, animal lose their habitats, islands and coastal cities could go under water)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b331",
+          "b332",
+          "b333",
+          "b334",
+          "b335",
+          "b336",
+          "b337",
+          "b338",
+          "b339"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the words on the board: global, habitat, hibernate, suffering, melt, coastal.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write a sentence for each of the new words in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 5 minutes to write their sentences. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their sentences.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to read a sentence to the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b340",
+          "b341",
+          "b342",
+          "b343",
+          "b344",
+          "b345"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a magazine article? (Answer: a story printed in a magazine)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Magazines usually focus on a topic that is interesting to their readers. What type of magazine would you be interested in? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Artic Winters are Warming"
+          },
+          {
+            "kind": "do",
+            "text": "It is wintertime in the north. In many places around the world this is the coldest time of the year. But, global temperatures are rising. The north is not as cold as it used to be. The Arctic ice is melting which means trouble for everyone. Animals in the north are losing their habitat. Some animals need ice. Polar bears hibernate in ice caves, but with warmer weather the ice caves are collapsing. This leaves polar bears with nowhere to go. Other animals like whales, caribou and seals are suffering too."
+          },
+          {
+            "kind": "do",
+            "text": "Melting ice is a problem everywhere, not just in the north. When the Arctic ice melts the sea level rises. Over the past 100 years the sea level has risen by 10-20cm around the world. This may be dangerous for people living on islands or by the ocean. Some scientists think that if enough ice melts then entire islands and coastal cities could disappear under the water."
+          },
+          {
+            "kind": "do",
+            "text": "[STATEMENTS]"
+          },
+          {
+            "kind": "do",
+            "text": "Global warming is a problem for people living in the north.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Global warming is a problem for people living in on islands and along the coast.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Global warming is a problem for everyone.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b346",
+          "b347",
+          "b348",
+          "b349",
+          "b350",
+          "b351",
+          "b352",
+          "b353",
+          "b354",
+          "b355",
+          "b356"
+        ]
+      }
+    ]
+  }
+}

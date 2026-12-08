@@ -1,0 +1,802 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-060",
+  "code": "PHL-07-060",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 60,
+  "title": "Present Continuous Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-060.png",
+    "alt": "A steaming cooking pot and a clock tagged now, beside the sentence Mother is cooking. with cooking highlighted."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Write sentences using the present continuous tense.",
+      "2. Identify the present continuous tense in writing."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Things happening right now",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **present continuous tense** is used to talk about things that are happening right now."
+          },
+          {
+            "kind": "text",
+            "text": "Right now, **you are reading** the words on this page. **You are studying** your English lesson. **You are doing** your homework."
+          },
+          {
+            "kind": "text",
+            "text": "Maybe your **mother is cooking** dinner. And maybe your **brothers and sisters are doing** chores. These are all examples of the present continuous tense."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The two parts",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The first part of the present continuous tense is always the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are."
+          },
+          {
+            "kind": "text",
+            "text": "The second part is the main verb + -ing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negatives and questions",
+        "source": [
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To make a sentence negative, add ‘not’ between the helping verb (am, is or are) and the main verb."
+          },
+          {
+            "kind": "text",
+            "text": "To make a question, change the order of the verb ‘to be’ and the subject."
+          },
+          {
+            "kind": "text",
+            "text": "The table below gives examples of the different types of sentences in the present continuous tense:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence",
+                "She is eating breakfast now.",
+                "subject + verb ‘be’ + -ing form"
+              ],
+              [
+                "Negative sentence",
+                "She is not eating breakfast now.",
+                "subject + verb ‘be’ + ‘not’ +\n-ing form"
+              ],
+              [
+                "Question",
+                "Is she eating breakfast now?",
+                "verb ‘be’ + subject + -ing form"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Time expressions",
+        "source": [
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember, there are words and expressions that we use to help show that something is happening now. We call these time expressions."
+          },
+          {
+            "kind": "text",
+            "text": "Time expressions used with the present continuous tense include: now, at the moment, currently, today, this week."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following sentences are missing the verb ‘be’. Fill in the blanks with ‘am’, ‘is’, or ‘are’ to complete the sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "The following sentences are missing the verb ‘be’. Fill in the blanks with ‘am’, ‘is’, or ‘are’ to complete the sentences: You __________ running really fast!",
+            "mode": "choice",
+            "answerKey": "are",
+            "choices": [
+              {
+                "text": "are",
+                "correct": true,
+                "feedback": "Yes. We say ‘you are’, so ‘are’ goes with ‘you’."
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ goes with he, she or it. With ‘you’ we use a different form."
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "Good try. ‘Am’ goes only with ‘I’."
+              }
+            ],
+            "hint": "Find the subject before the blank. ‘Am’ goes only with ‘I’. One person or thing takes one form of ‘be’; ‘you’, ‘we’, ‘they’ and two or more people take the other.",
+            "solution": [
+              "The first part of the present continuous tense is the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are.",
+              "The subject here is ‘You’.",
+              "We say ‘you are’, so ‘are’ goes with ‘you’.",
+              "So the answer is are."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "The following sentences are missing the verb ‘be’. Fill in the blanks with ‘am’, ‘is’, or ‘are’ to complete the sentences: The wind  __________ blowing.",
+            "mode": "choice",
+            "answerKey": "is",
+            "choices": [
+              {
+                "text": "is",
+                "correct": true,
+                "feedback": "Yes. ‘The wind’ is one thing, like ‘it’, and we say ‘it is’."
+              },
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "Good try. ‘Are’ goes with you, we, they or more than one thing. The wind is one thing."
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "Good try. ‘Am’ goes only with ‘I’."
+              }
+            ],
+            "hint": "Find the subject before the blank. ‘Am’ goes only with ‘I’. One person or thing takes one form of ‘be’; ‘you’, ‘we’, ‘they’ and two or more people take the other.",
+            "solution": [
+              "The first part of the present continuous tense is the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are.",
+              "The subject here is ‘The wind’.",
+              "‘The wind’ is one thing, like ‘it’, and we say ‘it is’.",
+              "So the answer is is."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "The following sentences are missing the verb ‘be’. Fill in the blanks with ‘am’, ‘is’, or ‘are’ to complete the sentences: My sister _________ working at the shop.",
+            "mode": "choice",
+            "answerKey": "is",
+            "choices": [
+              {
+                "text": "is",
+                "correct": true,
+                "feedback": "Yes. ‘My sister’ is one person, like ‘she’, and we say ‘she is’."
+              },
+              {
+                "text": "are",
+                "correct": false,
+                "feedback": "Good try. ‘Are’ goes with you, we, they or more than one person. My sister is one person."
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "Good try. ‘Am’ goes only with ‘I’, and the subject here is ‘my sister’."
+              }
+            ],
+            "hint": "Find the subject before the blank. ‘Am’ goes only with ‘I’. One person or thing takes one form of ‘be’; ‘you’, ‘we’, ‘they’ and two or more people take the other.",
+            "solution": [
+              "The first part of the present continuous tense is the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are.",
+              "The subject here is ‘My sister’.",
+              "‘My sister’ is one person, like ‘she’, and we say ‘she is’.",
+              "So the answer is is."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "The following sentences are missing the verb ‘be’. Fill in the blanks with ‘am’, ‘is’, or ‘are’ to complete the sentences: My family and I ___________ going on holiday.",
+            "mode": "choice",
+            "answerKey": "are",
+            "choices": [
+              {
+                "text": "are",
+                "correct": true,
+                "feedback": "Yes. ‘My family and I’ means ‘we’, and we say ‘we are’."
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "Good try. The sentence has ‘I’ in it, but the subject is ‘my family and I’, which means ‘we’."
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ goes with he, she or it. ‘My family and I’ means ‘we’."
+              }
+            ],
+            "hint": "Find the subject before the blank. ‘Am’ goes only with ‘I’. One person or thing takes one form of ‘be’; ‘you’, ‘we’, ‘they’ and two or more people take the other.",
+            "solution": [
+              "The first part of the present continuous tense is the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are.",
+              "The subject here is ‘My family and I’.",
+              "‘My family and I’ means ‘we’, and we say ‘we are’.",
+              "So the answer is are."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "The following sentences are missing the verb ‘be’. Fill in the blanks with ‘am’, ‘is’, or ‘are’ to complete the sentences: Bintu and Sia ____________ acting in the school play.",
+            "mode": "choice",
+            "answerKey": "are",
+            "choices": [
+              {
+                "text": "are",
+                "correct": true,
+                "feedback": "Yes. ‘Bintu and Sia’ are two people, like ‘they’, and we say ‘they are’."
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ goes with one person. Bintu and Sia are two people."
+              },
+              {
+                "text": "am",
+                "correct": false,
+                "feedback": "Good try. ‘Am’ goes only with ‘I’."
+              }
+            ],
+            "hint": "Find the subject before the blank. ‘Am’ goes only with ‘I’. One person or thing takes one form of ‘be’; ‘you’, ‘we’, ‘they’ and two or more people take the other.",
+            "solution": [
+              "The first part of the present continuous tense is the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are.",
+              "The subject here is ‘Bintu and Sia’.",
+              "‘Bintu and Sia’ are two people, like ‘they’, and we say ‘they are’.",
+              "So the answer is are."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences: dance (negative sentence)",
+            "mode": "self-check",
+            "answerKey": "They are not dancing at the party.",
+            "hint": "Start with a subject, then the right form of ‘be’ for it. Add ‘-ing’ to ‘dance’ (drop a final ‘e’, or double the last letter after one short vowel, as in swim – swimming), then finish the idea. Put ‘not’ before the -ing verb.",
+            "solution": [
+              "The present continuous tense is the helping verb ‘to be’ (am, is, are) + the main verb + -ing.",
+              "The verb is ‘dance’. With -ing it becomes ‘dancing’.",
+              "A negative sentence follows the pattern: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "Your sentence will be different. Example (negative): They are not dancing at the party."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences: jog (negative sentence)",
+            "mode": "self-check",
+            "answerKey": "He is not jogging around the track.",
+            "hint": "Start with a subject, then the right form of ‘be’ for it. Add ‘-ing’ to ‘jog’ (drop a final ‘e’, or double the last letter after one short vowel, as in swim – swimming), then finish the idea. Put ‘not’ before the -ing verb.",
+            "solution": [
+              "The present continuous tense is the helping verb ‘to be’ (am, is, are) + the main verb + -ing.",
+              "The verb is ‘jog’. With -ing it becomes ‘jogging’.",
+              "A negative sentence follows the pattern: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "Your sentence will be different. Example (negative): He is not jogging around the track."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences: move (negative sentence)",
+            "mode": "self-check",
+            "answerKey": "We are not moving into a new house.",
+            "hint": "Start with a subject, then the right form of ‘be’ for it. Add ‘-ing’ to ‘move’ (drop a final ‘e’, or double the last letter after one short vowel, as in swim – swimming), then finish the idea. Put ‘not’ before the -ing verb.",
+            "solution": [
+              "The present continuous tense is the helping verb ‘to be’ (am, is, are) + the main verb + -ing.",
+              "The verb is ‘move’. With -ing it becomes ‘moving’.",
+              "A negative sentence follows the pattern: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "Your sentence will be different. Example (negative): We are not moving into a new house."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences: read (positive sentence)",
+            "mode": "self-check",
+            "answerKey": "You are reading a new book.",
+            "hint": "Start with a subject, then the right form of ‘be’ for it. Add ‘-ing’ to ‘read’ (drop a final ‘e’, or double the last letter after one short vowel, as in swim – swimming), then finish the idea. Keep this sentence positive, with no ‘not’.",
+            "solution": [
+              "The present continuous tense is the helping verb ‘to be’ (am, is, are) + the main verb + -ing.",
+              "The verb is ‘read’. With -ing it becomes ‘reading’.",
+              "A positive sentence follows the pattern: subject + verb ‘be’ + -ing form.",
+              "Your sentence will be different. Example (positive): You are reading a new book."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences: search (positive sentence)",
+            "mode": "self-check",
+            "answerKey": "The bird is searching for its nest.",
+            "hint": "Start with a subject, then the right form of ‘be’ for it. Add ‘-ing’ to ‘search’ (drop a final ‘e’, or double the last letter after one short vowel, as in swim – swimming), then finish the idea. Keep this sentence positive, with no ‘not’.",
+            "solution": [
+              "The present continuous tense is the helping verb ‘to be’ (am, is, are) + the main verb + -ing.",
+              "The verb is ‘search’. With -ing it becomes ‘searching’.",
+              "A positive sentence follows the pattern: subject + verb ‘be’ + -ing form.",
+              "Your sentence will be different. Example (positive): The bird is searching for its nest."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Write a sentence for each of the following verbs in the present continuous tense. Write three positive sentences and three negative sentences: drink (positive sentence)",
+            "mode": "self-check",
+            "answerKey": "I am drinking water.",
+            "hint": "Start with a subject, then the right form of ‘be’ for it. Add ‘-ing’ to ‘drink’ (drop a final ‘e’, or double the last letter after one short vowel, as in swim – swimming), then finish the idea. Keep this sentence positive, with no ‘not’.",
+            "solution": [
+              "The present continuous tense is the helping verb ‘to be’ (am, is, are) + the main verb + -ing.",
+              "The verb is ‘drink’. With -ing it becomes ‘drinking’.",
+              "A positive sentence follows the pattern: subject + verb ‘be’ + -ing form.",
+              "Your sentence will be different. Example (positive): I am drinking water."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a question in the present continuous tense for each of the verbs in Activity 2."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write a question in the present continuous tense for each of the verbs in Activity 2: dance",
+            "mode": "self-check",
+            "answerKey": "Are they dancing at the party?",
+            "hint": "Make a statement with ‘dance’ first. Then move the form of ‘be’ to the front, before the subject, and end with a question mark.",
+            "solution": [
+              "A question in the present continuous tense follows the pattern: verb ‘be’ + subject + -ing form.",
+              "Add -ing to ‘dance’: dancing.",
+              "Change the order of the verb ‘to be’ and the subject, and put a question mark at the end.",
+              "Your question will be different. Example: Are they dancing at the party?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write a question in the present continuous tense for each of the verbs in Activity 2: jog",
+            "mode": "self-check",
+            "answerKey": "Is he jogging around the track?",
+            "hint": "Make a statement with ‘jog’ first. Then move the form of ‘be’ to the front, before the subject, and end with a question mark.",
+            "solution": [
+              "A question in the present continuous tense follows the pattern: verb ‘be’ + subject + -ing form.",
+              "Add -ing to ‘jog’: jogging.",
+              "Change the order of the verb ‘to be’ and the subject, and put a question mark at the end.",
+              "Your question will be different. Example: Is he jogging around the track?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write a question in the present continuous tense for each of the verbs in Activity 2: move",
+            "mode": "self-check",
+            "answerKey": "Are we moving into a new house?",
+            "hint": "Make a statement with ‘move’ first. Then move the form of ‘be’ to the front, before the subject, and end with a question mark.",
+            "solution": [
+              "A question in the present continuous tense follows the pattern: verb ‘be’ + subject + -ing form.",
+              "Add -ing to ‘move’: moving.",
+              "Change the order of the verb ‘to be’ and the subject, and put a question mark at the end.",
+              "Your question will be different. Example: Are we moving into a new house?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Write a question in the present continuous tense for each of the verbs in Activity 2: read",
+            "mode": "self-check",
+            "answerKey": "Are you reading a new book?",
+            "hint": "Make a statement with ‘read’ first. Then move the form of ‘be’ to the front, before the subject, and end with a question mark.",
+            "solution": [
+              "A question in the present continuous tense follows the pattern: verb ‘be’ + subject + -ing form.",
+              "Add -ing to ‘read’: reading.",
+              "Change the order of the verb ‘to be’ and the subject, and put a question mark at the end.",
+              "Your question will be different. Example: Are you reading a new book?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Write a question in the present continuous tense for each of the verbs in Activity 2: search",
+            "mode": "self-check",
+            "answerKey": "Is the bird searching for its nest?",
+            "hint": "Make a statement with ‘search’ first. Then move the form of ‘be’ to the front, before the subject, and end with a question mark.",
+            "solution": [
+              "A question in the present continuous tense follows the pattern: verb ‘be’ + subject + -ing form.",
+              "Add -ing to ‘search’: searching.",
+              "Change the order of the verb ‘to be’ and the subject, and put a question mark at the end.",
+              "Your question will be different. Example: Is the bird searching for its nest?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q6",
+            "prompt": "Write a question in the present continuous tense for each of the verbs in Activity 2: drink",
+            "mode": "self-check",
+            "answerKey": "Am I drinking water?",
+            "hint": "Make a statement with ‘drink’ first. Then move the form of ‘be’ to the front, before the subject, and end with a question mark.",
+            "solution": [
+              "A question in the present continuous tense follows the pattern: verb ‘be’ + subject + -ing form.",
+              "Add -ing to ‘drink’: drinking.",
+              "Change the order of the verb ‘to be’ and the subject, and put a question mark at the end.",
+              "Your question will be different. Example: Am I drinking water?"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-060 overview: ‘To make a sentence negative, add ‘not’ between the helping verb ‘am’ and the main verb.’ is wrong for ‘is’ and ‘are’; it should be ‘the helping verb (am, is or are)’: the table’s own example is ‘She is not eating breakfast now.’ Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-060",
+    "title": "Present Continuous Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1.Write sentences using the present continuous tense.",
+      "2. Identify the present continuous tense in writing."
+    ],
+    "teachingAids": "1. Sentences\n2. Present Continuous Tense table at the end of the lesson plan",
+    "preparation": "1. Write the sentences at the end of the lesson plan on the board.\n2. Write the Present Continuous Tense table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 5 pupils to the front of the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask each pupil to mime an action. Ask the rest of the class to guess what the action is. Remind pupils to use present continuous tense.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to practise using the present continuous tense.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b223",
+          "b224",
+          "b225",
+          "b226"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these examples on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "At the moment, I am teaching my lesson.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "At the moment, my brother is working.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Where are the verbs in each sentence? (Answer: am teaching, is working)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the name of this tense? (Answer: present continuous tense)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use this tense? (Answer: to talk about things that are happening now)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to look around the classroom. Ask: At the moment, what is happening in our classroom? Listen to pupils’ answers.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b227",
+          "b228",
+          "b229",
+          "b230",
+          "b231",
+          "b232",
+          "b233",
+          "b234"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board (found at the end of the lesson plan). Ask pupils to copy the sentences in their exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These sentences are missing the verb ‘be’.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to complete the sentences with ‘am’, ‘is,’ or ‘are’.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a few minutes, invite pupils to write the correct answers on the board. Have the rest of the class check their answers in their exercise books. (Answers: am, is, are, is, are)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Close your eyes. Listen to the sounds you can hear in the classroom.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils a minute to listen with their eyes closed.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: I can hear…",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to work in pairs and make a list of all the things they can hear. (Example answer: the birds are singing, the wind is blowing in the trees)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share their sentences with the class. Write 1-2 good example sentences on the board.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b235",
+          "b236",
+          "b237",
+          "b238",
+          "b239",
+          "b240",
+          "b241",
+          "b242",
+          "b243",
+          "b244"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: put, dance, eat, have, listen, make, run, sit, wear.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (found at the end of the lesson plan). Ask pupils to copy the table in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to put the verbs in the correct column in the table.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to check their answers. While they are working, write the correct answers on the board. (Answers: 1. listening, wearing; 2. having, making; 3. running, sitting)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write a sentence using each of the verbs in the present continuous tense.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Have pupils work in pairs to compare and share their sentences.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b245",
+          "b246",
+          "b247",
+          "b248",
+          "b249",
+          "b250",
+          "b251"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite a few pupils to share sentences with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "I _________ wearing my school uniform.",
+            "label": "1.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "It _______ raining.",
+            "label": "2.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "My friends and I _________ studying English.",
+            "label": "3.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "My teacher _______ talking.",
+            "label": "4.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "My mother and father ________ working.",
+            "label": "5.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "(1) + ing",
+                "(2) e + ing",
+                "(3) + ing"
+              ],
+              [
+                "eating",
+                "dancing",
+                "putting"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b252",
+          "b253",
+          "b254",
+          "b255",
+          "b256",
+          "b257",
+          "b258",
+          "b259",
+          "b260",
+          "b261"
+        ]
+      }
+    ]
+  }
+}

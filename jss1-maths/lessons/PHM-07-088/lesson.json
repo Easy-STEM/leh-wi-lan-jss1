@@ -1,0 +1,766 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-088",
+  "code": "PHM-07-088",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 88,
+  "title": "Volume of Cuboids",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-088.png",
+    "alt": "A cuboid labelled 6 cm long, 5 cm wide and 4 cm high, with its volume V = 120 cm³."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the volume of a cuboid (rectangular prism) using the formula $(V=l×w×h)$."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The cuboid formula",
+        "source": [
+          "b1844",
+          "b1846"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image106.png",
+            "alt": "A rectangular prism with its length l, width w and height h labelled"
+          },
+          {
+            "kind": "tip",
+            "text": "Recall that the formula for finding the volume of a cuboid or rectangular prism is $V=l×w×h$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Three measurements needed",
+        "source": [
+          "b1847"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will find the volume of cuboids. You are able to find the volume of any cuboid if you have its 3 measurements."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that volume is always given in units cubed."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Width and breadth",
+        "source": [
+          "b1848"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You may sometimes see width called breadth. These 2 words have the same meaning."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1850",
+          "b1851",
+          "b1852",
+          "b1853",
+          "b1854",
+          "b1855"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the volume of the given cuboid:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image113.png",
+            "alt": "A cuboid with length 6 cm, width 5 cm and height 4 cm"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Note that the measurements of the cuboid are $l=6 cm, w=5 cm,h=4 cm$. Apply the volume formula:",
+            "lines": [
+              "V $=$ $lwh$ Formula",
+              "$=$ $6×5×4$ Substitute values",
+              "$=$ $120$ cm3 Multiply"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1856",
+          "b1857",
+          "b1858",
+          "b1859"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the volume of a box with a length of 20 feet, width of 10 feet, and height of 4 feet."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Apply the volume formula:",
+            "lines": [
+              "V $=$ $lwh$ Formula",
+              "$=$ $20×10×4$ Substitute values",
+              "$=$ $800$ ft3 Multiply"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1860",
+          "b1861",
+          "b1862",
+          "b1863",
+          "b1864"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A rectangular block measures 12 cm by 8 cm by 4 cm. What is its volume?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. The 3 dimensions of the cuboid are given. We do not need to know which side is the length, base or height."
+          },
+          {
+            "kind": "text",
+            "text": "A rectangular block can be turned in any direction, so that any of the measurements could be the height. Also, the order does not matter in multiplication."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Multiply the 3 measurements together to find the volume:",
+            "lines": [
+              "V $=$ $lwh$ Formula",
+              "$=$ $12×8×4$ Substitute values",
+              "$=$ 384 cm3 Multiply"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1865",
+          "b1866",
+          "b1867",
+          "b1868",
+          "b1869",
+          "b1870"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The length of a cuboid is 1 metre; its breadth is 15 cm and its height is 5 cm. Find its volume in cm3."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Note that the measurements are given in m, cm, and cm. You are asked to find the answer in cm3. This means that you must convert all units to cm first."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Convert 1 m to cm: 1 m = 100 cm",
+              "Apply the volume formula:",
+              "V $=$ $lwh$ Formula",
+              "$=$ $100×15×5$ Substitute values",
+              "$=$ $7,500$ cm3 Multiply"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1872",
+          "b1873",
+          "b1874"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the volume of cuboids with these dimensions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the volume of a cuboid with length 8 cm, width 5 cm and height 4 cm.",
+            "mode": "choice",
+            "answerKey": "160 cm3",
+            "choices": [
+              {
+                "text": "160 cm3",
+                "correct": true,
+                "feedback": "Yes. Use $V=lwh$: $8×5×4=160$."
+              },
+              {
+                "text": "17 cm3",
+                "correct": false,
+                "feedback": "Good try. You added the measurements: $8+5+4=17$. For volume, multiply them."
+              },
+              {
+                "text": "40 cm3",
+                "correct": false,
+                "feedback": "Good try. $8×5=40$ is the area of the cross-section. Multiply by the height too."
+              }
+            ],
+            "hint": "Use $V=l×w×h$. Multiply two of the numbers first, then multiply the result by the third. The order does not matter.",
+            "solution": [
+              "A cuboid is a box shape with rectangle faces.",
+              "The volume of a cuboid is $V=l×w×h$: length × width × height.",
+              "Here $l=8$ cm, $w=5$ cm and $h=4$ cm.",
+              "First, $8×5=40$. This is the area of the base.",
+              "Then multiply by the height: $40×4=160$.",
+              "The volume is 160 cm3."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the volume of a cuboid with length 10 cm, breadth 7 cm and height 4 cm.",
+            "mode": "choice",
+            "answerKey": "280 cm3",
+            "choices": [
+              {
+                "text": "280 cm3",
+                "correct": true,
+                "feedback": "Yes. Breadth means width, so use $V=lwh$: $10×7×4=280$."
+              },
+              {
+                "text": "21 cm3",
+                "correct": false,
+                "feedback": "Good try. You added the measurements: $10+7+4=21$. For volume, multiply them."
+              },
+              {
+                "text": "70 cm3",
+                "correct": false,
+                "feedback": "Good try. $10×7=70$ is the area of the cross-section. Multiply by the height too."
+              }
+            ],
+            "hint": "Breadth is another word for width. Use $V=l×w×h$, and start with the easiest pair to multiply.",
+            "solution": [
+              "Breadth means the same as width.",
+              "The volume of a cuboid is $V=l×w×h$.",
+              "Here $l=10$ cm, $w=7$ cm and $h=4$ cm.",
+              "First, $10×7=70$.",
+              "Then multiply by the height: $70×4=280$.",
+              "The volume is 280 cm3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1875",
+          "b1876"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image114.png",
+            "alt": "A cuboid with length 13 m, height 3 m and width 2 m"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the volume of the cuboid shown:",
+            "mode": "choice",
+            "answerKey": "78 m3",
+            "choices": [
+              {
+                "text": "78 m3",
+                "correct": true,
+                "feedback": "Yes. Multiply the 3 measurements shown: $V=lwh$."
+              },
+              {
+                "text": "18 m3",
+                "correct": false,
+                "feedback": "Good try. You added the measurements: $13+3+2=18$. For volume, multiply them."
+              },
+              {
+                "text": "39 m3",
+                "correct": false,
+                "feedback": "Good try. $13×3=39$ uses only 2 measurements. Multiply by the third one too."
+              }
+            ],
+            "hint": "Read the 3 measurements from the diagram. Use $V=l×w×h$ and multiply all 3. Do not add them.",
+            "solution": [
+              "The diagram shows a cuboid with length 13 m, height 3 m and width 2 m.",
+              "The volume of a cuboid is $V=l×w×h$.",
+              "First, $13×3=39$.",
+              "Then multiply by the last measurement: $39×2=78$.",
+              "The volume is 78 m3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1877"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "The length of a cuboid is 2 m; its breadth is 30 cm and its height is 20 cm. Find its volume in cm3.",
+            "mode": "choice",
+            "answerKey": "120,000 cm3",
+            "choices": [
+              {
+                "text": "120,000 cm3",
+                "correct": true,
+                "feedback": "Yes. Convert 2 m to 200 cm first, then multiply: $200×30×20=120,000$."
+              },
+              {
+                "text": "1,200 cm3",
+                "correct": false,
+                "feedback": "Good try. You used 2 without converting it. All units must be in cm first: 2 m = 200 cm."
+              },
+              {
+                "text": "12,000 cm3",
+                "correct": false,
+                "feedback": "Good try. Check the conversion: 1 m = 100 cm, so 2 m = 200 cm, not 20 cm."
+              }
+            ],
+            "hint": "All lengths must be in the same unit before you multiply. The answer is wanted in cm, so change the metres to cm first. Remember 1 m = 100 cm.",
+            "solution": [
+              "Before finding volume, all measurements must be in the same unit. The answer is wanted in $cm^{3}$, so use cm.",
+              "1 m = 100 cm. So 2 m = $2×100=200$ cm.",
+              "The volume of a cuboid is $V=l×w×h$. Here $l=200$ cm, $w=30$ cm and $h=20$ cm.",
+              "First, $200×30=6,000$.",
+              "Then multiply by the height: $6,000×20=120,000$.",
+              "The volume is 120,000 cm3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1878"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "The dimensions of a cuboid are 4 m, 3 m, and 50 cm. Find its volume in m3.",
+            "mode": "choice",
+            "answerKey": "6 m3",
+            "choices": [
+              {
+                "text": "6 m3",
+                "correct": true,
+                "feedback": "Yes. Convert 50 cm to 0.5 m first, then multiply: $4×3×0.5=6$."
+              },
+              {
+                "text": "600 m3",
+                "correct": false,
+                "feedback": "Good try. You used 50 without converting it. All units must be in m first: 50 cm = 0.5 m."
+              },
+              {
+                "text": "0.6 m3",
+                "correct": false,
+                "feedback": "Good try. Check the conversion: 50 cm = $50÷100=0.5$ m, not 0.05 m."
+              }
+            ],
+            "hint": "The answer is wanted in metres, so change the centimetres to metres first. To change cm to m, divide by 100.",
+            "solution": [
+              "Before finding volume, all measurements must be in the same unit. The answer is wanted in $m^{3}$, so use metres.",
+              "1 m = 100 cm. To change cm to m, divide by 100: $50÷100=0.5$ m.",
+              "The volume of a cuboid is $V=l×w×h$. Here the measurements are 4 m, 3 m and 0.5 m.",
+              "First, $4×3=12$.",
+              "Then multiply by 0.5. Multiplying by 0.5 is the same as finding half: $12×0.5=6$.",
+              "The volume is 6 m3."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-088 answer key: it numbers its answers 1 to 5, but the handbook practice has questions 1a, 1b, 2, 3, 4. Answers were matched by value: key 1 (160 cm3) = Practice 1a, key 2 (280 cm3) = Practice 1b, key 3 (78 m3) = Practice 2, key 4 (120,000 cm3) = Practice 3, key 5 (6 m3) = Practice 4. All values check out; only the numbering is off.",
+      "PHM-07-088 Examples 1 to 4: the handbook prints the working labels \"Formula / Substitute values / Multiply\" stacked in one table cell beside the 3 lines of working. Here each label is placed on its own line of working."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-088",
+    "title": "Volume of Cuboids",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate the volume of a cuboid (rectangular prism) using the formula $(V=l×w×h)$."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "State the formula for the volume of a cube.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the volume of a cube of side cm",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one or two pupils to say the answer out loud. (Answer: a. $s^{3} b. 8 cm^{3})$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today our lesson topic is how to calculate the volume of a cuboid using the formula.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image28.png]"
+          },
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image31.png]"
+          }
+        ],
+        "source": [
+          "b2233",
+          "b2234",
+          "b2235",
+          "b2236",
+          "b2237",
+          "b2238",
+          "b2239"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw a cuboid.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a cuboid on the board to guide them.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to label the length, width, and height. Do the same on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A cuboid is a solid box whose every surface is a rectangle. Cuboid is the other name of a rectangular prism.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A cuboid will have a length, width and height. Its volume is measured in cubic units.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the formula for the volume of a cuboid $(V=l×w×h)$.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Volume of a cuboid$=length×width×height=l×w×h$cubic units.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a problem on the board:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the volume of a cuboid with length 3 cm, width 6 cm, and height 5 cm"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the formula as in step 6 above.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to tell you each step, and write them on the board:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$V=l×w×h$      ← state the formula of a cuboid"
+          },
+          {
+            "kind": "do",
+            "text": "$V=3 cm ×6 cm ×5 cm$  ← substitute the values"
+          },
+          {
+            "kind": "do",
+            "text": "$V=90 cm^{3}$      ← multiply"
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board:",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the volume of a cuboid whose length is 10m width is 8m and height is 14m"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to state the formula for the volume of a cuboid and substitute the values.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$V=l×w×h$      ← state the formula of a cuboid"
+          },
+          {
+            "kind": "do",
+            "text": "$V=10 cm×8 cm×14 cm$  ← substitute the values"
+          },
+          {
+            "kind": "do",
+            "text": "$V=1120 cm^{3}$      ← multiply"
+          }
+        ],
+        "source": [
+          "b2240",
+          "b2241",
+          "b2242",
+          "b2243",
+          "b2244",
+          "b2245",
+          "b2246",
+          "b2247",
+          "b2248",
+          "b2249",
+          "b2250",
+          "b2251",
+          "b2252",
+          "b2253",
+          "b2254",
+          "b2255",
+          "b2256",
+          "b2257",
+          "b2258",
+          "b2259",
+          "b2260"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image28.png][img:plan-t2/image31.png]Find the volume of the cuboid below"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their answers on the exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the room and check pupils while they do the work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to write the correct answer on the board.   (Answer: $V=7cm ×3cm×6cm=126cm^{3})$",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2261",
+          "b2262",
+          "b2263",
+          "b2264",
+          "b2265",
+          "b2266",
+          "b2267"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image28.png][img:plan-t2/image31.png]Calculate the volume of the cuboid below",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A cuboid measures 4mm by 3mm by 6mm Find the volume of the cuboid.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their answers on the exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the room to check their answers and clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: $a. V=9 ft ×2 ft×5 ft=90 ft^{3} b. V=4 mm×3 mm×6 mm=72 mm^{3}$)"
+          }
+        ],
+        "source": [
+          "b2268",
+          "b2269",
+          "b2270",
+          "b2271",
+          "b2272",
+          "b2273",
+          "b2274",
+          "b2275"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the difference between a cube and a cuboid?",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The formula to find the cuboid is $v=l×l×l=l^{3}$ True or False?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem on the exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answers. (Answers:  a. A cube has square faces of the same size, and a cuboid has rectangular faces.   b. False)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2276",
+          "b2277",
+          "b2278",
+          "b2279",
+          "b2280",
+          "b2281"
+        ]
+      }
+    ]
+  }
+}

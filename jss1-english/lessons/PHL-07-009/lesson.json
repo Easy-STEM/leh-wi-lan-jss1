@@ -1,0 +1,945 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-009",
+  "code": "PHL-07-009",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 9,
+  "title": "Common and Proper Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-009.png",
+    "alt": "Common nouns country and day in lowercase beside the proper nouns Ghana and Tuesday, with their capital letters G and T picked out."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Distinguish between common and proper nouns.",
+      "2. Identify each of these nouns in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Nouns",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Nouns are the names of people, places and things."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Common nouns",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Common nouns** begin with a lowercase letter. They name a general person, place or thing."
+          },
+          {
+            "kind": "text",
+            "text": "Examples: book, sky, pencil, house, school"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Proper nouns",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Proper nouns** begin with a capital letter. They name a specific person, place or thing."
+          },
+          {
+            "kind": "text",
+            "text": "You write your own name with a capital letter. We also write the names of countries, cities, towns and other specific nouns with a capital letter."
+          },
+          {
+            "kind": "text",
+            "text": "Examples: Abu, Ghana, Tuesday, Bo"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (first row)",
+        "source": [
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "grass",
+                "Pacific Ocean",
+                "mother",
+                "Binkolo Secondary School"
+              ],
+              [
+                "ocean",
+                "dog",
+                "Joseph",
+                "December"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Proper Nouns",
+                "Common Nouns"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (grass)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: grass",
+            "mode": "choice",
+            "answerKey": "Common Nouns",
+            "choices": [
+              {
+                "text": "Common Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Grass’ begins with a lowercase letter and names a general thing, not one specific one."
+              },
+              {
+                "text": "Proper Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is lowercase, and it names a general person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Grass’ begins with a lowercase letter and names a general thing, not one specific one.",
+              "So ‘grass’ goes under Common Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (Pacific Ocean)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: Pacific Ocean",
+            "mode": "choice",
+            "answerKey": "Proper Nouns",
+            "choices": [
+              {
+                "text": "Proper Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Pacific Ocean’ begins with a capital letter and names one specific ocean."
+              },
+              {
+                "text": "Common Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is a capital, and it names one specific person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Pacific Ocean’ begins with a capital letter and names one specific ocean.",
+              "So ‘Pacific Ocean’ goes under Proper Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (mother)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: mother",
+            "mode": "choice",
+            "answerKey": "Common Nouns",
+            "choices": [
+              {
+                "text": "Common Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Mother’ is a general word for a person: many people are mothers. It begins with a lowercase letter."
+              },
+              {
+                "text": "Proper Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is lowercase, and it names a general person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Mother’ is a general word for a person: many people are mothers. It begins with a lowercase letter.",
+              "So ‘mother’ goes under Common Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (Binkolo Secondary School)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: Binkolo Secondary School",
+            "mode": "choice",
+            "answerKey": "Proper Nouns",
+            "choices": [
+              {
+                "text": "Proper Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Binkolo Secondary School’ is the name of one specific school, so each word begins with a capital letter."
+              },
+              {
+                "text": "Common Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is a capital, and it names one specific person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Binkolo Secondary School’ is the name of one specific school, so each word begins with a capital letter.",
+              "So ‘Binkolo Secondary School’ goes under Proper Nouns."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (second row)",
+        "source": [
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 (ocean)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: ocean",
+            "mode": "choice",
+            "answerKey": "Common Nouns",
+            "choices": [
+              {
+                "text": "Common Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Ocean’ begins with a lowercase letter and names any ocean, not one specific one."
+              },
+              {
+                "text": "Proper Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is lowercase, and it names a general person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Ocean’ begins with a lowercase letter and names any ocean, not one specific one.",
+              "So ‘ocean’ goes under Common Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (dog)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: dog",
+            "mode": "choice",
+            "answerKey": "Common Nouns",
+            "choices": [
+              {
+                "text": "Common Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Dog’ begins with a lowercase letter and names any dog, a general thing."
+              },
+              {
+                "text": "Proper Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is lowercase, and it names a general person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Dog’ begins with a lowercase letter and names any dog, a general thing.",
+              "So ‘dog’ goes under Common Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (Joseph)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: Joseph",
+            "mode": "choice",
+            "answerKey": "Proper Nouns",
+            "choices": [
+              {
+                "text": "Proper Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘Joseph’ is the name of a specific person, so it begins with a capital letter."
+              },
+              {
+                "text": "Common Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is a capital, and it names one specific person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘Joseph’ is the name of a specific person, so it begins with a capital letter.",
+              "So ‘Joseph’ goes under Proper Nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 (December)",
+            "prompt": "Look at the words in the word bank below and put them in the correct category, proper nouns or common nouns: December",
+            "mode": "choice",
+            "answerKey": "Proper Nouns",
+            "choices": [
+              {
+                "text": "Proper Nouns",
+                "correct": true,
+                "feedback": "Yes. ‘December’ is the name of a specific month, so it begins with a capital letter, like ‘Tuesday’."
+              },
+              {
+                "text": "Common Nouns",
+                "correct": false,
+                "feedback": "Good try. Look at the first letter: it is a capital, and it names one specific person, place or thing."
+              }
+            ],
+            "hint": "Ask: is this the name of one specific person, place, school or month, or is it a general word for any one of a kind? Look at the first letter too.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "‘December’ is the name of a specific month, so it begins with a capital letter, like ‘Tuesday’.",
+              "So ‘December’ goes under Proper Nouns."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the proper nouns and common nouns in the sentences below."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Identify the proper nouns and common nouns in the sentences below: We went to the store on Friday to buy bread and milk.",
+            "mode": "choice",
+            "answerKey": "Friday – proper noun; store, bread, milk – common nouns",
+            "choices": [
+              {
+                "text": "Friday – proper noun; store, bread, milk – common nouns",
+                "correct": true,
+                "feedback": "Yes. Words with a capital letter that name something specific: Friday. They are proper nouns. General people, places or things: store, bread, milk. They are common nouns."
+              },
+              {
+                "text": "store, Friday – proper nouns; bread, milk – common nouns",
+                "correct": false,
+                "feedback": "Good try. ‘Store’ is lowercase and names a general place. Only the day has a capital letter."
+              },
+              {
+                "text": "Friday – proper noun; bread, milk – common nouns",
+                "correct": false,
+                "feedback": "Good try. ‘Friday’ is right, but you missed a common noun: where did we go?"
+              }
+            ],
+            "hint": "Look for the word that begins with a capital letter in the middle of the sentence. Then find the general places and things.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "The word with a capital letter that names something specific is Friday. It is a proper noun.",
+              "General people, places or things: store, bread, milk. They are common nouns.",
+              "So: Friday – proper noun; store, bread, milk – common nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Identify the proper nouns and common nouns in the sentences below: I learned about East Africa today at school.",
+            "mode": "choice",
+            "answerKey": "East Africa – proper noun; school – common noun",
+            "choices": [
+              {
+                "text": "East Africa – proper noun; school – common noun",
+                "correct": true,
+                "feedback": "Yes. Words with a capital letter that name something specific: East Africa. They are proper nouns. General people, places or things: school. They are common nouns."
+              },
+              {
+                "text": "East Africa, school – proper nouns",
+                "correct": false,
+                "feedback": "Good try. ‘East Africa’ is a specific place, but ‘school’ is lowercase and general."
+              },
+              {
+                "text": "Africa – proper noun; East, school – common nouns",
+                "correct": false,
+                "feedback": "Good try. ‘East Africa’ is the name of one place, and both words have capitals, so they go together."
+              }
+            ],
+            "hint": "Find the words with capital letters that are not at the start of the sentence. Then find the general place.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "The name with capital letters that names something specific is East Africa. It is a proper noun.",
+              "The general person, place or thing is school. It is a common noun.",
+              "So: East Africa – proper noun; school – common noun."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Identify the proper nouns and common nouns in the sentences below: The book about Tembo the elephant is my favourite.",
+            "mode": "choice",
+            "answerKey": "Tembo – proper noun; book, elephant – common nouns",
+            "choices": [
+              {
+                "text": "Tembo – proper noun; book, elephant – common nouns",
+                "correct": true,
+                "feedback": "Yes. Words with a capital letter that name something specific: Tembo. They are proper nouns. General people, places or things: book, elephant. They are common nouns."
+              },
+              {
+                "text": "Tembo, elephant – proper nouns; book – common noun",
+                "correct": false,
+                "feedback": "Good try. Tembo is the elephant’s name, but ‘elephant’ is a general word, so it is a common noun."
+              },
+              {
+                "text": "Tembo – proper noun; book – common noun",
+                "correct": false,
+                "feedback": "Good try. ‘Tembo’ and ‘book’ are right, but there is another common noun: what kind of animal is Tembo?"
+              }
+            ],
+            "hint": "Which word in the middle of the sentence has a capital letter? It is the elephant’s own name. Then find the general things.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "The word with a capital letter that names something specific is Tembo. It is a proper noun.",
+              "General people, places or things: book, elephant. They are common nouns.",
+              "So: Tembo – proper noun; book, elephant – common nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Identify the proper nouns and common nouns in the sentences below: Fudia went to Freetown and saw the Atlantic Ocean.",
+            "mode": "choice",
+            "answerKey": "Fudia, Freetown, Atlantic Ocean – proper nouns",
+            "choices": [
+              {
+                "text": "Fudia, Freetown, Atlantic Ocean – proper nouns",
+                "correct": true,
+                "feedback": "Yes. Words with a capital letter that name something specific: Fudia, Freetown, Atlantic Ocean. They are proper nouns."
+              },
+              {
+                "text": "Fudia, Freetown – proper nouns; ocean – common noun",
+                "correct": false,
+                "feedback": "Good try. ‘Atlantic Ocean’ is the name of one specific ocean, so both words are a proper noun."
+              },
+              {
+                "text": "Fudia – proper noun; Freetown, Atlantic Ocean – common nouns",
+                "correct": false,
+                "feedback": "Good try. Freetown and the Atlantic Ocean begin with capital letters: they are specific places."
+              }
+            ],
+            "hint": "Find every word with a capital letter. Is there any general place or thing in this sentence?",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "Words with a capital letter that name something specific: Fudia, Freetown, Atlantic Ocean. They are proper nouns.",
+              "There are no general people, places or things in this sentence, so there are no common nouns.",
+              "So: Fudia, Freetown, Atlantic Ocean – proper nouns."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Identify the proper nouns and common nouns in the sentences below: The fishermen were from the Mao River.",
+            "mode": "choice",
+            "answerKey": "Mao River – proper noun; fishermen – common noun",
+            "choices": [
+              {
+                "text": "Mao River – proper noun; fishermen – common noun",
+                "correct": true,
+                "feedback": "Yes. Words with a capital letter that name something specific: Mao River. They are proper nouns. General people, places or things: fishermen. They are common nouns."
+              },
+              {
+                "text": "Mao River, fishermen – proper nouns",
+                "correct": false,
+                "feedback": "Good try. ‘Fishermen’ is lowercase and names general people, so it is a common noun."
+              },
+              {
+                "text": "Mao – proper noun; river, fishermen – common nouns",
+                "correct": false,
+                "feedback": "Good try. ‘Mao River’ is the name of one river, and both words have capitals, so they go together."
+              }
+            ],
+            "hint": "Find the place with capital letters. Then find the general word for the people.",
+            "solution": [
+              "Common nouns begin with a lowercase letter and name a general person, place or thing. Proper nouns begin with a capital letter and name a specific person, place or thing.",
+              "The name with capital letters that names something specific is Mao River. It is a proper noun.",
+              "The general person, place or thing is fishermen. It is a common noun.",
+              "So: Mao River – proper noun; fishermen – common noun."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Correct the sentences below so that the proper nouns begin with a capital letter."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Correct the sentences below so that the proper nouns begin with a capital letter: I left the country for the first time when I went to liberia.",
+            "mode": "choice",
+            "answerKey": "I left the country for the first time when I went to Liberia.",
+            "choices": [
+              {
+                "text": "I left the country for the first time when I went to Liberia.",
+                "correct": true,
+                "feedback": "Yes. Liberia is a proper noun, so it begins with a capital letter."
+              },
+              {
+                "text": "I left the Country for the first time when I went to Liberia.",
+                "correct": false,
+                "feedback": "Good try. ‘Country’ is a general word, so it stays lowercase. Only the country’s name gets a capital."
+              },
+              {
+                "text": "I left the country for the first time when I went to liberia.",
+                "correct": false,
+                "feedback": "Good try. That is the sentence as it was. ‘Liberia’ is the name of a country, so it needs a capital letter."
+              }
+            ],
+            "hint": "Look for the name of a country. Country names are specific, so how should the first letter look?",
+            "solution": [
+              "Proper nouns begin with a capital letter. They name a specific person, place or thing.",
+              "The proper noun here is the name of a country, ‘liberia’.",
+              "Begin it with a capital letter: Liberia. Every other word stays as it is, except the first word of the sentence, which always has a capital.",
+              "So: I left the country for the first time when I went to Liberia."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Correct the sentences below so that the proper nouns begin with a capital letter: mrs deen made me stay after school.",
+            "mode": "choice",
+            "answerKey": "Mrs Deen made me stay after school.",
+            "choices": [
+              {
+                "text": "Mrs Deen made me stay after school.",
+                "correct": true,
+                "feedback": "Yes. Mrs Deen is a proper noun, so it begins with a capital letter."
+              },
+              {
+                "text": "Mrs deen made me stay after school.",
+                "correct": false,
+                "feedback": "Good try. ‘Mrs’ is right, but ‘Deen’ is her name too, so it needs a capital letter."
+              },
+              {
+                "text": "Mrs Deen made me stay after School.",
+                "correct": false,
+                "feedback": "Good try. ‘Mrs Deen’ is right, but ‘school’ here is a general place, so it stays lowercase."
+              }
+            ],
+            "hint": "A person’s name and title are specific. The first word of a sentence also needs a capital letter.",
+            "solution": [
+              "Proper nouns begin with a capital letter. They name a specific person, place or thing.",
+              "The proper noun here is a person’s title and name, ‘mrs deen’, which is also the start of the sentence.",
+              "Begin each word of the name with a capital letter: Mrs Deen. Every other word stays as it is, except the first word of the sentence, which always has a capital.",
+              "So: Mrs Deen made me stay after school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Correct the sentences below so that the proper nouns begin with a capital letter: mount kilimanjaro is the tallest mountain in africa.",
+            "mode": "choice",
+            "answerKey": "Mount Kilimanjaro is the tallest mountain in Africa.",
+            "choices": [
+              {
+                "text": "Mount Kilimanjaro is the tallest mountain in Africa.",
+                "correct": true,
+                "feedback": "Yes. Mount Kilimanjaro, Africa are proper nouns, so they begin with a capital letter."
+              },
+              {
+                "text": "Mount Kilimanjaro is the tallest Mountain in Africa.",
+                "correct": false,
+                "feedback": "Good try. ‘Mountain’ here is a general word, so it stays lowercase."
+              },
+              {
+                "text": "Mount Kilimanjaro is the tallest mountain in africa.",
+                "correct": false,
+                "feedback": "Good try. ‘Africa’ is the name of a specific continent, so it needs a capital letter too."
+              }
+            ],
+            "hint": "There are two specific names here: one mountain and one continent. ‘Mountain’ on its own is a general word.",
+            "solution": [
+              "Proper nouns begin with a capital letter. They name a specific person, place or thing.",
+              "The proper noun here is the name of one mountain, ‘mount kilimanjaro’, and the name of a continent, ‘africa’.",
+              "Begin each word of these names with a capital letter: Mount Kilimanjaro, Africa. Every other word stays as it is, except the first word of the sentence, which always has a capital.",
+              "So: Mount Kilimanjaro is the tallest mountain in Africa."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Correct the sentences below so that the proper nouns begin with a capital letter: My best friend kai walks to school with me.",
+            "mode": "choice",
+            "answerKey": "My best friend Kai walks to school with me.",
+            "choices": [
+              {
+                "text": "My best friend Kai walks to school with me.",
+                "correct": true,
+                "feedback": "Yes. Kai is a proper noun, so it begins with a capital letter."
+              },
+              {
+                "text": "My Best Friend Kai walks to school with me.",
+                "correct": false,
+                "feedback": "Good try. ‘Best friend’ is a general description, so it stays lowercase. Only the name gets a capital."
+              },
+              {
+                "text": "My best friend Kai walks to School with me.",
+                "correct": false,
+                "feedback": "Good try. ‘Kai’ is right, but ‘school’ here is a general place, so it stays lowercase."
+              }
+            ],
+            "hint": "Find the name of a person in the sentence.",
+            "solution": [
+              "Proper nouns begin with a capital letter. They name a specific person, place or thing.",
+              "The proper noun here is a person’s name, ‘kai’.",
+              "Begin it with a capital letter: Kai. Every other word stays as it is, except the first word of the sentence, which always has a capital.",
+              "So: My best friend Kai walks to school with me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Correct the sentences below so that the proper nouns begin with a capital letter: My sister attends bishop secondary school.",
+            "mode": "choice",
+            "answerKey": "My sister attends Bishop Secondary School.",
+            "choices": [
+              {
+                "text": "My sister attends Bishop Secondary School.",
+                "correct": true,
+                "feedback": "Yes. Bishop Secondary School is a proper noun, so it begins with a capital letter."
+              },
+              {
+                "text": "My sister attends Bishop secondary school.",
+                "correct": false,
+                "feedback": "Good try. ‘Bishop Secondary School’ is the whole name of the school, so each word needs a capital letter."
+              },
+              {
+                "text": "My Sister attends Bishop Secondary School.",
+                "correct": false,
+                "feedback": "Good try. The school’s name is right, but ‘sister’ is a general word, so it stays lowercase."
+              }
+            ],
+            "hint": "This sentence names one specific school. In a school’s name, each main word begins with a capital letter.",
+            "solution": [
+              "Proper nouns begin with a capital letter. They name a specific person, place or thing.",
+              "The proper noun here is the name of one specific school, ‘bishop secondary school’.",
+              "Begin each word of the name with a capital letter: Bishop Secondary School. Every other word stays as it is, except the first word of the sentence, which always has a capital.",
+              "So: My sister attends Bishop Secondary School."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "L-07-009",
+    "title": "Common and Proper Nouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Distinguish between common and proper nouns.",
+      "2. Identify each of these nouns in sentences."
+    ],
+    "teachingAids": "1. Nouns table\n2. Sentences",
+    "preparation": "1. Write the Nouns table, in the Introduction to the New Material, on the board.\n2. Write the sentences from the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Last week we talked about nouns. Ask: What is a noun? (Answer: A noun is a person, place or thing)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does a noun do in a sentence? (Answer: A noun names people, places and things.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Nouns are the names of people, places and things. Today we are going to learn about common nouns and proper nouns.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b372",
+          "b373",
+          "b374",
+          "b375"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these nouns on the board: phone, Isaac, money, Kabala, sea, Nairobi, Thursday, Liberia, Fatmata, fruit, nurse.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have two types of noun on the board. Ask: Can you see any difference in the words on the board? (Answer: We write them in different ways. Some nouns begin with small letters. Some nouns begin with capital (big) letters.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to identify all the nouns that start with a capital letter. Then invite pupils to identify all the nouns that start with a small letter.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Some nouns start with a capital letter because they name a specific person, place or thing. For example, Umaru, Sierra Leone, River Nile.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We call nouns that start with a capital letter ‘proper nouns.’ They name a specific person, place or thing. We call nouns that name people, places and things generally ‘common nouns’. Common nouns start with a small letter.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the table on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Proper nouns",
+                "Common nouns"
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to help put these nouns in the correct column: phone, Isaac, money, Kabala, sea, Nairobi, Thursday, Liberia, Fatmata, fruit, nurse. (Answers: Proper nouns - Isaac, Kabala, Nairobi, Thursday, Liberia, Fatmata, Common nouns - phone, money, sea, fruit, nurse)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b376",
+          "b377",
+          "b378",
+          "b379",
+          "b380",
+          "b381",
+          "b382",
+          "b383",
+          "b384"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words in a list under the heading ‘Proper nouns’ on the board: personal names, place names, names of languages, names of days of the week, names of months.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask them to think of an example for each of the proper nouns.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, ask pupils to share their examples. (Example answers: Michael, Mary, Freetown, Falaba, Kiro, English, Monday, Friday, March, June)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is the word ‘day’ a proper noun? (Answer: No, it’s a common noun because it names something general) Ask: Is the word ‘Monday’ a proper noun? (Answer: Yes, because it names a specific day.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if these words are proper nouns or common nouns: Barrie, teacher, town, Gbinti, French, language, September, month, river, River Kaba. (Answers: proper nouns - Barrie, Gbinti, French, September, River Kaba; common nouns – teacher, town, language, month, river)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do proper nouns start with? (Answer: a capital letter)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b385",
+          "b386",
+          "b387",
+          "b388",
+          "b389",
+          "b390",
+          "b391"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: My brother, Siaka, went to Daru on Friday.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which words are proper nouns? (Answer: Siaka, Daru, Friday) Ask: Which words are common nouns? (Answer: brother)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board (found at the end of the lesson plan).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the sentences in their exercise book and underline the proper nouns and circle the common nouns.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs to share and compare their answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Put the answers on the board. (Answers: a. Proper nouns - Sierra Leone, December, March, Common nouns - time; b. proper nouns - Nigeria, Ghana, Sierra Leone, Africa, Common nouns – countries, c. proper nouns - Monday, Friday, Mrs Koroma, Common nouns - school, teacher, name; d. Proper nouns - Mars, Jupiter, Saturn, e. Common nouns - planets)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b392",
+          "b393",
+          "b394",
+          "b395",
+          "b396",
+          "b397",
+          "b398"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: My friends, sahr, martha and olivette, are coming to visit me on saturday. They live in alikalia and I do not see them very often.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I forgot the capital letters on my proper nouns. Can you help me put them in? Ask pupils to raise their hand to give the answer. (Answer: My friends, Sahr, Martha and Olivette, are coming to visit me on Saturday. They live in Alikalia and I do not see them very often.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "The best time to visit Sierra Leone is from December to March.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Nigeria, Ghana and Sierra Leone are all countries in the west of Africa.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We go to school from Monday to Friday. Our teacher’s name is Mrs Koroma.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mars, Jupiter and Saturn are all planets.",
+            "label": "d.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b399",
+          "b400",
+          "b401",
+          "b402",
+          "b403",
+          "b404",
+          "b405",
+          "b406"
+        ]
+      }
+    ]
+  }
+}

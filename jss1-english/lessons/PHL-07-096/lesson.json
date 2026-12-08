@@ -1,0 +1,544 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-096",
+  "code": "PHL-07-096",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 96,
+  "title": "Prepositions",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-096.png",
+    "alt": "A yellow ball in a basket, on a box and under a table, labelled in, on and under."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define prepositions.",
+      "2. Identify and use them in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a preposition is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **preposition** shows the relationship between a noun or pronoun and other words in a sentence."
+          },
+          {
+            "kind": "text",
+            "text": "There are many different types of prepositions."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Prepositions of place",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Prepositions of place** show where something or someone is located."
+          },
+          {
+            "kind": "text",
+            "text": "They are used to describe the location of something."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Common prepositions of place",
+        "source": [
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below gives examples of some common prepositions of place:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Preposition of place",
+                "Example"
+              ],
+              [
+                "in",
+                "There is a ball in the basket."
+              ],
+              [
+                "on",
+                "The clock is on the wall."
+              ],
+              [
+                "under",
+                "My pencil is under the chair."
+              ],
+              [
+                "in front of",
+                "She stood in front of me."
+              ],
+              [
+                "behind",
+                "There is a chair behind the desk."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 3)",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks using the correct preposition of place."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blanks using the correct preposition of place. There is a flower _______ the vase.",
+            "mode": "choice",
+            "answerKey": "in",
+            "choices": [
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "Yes. The flower stands inside the vase, like the ball in the basket."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. A flower is not put on top of a vase. Its stem goes inside, in the water."
+              },
+              {
+                "text": "under",
+                "correct": false,
+                "feedback": "Good try. A flower under the vase would be squashed. Think about where the flower stands."
+              }
+            ],
+            "hint": "Think about where the stem of a flower goes when it is placed with water. Look at the ball and the basket in the table.",
+            "solution": [
+              "Prepositions of place show where something or someone is located.",
+              "A vase is a pot that holds water. The stem of the flower goes inside it.",
+              "The table says ‘There is a ball in the basket’: ‘in’ tells us something is inside.",
+              "So the answer is ‘in’: There is a flower in the vase."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blanks using the correct preposition of place. The picture is _______ the wall.",
+            "mode": "choice",
+            "answerKey": "on",
+            "choices": [
+              {
+                "text": "on",
+                "correct": true,
+                "feedback": "Yes. A picture hangs on the wall, like the clock in the table."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. ‘In’ means inside something. A picture is not inside the wall."
+              },
+              {
+                "text": "under",
+                "correct": false,
+                "feedback": "Good try. A picture under the wall would be below it. Pictures hang on the face of a wall."
+              }
+            ],
+            "hint": "Think about the clock in the table. Where does a picture hang?",
+            "solution": [
+              "Prepositions of place show where something or someone is located.",
+              "A picture hangs on the surface of a wall, like the clock in the table.",
+              "The table says ‘The clock is on the wall’.",
+              "So the answer is ‘on’: The picture is on the wall."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blanks using the correct preposition of place. There is carpet _______ the floor.",
+            "mode": "choice",
+            "answerKey": "on",
+            "choices": [
+              {
+                "text": "on",
+                "correct": true,
+                "feedback": "Yes. The carpet lies on top of the floor."
+              },
+              {
+                "text": "under",
+                "correct": false,
+                "feedback": "Good try. You walk on a carpet, so it cannot be under the floor."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. ‘In’ means inside something. A carpet covers the top of the floor."
+              }
+            ],
+            "hint": "Think about where you walk when a room has a carpet. Is it covering the top of the floor or below it?",
+            "solution": [
+              "Prepositions of place show where something or someone is located.",
+              "A carpet lies across the top of the floor.",
+              "When something rests on a surface, like the clock on the wall, we use ‘on’.",
+              "So the answer is ‘on’: There is carpet on the floor."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (4 and 5)",
+        "source": [
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blanks using the correct preposition of place. The ball rolled _________ the table.",
+            "mode": "choice",
+            "answerKey": "under",
+            "choices": [
+              {
+                "text": "under",
+                "correct": true,
+                "feedback": "Yes. The ball rolled to the space below the table, like the pencil under the chair."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. A table is not a box, so a ball cannot roll inside it."
+              }
+            ],
+            "hint": "Think of the pencil and the chair in the table. A ball on the floor can roll to the space below a table.",
+            "solution": [
+              "Prepositions of place show where something or someone is located.",
+              "A ball rolling on the floor can go into the space below a table.",
+              "The table says ‘My pencil is under the chair’: ‘under’ means below something.",
+              "So the answer is ‘under’: The ball rolled under the table."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blanks using the correct preposition of place. There are cleaning supplies __________ that closet door.",
+            "mode": "choice",
+            "answerKey": "behind",
+            "choices": [
+              {
+                "text": "behind",
+                "correct": true,
+                "feedback": "Yes. The supplies are on the other side of the door, at the back of it."
+              },
+              {
+                "text": "under",
+                "correct": false,
+                "feedback": "Good try. There is almost no space below a door. The supplies are kept on the other side of it."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. A door is flat, so nothing can be inside it. The supplies are on the other side."
+              }
+            ],
+            "hint": "A closet is a small cupboard room with a door. Think of the chair and the desk in the table: where are things kept when the door is shut?",
+            "solution": [
+              "Prepositions of place show where something or someone is located.",
+              "A closet is a small room or cupboard with a door. Things are kept inside, on the other side of the door.",
+              "The table says ‘There is a chair behind the desk’: ‘behind’ means at the back of something.",
+              "So the answer is ‘behind’: There are cleaning supplies behind that closet door."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use prepositions of place to describe the room you are in. You can use your imagination to answer the following questions."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Use prepositions of place to describe the room you are in. Where is the chair?",
+            "mode": "self-check",
+            "answerKey": "The chair is under the table.",
+            "hint": "Look around (or imagine the room). Then choose from the table: in, on, under, in front of or behind, and write a full sentence.",
+            "solution": [
+              "A preposition of place shows where something or someone is located.",
+              "Find the chair in the room, or imagine where it could be.",
+              "Choose the preposition from the table that tells where it is: in, on, under, in front of or behind.",
+              "Write it as a full sentence, for example ‘The … is … the …’.",
+              "Your answer will be different. The handbook’s example: The chair is under the table."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Use prepositions of place to describe the room you are in. Where are the dishes?",
+            "mode": "self-check",
+            "answerKey": "The dishes are in the cupboard.",
+            "hint": "Look around (or imagine the room). Then choose from the table: in, on, under, in front of or behind, and write a full sentence.",
+            "solution": [
+              "A preposition of place shows where something or someone is located.",
+              "Find the dishes in the room, or imagine where they could be.",
+              "Choose the preposition from the table that tells where they are: in, on, under, in front of or behind.",
+              "Write it as a full sentence, for example ‘The … are … the …’.",
+              "Your answer will be different. The handbook’s example: The dishes are in the cupboard."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Use prepositions of place to describe the room you are in. Where are your shoes?",
+            "mode": "self-check",
+            "answerKey": "My shoes are in my closet.",
+            "hint": "Look around (or imagine the room). Then choose from the table: in, on, under, in front of or behind, and write a full sentence.",
+            "solution": [
+              "A preposition of place shows where something or someone is located.",
+              "Find your shoes in the room, or imagine where they could be.",
+              "Choose the preposition from the table that tells where they are: in, on, under, in front of or behind.",
+              "Write it as a full sentence, for example ‘The … are … the …’.",
+              "Your answer will be different. The handbook’s example: My shoes are in my closet."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Use prepositions of place to describe the room you are in. Where are your exercise books?",
+            "mode": "self-check",
+            "answerKey": "My school books are on the desk.",
+            "hint": "Look around (or imagine the room). Then choose from the table: in, on, under, in front of or behind, and write a full sentence.",
+            "solution": [
+              "A preposition of place shows where something or someone is located.",
+              "Find your exercise books in the room, or imagine where they could be.",
+              "Choose the preposition from the table that tells where they are: in, on, under, in front of or behind.",
+              "Write it as a full sentence, for example ‘The … are … the …’.",
+              "Your answer will be different. An example: My exercise books are on the desk."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Use prepositions of place to describe the room you are in. Where is your Pupils’ Handbook?",
+            "mode": "self-check",
+            "answerKey": "My Pupils’ Handbook is in front of me.",
+            "hint": "Look around (or imagine the room). Then choose from the table: in, on, under, in front of or behind, and write a full sentence.",
+            "solution": [
+              "A preposition of place shows where something or someone is located.",
+              "Find your Pupils’ Handbook in the room, or imagine where it could be.",
+              "Choose the preposition from the table that tells where it is: in, on, under, in front of or behind.",
+              "Write it as a full sentence, for example ‘The … is … the …’.",
+              "Your answer will be different. The handbook’s example: My Pupils’ Handbook is in front of me."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-096 overview: the Word file ends the first sentence with two full stops (‘sentence..’); the printed handbook (page 89) has one. Corrected to one full stop.",
+      "PHL-07-096 outcomes: the Word file says ‘Identify and use them in sentences’; the printed handbook (page 89) says ‘Identify and use prepositions in sentences’. Kept as in the Word file.",
+      "PHL-07-096 overview: the handbook says ‘the relationship between a noun and a pronoun and other words’; it should be ‘between a noun or pronoun and other words in a sentence’. Corrected in Sensebod.",
+      "PHL-07-096 Activity 2 Q4: the question asks about ‘your exercise books’, but the answer key’s example says ‘My school books are on the desk’; it should be ‘My exercise books are on the desk.’ Corrected in Sensebod.",
+      "PHL-07-096 Activity 1 Q4 (‘The ball rolled _____ the table’) could also take ‘behind’ or ‘on’; only ‘under’ (the key) and a clearly wrong choice are offered."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-096",
+    "title": "Prepositions",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define prepositions.",
+      "2. Identify and use them in sentences."
+    ],
+    "teachingAids": "Ball",
+    "preparation": "Bring a ball to class.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look around the classroom. Invite pupils to tell you what they see.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about where things are. We are going to learn about prepositions.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1876",
+          "b1877",
+          "b1878"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Prepositions of Place’ on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we describe somewhere, for example a room, we use prepositions of place to show where things are. Write the definition on the board",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the prepositions on the board under the heading. (Answers: in, on, under, in front of, behind)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show the meaning of each preposition by placing the ball in different places around the classroom. For example, on the shelf, in a bag, under the desk.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look around the classroom. I want you to write 4 sentences about our classroom using some prepositions of place. I want you to tell me where things are. For example, ‘There is a clock on the wall.’",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Begin each sentence with ‘There is a/an…. ‘/ ‘There are some…’",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make sure pupils understand and are doing the task.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1879",
+          "b1880",
+          "b1881",
+          "b1882",
+          "b1883",
+          "b1884",
+          "b1885",
+          "b1886"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you to draw a simple picture of a room in your house in your exercise book.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell pupils not to look at each other’s exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to describe your room using ‘There’s a/an…’ and ‘There are some…’ to your partner. Your partner will draw the room using your description. When you have finished, compare your drawing with your partner’s description.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes have pupils switch roles. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1887",
+          "b1888",
+          "b1889",
+          "b1890",
+          "b1891"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write a paragraph describing their home using prepositions of place. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1892",
+          "b1893"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to read their paragraphs to the class.",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1894",
+          "b1895"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,673 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-093",
+  "code": "PHL-07-093",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 93,
+  "title": "Interrogative Adjectives",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-093.png",
+    "alt": "Two questions: 'Whose car is that?' gets a green tick because the noun 'car' follows Whose, while 'What are you doing?' gets a red cross."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use interrogative adjectives to ask questions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What interrogative adjectives are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Interrogative adjectives** modify nouns found in the questions. ‘Whose’, ‘what’ and ‘which’ are all interrogative adjectives."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Which, whose and what",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "We use **which** if the speaker knows there are options to choose from. Which is more formal than what.",
+              "Which game should we play?",
+              "We use **whose** to ask about a person and to show belonging.",
+              "Whose car is that?",
+              "We use **what** if the speaker does not know the choice of available options to choose from. What is less formal than which.",
+              "What recipe will you make?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "There must be a noun after it",
+        "source": [
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Not all sentences that use ‘whose’, ‘what’ and ‘which’ are using the words as interrogative adjectives."
+          },
+          {
+            "kind": "tip",
+            "text": "There must be a noun after the word for the word to be considered an interrogative adjective."
+          },
+          {
+            "kind": "text",
+            "text": "For example, the following sentences are **not** examples of interrogative adjectives:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "What are you doing tomorrow?",
+              "Which of these is yours?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Match the following questions to the correct answers."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "1. What fruit is available at the store?",
+                "a. It must be Sarah’s. She left in a hurry."
+              ],
+              [
+                "2. Whose jacket is this?",
+                "b. Get the vanilla with the strawberry frosting."
+              ],
+              [
+                "3. Which store sells car parts?",
+                "c. bananas, mangoes, oranges"
+              ],
+              [
+                "4. What cake should I get?",
+                "d. That is my grandmother’s. See, she is in her garden."
+              ],
+              [
+                "5. Whose house is that?",
+                "e. JoJo Auto Supply"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Match the following questions to the correct answers: What fruit is available at the store? Answers: a. It must be Sarah’s. She left in a hurry. b. Get the vanilla with the strawberry frosting. c. bananas, mangoes, oranges d. That is my grandmother’s. See, she is in her garden. e. JoJo Auto Supply",
+            "mode": "choice",
+            "answerKey": "1. c",
+            "choices": [
+              {
+                "text": "c",
+                "correct": true,
+                "feedback": "Yes. c. bananas, mangoes, oranges"
+              },
+              {
+                "text": "b",
+                "correct": false,
+                "feedback": "Good try. b. Get the vanilla with the strawberry frosting. That is about a cake, not fruit."
+              },
+              {
+                "text": "e",
+                "correct": false,
+                "feedback": "Good try. e. JoJo Auto Supply. That is the name of a store, not fruit."
+              }
+            ],
+            "hint": "The question word is followed by a noun. What kind of thing is that noun? Find an answer that names things of that kind.",
+            "solution": [
+              "The question asks about fruit: ‘What fruit…?’",
+              "Look for an answer that names fruit. Bananas, mangoes and oranges are fruit.",
+              "So the answer is c: bananas, mangoes, oranges"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Match the following questions to the correct answers: Whose jacket is this? Answers: a. It must be Sarah’s. She left in a hurry. b. Get the vanilla with the strawberry frosting. c. bananas, mangoes, oranges d. That is my grandmother’s. See, she is in her garden. e. JoJo Auto Supply",
+            "mode": "choice",
+            "answerKey": "2. a",
+            "choices": [
+              {
+                "text": "a",
+                "correct": true,
+                "feedback": "Yes. a. It must be Sarah’s. She left in a hurry."
+              },
+              {
+                "text": "d",
+                "correct": false,
+                "feedback": "Good try. d. That is my grandmother’s. See, she is in her garden. That answer is about a person too, but it goes with a house (she is in her garden)."
+              },
+              {
+                "text": "e",
+                "correct": false,
+                "feedback": "Good try. e. JoJo Auto Supply. That is a store, not a person."
+              }
+            ],
+            "hint": "‘Whose’ asks about a person. Find the answers that name a person, then think which one fits a jacket that was left behind.",
+            "solution": [
+              "‘Whose’ asks about a person: who the jacket belongs to.",
+              "Two answers name a person. One is about a jacket someone left behind; the other is about a house where someone is in her garden.",
+              "So the answer is a: It must be Sarah’s. She left in a hurry."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Match the following questions to the correct answers: Which store sells car parts? Answers: a. It must be Sarah’s. She left in a hurry. b. Get the vanilla with the strawberry frosting. c. bananas, mangoes, oranges d. That is my grandmother’s. See, she is in her garden. e. JoJo Auto Supply",
+            "mode": "choice",
+            "answerKey": "3. e",
+            "choices": [
+              {
+                "text": "e",
+                "correct": true,
+                "feedback": "Yes. e. JoJo Auto Supply"
+              },
+              {
+                "text": "c",
+                "correct": false,
+                "feedback": "Good try. c. bananas, mangoes, oranges. Those are fruit, not a store."
+              },
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "Good try. a. It must be Sarah’s. She left in a hurry. That is about a person, not a store."
+              }
+            ],
+            "hint": "Look for the answer that is the name of a store. Which name has a word to do with cars?",
+            "solution": [
+              "The question asks about a store that sells car parts.",
+              "‘Auto’ means to do with cars, so JoJo Auto Supply is a store that sells car parts.",
+              "So the answer is e: JoJo Auto Supply"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Match the following questions to the correct answers: What cake should I get? Answers: a. It must be Sarah’s. She left in a hurry. b. Get the vanilla with the strawberry frosting. c. bananas, mangoes, oranges d. That is my grandmother’s. See, she is in her garden. e. JoJo Auto Supply",
+            "mode": "choice",
+            "answerKey": "4. b",
+            "choices": [
+              {
+                "text": "b",
+                "correct": true,
+                "feedback": "Yes. b. Get the vanilla with the strawberry frosting."
+              },
+              {
+                "text": "c",
+                "correct": false,
+                "feedback": "Good try. c. bananas, mangoes, oranges. Those are fruit, not a cake."
+              },
+              {
+                "text": "d",
+                "correct": false,
+                "feedback": "Good try. d. That is my grandmother’s. See, she is in her garden. That is about a person and her house, not a cake."
+              }
+            ],
+            "hint": "Find the answer that describes a kind of cake: its flavour and what goes on top.",
+            "solution": [
+              "The question asks about a cake.",
+              "Vanilla with strawberry frosting is a kind of cake.",
+              "So the answer is b: Get the vanilla with the strawberry frosting."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Match the following questions to the correct answers: Whose house is that? Answers: a. It must be Sarah’s. She left in a hurry. b. Get the vanilla with the strawberry frosting. c. bananas, mangoes, oranges d. That is my grandmother’s. See, she is in her garden. e. JoJo Auto Supply",
+            "mode": "choice",
+            "answerKey": "5. d",
+            "choices": [
+              {
+                "text": "d",
+                "correct": true,
+                "feedback": "Yes. d. That is my grandmother’s. See, she is in her garden."
+              },
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "Good try. a. It must be Sarah’s. She left in a hurry. That answer is about a person too, but it goes with something left behind in a hurry: the jacket."
+              },
+              {
+                "text": "e",
+                "correct": false,
+                "feedback": "Good try. e. JoJo Auto Supply. That is a store, not a person."
+              }
+            ],
+            "hint": "‘Whose’ asks about a person. Of the answers that name a person, which one mentions a garden?",
+            "solution": [
+              "‘Whose’ asks about a person: who the house belongs to.",
+              "The answer that says she is in her garden must be about a house.",
+              "So the answer is d: That is my grandmother’s. See, she is in her garden."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify which of the following questions are examples of ‘whose’, ‘what’ and ‘which’ being used as interrogative adjectives."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "What are we going to have for dinner?",
+              "Which pencil is mine?",
+              "What happened to the fire?",
+              "Whose book bag was left here?",
+              "Which are yours?"
+            ],
+            "ordered": true
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Identify which of the following questions are examples of ‘whose’, ‘what’ and ‘which’ being used as interrogative adjectives. 1. What are we going to have for dinner? 2. Which pencil is mine? 3. What happened to the fire? 4. Whose book bag was left here? 5. Which are yours?",
+            "mode": "choice",
+            "answerKey": "Sentences 2 and 4 are using interrogative adjectives.",
+            "choices": [
+              {
+                "text": "2 and 4",
+                "correct": true,
+                "feedback": "Yes. In 2 ‘which’ comes before the noun ‘pencil’, and in 4 ‘whose’ comes before the noun ‘book bag’."
+              },
+              {
+                "text": "1, 2 and 4",
+                "correct": false,
+                "feedback": "Good try. In 1, ‘what’ is followed by ‘are’, a verb, not a noun."
+              },
+              {
+                "text": "2, 4 and 5",
+                "correct": false,
+                "feedback": "Good try. In 5, ‘which’ is followed by ‘are’, a verb, not a noun."
+              }
+            ],
+            "hint": "Check each question: is the word straight after ‘whose’, ‘what’ or ‘which’ a noun? If it is a verb (an action), it is not an interrogative adjective.",
+            "solution": [
+              "There must be a noun after the word for it to be an interrogative adjective.",
+              "1. ‘What are…’: ‘are’ is a verb, not a noun. 3. ‘What happened…’: ‘happened’ is a verb. 5. ‘Which are…’: ‘are’ is a verb.",
+              "2. ‘Which pencil…’: ‘pencil’ is a noun. 4. ‘Whose book bag…’: ‘book bag’ is a noun.",
+              "So the answer is: Sentences 2 and 4 are using interrogative adjectives."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Write six sentences (two for each) using ‘whose’, ‘what’ and ‘which’ as interrogative adjectives.",
+            "mode": "self-check",
+            "answerKey": "Example sentences:\n1. Whose red car just drove by?\n2. Whose shoes are these?\n3. What dress can I wear?\n4. What bus do you take to Freetown?\n5. Which store should I get the items from?\n6. Which friend are you going to play with?",
+            "hint": "Write each question so that the question word is followed by a noun, like ‘Whose car…?’ (a describing word such as ‘red’ may come between them). Then end it with a question mark.",
+            "solution": [
+              "An interrogative adjective must have a noun after it, in a question.",
+              "Use whose to ask about a person and to show belonging. Write two questions with ‘whose’ + a noun.",
+              "Use what if the speaker does not know the options. Write two questions with ‘what’ + a noun.",
+              "Use which if the speaker knows there are options. Write two questions with ‘which’ + a noun.",
+              "Your sentences will be different. Example sentences: Whose red car just drove by? Whose shoes are these? What dress can I wear?",
+              "What bus do you take to Freetown? Which store should I get the items from? Which friend are you going to play with?"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-093 Activity 1: the answer letters (a to e) are the choices; the prompt lists all five answers so the learner can match them.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-093",
+    "title": "Interrogative Adjectives",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to use interrogative adjectives to ask questions."
+    ],
+    "teachingAids": "Questions and answers at the end of the lesson plan",
+    "preparation": "Write the questions and answers at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Whose pen is this?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What are you doing tomorrow?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which night are you watching the match?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which of these is yours?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to decide which 2 questions have interrogative adjectives. (Answers: Whose pen is that? Which night are you watching the match?)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How did you know they were interrogative adjectives? (Answer: there is a noun after the wh- word)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to practise asking questions using interrogative questions.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1759",
+          "b1760",
+          "b1761",
+          "b1762",
+          "b1763",
+          "b1764",
+          "b1765",
+          "b1766",
+          "b1767"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to close their eyes and imagine they are in the local market.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you what they can see.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the questions and answers on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you match the questions with the correct answers?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers with the class. (Answers: 1. d; 2. c; 3, a; 4. b)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Divide the class into two halves. Ask pupils at the front of the room to ask the questions and pupils at the back to answer. Then switch roles.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the questions and answers into their exercise books.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1768",
+          "b1769",
+          "b1770",
+          "b1771",
+          "b1772",
+          "b1773",
+          "b1774",
+          "b1775",
+          "b1776"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to write questions about the market using ‘what’, ‘which’ and ‘whose’.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these phrases on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What kind of…",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which stallholder…",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Whose stall…",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to imagine that you are in the market and ask questions. For example, ‘Whose carrots are the best?’ or ‘Which stallholder has the best prices?’",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and write 6 questions in their exercise books. They should write 2 questions for each, ‘which,’ ‘what’ and ‘whose’.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1777",
+          "b1778",
+          "b1779",
+          "b1780",
+          "b1781",
+          "b1782",
+          "b1783",
+          "b1784",
+          "b1785"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with a new partner.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each of you should ask your questions. Then your partner will answer.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a few minutes ask pupils to change roles so that both pupils get a turn to ask and answer questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to choose a question about the market to ask the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1786",
+          "b1787",
+          "b1788",
+          "b1789",
+          "b1790",
+          "b1791"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we practised using interrogative adjectives at the market. When else could we use interrogative adjectives? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTIONS AND ANSWERS]"
+          },
+          {
+            "kind": "do",
+            "text": "Whose stall is near the road?      a) sweet potatoes, okra and plantains",
+            "label": "1)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which stall is the biggest?       b) Mohamed’s Fruit Stall",
+            "label": "2)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What sort of vegetables are for sale?    c) the vegetable stall",
+            "label": "3)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Whose stall sells only fruit?       d)Hassan’s",
+            "label": "4)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1792",
+          "b1793",
+          "b1794",
+          "b1795",
+          "b1796",
+          "b1797",
+          "b1798"
+        ]
+      }
+    ]
+  }
+}

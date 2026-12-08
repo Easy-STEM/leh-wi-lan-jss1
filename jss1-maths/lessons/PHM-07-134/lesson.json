@@ -1,0 +1,960 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-134",
+  "code": "PHM-07-134",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 134,
+  "title": "Community Survey: Collecting Data",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-134.png",
+    "alt": "A survey table with tally marks: 12 male teachers and 9 female teachers."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to collect information about the community and organise it in a table."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Collecting community information",
+        "source": [
+          "b1084"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how to collect information about the community and organise it in a table."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a survey is",
+        "source": [
+          "b1085"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A survey is a way of collecting information that you hope represents the views of the whole community or group in which you are interested."
+          },
+          {
+            "kind": "text",
+            "text": "If you conduct a survey, you will have a question or a set of questions that you want to answer."
+          },
+          {
+            "kind": "text",
+            "text": "You will choose a certain number of people in the community to answer the questions. You could choose everyone in the community, or you could choose part of the community."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What data collection is",
+        "source": [
+          "b1086"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A survey is a type of data collection."
+          },
+          {
+            "kind": "text",
+            "text": "Data collection is the process of gathering and measuring information in a systematic way."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1088",
+          "b1089",
+          "b1090",
+          "b1091"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The chief of a village collected information with a survey. He interviewed 100 people to learn what resources people need. Thirty people wanted a new secondary school, 35 people wanted a new health centre, 20 people wanted a new market building and 15 people wanted new roads. Help the chief display this information in a table."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Draw a table with 6 rows.",
+              "Your table should have a heading, 4 rows for data, and 1 row for the total number of people.",
+              "See the table below:"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Resource",
+                "Number of People"
+              ],
+              [
+                "Secondary School",
+                "30"
+              ],
+              [
+                "Health Centre",
+                "35"
+              ],
+              [
+                "Market Building",
+                "20"
+              ],
+              [
+                "New Roads",
+                "15"
+              ],
+              [
+                "Total",
+                "100"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1092",
+          "b1093",
+          "b1094",
+          "b1095",
+          "b1096"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Count the number of female and male teachers in your school, and complete the table below. You may use the “Tally Marks” column to keep count."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Teachers in My School"
+              ],
+              [
+                "Gender",
+                "Tally Marks",
+                "Number of Teachers"
+              ],
+              [
+                "Male",
+                "",
+                ""
+              ],
+              [
+                "Female",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The numbers in your completed table will depend on the teachers in your school.",
+              "Compare your table with your classmates.",
+              "Here is an example:"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Teachers in My School"
+              ],
+              [
+                "Gender",
+                "Tally Marks",
+                "Number of Teachers"
+              ],
+              [
+                "Male",
+                "[img:pupil-t3/image56.png]",
+                "12"
+              ],
+              [
+                "Female",
+                "[img:pupil-t3/image57.png]",
+                "9"
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image56.png",
+            "alt": "Tally marks for 12",
+            "caption": "Male"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image57.png",
+            "alt": "Tally marks for 9",
+            "caption": "Female"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1097",
+          "b1098",
+          "b1099",
+          "b1100",
+          "b1101",
+          "b1102",
+          "b1103"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sia counted the people in her neighbourhood. Her data is in the “Tally Marks” column of the first table. Complete both tables below with Sia’s data."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "People",
+                "Tally Marks",
+                "Number"
+              ],
+              [
+                "Adult - Males",
+                "[img:pupil-t3/image56.png]",
+                ""
+              ],
+              [
+                "Adult - Females",
+                "[img:pupil-t3/image58.png]",
+                ""
+              ],
+              [
+                "Children - Boys",
+                "[img:pupil-t3/image59.png]",
+                ""
+              ],
+              [
+                "Children - Girls",
+                "[img:pupil-t3/image60.png]",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "People",
+                "Number"
+              ],
+              [
+                "Adults",
+                ""
+              ],
+              [
+                "Children",
+                ""
+              ],
+              [
+                "Total",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image56.png",
+            "alt": "Tally marks for 12",
+            "caption": "Adult - Males"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image58.png",
+            "alt": "Tally marks for 10",
+            "caption": "Adult - Females"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image59.png",
+            "alt": "Tally marks for 11",
+            "caption": "Children - Boys"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image60.png",
+            "alt": "Tally marks for 14",
+            "caption": "Children - Girls"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Fill the table with the numbers from the problem. Then, add the numbers to find the total:",
+              "b. Add the adult females and adult males to fill the “Adults” row: 12 + 10 = 22.",
+              "Add the boys and girls to fill the “Children” row: 11 + 14 = 25."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "People",
+                "Tally Marks",
+                "Number"
+              ],
+              [
+                "Adult - Males",
+                "[img:pupil-t3/image56.png]",
+                "12"
+              ],
+              [
+                "Adult - Females",
+                "[img:pupil-t3/image58.png]",
+                "10"
+              ],
+              [
+                "Children - Boys",
+                "[img:pupil-t3/image59.png]",
+                "11"
+              ],
+              [
+                "Children - Girls",
+                "[img:pupil-t3/image60.png]",
+                "14"
+              ],
+              [
+                "Total",
+                "",
+                "47"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "People",
+                "Number"
+              ],
+              [
+                "Adults",
+                "22"
+              ],
+              [
+                "Children",
+                "25"
+              ],
+              [
+                "Total",
+                "47"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1105",
+          "b1106"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Pupils in my Class"
+              ],
+              [
+                "Gender",
+                "Tally Marks",
+                "Number of Pupils"
+              ],
+              [
+                "Male",
+                "",
+                ""
+              ],
+              [
+                "Female",
+                "",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Count the boy and girl pupils in your class. Complete the table below:",
+            "mode": "self-check",
+            "answerKey": "Compare your table with your classmates.\nPupils in my Class\nGender | Tally Marks | Number of Pupils\nMale | [img:answers-t3/image30.png][img:answers-t3/image30.png] | 20\nFemale | [img:answers-t3/image30.png][img:answers-t3/image30.png][img:answers-t3/image31.png] | 22\nTotal |  | 42",
+            "answerPictures": [
+              "answers-t3/image30.png",
+              "answers-t3/image31.png"
+            ],
+            "hint": "Make one tally mark for each pupil. Draw 4 straight lines, then cross them with the 5th, so you can count in 5s. Check that boys plus girls equals the total.",
+            "solution": [
+              "Tally marks help you keep count. Draw one line for each person. Every fifth line goes across the four before it, making a group of 5.",
+              "Count the boys in your class. Make one tally mark in the “Male” row for each boy.",
+              "Count the girls. Make one tally mark in the “Female” row for each girl.",
+              "Count the tally marks in 5s and write each number in the “Number of Pupils” column. For example, 4 groups of 5 is $4\\times5=20$.",
+              "Add the two numbers to get the total. For example, with 20 boys and 22 girls: $20+22=42$.",
+              "Your numbers depend on your class. Compare your table with your classmates."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1107",
+          "b1108"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "People",
+                "Tally Marks",
+                "Number"
+              ],
+              [
+                "Adult - Males",
+                "",
+                ""
+              ],
+              [
+                "Adult - Females",
+                "",
+                ""
+              ],
+              [
+                "Children - Boys",
+                "",
+                ""
+              ],
+              [
+                "Children - Girls",
+                "",
+                ""
+              ],
+              [
+                "Total",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "People",
+                "Number"
+              ],
+              [
+                "Males",
+                ""
+              ],
+              [
+                "Females",
+                ""
+              ],
+              [
+                "Total",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Count your own neighbours. How many adult men and women are there? How many boy and girl children are there? Use your information to complete the tables below.",
+            "mode": "self-check",
+            "answerKey": "Your answers depend on your neighbours. Add the total number of males and females from the first table to fill the second table.\na. | People\nTally Marks\nNumber\nAdult Males\n[img:answers-t3/image30.png]\n10\nAdult Females\n[img:answers-t3/image32.png]\n9\nBoys\n[img:answers-t3/image33.png]\n8\nGirls\n[img:answers-t3/image34.png]\n10\nTotal\n37\nb. | People\nNumber\nMales\n18\nFemales\n19\nTotal\n37",
+            "answerPictures": [
+              "answers-t3/image30.png",
+              "answers-t3/image32.png",
+              "answers-t3/image33.png",
+              "answers-t3/image34.png"
+            ],
+            "hint": "Use one tally mark per person and group them in 5s. For the second table, add the adults and children of the same sex together.",
+            "solution": [
+              "Tally marks help you keep count. Draw one line for each person, and make every fifth line go across the four before it.",
+              "Count your neighbours in 4 groups: adult males, adult females, boys and girls. Make tally marks in the right row of the first table.",
+              "Count each row's tally marks and write the number. Add the 4 numbers for the total. For example: $10+9+8+10=37$.",
+              "For the second table, males are adult males plus boys. In the example: $10+8=18$.",
+              "Females are adult females plus girls. In the example: $9+10=19$.",
+              "Check the second table: males plus females must give the same total as the first table. Here $18+19=37$.",
+              "Your answers depend on your neighbours. Compare your tables with the example."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1109",
+          "b1110"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "What Our Community Needs"
+              ],
+              [
+                "Resource",
+                "Tally marks",
+                "Number"
+              ],
+              [
+                "Health Clinic",
+                "",
+                ""
+              ],
+              [
+                "School",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Ask some of your family members, friends or neighbours if they would rather have a new school or a new health clinic in your community. Use tally marks to keep count, and fill the table below. What would more people prefer?",
+            "mode": "self-check",
+            "answerKey": "Your answers depend on the survey responses you collect.\nWhat Our Community Needs\nResource | Tally marks | Number\nHealth Clinic | [img:answers-t3/image35.png] | 14\nSchool | [img:answers-t3/image36.png] | 5",
+            "answerPictures": [
+              "answers-t3/image35.png",
+              "answers-t3/image36.png"
+            ],
+            "hint": "Ask each person one clear question and make one tally mark for their choice. The choice with more marks is what more people prefer.",
+            "solution": [
+              "A survey is a way of collecting information by asking people the same question.",
+              "Ask each person: “Would you rather have a new school or a new health clinic?”",
+              "For each answer, make one tally mark in the “Health Clinic” row or the “School” row. Group the marks in 5s.",
+              "Count each row's tally marks and write the number in the “Number” column.",
+              "Compare the two numbers. The bigger number shows what more people prefer. In the example, 14 is more than 5, so more people prefer a health clinic.",
+              "Your answers depend on the people you ask. Compare your table with the example."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-134 Example 3 and Practice 2: in the source the two side-by-side tables (a and b) were extracted as one table with all cells run together in two cells (blocks b1098 and b1108). They are laid out here as two proper tables with the same headings, rows and pictures. The answer key table for Practice 2 (answers b200) is run together the same way and is copied as it is into answerKey; it would read better re-typed as two tables.",
+      "PHM-07-134: the tally pictures inside table cells are kept as [img:...] in the cells, exactly as in the source. The app must draw pictures inside table cells (and inside answerKey). Each tally picture is also shown as a picture block because the check needs one.",
+      "PHM-07-134 Practice: the answer key opens with \"These are example solutions. Your own tables will have different numbers depending on the numbers in your own school and community.\" Each answerKey here is an example answer; the learner's own numbers will differ.",
+      "PHM-07-134 Example 3: the handbook's solution table puts 47 in both the Tally Marks and the Number column of the Total row; the total is a number, so 47 should be in the Number column only. Corrected in the solution table."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-134",
+    "title": "Community Survey Collecting Data",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to collect information about the community and organise it in a table."
+    ],
+    "teachingAids": "1. Information\n2. Table",
+    "preparation": "1. Write the information, in the Introduction to the New Material, on the board.\n2. Draw the table, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask open-ended questions:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a community? (Example answer: A group of people, living together, working together and sharing common things)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is a survey? (Example answer: A way of collecting information that you hope represents the views of the whole community or group in which you are interested)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is data collection? (Example answer: The process of gathering and measuring information on targeted variables in an established systematic fashion)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are learning how to collect information about the community and organise it in a table.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1487",
+          "b1488",
+          "b1489",
+          "b1490",
+          "b1491",
+          "b1492"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: A pupil in Diamond village collected information with a survey. There are only 4 houses in Diamond village, and she surveyed all of them to find out who lived there.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the information on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "House A: 4 men, 3 women, 2 boys, 3 girls.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "House B: 3 men, 2 women, 3 boys, 1 girl",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "House C: 2 men, 1 woman, 4 boys, 2 girls",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "House D: 4 men, 3 women, 5 boys, 3 girls",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will help the pupil display this information in a table. That will make it easier to read.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What columns should we have in our table?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: House, men, women, boys, girls)"
+          },
+          {
+            "kind": "do",
+            "text": "Look at the table (below) and ask pupils to draw the same table in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come to the board and fill the table based on the survey data, as shown below. All pupils should do the same in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "House",
+                "Men",
+                "Women",
+                "Boys",
+                "Girls"
+              ],
+              [
+                "A",
+                "4",
+                "3",
+                "2",
+                "4"
+              ],
+              [
+                "B",
+                "3",
+                "2",
+                "3",
+                "2"
+              ],
+              [
+                "C",
+                "2",
+                "1",
+                "4",
+                "2"
+              ],
+              [
+                "D",
+                "4",
+                "3",
+                "5",
+                "3"
+              ]
+            ]
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can make other tables with this information. Let’s make a table that shows the total number of men, women, boys and girls living in Diamond village.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the empty table on the right. Ask pupils to copy this table in their exercise books.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to fill the table in their exercise books by finding the total numbers of men, women, boys and girls in Diamond village.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 pupils to come to the board and fill the table with a number from their table.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "PEOPLE",
+                "NUMBER"
+              ],
+              [
+                "Men",
+                "13"
+              ],
+              [
+                "Women",
+                "9"
+              ],
+              [
+                "Boys",
+                "19"
+              ],
+              [
+                "Girls",
+                "11"
+              ],
+              [
+                "Total",
+                "52"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1493",
+          "b1494",
+          "b1495",
+          "b1496",
+          "b1497",
+          "b1498",
+          "b1499",
+          "b1500",
+          "b1501",
+          "b1502",
+          "b1503",
+          "b1504",
+          "b1505",
+          "b1506",
+          "b1507",
+          "b1508",
+          "b1509",
+          "b1510"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 9,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We will collect data from our class. This will be data on the different occupations of your parents. We all need to work together. I need a few people to be our leaders, and help us list the data on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Select 4 pupils to lead the survey.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Share these duties among the 4 pupils: questioner, data entry clerk, tracker and supervisor.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The questioner will ask each member of the class a question. The data entry clerk will write the responses on the board. The tracker will check the data. The supervisor will oversee the entire process and make sure everyone is active.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The Questioner will ask each pupil the question: ‘What work does your parent do?’ Answer for only one of your parents. If you do not want to answer for your parents, choose someone else in the community who you respect, and tell what they do.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a few common jobs on the board in a vertical list.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example: teacher, health worker, driver, farmer, tailor, petty trader, unemployed)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The data entry clerk will write one tally mark for each of you.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide the data entry clerk to write each new occupation that pupils say on the board, and put a tally next to it. See the example list below.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1511",
+          "b1512",
+          "b1513",
+          "b1514",
+          "b1515",
+          "b1516",
+          "b1517",
+          "b1518",
+          "b1519",
+          "b1520"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask the 4 pupils to go to their seats.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Draw a table to represent the information on the board. You should work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check for understanding. (Note that pupils’ tables may look different. Some might draw the table vertically, and others horizontally. Either way is fine.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to draw their table on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "An example is illustrated below :",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1521",
+          "b1522",
+          "b1523",
+          "b1524",
+          "b1525",
+          "b1526"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why is it important to collect data about our community? (Example answers: To know the needs of community, to evenly distribute resources in the community)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In the guided practice activity, we had a data clerk. What is the job of a data clerk? (Example answer: The person who takes record and manages the information gathered).",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1527",
+          "b1528",
+          "b1529"
+        ]
+      }
+    ]
+  }
+}

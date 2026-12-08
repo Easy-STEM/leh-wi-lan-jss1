@@ -1,0 +1,750 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-104",
+  "code": "PHL-07-104",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 104,
+  "title": "Prepositions of Time",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-104.png",
+    "alt": "Three cards showing prepositions of time: in January, on Monday and at 7:30."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use more prepositions in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Prepositions of time",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Prepositions of time** are prepositions we use to talk about the time. You can use them to talk about time in different ways."
+          },
+          {
+            "kind": "text",
+            "text": "For example, a date on the calendar or one of the days of the week. A preposition of time can refer to the actual hour something takes place."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "In, at and on",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The three most common prepositions of time are: in, at, on."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "She plays football **on** Saturdays.",
+              "We usually have dinner **at** 7 o’clock and then watch television **in** the evening.",
+              "We go to bed **at** 9:30 p.m."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "When to use each one",
+        "source": [
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following table explains when to use the different prepositions of time:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "in",
+                "on",
+                "at"
+              ],
+              [
+                "Months: in January\nSeasons: in spring\nYears: in 2016\nTimes of day: in the morning\nLonger periods of time: in the past, in the holidays",
+                "Days of the week: on Monday\nDays + parts of days: on Tuesday afternoon\nDates: on November 22nd\nSpecial days: on my birthday",
+                "Clock times: at 7.30 a.m.\nFestivals: at Christmas, at Eid\nExceptions: at night, at the weekend"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 4)",
+        "source": [
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the following blanks with the correct preposition of time."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the following blanks with the correct preposition of time. I cannot wait for my birthday ______ March!",
+            "mode": "choice",
+            "answerKey": "in",
+            "choices": [
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "Yes. March is a month. Months take ‘in’ (‘in January’)."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates, like ‘on my birthday’. March is a month."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Good try. ‘At’ is for clock times and festivals. March is a month."
+              }
+            ],
+            "hint": "What kind of time is March: a day, a month or a clock time? Find that row in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "March is a month.",
+              "Months take ‘in’ (‘in January’).",
+              "So the answer is ‘in’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the following blanks with the correct preposition of time. We go to stay with our aunt _______ Friday afternoons.",
+            "mode": "choice",
+            "answerKey": "on",
+            "choices": [
+              {
+                "text": "on",
+                "correct": true,
+                "feedback": "Yes. Friday afternoon is a day of the week with a part of the day. Days + parts of days take ‘on’ (‘on Tuesday afternoon’)."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. We say ‘in the afternoon’, but when a day is named (‘Friday afternoons’), the table uses a different word."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Good try. ‘At’ is for clock times and festivals. Friday is a day of the week."
+              }
+            ],
+            "hint": "Friday is a day of the week. Find ‘Days + parts of days’ in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "Friday afternoon is a day of the week with a part of the day.",
+              "Days + parts of days take ‘on’ (‘on Tuesday afternoon’).",
+              "So the answer is ‘on’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the following blanks with the correct preposition of time. My sister is usually in a hurry ______ the mornings.",
+            "mode": "choice",
+            "answerKey": "in",
+            "choices": [
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "Yes. The morning is a time of day. Times of day take ‘in’ (‘in the morning’)."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates. The morning is a time of day."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Good try. ‘At’ is for clock times. The morning is a time of day."
+              }
+            ],
+            "hint": "The morning is a time of day. Find ‘Times of day’ in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "The morning is a time of day.",
+              "Times of day take ‘in’ (‘in the morning’).",
+              "So the answer is ‘in’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the following blanks with the correct preposition of time. Lamin goes to bed ________ 9.30 pm.",
+            "mode": "choice",
+            "answerKey": "at",
+            "choices": [
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "Yes. 9.30 pm is a clock time. Clock times take ‘at’ (‘at 7.30 a.m.’)."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. ‘In’ is for months, years and times of day. 9.30 pm is a clock time."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates. 9.30 pm is a clock time."
+              }
+            ],
+            "hint": "9.30 pm is a time on the clock. Find ‘Clock times’ in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "9.30 pm is a clock time.",
+              "Clock times take ‘at’ (‘at 7.30 a.m.’).",
+              "So the answer is ‘at’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (5 to 7)",
+        "source": [
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the following blanks with the correct preposition of time. My mother makes me a cake ________ my birthday.",
+            "mode": "choice",
+            "answerKey": "on",
+            "choices": [
+              {
+                "text": "on",
+                "correct": true,
+                "feedback": "Yes. A birthday is a special day. Special days take ‘on’ (‘on my birthday’)."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. ‘In’ is for months, years and longer periods. A birthday is a special day."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Good try. ‘At’ is for clock times and festivals. A birthday is a special day."
+              }
+            ],
+            "hint": "A birthday is a special day. Find ‘Special days’ in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "A birthday is a special day.",
+              "Special days take ‘on’ (‘on my birthday’).",
+              "So the answer is ‘on’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the following blanks with the correct preposition of time. My little brother was born ________ 2013.",
+            "mode": "choice",
+            "answerKey": "in",
+            "choices": [
+              {
+                "text": "in",
+                "correct": true,
+                "feedback": "Yes. 2013 is a year. Years take ‘in’ (‘in 2016’)."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates. 2013 is a whole year."
+              },
+              {
+                "text": "at",
+                "correct": false,
+                "feedback": "Good try. ‘At’ is for clock times. 2013 is a whole year."
+              }
+            ],
+            "hint": "2013 is a year. Find ‘Years’ in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "2013 is a year.",
+              "Years take ‘in’ (‘in 2016’).",
+              "So the answer is ‘in’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Fill in the following blanks with the correct preposition of time. I read ________ night, after we finish dinner.",
+            "mode": "choice",
+            "answerKey": "at",
+            "choices": [
+              {
+                "text": "at",
+                "correct": true,
+                "feedback": "Yes. ‘Night’ is one of the exceptions in the table. The table lists ‘at night’ as an exception."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. We say ‘in the evening’, but night is an exception in the table."
+              },
+              {
+                "text": "on",
+                "correct": false,
+                "feedback": "Good try. ‘On’ is for days and dates. Night is an exception in the table."
+              }
+            ],
+            "hint": "Night is a time of day, but it is special. Look for the ‘Exceptions’ in the table.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "‘Night’ is one of the exceptions in the table.",
+              "The table lists ‘at night’ as an exception.",
+              "So the answer is ‘at’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences about yourself using at/in/on."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Complete the sentences about yourself using at/in/on. My birthday is _______________. (month)",
+            "mode": "self-check",
+            "answerKey": "My birthday is in June.",
+            "hint": "The word in brackets tells you the kind of time. Find the row for a month in the table, then add your own answer.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "The word in brackets asks for a month.",
+              "Months take ‘in’.",
+              "Write your own answer after the preposition, and end the sentence with a full stop.",
+              "Your answer will be different. The handbook’s example: My birthday is in June."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Complete the sentences about yourself using at/in/on. Our class starts ___________. (time)",
+            "mode": "self-check",
+            "answerKey": "Our class starts at 8.30 a.m.",
+            "hint": "The word in brackets tells you the kind of time. Find the row for a clock time in the table, then add your own answer.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "The word in brackets asks for a clock time.",
+              "Clock times take ‘at’.",
+              "Write your own answer after the preposition, and end the sentence with a full stop.",
+              "Your answer will be different. The handbook’s example: Our class starts at 8.30 a.m."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Complete the sentences about yourself using at/in/on. Last night, I went to bed ____________. (time)",
+            "mode": "self-check",
+            "answerKey": "Last night, I went to bed at 10.00 p.m.",
+            "hint": "The word in brackets tells you the kind of time. Find the row for a clock time in the table, then add your own answer.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "The word in brackets asks for a clock time.",
+              "Clock times take ‘at’.",
+              "Write your own answer after the preposition, and end the sentence with a full stop.",
+              "Your answer will be different. The handbook’s example: Last night, I went to bed at 10.00 p.m."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Complete the sentences about yourself using at/in/on. I was born ___________. (year)",
+            "mode": "self-check",
+            "answerKey": "I was born in 2005.",
+            "hint": "The word in brackets tells you the kind of time. Find the row for a year in the table, then add your own answer.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "The word in brackets asks for a year.",
+              "Years take ‘in’.",
+              "Write your own answer after the preposition, and end the sentence with a full stop.",
+              "Your answer will be different. The handbook’s example: I was born in 2005."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Complete the sentences about yourself using at/in/on. I do chores __________. (days of the week)",
+            "mode": "self-check",
+            "answerKey": "I do chores on Mondays, Wednesdays and Fridays.",
+            "hint": "The word in brackets tells you the kind of time. Find the row for days of the week in the table, then add your own answer.",
+            "solution": [
+              "The three most common prepositions of time are in, at and on. The table shows which one to use.",
+              "The word in brackets asks for days of the week.",
+              "Days of the week take ‘on’.",
+              "Write your own answer after the preposition, and end the sentence with a full stop.",
+              "Your answer will be different. The handbook’s example: I do chores on Mondays, Wednesdays and Fridays."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-104 Activity 1 Q2: the handbook says ‘We go stay with our aunt’; it should be ‘We go to stay with our aunt’. Corrected in Sensebod.",
+      "PHL-07-104 times are written three ways (‘9:30 p.m.’, ‘9.30 pm’, ‘7.30 a.m.’). Kept as in the Word file."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-104",
+    "title": "Prepositions of Time",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to use more prepositions in sentences."
+    ],
+    "teachingAids": "1. Table at the end of the lesson plan\n2. Sentences at the end of the lesson plan",
+    "preparation": "1. Write the table at the end of the lesson plan on the board.\n2. Write the sentences at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw 4 clocks on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw 4 different times on the face of each clock. For example, 7am, 10am, 5pm, 9pm.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you do at these times?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to say what they do at each time. (Example answers: At 7am I have my breakfast. At 10am I study at school. At 5pm I play football. At 9pm I go to bed.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to practise using prepositions to talk about time.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2167",
+          "b2168",
+          "b2169",
+          "b2170",
+          "b2171",
+          "b2172"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write ‘Prepositions of Time’ at the top of the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to practise using prepositions of time.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Prepositions of time are prepositions we use to talk about time.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She does her homework at 5 o’clock.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He usually has dinner at 7 o’clock and then watches television in the evening.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "We go to bed at 9.30.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the prepositions of time in the sentences. Underline the prepositions of time. (Answers: at, at, in, at)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to practise 3 prepositions of time – in, at, on.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the table on the board. Explain that there are rules for using prepositions of time and this table is useful for learning these rules.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the examples in the table and explain any difficult vocabulary.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table into their exercise books.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2173",
+          "b2174",
+          "b2175",
+          "b2176",
+          "b2177",
+          "b2178",
+          "b2179",
+          "b2180",
+          "b2181",
+          "b2182",
+          "b2183",
+          "b2184",
+          "b2185"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think of 1 question that begins with ‘When’. (Example answers: When do you arrive at school? When is your birthday? When do you play football?) Write some of the questions on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to ask and answer ‘when’ questions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2186",
+          "b2187",
+          "b2188",
+          "b2189"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Show pupils the gapped sentences on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the first example together. (Answer: on Wednesday)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Say now I want you to write the correct prepositions in the gaps.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: on Wednesday, in the summer holidays, at Christmas, in the past, at the weekend, on June 7th)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their own sentences using prepositions of time. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2190",
+          "b2191",
+          "b2192",
+          "b2193",
+          "b2194",
+          "b2195"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to share their sentences with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "in",
+                "on",
+                "at"
+              ],
+              [
+                "Months: in January\nSeasons: in spring\nYears: in 2016\nTimes of day: in the morning\nLonger periods of time: in the past, in the holidays",
+                "Days of the week: on Monday\nDays + parts of days: on Tuesday afternoon\nDates: on November 22nd\nSpecial days: on my birthday",
+                "Clock times: at 7.30am\nFestivals: at Christmas, at Eid\nExceptions: at night, at the weekend"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "I finish school early ______ Wednesdays.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Are you going to work ____________ the summer holidays?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I only see my cousins ___________ Christmas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "______ the past you could not buy such a variety of different foods.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What shall we do ______ the weekend?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My exam is ________ June 7th.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2196",
+          "b2197",
+          "b2198",
+          "b2199",
+          "b2200",
+          "b2201",
+          "b2202",
+          "b2203",
+          "b2204",
+          "b2205",
+          "b2206"
+        ]
+      }
+    ]
+  }
+}

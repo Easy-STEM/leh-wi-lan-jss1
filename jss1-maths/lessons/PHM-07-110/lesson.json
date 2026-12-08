@@ -1,0 +1,1172 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-110",
+  "code": "PHM-07-110",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 110,
+  "title": "Solving for a Variable",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-110.png",
+    "alt": "A balance with p and 4 counters on one side and 7 counters on the other, showing p = 3."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to find the value of a variable in simple algebraic equations involving addition and subtraction."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What solving means",
+        "source": [
+          "b171"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve simple algebraic equations involving addition and subtraction. For example, you will be able to solve $p+4=7$."
+          },
+          {
+            "kind": "text",
+            "text": "To ‘solve’ an algebraic equation means to find the value of the variable."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Get the variable alone",
+        "source": [
+          "b172"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To solve for a variable, we want to get the variable alone on one side of the equals sign."
+          },
+          {
+            "kind": "text",
+            "text": "Consider our example, $p+4=7$. We can get $p$ alone on the left-hand side by subtracting 4."
+          },
+          {
+            "kind": "text",
+            "text": "If we subtract 4 from both sides of the equals sign, it is still a true math equation."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Subtract from both sides",
+        "source": [
+          "b173",
+          "b174",
+          "b175"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve for $p$ by subtracting 4 from both sides:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$p+4$",
+                "$=$",
+                "$7$",
+                "Equation"
+              ],
+              [
+                "$p+4-4$",
+                "$=$",
+                "$7-4$",
+                "Subtract 4 from both sides"
+              ],
+              [
+                "$p$",
+                "$=$",
+                "$3$",
+                "Simplify"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "We have solved the equation. The answer is $p=3$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Check your answer",
+        "source": [
+          "b175",
+          "b176",
+          "b177",
+          "b178"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can check your answer by substituting it into the given equation."
+          },
+          {
+            "kind": "text",
+            "text": "Check:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$p+4$",
+                "$=$",
+                "$7$",
+                "Equation"
+              ],
+              [
+                "$3+4$",
+                "$=$",
+                "$7$",
+                "Substitute"
+              ],
+              [
+                "$7$",
+                "$=$",
+                "$7$",
+                "Simplify"
+              ],
+              [
+                "LHS",
+                "$=$",
+                "RHS",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The solution is correct because the left-hand side is equal to the right-hand side."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b180",
+          "b181",
+          "b182",
+          "b183",
+          "b184",
+          "b185",
+          "b186"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the variable in the expression $x-2=3$. Check your answer."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To get $x$ alone, we need to add 2 to both sides.",
+              "This will eliminate $-2$ from the left-hand side."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$x-2$",
+                "$=$",
+                "$3$",
+                "Equation"
+              ],
+              [
+                "$x-2+2$",
+                "$=$",
+                "$3+2$",
+                "Add 2 to both sides"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$5$",
+                "Simplify"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Check your answer using substitution:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$x-2$",
+                "$=$",
+                "$3$",
+                "Equation"
+              ],
+              [
+                "$5-2$",
+                "$=$",
+                "$3$",
+                "Substitute"
+              ],
+              [
+                "$3$",
+                "$=$",
+                "$3$",
+                "Simplify"
+              ],
+              [
+                "LHS",
+                "$=$",
+                "RHS",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The answer is $x=5$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b187",
+          "b188",
+          "b189",
+          "b190"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve $12=y-3.$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To get $y$ alone, we need to add 3 to both sides.",
+              "This will eliminate $-3$ from the right-hand side."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$12$",
+                "$=$",
+                "$y-3$",
+                "Equation"
+              ],
+              [
+                "$12+3$",
+                "$=$",
+                "$y-3+3$",
+                "Add 3 to both sides"
+              ],
+              [
+                "$15$",
+                "$=$",
+                "$y$",
+                "Simplify"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b191",
+          "b192",
+          "b193",
+          "b194"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve $15+x=20$ for $x$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To get $x$ alone, we need to subtract 15 from both sides.",
+              "This will eliminate $15$ from the left-hand side."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$15+x$",
+                "$=$",
+                "$20$",
+                "Equation"
+              ],
+              [
+                "$15-15+x$",
+                "$=$",
+                "$20-15$",
+                "Subtract 15 from both sides"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$5$",
+                "Simplify"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b195",
+          "b196",
+          "b197",
+          "b198"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve $x-4=3+9$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Simplify the right-hand side before solving for $x$."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$x-4$",
+                "$=$",
+                "$3+9$",
+                "Equation"
+              ],
+              [
+                "$x-4$",
+                "$=$",
+                "$12$",
+                "Simplify RHS"
+              ],
+              [
+                "$x-4+4$",
+                "$=$",
+                "$12+4$",
+                "Add 4 to both sides"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$16$",
+                "Simplify"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 5",
+        "source": [
+          "b200",
+          "b201",
+          "b202",
+          "b203",
+          "b204",
+          "b205"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the variable in each of the following expressions. Check your answers."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find the value of the variable: $x+1=14$",
+            "mode": "choice",
+            "answerKey": "$x=13$",
+            "choices": [
+              {
+                "text": "$x=13$",
+                "correct": true,
+                "feedback": "Yes. Subtract 1 from both sides: $x=14-1$, so $x=13$."
+              },
+              {
+                "text": "$x=15$",
+                "correct": false,
+                "feedback": "Good try. You added 1 instead of subtracting it. To get $x$ alone, subtract 1 from both sides."
+              },
+              {
+                "text": "$x=14$",
+                "correct": false,
+                "feedback": "Good try. You still need to remove the 1 from the left-hand side. Subtract 1 from both sides."
+              }
+            ],
+            "hint": "To get $x$ alone, do the opposite of adding 1 to both sides. Then check by putting your answer back in.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $x$ alone. On the left, 1 is added to $x$. The opposite of adding 1 is taking away 1.",
+              "Take 1 from both sides: $x+1-1=14-1$.",
+              "Left side: $+1-1=0$, so only $x$ is left. Right side: $14-1=13$.",
+              "Check: $13+1=14$. This is true.",
+              "Answer: $x=13$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the value of the variable: $z-4=2$",
+            "mode": "choice",
+            "answerKey": "$z=6$",
+            "choices": [
+              {
+                "text": "$z=6$",
+                "correct": true,
+                "feedback": "Yes. Add 4 to both sides: $z=2+4$, so $z=6$."
+              },
+              {
+                "text": "$z=-2$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 4 again. To eliminate $-4$, add 4 to both sides."
+              },
+              {
+                "text": "$z=2$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $2-4$ is not 2. Add 4 to both sides."
+              }
+            ],
+            "hint": "4 is taken away from $z$. Do the opposite to both sides to get $z$ alone.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $z$ alone. On the left, 4 is taken away from $z$. The opposite of taking away 4 is adding 4.",
+              "Add 4 to both sides: $z-4+4=2+4$.",
+              "Left side: $-4+4=0$, so only $z$ is left. Right side: $2+4=6$.",
+              "Check: $6-4=2$. This is true.",
+              "Answer: $z=6$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the value of the variable: $12+x=20$",
+            "mode": "choice",
+            "answerKey": "$x=8$",
+            "choices": [
+              {
+                "text": "$x=8$",
+                "correct": true,
+                "feedback": "Yes. Subtract 12 from both sides: $x=20-12$, so $x=8$."
+              },
+              {
+                "text": "$x=32$",
+                "correct": false,
+                "feedback": "Good try. You added 12 instead of subtracting it. Subtract 12 from both sides."
+              },
+              {
+                "text": "$x=7$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $12+7=19$, not 20."
+              }
+            ],
+            "hint": "12 is added to $x$. Take the same number from both sides so only $x$ is left.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $x$ alone. On the left, 12 is added to $x$. The opposite of adding 12 is taking away 12.",
+              "Take 12 from both sides: $12+x-12=20-12$.",
+              "Left side: $12-12=0$, so only $x$ is left. Right side: $20-12=8$.",
+              "Check: $12+8=20$. This is true.",
+              "Answer: $x=8$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find the value of the variable: $x-9=2$",
+            "mode": "choice",
+            "answerKey": "$x=11$",
+            "choices": [
+              {
+                "text": "$x=11$",
+                "correct": true,
+                "feedback": "Yes. Add 9 to both sides: $x=2+9$, so $x=11$."
+              },
+              {
+                "text": "$x=-7$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 9 again. To eliminate $-9$, add 9 to both sides."
+              },
+              {
+                "text": "$x=7$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $7-9$ is not 2. Add 9 to both sides."
+              }
+            ],
+            "hint": "To undo taking away 9, add 9 to both sides. Then check your answer in the equation.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $x$ alone. On the left, 9 is taken away from $x$. The opposite of taking away 9 is adding 9.",
+              "Add 9 to both sides: $x-9+9=2+9$.",
+              "Left side: $-9+9=0$, so only $x$ is left. Right side: $2+9=11$.",
+              "Check: $11-9=2$. This is true.",
+              "Answer: $x=11$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Find the value of the variable: $3+t=-1$",
+            "mode": "choice",
+            "answerKey": "$t=-4$",
+            "choices": [
+              {
+                "text": "$t=-4$",
+                "correct": true,
+                "feedback": "Yes. Subtract 3 from both sides: $t=-1-3$, so $t=-4$."
+              },
+              {
+                "text": "$t=2$",
+                "correct": false,
+                "feedback": "Good try. You added 3 instead of subtracting it. Subtract 3 from both sides."
+              },
+              {
+                "text": "$t=4$",
+                "correct": false,
+                "feedback": "Good try. The right-hand side is negative. Subtracting 3 from $-1$ gives a negative answer."
+              }
+            ],
+            "hint": "Take 3 from both sides. Starting at $-1$ and taking away 3 means moving further below zero on a number line.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $t$ alone. On the left, 3 is added to $t$. The opposite of adding 3 is taking away 3.",
+              "Take 3 from both sides: $3+t-3=-1-3$.",
+              "Left side: $3-3=0$, so only $t$ is left.",
+              "Right side: start at $-1$ and move 3 steps down: $-1-3=-4$.",
+              "Check: $3+(-4)=-1$. This is true.",
+              "Answer: $t=-4$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6 to 10",
+        "source": [
+          "b206",
+          "b207",
+          "b208",
+          "b209",
+          "b210"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Find the value of the variable: $12=y+8$",
+            "mode": "choice",
+            "answerKey": "$y=4$",
+            "choices": [
+              {
+                "text": "$y=4$",
+                "correct": true,
+                "feedback": "Yes. Subtract 8 from both sides: $12-8=y$, so $y=4$."
+              },
+              {
+                "text": "$y=20$",
+                "correct": false,
+                "feedback": "Good try. You added 8 instead of subtracting it. Subtract 8 from both sides."
+              },
+              {
+                "text": "$y=12$",
+                "correct": false,
+                "feedback": "Good try. You still need to remove the 8 from the right-hand side. Subtract 8 from both sides."
+              }
+            ],
+            "hint": "Here the variable is on the right side. That is fine: take the same number from both sides to get $y$ alone.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $y$ alone. On the right, 8 is added to $y$. The opposite of adding 8 is taking away 8.",
+              "Take 8 from both sides: $12-8=y+8-8$.",
+              "Right side: $8-8=0$, so only $y$ is left. Left side: $12-8=4$.",
+              "Check: $4+8=12$. This is true.",
+              "Answer: $y=4$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Find the value of the variable: $6=x-7$",
+            "mode": "choice",
+            "answerKey": "$x=13$",
+            "choices": [
+              {
+                "text": "$x=13$",
+                "correct": true,
+                "feedback": "Yes. Add 7 to both sides: $6+7=x$, so $x=13$."
+              },
+              {
+                "text": "$x=-1$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 7 again. To eliminate $-7$, add 7 to both sides."
+              },
+              {
+                "text": "$x=1$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $1-7$ is not 6. Add 7 to both sides."
+              }
+            ],
+            "hint": "The variable is on the right side. Undo taking away 7 by adding 7 to both sides.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $x$ alone. On the right, 7 is taken away from $x$. The opposite of taking away 7 is adding 7.",
+              "Add 7 to both sides: $6+7=x-7+7$.",
+              "Right side: $-7+7=0$, so only $x$ is left. Left side: $6+7=13$.",
+              "Check: $13-7=6$. This is true.",
+              "Answer: $x=13$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Find the value of the variable: $15-3=p+6$",
+            "mode": "choice",
+            "answerKey": "$p=6$",
+            "choices": [
+              {
+                "text": "$p=6$",
+                "correct": true,
+                "feedback": "Yes. Simplify the left-hand side to 12, then subtract 6 from both sides: $p=6$."
+              },
+              {
+                "text": "$p=18$",
+                "correct": false,
+                "feedback": "Good try. You added 6 instead of subtracting it. Subtract 6 from both sides."
+              },
+              {
+                "text": "$p=12$",
+                "correct": false,
+                "feedback": "Good try. 12 is the left-hand side after simplifying. You still need to subtract 6 from both sides."
+              }
+            ],
+            "hint": "First work out the left side to get one number. Then take the same number from both sides to get $p$ alone.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "First work out the left side: $15-3=12$. Now the equation is $12=p+6$.",
+              "We want $p$ alone. On the right, 6 is added to $p$. The opposite of adding 6 is taking away 6.",
+              "Take 6 from both sides: $12-6=p+6-6$.",
+              "Right side: $6-6=0$, so only $p$ is left. Left side: $12-6=6$.",
+              "Check: $6+6=12$ and $15-3=12$. Both sides match.",
+              "Answer: $p=6$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Find the value of the variable: $b+3=32$",
+            "mode": "choice",
+            "answerKey": "$b=29$",
+            "choices": [
+              {
+                "text": "$b=29$",
+                "correct": true,
+                "feedback": "Yes. Subtract 3 from both sides: $b=32-3$, so $b=29$."
+              },
+              {
+                "text": "$b=35$",
+                "correct": false,
+                "feedback": "Good try. You added 3 instead of subtracting it. Subtract 3 from both sides."
+              },
+              {
+                "text": "$b=28$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $28+3=31$, not 32."
+              }
+            ],
+            "hint": "3 is added to $b$. Take it away from both sides, then check by adding 3 back on.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $b$ alone. On the left, 3 is added to $b$. The opposite of adding 3 is taking away 3.",
+              "Take 3 from both sides: $b+3-3=32-3$.",
+              "Left side: $3-3=0$, so only $b$ is left. Right side: $32-3=29$.",
+              "Check: $29+3=32$. This is true.",
+              "Answer: $b=29$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Find the value of the variable: $a-3=-1$",
+            "mode": "choice",
+            "answerKey": "$a=2$",
+            "choices": [
+              {
+                "text": "$a=2$",
+                "correct": true,
+                "feedback": "Yes. Add 3 to both sides: $a=-1+3$, so $a=2$."
+              },
+              {
+                "text": "$a=-4$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 3 again. To eliminate $-3$, add 3 to both sides."
+              },
+              {
+                "text": "$a=4$",
+                "correct": false,
+                "feedback": "Good try. Check by substituting: $4-3=1$, not $-1$."
+              }
+            ],
+            "hint": "Add 3 to both sides. On a number line, start at $-1$ and move 3 steps up.",
+            "solution": [
+              "An equation is like a balance: both sides are equal. Whatever you do to one side, do the same to the other side.",
+              "We want $a$ alone. On the left, 3 is taken away from $a$. The opposite of taking away 3 is adding 3.",
+              "Add 3 to both sides: $a-3+3=-1+3$.",
+              "Left side: $-3+3=0$, so only $a$ is left.",
+              "Right side: start at $-1$ and move 3 steps up: $-1+3=2$.",
+              "Check: $2-3=-1$. This is true.",
+              "Answer: $a=2$"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-110",
+    "title": "Solving for a Variable",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to find the value of a variable in simple algebraic equations involving addition and subtraction."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write an algebraic equation on the board: $p+4=7$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the variable.  (Answer: $p$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to give the constants.  (Answer: $4,7$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of $p$ in the equation?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share their answers. Guide them to understand that $p=3$ because $3+4=7$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $p=3$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn about algebraic equations involving addition and subtraction.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b255",
+          "b256",
+          "b257",
+          "b258",
+          "b259",
+          "b260",
+          "b261",
+          "b262"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Remind pupils about the equation on the board: $p+4=7$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We know that $p$ is 3 because when we put 3 into the equation instead of $p$, it is a correct math problem. We can also solve for $p$ by using subtraction.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To solve for a variable, we want to get the variable alone on one side of the equals sign. If we can move the 4, the $p$ will be alone on the left side.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $p+4-4=7-4$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we subtract 4 from both sides of the equals sign, it is still a true math equation.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Carry out the subtraction to get the answer: $p=3$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $n-2=10$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of $n$?",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share their ideas with the class. (Example: the value of $n$ must be 12 because $12-2=10$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The answer is $n=12$. When we put 12 into the equation instead of $n$, the math is correct.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What if I want to solve this problem using addition or subtraction? What can I do?",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm. Guide them to see that adding 2 to both sides will get $n$ alone on the left side, because $-2+2=0$.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:$n-2+2=10+2$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Carry out the addition to get the answer: $n=12$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To cancel a negative number, add that number to both sides of the equation. To cancel a positive number, subtract that number from both sides of the equation.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $12=y+8$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think we will do first to find the value of $y$?",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. Guide them to understand that we subtract 8 from both sides.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board:    $12-8=y+8-8$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$4=y$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is the same as $y=4$.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $x+8=10+4$",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe each step, and work the problem on the board:",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$x+8=14$"
+          },
+          {
+            "kind": "do",
+            "text": "$x+8-8=14-8$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=6$"
+          }
+        ],
+        "source": [
+          "b263",
+          "b264",
+          "b265",
+          "b266",
+          "b267",
+          "b268",
+          "b269",
+          "b270",
+          "b271",
+          "b272",
+          "b273",
+          "b274",
+          "b275",
+          "b276",
+          "b277",
+          "b278",
+          "b279",
+          "b280",
+          "b281",
+          "b282",
+          "b283",
+          "b284",
+          "b285",
+          "b286",
+          "b287",
+          "b288",
+          "b289"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5=y-8$     ii. $x+9=15+4$",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and correct misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the front of the class and one from the back of the class to go on the board and give the two answers. They should each explain.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$5+8=y-8+8$    ii.  $x+9-9=19-9$",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$13 = y$                                        $x=10$"
+          }
+        ],
+        "source": [
+          "b290",
+          "b291",
+          "b292",
+          "b293",
+          "b294",
+          "b295",
+          "b296",
+          "b297",
+          "b298"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the following problems on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$y + 4 = 9$          ii.   $27 – 9 = d$       iii. $8+n=23$",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to do the work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask three pupils to go on the board to solve the problems and explain.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "i.",
+                "$y + 4-4 = 9-4$\n$y= 5$",
+                "ii.",
+                "$27 – 9= d$\n$d=18$",
+                "iii.",
+                "$8-8+n=23-8$\n$n=15$"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b299",
+          "b300",
+          "b301",
+          "b302",
+          "b303",
+          "b304",
+          "b305",
+          "b306"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board as an exit ticket:  $x+2=4 -1$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the answer in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils’ work quickly before leaving class. Make sure they understand the topic for the day. (Answer: $x=1$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the next lesson we will be learning about coefficients, or numbers that are multiplied by variables.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b307",
+          "b308",
+          "b309",
+          "b310",
+          "b311"
+        ]
+      }
+    ]
+  }
+}

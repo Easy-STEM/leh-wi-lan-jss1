@@ -1,0 +1,963 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-146",
+  "code": "PHM-07-146",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 146,
+  "title": "Expressing Probability as a Fraction",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-146.png",
+    "alt": "Three gold counters for girls and four blue counters for boys, with the probability of choosing a girl written as 3/7."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express the probability of an event happening as a fraction."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Probability as numbers",
+        "source": [
+          "b1513",
+          "b1514"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how to express the probability of an event happening as a fraction."
+          },
+          {
+            "kind": "text",
+            "text": "Any probability can be described using numbers. Remember that in probability, 0 is impossible and 1 is certain."
+          },
+          {
+            "kind": "text",
+            "text": "That means that all other likely and unlikely events are expressed with fractions between 0 and 1."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The probability formula",
+        "source": [
+          "b1515",
+          "b1516"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To find the probability of an event occurring, use the formula:"
+          },
+          {
+            "kind": "tip",
+            "text": "$probability=\\frac{the number of ways an event can occur}{total number of possible outcomes}$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Choosing a girl or boy",
+        "source": [
+          "b1517"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, consider a group of pupils where 3 of them are girls and 4 of them are boys. There are 7 pupils in total."
+          },
+          {
+            "kind": "text",
+            "text": "If a pupil is randomly selected from the group, the probability of choosing a girl is $\\frac{3}{7}$. There are 3 possible girls that could be selected, and 7 possible pupils in total."
+          },
+          {
+            "kind": "text",
+            "text": "Similarly, the probability of choosing a boy is $\\frac{4}{7}$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Bigger fraction, more likely",
+        "source": [
+          "b1518",
+          "b1519",
+          "b1520"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The bigger a fraction is, the more likely the event is to occur. The smaller the fraction, the less likely."
+          },
+          {
+            "kind": "text",
+            "text": "In this example, we have $\\frac{4}{7}>\\frac{3}{7}$, so it is more likely that we will choose a boy."
+          },
+          {
+            "kind": "text",
+            "text": "This can be displayed with a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image74.png",
+            "alt": "A line from 0 (impossible) to 1 (certain), marked in sevenths, with unlikely towards 0 and likely towards 1."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Saying a fraction chance",
+        "source": [
+          "b1521",
+          "b1522"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We have special language that we use to discuss probabilities as fractions."
+          },
+          {
+            "kind": "text",
+            "text": "For example, if there is a $\\frac{4}{7}$ chance of an event occurring, we say, “There is a four in seven chance.” For any fraction $\\frac{a}{b}$, the probability can be described as, “There is an $a$ in $b$ chance.”"
+          },
+          {
+            "kind": "tip",
+            "text": "After writing your answer as a fraction, simplify the fraction if possible."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1524",
+          "b1525",
+          "b1526",
+          "b1527",
+          "b1528",
+          "b1529",
+          "b1530",
+          "b1531",
+          "b1532"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A bag contains 3 red balls, 7 blue balls, and 2 yellow balls. If one ball is selected at random, what is the probability of choosing: a. A red ball, b. A blue ball, c. A yellow ball"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. First, find the total number of possible outcomes. This will be the denominator of the fractions.",
+            "lines": [
+              "The total number of possible outcomes is the total number of balls that you are choosing from: 3 + 7 + 2 = 12 outcomes.",
+              "a. There are 3 red balls. The probability of choosing one is $\\frac{3}{12}=\\frac{1}{4}$.",
+              "b. There are 7 blue balls. The probability of choosing one is $\\frac{7}{12}$.",
+              "c. There are 2 yellow balls. The probability of choosing one is $\\frac{2}{12}=\\frac{1}{6}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1533",
+          "b1534",
+          "b1535",
+          "b1536",
+          "b1537",
+          "b1538",
+          "b1539",
+          "b1540",
+          "b1541",
+          "b1542"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In one JSS1 classroom, all of the pupils are between 11 and 13 years old. There are five 11-year-old pupils, twenty 12-year-old pupils, and ten 13-year-old pupils."
+          },
+          {
+            "kind": "text",
+            "text": "The teacher selects one pupil at random to solve a maths problem on the board. Find the probability that she selects: a. An 11-year-old pupil, b. A 12-year-old pupil, c. A 13-year-old pupil"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "First, find the total number of possible outcomes. This is the total number of pupils in the class: 5 + 20 + 10 = 35 pupils.",
+              "Write probability of choosing from each age group as a fraction:",
+              "a. $\\frac{5}{35}=\\frac{1}{7}$",
+              "b. $\\frac{20}{35}=\\frac{4}{7}$",
+              "c. $\\frac{10}{35}=\\frac{2}{7}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1544",
+          "b1545",
+          "b1546"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In one JSS1 classroom, there are 22 boys and 20 girls. If a pupil is selected at random, find the probability that the pupil:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "In one JSS1 classroom, there are 22 boys and 20 girls. If a pupil is selected at random, find the probability that the pupil is a girl.",
+            "mode": "choice",
+            "answerKey": "$\\frac{10}{21}$",
+            "choices": [
+              {
+                "text": "$\\frac{10}{21}$",
+                "correct": true,
+                "feedback": "Yes. There are 20 girls out of 22 + 20 pupils in total. Simplify the fraction to get $\\frac{10}{21}$."
+              },
+              {
+                "text": "$\\frac{20}{22}$",
+                "correct": false,
+                "feedback": "Good try. The denominator must be the total number of pupils, boys and girls together, not just the boys."
+              },
+              {
+                "text": "$\\frac{11}{21}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of choosing a boy. Use the number of girls on top."
+              }
+            ],
+            "hint": "Add the boys and girls first to get the total. Put the number of girls on top and the total underneath, then divide top and bottom by the same number.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Count all the pupils: $22+20=42$.",
+              "The number of girls is 20. So the probability is $\\frac{20}{42}$.",
+              "Both 20 and 42 can be divided by 2: $20\\div2=10$ and $42\\div2=21$.",
+              "The answer is $\\frac{10}{21}$. The bottom must be the total of 42 pupils, not only the 22 boys."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "In one JSS1 classroom, there are 22 boys and 20 girls. If a pupil is selected at random, find the probability that the pupil is a boy.",
+            "mode": "choice",
+            "answerKey": "$\\frac{11}{21}$",
+            "choices": [
+              {
+                "text": "$\\frac{10}{21}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of choosing a girl. Use the number of boys on top."
+              },
+              {
+                "text": "$\\frac{11}{21}$",
+                "correct": true,
+                "feedback": "Yes. There are 22 boys out of 22 + 20 pupils in total. Simplify the fraction to get $\\frac{11}{21}$."
+              },
+              {
+                "text": "$\\frac{22}{20}$",
+                "correct": false,
+                "feedback": "Good try. A probability is never more than 1. The denominator is the total number of pupils."
+              }
+            ],
+            "hint": "The total is all the pupils together. Put the number of boys on top, then make the fraction as small as you can. Check: girls and boys together should give 1.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Count all the pupils: $22+20=42$.",
+              "The number of boys is 22. So the probability is $\\frac{22}{42}$.",
+              "Both 22 and 42 can be divided by 2: $22\\div2=11$ and $42\\div2=21$.",
+              "The answer is $\\frac{11}{21}$. A probability is never more than 1, so the bottom number must be the total."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1547",
+          "b1548",
+          "b1549",
+          "b1550",
+          "b1551"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A box contains 3 red jerseys, 12 blue jerseys, 8 yellow jerseys, and 1 black jersey. If a football player selects a jersey at random, find the probability that she selects:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "A box contains 3 red jerseys, 12 blue jerseys, 8 yellow jerseys, and 1 black jersey. If a football player selects a jersey at random, find the probability that she selects a red jersey.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{8}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{8}$",
+                "correct": true,
+                "feedback": "Yes. There are 3 red jerseys out of 24 jerseys in total. $\\frac{3}{24}$ simplifies to $\\frac{1}{8}$."
+              },
+              {
+                "text": "$\\frac{3}{21}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of jerseys, including the red ones: 3 + 12 + 8 + 1 = 24."
+              },
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of a yellow jersey. Use the number of red jerseys on top."
+              }
+            ],
+            "hint": "Add all four colours to find the total number of jerseys. Put the red jerseys on top, then divide top and bottom by the same number.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the jerseys: $3+12+8+1=24$.",
+              "There are 3 red jerseys. So the probability is $\\frac{3}{24}$.",
+              "Both 3 and 24 can be divided by 3: $3\\div3=1$ and $24\\div3=8$.",
+              "The answer is $\\frac{1}{8}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "A box contains 3 red jerseys, 12 blue jerseys, 8 yellow jerseys, and 1 black jersey. If a football player selects a jersey at random, find the probability that she selects a blue jersey.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{2}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{12}$",
+                "correct": false,
+                "feedback": "Good try. 12 is the number of blue jerseys, so it goes on top. The denominator is the total, 24."
+              },
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": true,
+                "feedback": "Yes. There are 12 blue jerseys out of 24 jerseys in total. $\\frac{12}{24}$ simplifies to $\\frac{1}{2}$."
+              },
+              {
+                "text": "$\\frac{12}{23}$",
+                "correct": false,
+                "feedback": "Good try. Check the total: 3 + 12 + 8 + 1 = 24 jerseys."
+              }
+            ],
+            "hint": "First find the total of all the jerseys, including the black one. Put the blue jerseys on top. Is the top number half of the bottom number?",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the jerseys: $3+12+8+1=24$.",
+              "There are 12 blue jerseys. So the probability is $\\frac{12}{24}$.",
+              "Both 12 and 24 can be divided by 12: $12\\div12=1$ and $24\\div12=2$.",
+              "The answer is $\\frac{1}{2}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "A box contains 3 red jerseys, 12 blue jerseys, 8 yellow jerseys, and 1 black jersey. If a football player selects a jersey at random, find the probability that she selects a yellow jersey.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{3}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": true,
+                "feedback": "Yes. There are 8 yellow jerseys out of 24 jerseys in total. $\\frac{8}{24}$ simplifies to $\\frac{1}{3}$."
+              },
+              {
+                "text": "$\\frac{1}{8}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of a red jersey. Use the number of yellow jerseys on top."
+              },
+              {
+                "text": "$\\frac{8}{16}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of jerseys, including the yellow ones: 24."
+              }
+            ],
+            "hint": "Add all four colours for the total. Put the yellow jerseys on top. Both numbers are in the 8 times table, so divide them by 8.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the jerseys: $3+12+8+1=24$.",
+              "There are 8 yellow jerseys. So the probability is $\\frac{8}{24}$.",
+              "Both 8 and 24 can be divided by 8: $8\\div8=1$ and $24\\div8=3$.",
+              "The answer is $\\frac{1}{3}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "A box contains 3 red jerseys, 12 blue jerseys, 8 yellow jerseys, and 1 black jersey. If a football player selects a jersey at random, find the probability that she selects a black jersey.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{24}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{23}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of jerseys, including the black one: 24."
+              },
+              {
+                "text": "$\\frac{1}{24}$",
+                "correct": true,
+                "feedback": "Yes. There is 1 black jersey out of 24 jerseys in total."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. 4 is the number of colours, not the number of jerseys. Count all the jerseys."
+              }
+            ],
+            "hint": "Count every jersey in the box for the bottom number. Remember to include the black jersey itself in the total.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the jerseys: $3+12+8+1=24$.",
+              "There is 1 black jersey. So the probability is $\\frac{1}{24}$.",
+              "This fraction cannot be made smaller, because only 1 divides into 1.",
+              "The answer is $\\frac{1}{24}$. Do not leave the black jersey out of the total."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1552",
+          "b1553",
+          "b1554",
+          "b1555",
+          "b1556"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The teachers in a certain school are holding a meeting. There are 3 maths teachers, 4 English teachers, 1 French teacher, and 2 social studies teachers present. A teacher is selected at random to lead the meeting. Find the probability that the selected teacher is:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "There are 3 maths teachers, 4 English teachers, 1 French teacher, and 2 social studies teachers present. A teacher is selected at random to lead the meeting. Find the probability that the selected teacher is a maths teacher.",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{3}{10}$",
+                "correct": true,
+                "feedback": "Yes. There are 3 maths teachers out of 10 teachers in total."
+              },
+              {
+                "text": "$\\frac{3}{7}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of teachers, including the maths teachers: 3 + 4 + 1 + 2 = 10."
+              },
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": false,
+                "feedback": "Good try. The number of maths teachers goes on top, and the total number of teachers goes on the bottom."
+              }
+            ],
+            "hint": "Add the four groups of teachers to get the total. Put the maths teachers on top and the total underneath.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the teachers: $3+4+1+2=10$.",
+              "There are 3 maths teachers. So the probability is $\\frac{3}{10}$.",
+              "Only 1 divides both 3 and 10, so the fraction is already as small as it can be.",
+              "The answer is $\\frac{3}{10}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "There are 3 maths teachers, 4 English teachers, 1 French teacher, and 2 social studies teachers present. A teacher is selected at random to lead the meeting. Find the probability that the selected teacher is an English teacher.",
+            "mode": "choice",
+            "answerKey": "$\\frac{2}{5}$",
+            "choices": [
+              {
+                "text": "$\\frac{2}{5}$",
+                "correct": true,
+                "feedback": "Yes. There are 4 English teachers out of 10 teachers in total. $\\frac{4}{10}$ simplifies to $\\frac{2}{5}$."
+              },
+              {
+                "text": "$\\frac{4}{6}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of teachers, including the English teachers: 10."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. The number of English teachers goes on top, and the total number of teachers goes on the bottom."
+              }
+            ],
+            "hint": "Find the total number of teachers first. Put the English teachers on top. Then look for a number that divides both top and bottom.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the teachers: $3+4+1+2=10$.",
+              "There are 4 English teachers. So the probability is $\\frac{4}{10}$.",
+              "Both 4 and 10 can be divided by 2: $4\\div2=2$ and $10\\div2=5$.",
+              "The answer is $\\frac{2}{5}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "There are 3 maths teachers, 4 English teachers, 1 French teacher, and 2 social studies teachers present. A teacher is selected at random to lead the meeting. Find the probability that the selected teacher is a French teacher.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{9}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of teachers, including the French teacher: 10."
+              },
+              {
+                "text": "$\\frac{1}{10}$",
+                "correct": true,
+                "feedback": "Yes. There is 1 French teacher out of 10 teachers in total."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. 4 is the number of subjects, not the number of teachers. Count all the teachers."
+              }
+            ],
+            "hint": "Add up all the teachers, including the French teacher, for the bottom number. Put the number of French teachers on top.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the teachers: $3+4+1+2=10$.",
+              "There is 1 French teacher. So the probability is $\\frac{1}{10}$.",
+              "The answer is $\\frac{1}{10}$. The bottom must be all 10 teachers, so do not leave the French teacher out."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "There are 3 maths teachers, 4 English teachers, 1 French teacher, and 2 social studies teachers present. A teacher is selected at random to lead the meeting. Find the probability that the selected teacher is a social studies teacher.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{5}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{5}$",
+                "correct": true,
+                "feedback": "Yes. There are 2 social studies teachers out of 10 teachers in total. $\\frac{2}{10}$ simplifies to $\\frac{1}{5}$."
+              },
+              {
+                "text": "$\\frac{2}{8}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of teachers, including the social studies teachers: 10."
+              },
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": false,
+                "feedback": "Good try. The number of social studies teachers goes on top, and the total number of teachers goes on the bottom."
+              }
+            ],
+            "hint": "Find the total number of teachers. Put the social studies teachers on top, then divide top and bottom by the same number.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the teachers: $3+4+1+2=10$.",
+              "There are 2 social studies teachers. So the probability is $\\frac{2}{10}$.",
+              "Both 2 and 10 can be divided by 2: $2\\div2=1$ and $10\\div2=5$.",
+              "The answer is $\\frac{1}{5}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-146",
+    "title": "Expressing Probability as a Fraction",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to express the probability of an event happening as a fraction."
+    ],
+    "teachingAids": "1. 5 small pieces of paper\n2. Probability line\n3. Question",
+    "preparation": "1. Write the number 1, 2, 3, 4, 5 on the pieces of paper.\n2. Draw the probability line, in the Introduction to the New Material, on the board.\n3. Write the probability question, in the Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Do a problem to review fractions.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the question on the board: 3 sisters receive 3000 Leones for their lunch money and share it evenly. What fraction did each sister get?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and share ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to go board and write the answer. (Answer:$\\frac{1000}{3000}=\\frac{1}{3}$ )",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to express the probability of an event happening as a fraction.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2129",
+          "b2130",
+          "b2131",
+          "b2132",
+          "b2133",
+          "b2134"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Show pupils the 5 pieces of paper labelled 1 to 5, and put them in a pile on a desk.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If I choose one paper from this pile, what is the probability that it will have a 3 on it?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answer: it is unlikely)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to answer this type of question with numbers. Remember that in probability, 0 is impossible and 1 is certain. That means that all other likely and unlikely events are expressed with fractions between 0 and 1.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $probability=\\frac{the number of ways an event can occur}{total number of possible outcomes}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils of the question: If I choose one paper from this pile, what is the probability that it will be a 3?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find the numerator, we need to decide how many ways it could possibly happen that we draw a 3.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many papers in this pile have 3 on them? (Answer: 1 paper)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is 1 possible way this event can outcome.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many total possible outcomes are there in this pile? That is, how many different pieces of paper do we have? (Answer: 5)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $probability of choosing 3=\\frac{1}{5}$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The fraction $\\frac{1}{5}$ represents the probability of choosing a 3. We can say ‘there is a one-in-five chance of choosing 3’.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: There is a one-in-five chance of choosing 3.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 boys and 3 girls to come stand in front of the class.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want to choose a pupil at random from this group of 5 pupils.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the probability that I will choose a girl?",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answers: it is likely)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s find the fraction together as a class.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the total number of ways I can choose a girl? (Answer: 3 ways because there are 3 different girls)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the total number of possible outcomes in this experiment? (Answer 5 possible outcomes because there are 5 pupils)",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $probability of choosing a girl=\\frac{3}{5}$",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the probability of choosing a boy from the group?",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about it and write their answers in their exercise books.",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their answers with the class and discuss.",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $probability of choosing a boy=\\frac{2}{5}$)"
+          },
+          {
+            "kind": "do",
+            "text": "Look on the board:",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This diagram helps us to compare likely and unlikely events. The bigger a fraction is, the more likely the event is to occur. The smaller the fraction, the less likely.",
+            "label": "26.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2135",
+          "b2136",
+          "b2137",
+          "b2138",
+          "b2139",
+          "b2140",
+          "b2141",
+          "b2142",
+          "b2143",
+          "b2144",
+          "b2145",
+          "b2146",
+          "b2147",
+          "b2148",
+          "b2149",
+          "b2150",
+          "b2151",
+          "b2152",
+          "b2153",
+          "b2154",
+          "b2155",
+          "b2156",
+          "b2157",
+          "b2158",
+          "b2159",
+          "b2160",
+          "b2161",
+          "b2162"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mary will choose a letter at random from the 26 letters in the alphabet. What is the probability that she will choose: (i) E   (ii) Z  (iii) a vowel"
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and exchange ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for pupils understanding and clear misconceptions. For example, in (iii) they might need to be reminded of the 5 vowels.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pairs to give the 3 answers and explain. (Answers: (i) $\\frac{1}{26}$ because E only appears in the alphabet once and there are 26 possible letters to choose from; (ii) $\\frac{1}{26}$ because Z also occurs only once; (iii) $\\frac{5}{26}$ because there are 5 vowels in the alphabet (a, e, i, o, u) from among 26 possibilities)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2163",
+          "b2164",
+          "b2165",
+          "b2166",
+          "b2167",
+          "b2168",
+          "b2169"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:\nA bag contains 4 red balls, 3 blue balls, and 5 white balls. If one is selected at random, what is the probability of choosing: (i) a red ball   (ii) a blue ball   (iii) a white ball",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember to simplify the fraction in your answer to its lowest form.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pupils to write the 3 answers on the board and explain.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (i) $\\frac{4}{12}=\\frac{1}{3}$ (ii)$\\frac{3}{12}=\\frac{1}{4}$ (iii) $\\frac{5}{12}$)"
+          }
+        ],
+        "source": [
+          "b2170",
+          "b2171",
+          "b2172",
+          "b2173",
+          "b2174",
+          "b2175",
+          "b2176"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the answers to the independent practice section. Ask questions to check their understanding of probability:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Is it more likely that you will choose a red ball or a blue ball? Why?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: It is more likely to choose a red ball because the fraction is larger ($\\frac{1}{3}>\\frac{1}{4}$), it has a higher probability)"
+          },
+          {
+            "kind": "do",
+            "text": "Is it more likely that you will choose a red ball or a white ball? Why?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: It is more likely to choose a white ball because the fraction is larger ($\\frac{5}{12}>\\frac{1}{3}$). it has a higher probability)"
+          }
+        ],
+        "source": [
+          "b2177",
+          "b2178",
+          "b2179",
+          "b2180",
+          "b2181",
+          "b2182"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1329 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-120",
+  "code": "PHM-07-120",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 120,
+  "title": "Solving Linear Equations",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-120.png",
+    "alt": "Two balancing steps: 8 = 3x − 7, add 7 to get 15 = 3x, then divide by 3 to get 5 = x."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve linear equations in one variable that requires 2 steps."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "More than 1 step",
+        "source": [
+          "b595"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This is the second lesson on solving linear equations in 1 variable."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will use the balancing method to solve problems that involve more than 1 step."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Balancing method steps",
+        "source": [
+          "b596",
+          "b597",
+          "b598",
+          "b599",
+          "b600"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "These are possible steps in using the balancing method:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Add the same quantity to each side",
+              "Subtract the same quantity from each side",
+              "Multiply each side by the same quantity",
+              "Divide each side by the same quantity"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Cancelling a coefficient",
+        "source": [
+          "b601"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is important to note that the coefficient on a variable can be canceled by dividing."
+          },
+          {
+            "kind": "text",
+            "text": "You must divide the entire equation by the coefficient, both the right-hand side and left-hand side."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Order of operations",
+        "source": [
+          "b602"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You often need to perform multiple operations to get the answer."
+          },
+          {
+            "kind": "tip",
+            "text": "When balancing, perform addition or subtraction before multiplication and division."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b604",
+          "b605",
+          "b606",
+          "b607",
+          "b608",
+          "b609",
+          "b610"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $5y=40$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "This problem can be solved in 1 step.",
+              "The coefficient on $y$ is 5.",
+              "Get $y$ by itself by dividing both sides of the equation by $5$."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$5y$",
+                "$=$",
+                "$40$",
+                ""
+              ],
+              [
+                "$\\frac{5y}{5}$",
+                "$=$",
+                "$\\frac{40}{5}$",
+                "Divide both sides by $5$"
+              ],
+              [
+                "$y$",
+                "$=$",
+                "$8$",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Check your answer by substituting it into the equation:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$5y$",
+                "$=$",
+                "$40$",
+                ""
+              ],
+              [
+                "$5(8)$",
+                "$=$",
+                "$40$",
+                ""
+              ],
+              [
+                "$40$",
+                "$=$",
+                "$40$",
+                ""
+              ],
+              [
+                "LHS",
+                "$=$",
+                "RHS",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "$y=8$ is the correct answer, because we have LHS = RHS."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b611",
+          "b612",
+          "b613",
+          "b614",
+          "b615",
+          "b616"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $8=3x-7$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "This problem requires multiple steps.",
+              "Remember to add/subtract before multiplying/dividing."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$8$",
+                "$=$",
+                "$3x-7$",
+                ""
+              ],
+              [
+                "$8+7$",
+                "$=$",
+                "$3x-7+7$",
+                "Add $7$ to both sides"
+              ],
+              [
+                "$15$",
+                "$=$",
+                "$3x$",
+                ""
+              ],
+              [
+                "$\\frac{15}{3}$",
+                "$=$",
+                "$\\frac{3x}{3}$",
+                "Divide both sides by $3$"
+              ],
+              [
+                "$5$",
+                "$=$",
+                "$x$",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Check your answer by substituting it into the equation:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$8$",
+                "$=$",
+                "$3x-7$",
+                ""
+              ],
+              [
+                "$8$",
+                "$=$",
+                "$3(5)-7$",
+                ""
+              ],
+              [
+                "$8$",
+                "$=$",
+                "$15-7$",
+                ""
+              ],
+              [
+                "$8$",
+                "$=$",
+                "$8$",
+                ""
+              ],
+              [
+                "LHS",
+                "$=$",
+                "RHS",
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b617",
+          "b618",
+          "b619",
+          "b620"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve for $x$ if $5x-3=3x+7$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "In this problem, there are 2 terms that contain $x$.",
+              "We want to combine them.",
+              "Get them together on one side of the equation, and solve."
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$5x-3$",
+                "$=$",
+                "$3x+7$",
+                ""
+              ],
+              [
+                "$5x-3-3x$",
+                "$=$",
+                "$3x+7-3x$",
+                "Subtract $3x$ from both sides"
+              ],
+              [
+                "$2x-3$",
+                "$=$",
+                "$7$",
+                ""
+              ],
+              [
+                "$2x-3+3$",
+                "$=$",
+                "$7+3$",
+                "Add 3 to both sides"
+              ],
+              [
+                "$2x$",
+                "$=$",
+                "$10$",
+                ""
+              ],
+              [
+                "$\\frac{2x}{2}$",
+                "$=$",
+                "$\\frac{10}{2}$",
+                "Divide both sides by 2"
+              ],
+              [
+                "$x$",
+                "$=$",
+                "$5$",
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b621",
+          "b622",
+          "b623"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $7y=2y+20$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$7y$",
+                "$=$",
+                "$2y+20$",
+                ""
+              ],
+              [
+                "$7y-2y$",
+                "$=$",
+                "$2y-2y+20$",
+                "Subtract $2y$ from both sides"
+              ],
+              [
+                "$5y$",
+                "$=$",
+                "$20$",
+                ""
+              ],
+              [
+                "$\\frac{5y}{5}$",
+                "$=$",
+                "$\\frac{20}{5}$",
+                "Divide both sides by 5"
+              ],
+              [
+                "$y$",
+                "$=$",
+                "$4$",
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b624",
+          "b625",
+          "b626"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve: $4-7y=3y+4$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$4-7y$",
+                "$=$",
+                "$3y+4$",
+                ""
+              ],
+              [
+                "$4-7y-3y$",
+                "$=$",
+                "$3y-3y+4$",
+                "Subtract $3y$ from both sides"
+              ],
+              [
+                "$4-10y$",
+                "$=$",
+                "$4$",
+                ""
+              ],
+              [
+                "$4-4-10y$",
+                "$=$",
+                "$4-4$",
+                "Subtract 4 from both sides"
+              ],
+              [
+                "$-10y$",
+                "$=$",
+                "$0$",
+                ""
+              ],
+              [
+                "$\\frac{-10y}{-10}$",
+                "$=$",
+                "$\\frac{0}{-10}$",
+                "Divide both sides by $-10$"
+              ],
+              [
+                "$y$",
+                "$=$",
+                "$0$",
+                ""
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 5",
+        "source": [
+          "b628",
+          "b629",
+          "b630",
+          "b631",
+          "b632",
+          "b633"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve the following equations:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Solve: $11+5m=-4$",
+            "mode": "choice",
+            "answerKey": "$m=-3$",
+            "choices": [
+              {
+                "text": "$m=-3$",
+                "correct": true,
+                "feedback": "Yes. Subtract 11 from both sides: $5m=-15$. Then divide both sides by 5: $m=-3$."
+              },
+              {
+                "text": "$m=3$",
+                "correct": false,
+                "feedback": "Good try. $-4$ take away 11 is negative, so the answer is negative."
+              },
+              {
+                "text": "$m=-15$",
+                "correct": false,
+                "feedback": "Good try. That is $5m$. Divide both sides by 5 to get $m$ by itself."
+              }
+            ],
+            "hint": "First take 11 from both sides so only the $m$ term is left. Then divide both sides by 5. Watch the signs.",
+            "solution": [
+              "To solve means to find the value of the letter. Do the same thing to both sides. First move the plain numbers away from the letter term, then divide by the number in front of the letter.",
+              "Subtract 11 from both sides. Left: $11+5m-11=5m$. Right: $-4-11=-15$.",
+              "Now $5m=-15$. This means 5 times $m$ is $-15$.",
+              "Divide both sides by 5: $-15\\div5=-3$, because negative divided by positive is negative.",
+              "Check: $5\\times(-3)=-15$, and $11-15=-4$. This is correct.",
+              "The answer is $m=-3$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Solve: $3n-15=45$",
+            "mode": "choice",
+            "answerKey": "$n=20$",
+            "choices": [
+              {
+                "text": "$n=20$",
+                "correct": true,
+                "feedback": "Yes. Add 15 to both sides first. Then divide both sides by 3: $n=20$."
+              },
+              {
+                "text": "$n=10$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 15. To eliminate $-15$, add 15 to both sides."
+              },
+              {
+                "text": "$n=60$",
+                "correct": false,
+                "feedback": "Good try. That is $3n$. Divide both sides by 3 to get $n$ by itself."
+              }
+            ],
+            "hint": "Undo the $-15$ first by adding 15 to both sides. Then divide both sides by 3.",
+            "solution": [
+              "To solve means to find the value of the letter. Do the same thing to both sides. First move the plain numbers away from the letter term, then divide by the number in front of the letter.",
+              "Add 15 to both sides. Left: $3n-15+15=3n$. Right: $45+15=60$.",
+              "Now $3n=60$. This means 3 times $n$ is 60.",
+              "Divide both sides by 3: $60\\div3=20$.",
+              "Check: $3\\times20=60$, and $60-15=45$. This is correct.",
+              "The answer is $n=20$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Solve: $5y-2=18$",
+            "mode": "choice",
+            "answerKey": "$y=4$",
+            "choices": [
+              {
+                "text": "$y=4$",
+                "correct": true,
+                "feedback": "Yes. Add 2 to both sides: $5y=20$. Then divide both sides by 5: $y=4$."
+              },
+              {
+                "text": "$y=20$",
+                "correct": false,
+                "feedback": "Good try. That is $5y$. Divide both sides by 5 to get $y$ by itself."
+              },
+              {
+                "text": "$y=\\frac{16}{5}$",
+                "correct": false,
+                "feedback": "Good try. You subtracted 2. To eliminate $-2$, add 2 to both sides."
+              }
+            ],
+            "hint": "Undo the $-2$ first by adding 2 to both sides. Then divide both sides by 5.",
+            "solution": [
+              "To solve means to find the value of the letter. Do the same thing to both sides. First move the plain numbers away from the letter term, then divide by the number in front of the letter.",
+              "Add 2 to both sides. Left: $5y-2+2=5y$. Right: $18+2=20$.",
+              "Now $5y=20$. This means 5 times $y$ is 20.",
+              "Divide both sides by 5: $20\\div5=4$.",
+              "Check: $5\\times4=20$, and $20-2=18$. This is correct.",
+              "The answer is $y=4$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Solve: $2y+7=-5$",
+            "mode": "choice",
+            "answerKey": "$y=-6$",
+            "choices": [
+              {
+                "text": "$y=-6$",
+                "correct": true,
+                "feedback": "Yes. Subtract 7 from both sides: $2y=-12$. Then divide both sides by 2: $y=-6$."
+              },
+              {
+                "text": "$y=1$",
+                "correct": false,
+                "feedback": "Good try. You added 7: $-5+7=2$. To eliminate $+7$, subtract 7 from both sides."
+              },
+              {
+                "text": "$y=6$",
+                "correct": false,
+                "feedback": "Good try. $-5$ take away 7 is negative, so the answer is negative."
+              }
+            ],
+            "hint": "Take 7 from both sides first. The right side becomes more negative. Then divide both sides by 2.",
+            "solution": [
+              "To solve means to find the value of the letter. Do the same thing to both sides. First move the plain numbers away from the letter term, then divide by the number in front of the letter.",
+              "Subtract 7 from both sides. Left: $2y+7-7=2y$. Right: $-5-7=-12$.",
+              "Now $2y=-12$. This means 2 times $y$ is $-12$.",
+              "Divide both sides by 2: $-12\\div2=-6$, because negative divided by positive is negative.",
+              "Check: $2\\times(-6)=-12$, and $-12+7=-5$. This is correct.",
+              "The answer is $y=-6$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Solve: $x+4=7-2x$",
+            "mode": "choice",
+            "answerKey": "$x=1$",
+            "choices": [
+              {
+                "text": "$x=1$",
+                "correct": true,
+                "feedback": "Yes. Add $2x$ to both sides: $3x+4=7$. Subtract 4: $3x=3$. Divide by 3: $x=1$."
+              },
+              {
+                "text": "$x=3$",
+                "correct": false,
+                "feedback": "Good try. That is $3x$. Get both $x$ terms on one side, then divide by the coefficient."
+              },
+              {
+                "text": "$x=-3$",
+                "correct": false,
+                "feedback": "Good try. To move $-2x$, add $2x$ to both sides, so you get $3x$, not $-x$."
+              }
+            ],
+            "hint": "There are $x$ terms on both sides. Add $2x$ to both sides to bring them together. Then move the 4 and divide.",
+            "solution": [
+              "To solve means to find the value of $x$. Do the same thing to both sides. Collect the $x$ terms on one side and the plain numbers on the other.",
+              "Add $2x$ to both sides. Left: $x+2x+4=3x+4$. Right: $7-2x+2x=7$.",
+              "Now $3x+4=7$. Subtract 4 from both sides: $7-4=3$, so $3x=3$.",
+              "Divide both sides by 3: $3\\div3=1$.",
+              "Check: left $1+4=5$; right $7-2=5$. Both sides are equal.",
+              "The answer is $x=1$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6 to 9",
+        "source": [
+          "b634",
+          "b635",
+          "b636",
+          "b637"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Solve: $0=10-5y$",
+            "mode": "choice",
+            "answerKey": "$y=2$",
+            "choices": [
+              {
+                "text": "$y=2$",
+                "correct": true,
+                "feedback": "Yes. Subtract 10 from both sides: $-10=-5y$. Divide both sides by $-5$: $y=2$."
+              },
+              {
+                "text": "$y=-2$",
+                "correct": false,
+                "feedback": "Good try. Negative divided by negative gives a positive."
+              },
+              {
+                "text": "$y=5$",
+                "correct": false,
+                "feedback": "Good try. Get $5y$ on its own first, then divide both sides by the coefficient."
+              }
+            ],
+            "hint": "Get the $y$ term on its own: take 10 from both sides. Then divide by the number in front of $y$, sign included.",
+            "solution": [
+              "To solve means to find the value of the letter. Do the same thing to both sides. First move the plain numbers away from the letter term, then divide by the number in front of the letter.",
+              "Subtract 10 from both sides. Left: $0-10=-10$. Right: $10-5y-10=-5y$.",
+              "Now $-10=-5y$. This means $-5$ times $y$ is $-10$.",
+              "Divide both sides by $-5$: $(-10)\\div(-5)=2$, because negative divided by negative is positive.",
+              "Check: $5\\times2=10$, and $10-10=0$. This is correct.",
+              "The answer is $y=2$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Solve: $3-4x=5x+12$",
+            "mode": "choice",
+            "answerKey": "$x=-1$",
+            "choices": [
+              {
+                "text": "$x=-1$",
+                "correct": true,
+                "feedback": "Yes. Subtract $5x$ from both sides: $3-9x=12$. Subtract 3: $-9x=9$. Divide by $-9$: $x=-1$."
+              },
+              {
+                "text": "$x=1$",
+                "correct": false,
+                "feedback": "Good try. A positive number divided by a negative gives a negative."
+              },
+              {
+                "text": "$x=-9$",
+                "correct": false,
+                "feedback": "Good try. That is the coefficient of $x$. Divide both sides by it to get $x$ by itself."
+              }
+            ],
+            "hint": "Bring the $x$ terms together on one side and the plain numbers on the other. Then divide by the number in front of $x$, sign included.",
+            "solution": [
+              "To solve means to find the value of $x$. Do the same thing to both sides. Collect the $x$ terms on one side and the plain numbers on the other.",
+              "Subtract $5x$ from both sides. Left: $3-4x-5x=3-9x$. Right: $5x+12-5x=12$.",
+              "Now $3-9x=12$. Subtract 3 from both sides: $12-3=9$, so $-9x=9$.",
+              "Divide both sides by $-9$: $9\\div(-9)=-1$, because positive divided by negative is negative.",
+              "Check: left $3+4=7$; right $-5+12=7$. Both sides are equal.",
+              "The answer is $x=-1$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Solve: $1+7m=5m+1$",
+            "mode": "choice",
+            "answerKey": "$m=0$",
+            "choices": [
+              {
+                "text": "$m=0$",
+                "correct": true,
+                "feedback": "Yes. Subtract $5m$ from both sides: $1+2m=1$. Subtract 1: $2m=0$. So $m=0$."
+              },
+              {
+                "text": "$m=1$",
+                "correct": false,
+                "feedback": "Good try. Subtract 1 from both sides as well. The 1s cancel."
+              },
+              {
+                "text": "$m=2$",
+                "correct": false,
+                "feedback": "Good try. That is the coefficient of $m$. Divide both sides by it to get $m$ by itself."
+              }
+            ],
+            "hint": "Take $5m$ from both sides, then take 1 from both sides. Think about what number times 2 gives nothing.",
+            "solution": [
+              "To solve means to find the value of $m$. Do the same thing to both sides. Collect the $m$ terms on one side and the plain numbers on the other.",
+              "Subtract $5m$ from both sides. Left: $1+7m-5m=1+2m$. Right: $5m+1-5m=1$.",
+              "Now $1+2m=1$. Subtract 1 from both sides: $1-1=0$, so $2m=0$.",
+              "Divide both sides by 2: $0\\div2=0$. Zero divided by any number is zero.",
+              "Check: left $1+0=1$; right $0+1=1$. Both sides are equal.",
+              "The answer is $m=0$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Solve: $9y-1=7y$",
+            "mode": "choice",
+            "answerKey": "$y=\\frac{1}{2}$",
+            "choices": [
+              {
+                "text": "$y=\\frac{1}{2}$",
+                "correct": true,
+                "feedback": "Yes. Subtract $7y$ from both sides: $2y-1=0$. Add 1: $2y=1$. Divide by 2: $y=\\frac{1}{2}$."
+              },
+              {
+                "text": "$y=2$",
+                "correct": false,
+                "feedback": "Good try. You divided 2 by 1. Divide both sides of $2y=1$ by 2."
+              },
+              {
+                "text": "$y=-\\frac{1}{2}$",
+                "correct": false,
+                "feedback": "Good try. To eliminate $-1$, add 1 to both sides, so the right-hand side is positive."
+              }
+            ],
+            "hint": "Take $7y$ from both sides, then add 1 to both sides. The answer does not have to be a whole number.",
+            "solution": [
+              "To solve means to find the value of $y$. Do the same thing to both sides. Collect the $y$ terms on one side and the plain numbers on the other.",
+              "Subtract $7y$ from both sides. Left: $9y-1-7y=2y-1$. Right: $7y-7y=0$.",
+              "Now $2y-1=0$. Add 1 to both sides: $0+1=1$, so $2y=1$.",
+              "Divide both sides by 2: $y=\\frac{1}{2}$. One shared into two equal parts is one half.",
+              "Check: $9\\times\\frac{1}{2}=4\\frac{1}{2}$ and $7\\times\\frac{1}{2}=3\\frac{1}{2}$. Then $4\\frac{1}{2}-1=3\\frac{1}{2}$. Both sides are equal.",
+              "The answer is $y=\\frac{1}{2}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-120 Example 5: the handbook prints \"Divide both sides by$-10$\" with no space; it should be \"Divide both sides by $-10$\". Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-120",
+    "title": "Showing Linear Equation (Review)",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve linear equations in one variable that require 2 steps."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Solve for x if $x+3=7$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Discuss the problem and solve in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pair from the back to solve the problem on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "do",
+            "text": "$x+3=7$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=7-3$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=4$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The lesson today is solving linear equations.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b797",
+          "b798",
+          "b799",
+          "b800",
+          "b801",
+          "b802",
+          "b803",
+          "b804",
+          "b805"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Solve for $x$:  $2x=6$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a linear equation in 1 variable. We have already learned how to solve simple equations like this. Let’s review.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What will be our first step? (Answer: We divide both sides of the expressions by 2, the coefficient of x.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problems together with pupils. Answer: $2x=6$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{2x}{2}=\\frac{6}{2}$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=3$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can look at another example. Solve $2x+3x=20$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we combine like terms?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss with a partner and share their ideas.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to rewrite the equation on the board with the like terms combined: $5x=20$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that when combining like terms, we add the coefficients of the like terms.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How will we solve for $x$ now? (Answer: Divide both sides by the coefficient, 5)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Now solve the expression on the board:",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{5x}{5}=\\frac{20}{5}$"
+          },
+          {
+            "kind": "do",
+            "text": "$x=4$"
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Solve $2x+5=13$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This equation needs to be solved in 2 steps. We need to balance the equation by subtracting 5 (or use transposition). We also need to divide by the coefficient, 2.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When balancing an equation, add or subtract the constant before dividing by the coefficient.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that what you do to one side, you must also do to the other side.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board and explain each step:",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$2x+5=13$"
+          },
+          {
+            "kind": "do",
+            "text": "$2x+5-5=15-5$   ← subtract 5 from both sides"
+          },
+          {
+            "kind": "do",
+            "text": "$2x=10$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{2x}{2}=\\frac{10}{2}$   ← divide both sides by 2"
+          },
+          {
+            "kind": "do",
+            "text": "$x=5$"
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board. Solve $6m+11=25-m$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think we will do?",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss with a partner.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let us use the balancing method. We need to combine the like terms, and that means we should add or subtract them from both sides. Then, because there is a coefficient on $m$, we will need to divide to solve for $m$.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board and explain each step:",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$6m+11=25-m$"
+          },
+          {
+            "kind": "do",
+            "text": "$6m+11+m=25-m+m$ ← Add $m$ to both sides (to cancel it from the right side)"
+          },
+          {
+            "kind": "do",
+            "text": "$7m+11=25$"
+          },
+          {
+            "kind": "do",
+            "text": "$7m+11-11=25-11$  ← Subtract 11 from both sides (to cancel it from the left side)"
+          },
+          {
+            "kind": "do",
+            "text": "$7m=14$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{7m}{7}=\\frac{14}{7}$  ← Divide both sides by 7 to get the $m$ alone"
+          },
+          {
+            "kind": "do",
+            "text": "$m=2$"
+          }
+        ],
+        "source": [
+          "b806",
+          "b807",
+          "b808",
+          "b809",
+          "b810",
+          "b811",
+          "b812",
+          "b813",
+          "b814",
+          "b815",
+          "b816",
+          "b817",
+          "b818",
+          "b819",
+          "b820",
+          "b821",
+          "b822",
+          "b823",
+          "b824",
+          "b825",
+          "b826",
+          "b827",
+          "b828",
+          "b829",
+          "b830",
+          "b831",
+          "b832",
+          "b833",
+          "b834",
+          "b835",
+          "b836",
+          "b837",
+          "b838",
+          "b839",
+          "b840",
+          "b841",
+          "b842",
+          "b843"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a question on the board: Solve $4+3x=13$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the equation.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around checking for understanding and helping the pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Think and share your knowledge with others.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on a pupil from a pair to solve the problem on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:$4+3x=13$"
+          },
+          {
+            "kind": "do",
+            "text": "$3x=13-4$"
+          },
+          {
+            "kind": "do",
+            "text": "$3x=9$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{3x}{3}=\\frac{9}{3}$                     $x=3$"
+          }
+        ],
+        "source": [
+          "b844",
+          "b845",
+          "b846",
+          "b847",
+          "b848",
+          "b849",
+          "b850",
+          "b851",
+          "b852",
+          "b853"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write and ask pupils to simplify the following $a) 7m+3=13+5m$    $b) 7p+1=3p+5$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for misconceptions and making corrections.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to solve the problems on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "do",
+            "text": "(a)  $7m+3=13+5m$"
+          },
+          {
+            "kind": "do",
+            "text": "$7m+3-5m=13+5m-5m$    ←  Subtract $5m$ from both sides"
+          },
+          {
+            "kind": "do",
+            "text": "$2m+3=13$"
+          },
+          {
+            "kind": "do",
+            "text": "$2m+3-3=13-3$     ← Subtract 3 from both sides"
+          },
+          {
+            "kind": "do",
+            "text": "$2m=10$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{2m}{2}=\\frac{10}{2}$      ← Divide both sides by 2"
+          },
+          {
+            "kind": "do",
+            "text": "$m=5$"
+          },
+          {
+            "kind": "do",
+            "text": "(b)   $7p+1=3p+5$"
+          },
+          {
+            "kind": "do",
+            "text": "$7p-3p+1=3p-3p+5$  ← Subtract $3p$ from both sides"
+          },
+          {
+            "kind": "do",
+            "text": "$4p+1=5$"
+          },
+          {
+            "kind": "do",
+            "text": "$4p+1-1=5-1$   ← Subtract 1 from both sides"
+          },
+          {
+            "kind": "do",
+            "text": "$4p=4$"
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{4p}{4}=\\frac{4}{4}$      ← Divide both sides by 4"
+          },
+          {
+            "kind": "do",
+            "text": "$p=1$"
+          }
+        ],
+        "source": [
+          "b854",
+          "b855",
+          "b856",
+          "b857",
+          "b858",
+          "b859",
+          "b860",
+          "b861",
+          "b862",
+          "b863",
+          "b864",
+          "b865",
+          "b866",
+          "b867",
+          "b868",
+          "b869",
+          "b870",
+          "b871",
+          "b872"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review today’s topic. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When there is a whole number coefficient on a variable, what operation do we need to do to cancel it? (Answer: Division)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When solving linear equations by the balancing method, which comes first – subtracting constants or dividing by coefficients? (Answer: Subtracting constants)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Solve the linear equations: (a)  $5 p-8=12$      (b) $60=2x+10$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(c) $9c+24= 105$   (Answers: (a) $p=4$; (b) $x=25$ (c) $c=9$)"
+          }
+        ],
+        "source": [
+          "b873",
+          "b874",
+          "b875",
+          "b876",
+          "b877",
+          "b878"
+        ]
+      }
+    ]
+  }
+}

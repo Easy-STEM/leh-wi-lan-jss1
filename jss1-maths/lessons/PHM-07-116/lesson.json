@@ -1,0 +1,917 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-116",
+  "code": "PHM-07-116",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 116,
+  "title": "Multiplying Algebraic Expressions",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-116.png",
+    "alt": "Arrows from the 2 outside the bracket in 2(5x − 4) to each term inside, giving 10x − 8."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to multiply a constant by an algebraic expression."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Multiplying by a constant",
+        "source": [
+          "b424",
+          "b425",
+          "b426"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will multiply a constant by an algebraic expression."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that a coefficient in front of a variable is actually multiplied: $7×x=7x$"
+          },
+          {
+            "kind": "text",
+            "text": "If you multiply a term by an integer, you will simply multiply the coefficient by that integer. For example: $2(4ab)=2×4ab=8ab$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Numbers outside brackets",
+        "source": [
+          "b427",
+          "b428"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you see a number or variable outside of a bracket, it means to multiply by what is inside the bracket."
+          },
+          {
+            "kind": "text",
+            "text": "An algebraic expression with more than 1 term can also be multiplied by a constant. For example, $2(5x-4)$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Removing brackets",
+        "source": [
+          "b428"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In order to simplify such expressions, we must remove the brackets."
+          },
+          {
+            "kind": "text",
+            "text": "In removing brackets, multiply the term outside the bracket by each of the terms inside the bracket. See Solved Example 1."
+          },
+          {
+            "kind": "text",
+            "text": "Multiplying a number by the terms in the brackets is also called expanding the expression."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Be careful with signs",
+        "source": [
+          "b429"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We must be very careful with signs when removing brackets."
+          },
+          {
+            "kind": "text",
+            "text": "When there is a positive (+) number before the bracket, the sign inside the brackets does not change when the brackets are removed."
+          },
+          {
+            "kind": "text",
+            "text": "When there is a negative number (−) in front of the brackets, the signs inside the bracket change when the brackets are removed. This is because of the rules of multiplication."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rules for negative numbers",
+        "source": [
+          "b430",
+          "b431",
+          "b432",
+          "b433"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember the rules for multiplying negative numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Negative x Positive = Negative",
+              "Positive x Negative = Negative",
+              "Negative x Negative = Positive"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b435",
+          "b436",
+          "b437",
+          "b438"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $2(5x-4)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Multiply 2 by each term inside brackets. The terms inside the brackets are $5x$ and $-4$.",
+            "lines": [
+              "$2(5x-4)$ $=(2×5x)+(2×-4)$ (Multiply each term by 2)",
+              "$=10x-8$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b439",
+          "b440",
+          "b441",
+          "b442"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $-4(2y-3)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. This is an example of a problem with a negative number in front of the brackets.",
+            "lines": [
+              "$-4(2y-3)$ $=(-4×2y)+(-4×-3)$ (Multiply each term by −4)",
+              "$=-8y+12$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b443",
+          "b444",
+          "b445"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $2(x^{2}-x+5)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$2(x^{2}-x+5)$ $=(2×x^{2})+(2×-x)+(2×5)$ (Multiply each term by 2)",
+              "$=2x^{2}-2x+10$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b446",
+          "b447",
+          "b448"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $-3(2m+3n+4)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$-3(2m+3n+4)$ $=(-3×2m)+(-3×3n)+(-3×4)$ (Multiply each term by $-3$)",
+              "$=-6m-9n-12$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b449",
+          "b450",
+          "b451",
+          "b452"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $-(a+4b)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "If there is a negative sign in front of the brackets, it is the same as having $-1$ in front of the bracket.",
+              "Multiply each term inside brackets by $-1$. This changes the sign on each term.",
+              "The negative sign is distributed to each term inside brackets.",
+              "$-(a+4b)$ $=(-1×a)+(-1×4b)$ (Multiply each term by $-1$)",
+              "$=-a-4b$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 4",
+        "source": [
+          "b454",
+          "b455",
+          "b456",
+          "b457",
+          "b458"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Remove brackets and simplify the following algebraic expressions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Remove brackets and simplify: $5(x-4)$",
+            "mode": "choice",
+            "answerKey": "$5x-20$",
+            "choices": [
+              {
+                "text": "$5x-20$",
+                "correct": true,
+                "feedback": "Yes. Multiply each term inside the brackets by 5: $5x$ and $-20$."
+              },
+              {
+                "text": "$5x-4$",
+                "correct": false,
+                "feedback": "Good try. Multiply the term outside the bracket by each of the terms inside, including the $-4$."
+              },
+              {
+                "text": "$5x+20$",
+                "correct": false,
+                "feedback": "Good try. A positive number before the bracket does not change the signs inside, so $-4$ stays negative."
+              }
+            ],
+            "hint": "Draw an arrow from the 5 to each term inside the brackets. Multiply along each arrow, and keep the sign of each term.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is 5. The terms inside are $x$ and $-4$.",
+              "First term: $5\\times x=5x$.",
+              "Second term: $5\\times(-4)=-20$, because positive times negative is negative.",
+              "Put the two results together: $5x-20$.",
+              "The answer is $5x-20$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Remove brackets and simplify: $-7(3y-4)$",
+            "mode": "choice",
+            "answerKey": "$-21y+28$",
+            "choices": [
+              {
+                "text": "$-21y+28$",
+                "correct": true,
+                "feedback": "Yes. Multiply each term by $-7$: $-21y$, and Negative x Negative = Positive gives $+28$."
+              },
+              {
+                "text": "$-21y-28$",
+                "correct": false,
+                "feedback": "Good try. $-7$ times $-4$ is Negative x Negative, which is Positive."
+              },
+              {
+                "text": "$-21y-4$",
+                "correct": false,
+                "feedback": "Good try. Multiply the $-7$ by each of the terms inside the bracket, including the $-4$."
+              }
+            ],
+            "hint": "Multiply $-7$ by each term inside. Watch the signs: a negative times a negative gives a positive.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is $-7$. The terms inside are $3y$ and $-4$.",
+              "First term: $-7\\times3=-21$, so $-7\\times3y=-21y$.",
+              "Second term: $(-7)\\times(-4)=28$, because negative times negative is positive.",
+              "Put the two results together: $-21y+28$.",
+              "The answer is $-21y+28$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Remove brackets and simplify: $-2(m+n)$",
+            "mode": "choice",
+            "answerKey": "$-2m-2n$",
+            "choices": [
+              {
+                "text": "$-2m-2n$",
+                "correct": true,
+                "feedback": "Yes. Multiply each term by $-2$: $-2m$ and $-2n$."
+              },
+              {
+                "text": "$-2m+n$",
+                "correct": false,
+                "feedback": "Good try. Multiply the $-2$ by each of the terms inside the bracket, including $n$."
+              },
+              {
+                "text": "$-2m+2n$",
+                "correct": false,
+                "feedback": "Good try. Negative x Positive = Negative, so $n$ becomes $-2n$."
+              }
+            ],
+            "hint": "Multiply $-2$ by $m$, then by $n$. A negative times a positive gives a negative.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is $-2$. The terms inside are $m$ and $+n$.",
+              "First term: $-2\\times m=-2m$.",
+              "Second term: $-2\\times n=-2n$, because negative times positive is negative.",
+              "Put the two results together: $-2m-2n$.",
+              "The answer is $-2m-2n$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Remove brackets and simplify: $3(2v+3)$",
+            "mode": "choice",
+            "answerKey": "$6v+9$",
+            "choices": [
+              {
+                "text": "$6v+9$",
+                "correct": true,
+                "feedback": "Yes. Multiply each term inside the brackets by 3: $6v$ and $+9$."
+              },
+              {
+                "text": "$6v+3$",
+                "correct": false,
+                "feedback": "Good try. Multiply the 3 by each of the terms inside the bracket, including the 3."
+              },
+              {
+                "text": "$5v+6$",
+                "correct": false,
+                "feedback": "Good try. A number outside a bracket means multiply, not add."
+              }
+            ],
+            "hint": "Multiply 3 by each term inside, including the number on its own. A number next to a bracket means multiply, not add.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is 3. The terms inside are $2v$ and $+3$.",
+              "First term: $3\\times2=6$, so $3\\times2v=6v$.",
+              "Second term: $3\\times3=9$.",
+              "Put the two results together: $6v+9$.",
+              "The answer is $6v+9$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5 to 8",
+        "source": [
+          "b459",
+          "b460",
+          "b461",
+          "b462"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Remove brackets and simplify: $-(2x^{2}-x+7)$",
+            "mode": "choice",
+            "answerKey": "$-2x^{2}+x-7$",
+            "choices": [
+              {
+                "text": "$-2x^{2}+x-7$",
+                "correct": true,
+                "feedback": "Yes. A negative sign in front of the brackets is the same as $-1$, so the sign on each term changes."
+              },
+              {
+                "text": "$-2x^{2}-x+7$",
+                "correct": false,
+                "feedback": "Good try. The negative sign is distributed to each term inside brackets, not just the first one."
+              },
+              {
+                "text": "$-2x^{2}-x-7$",
+                "correct": false,
+                "feedback": "Good try. $-1$ times $-x$ is Negative x Negative, which is Positive."
+              }
+            ],
+            "hint": "A minus sign in front of a bracket means $-1$ times the bracket. So every sign inside changes: plus becomes minus and minus becomes plus.",
+            "solution": [
+              "A minus sign in front of brackets means multiply by $-1$. Signs: negative times negative is positive, negative times positive is negative.",
+              "The terms inside are $2x^{2}$, $-x$ and $+7$.",
+              "First term: $-1\\times2x^{2}=-2x^{2}$.",
+              "Second term: $(-1)\\times(-x)=+x$, because negative times negative is positive.",
+              "Third term: $-1\\times7=-7$.",
+              "Put the results together: $-2x^{2}+x-7$.",
+              "The answer is $-2x^{2}+x-7$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Remove brackets and simplify: $8(-3m+2n)$",
+            "mode": "choice",
+            "answerKey": "$-24m+16n$",
+            "choices": [
+              {
+                "text": "$-24m+16n$",
+                "correct": true,
+                "feedback": "Yes. Multiply each term by 8: $-24m$ and $+16n$."
+              },
+              {
+                "text": "$-24m+2n$",
+                "correct": false,
+                "feedback": "Good try. Multiply the 8 by each of the terms inside the bracket, including $2n$."
+              },
+              {
+                "text": "$24m+16n$",
+                "correct": false,
+                "feedback": "Good try. Positive x Negative = Negative, so $-3m$ becomes negative."
+              }
+            ],
+            "hint": "Multiply 8 by each term inside. A positive times a negative gives a negative, and a positive times a positive gives a positive.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is 8. The terms inside are $-3m$ and $+2n$.",
+              "First term: $8\\times(-3)=-24$, so $8\\times(-3m)=-24m$.",
+              "Second term: $8\\times2=16$, so $8\\times2n=16n$.",
+              "Put the two results together: $-24m+16n$.",
+              "The answer is $-24m+16n$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Remove brackets and simplify: $-2(-2a-3)$",
+            "mode": "choice",
+            "answerKey": "$4a+6$",
+            "choices": [
+              {
+                "text": "$4a+6$",
+                "correct": true,
+                "feedback": "Yes. Negative x Negative = Positive for both terms: $4a$ and $+6$."
+              },
+              {
+                "text": "$-4a-6$",
+                "correct": false,
+                "feedback": "Good try. There is a negative number in front of the brackets, so the signs inside change."
+              },
+              {
+                "text": "$4a-6$",
+                "correct": false,
+                "feedback": "Good try. $-2$ times $-3$ is Negative x Negative, which is Positive."
+              }
+            ],
+            "hint": "Both terms inside are negative, and the number outside is negative too. Remember: negative times negative gives positive.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is $-2$. The terms inside are $-2a$ and $-3$.",
+              "First term: $(-2)\\times(-2)=4$, so $(-2)\\times(-2a)=4a$.",
+              "Second term: $(-2)\\times(-3)=6$, because negative times negative is positive.",
+              "Put the two results together: $4a+6$.",
+              "The answer is $4a+6$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Remove brackets and simplify: $10(x^{2}-3x)$",
+            "mode": "choice",
+            "answerKey": "$10x^{2}-30x$",
+            "choices": [
+              {
+                "text": "$10x^{2}-30x$",
+                "correct": true,
+                "feedback": "Yes. Multiply each term inside the brackets by 10: $10x^{2}$ and $-30x$."
+              },
+              {
+                "text": "$10x^{2}-3x$",
+                "correct": false,
+                "feedback": "Good try. Multiply the 10 by each of the terms inside the bracket, including $-3x$."
+              },
+              {
+                "text": "$10x^{2}+30x$",
+                "correct": false,
+                "feedback": "Good try. A positive number before the bracket does not change the signs inside."
+              }
+            ],
+            "hint": "Multiply 10 by each term inside. The power on $x$ stays the same; only the number in front changes.",
+            "solution": [
+              "To remove brackets, multiply the number outside by each term inside. Signs: positive times negative is negative, negative times negative is positive.",
+              "Here the number outside is 10. The terms inside are $x^{2}$ and $-3x$.",
+              "First term: $10\\times x^{2}=10x^{2}$. The power 2 does not change.",
+              "Second term: $10\\times(-3)=-30$, so $10\\times(-3x)=-30x$.",
+              "Put the two results together: $10x^{2}-30x$.",
+              "The answer is $10x^{2}-30x$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-116: the handbook's minus sign in the Overview (\"a negative number (−)\") and in Example 2 (\"Multiply each term by −4\") is a Symbol-font character (U+F02D) that would not display; it was written as −. Please confirm."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-116",
+    "title": "Multiplying Algebraic Expressions",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to multiply a constant by an algebraic expression."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write an expression on the board: $5x+4+3x-7$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to group like terms. (Answer: $5x+3x+4-7$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to combine like terms. (Answer: $8x-3$).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to multiply algebraic expressions with a constant.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b584",
+          "b585",
+          "b586",
+          "b587",
+          "b588"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is the product of 7 and x?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas and ask one of them to write the answer on the board: $7×x=7x$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When multiplying a constant and a variable, we write the constant before the variable. The multiplication signs between constants and variables are usually omitted, or left out.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $4×a×b×c$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask if anyone can come to the board and rewrite this. (Answer: $4×a×b×c=4abc$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2(4ab)$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you think we can rewrite this? How?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers. (For example, they might say to add the 2 and 4 (incorrect) or to multiply the 2 and 4 (correct))",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If you see a number or variable outside of a bracket, it means to multiply by what is inside the bracket. So we want to multiply 2 times $4ab$. We will multiply the two numbers together keep the same variables.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2(4ab)=2×4ab=8ab$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another example on the board: $3(8x)$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about it for a moment and write their answers in their exercise books. Ask one pupil to come to the board and write the answer. (Answer: $3(8x)=24x$)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2(3x+5$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To multiply a constant by an expression with more than one term, multiply each term within the bracket by the quantity outside the bracket. Remove the bracket.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $2(3x+5)=2×3x+2×5=6x+10$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $-5(2a+8)$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When there is a negative sign on the number before a bracket, remember to multiply the negative number by each term inside the bracket.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to multiply the first term and call out the answer. (Answer: $-5×2a=-10a$)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to multiply the second term and call out the answer. (Answer: $-5×8=-40$)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board:  $-5(2a+8)=-10a-40$",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b589",
+          "b590",
+          "b591",
+          "b592",
+          "b593",
+          "b594",
+          "b595",
+          "b596",
+          "b597",
+          "b598",
+          "b599",
+          "b600",
+          "b601",
+          "b602",
+          "b603",
+          "b604",
+          "b605",
+          "b606",
+          "b607",
+          "b608",
+          "b609"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$4(5x-2y)$               (ii) $-2(4y-2x)$",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and write the solutions in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two different pairs to write their answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (i) $4(5x-2y)=20x-8y$; (ii) $-2(4y-2x)=-8y+4x$"
+          }
+        ],
+        "source": [
+          "b610",
+          "b611",
+          "b612",
+          "b613",
+          "b614",
+          "b615",
+          "b616"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write another 3 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$8(3+5b)$",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$-6(4x+1)$",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$2(4a+2b-5)$",
+            "label": "(iii)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions. For example, pupils might be confused by question (iii). Tell them to simply multiply the 2 by each of the 3 terms to get the answer.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their partners and compare answers for a minute.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pupils to share their answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (i) $8(3+5b)=24+40b$ (ii)$-6(4x+1)=-24x-$ (iii) $2(4a+2b-5)=8a+4b-10$)"
+          }
+        ],
+        "source": [
+          "b617",
+          "b618",
+          "b619",
+          "b620",
+          "b621",
+          "b622",
+          "b623",
+          "b624",
+          "b625",
+          "b626"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: $2(3x+2y)+y$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This looks like a challenge, but you know everything you need. This problem involves multiplication and combining like terms. BODMAS applies to expressions in algebra. Remember to do multiplication before addition.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to come write their answer on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $2(3x+2y)+y=6x+4y+y=6x+5y$)"
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that the topic for the next lesson is dividing algebraic expressions. Dividing algebraic expressions is the opposite of the multiplication we did today.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b627",
+          "b628",
+          "b629",
+          "b630",
+          "b631",
+          "b632",
+          "b633"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,773 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-101",
+  "code": "PHM-07-101",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 101,
+  "title": "Construction of Circles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-101.png",
+    "alt": "A circle drawn with a pair of compasses, with centre O and a radius of 4 cm marked."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use a pair of compasses to construct a circle within a given radius."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "A pair of compasses",
+        "source": [
+          "b2339",
+          "b2340"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image210.png",
+            "alt": "A pair of compasses"
+          },
+          {
+            "kind": "text",
+            "text": "The tool pictured is a pair of compasses. It makes circles, and can be used to construct many different angles and shapes in geometry. It will be used for the next 4 lessons."
+          },
+          {
+            "kind": "tip",
+            "text": "If you do not have a pair of compasses, you can make one using string or a strip of paper."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Compasses from string",
+        "source": [
+          "b2341",
+          "b2342",
+          "b2343",
+          "b2344",
+          "b2345"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Using string to make a pair of compasses:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image211.png",
+            "alt": "A piece of string tied to a pencil"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Cut a piece of string longer than the radius of the circle you will make.",
+              "Tie one end of the string to a pencil.",
+              "Hold the string to your paper. The distance between the place you hold and the pencil will be the radius of the circle. In the diagram, the radius of the circle is 24 cm.",
+              "Use one hand to hold the string to the same place on the paper. Use the other hand to move the pencil around and draw a circle."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Compasses from paper",
+        "source": [
+          "b2346",
+          "b2347",
+          "b2348",
+          "b2349",
+          "b2350",
+          "b2351"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Using paper to make a pair of compasses:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image212.png",
+            "alt": "A strip of paper with two holes: a pencil in one hole at the centre, and a pen in the other drawing a circle"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image213.png",
+            "alt": "The same paper compass picture again (the handbook prints it twice)"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Cut or tear any piece of paper, longer than the radius of the circle you will make.",
+              "Make two small holes in the paper. The distance between the two holes will be the radius of your circle. In the diagram below, the radius of the circle is 12 cm.",
+              "Put something sharp (a pen or pencil will work) through one hole. Place this in your exercise book, at the centre of the circle you will draw.",
+              "Put your pen or pencil through the other hole, and move it in a circle on your paper."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Drawing a circle of radius 12 cm",
+        "source": [
+          "b2352",
+          "b2353",
+          "b2354",
+          "b2355"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will construct circles with a given radius. For example, you may be asked to construct a circle with radius of 12 cm."
+          },
+          {
+            "kind": "text",
+            "text": "You would open your pair of compasses to 12 cm using a ruler, as shown:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image214.png",
+            "alt": "A pair of compasses opened to 12 cm against a ruler"
+          },
+          {
+            "kind": "text",
+            "text": "Place the point of the compass on your paper. Keep the pair of compasses at a distance of 12 cm, and move it around to draw a circle."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image215.png",
+            "alt": "A pair of compasses drawing a circle"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image216.png",
+            "alt": "A circle of radius 12 cm"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Using a ruler",
+        "source": [
+          "b2356",
+          "b2357"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you have a ruler, use it in class and at home to do construction. If you do not have a real ruler, use the printed one below."
+          },
+          {
+            "kind": "tip",
+            "text": "This ruler is not exactly to scale (1 cm is not exactly 1 cm). However, it can be used for the purpose of learning construction."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image33.png",
+            "alt": "A printed ruler marked in centimetres"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2359",
+          "b2360",
+          "b2361",
+          "b2362",
+          "b2363",
+          "b2364",
+          "b2365"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Construct a circle with radius of 7 cm, with its centre at point x."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Follow these steps to construct the circle:",
+            "lines": [
+              "1. Mark a point on your paper and label it x.",
+              "2. Open your pair of compasses to 7 cm.",
+              "3. Place the point of your compass at x.",
+              "4. Keep the pair of compasses at a distance of 7 cm, and move it around to draw a circle."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image217.png",
+            "alt": "A circle with centre x and radius 7 cm"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2366",
+          "b2367",
+          "b2368",
+          "b2369",
+          "b2370"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Construct a circle with diameter 10 cm."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Note that this problem gives the diameter of the circle, 10 cm. To construct a circle, you must have the radius.",
+            "lines": [
+              "The radius is $r=\\frac{d}{2}=\\frac{10}{2}=5$ cm.",
+              "Open your compass to 5 cm and construct the circle:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image218.png",
+            "alt": "A circle with diameter 10 cm"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2372"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Construct a circle with radius 8 cm, and its centre at point A.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image18.png"
+            ],
+            "hint": "Open your pair of compasses against a ruler so the gap from the sharp point to the pencil tip is the radius. Keep the point still on the centre as you turn.",
+            "solution": [
+              "The radius is the distance from the centre of a circle to its edge. Every point on the circle is the same distance from the centre.",
+              "Use a ruler to open your pair of compasses so the pencil tip is exactly 8 cm from the sharp point. The radius here is given as 8 cm.",
+              "Mark a dot for the centre and label it A.",
+              "Put the sharp point on the centre. Hold it still and turn the compasses all the way round once, so the pencil draws a closed circle.",
+              "Check: measure from the centre to any point on the circle. It should be 8 cm.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2373"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Construct a circle with diameter 8 cm, and its centre at point B.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image19.png"
+            ],
+            "hint": "The compasses must be set to the radius, not the diameter. Remember the radius is half of the diameter. Measure it on a ruler before you draw.",
+            "solution": [
+              "The diameter is a straight line across a circle through its centre. The radius goes from the centre to the edge, so it is half of the diameter.",
+              "Find the radius: radius $=$ diameter $\\div 2$, so $8\\div2=4$ cm.",
+              "Use a ruler to open your pair of compasses to exactly 4 cm.",
+              "Mark a dot for the centre and label it B.",
+              "Put the sharp point on the centre and turn the compasses all the way round once to draw the circle.",
+              "Check: a straight line across the circle through the centre should measure 8 cm.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2374"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Construct a circle with radius 3 cm.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image20.png"
+            ],
+            "hint": "Open your pair of compasses against a ruler so the gap from the sharp point to the pencil tip is the radius. Keep the point still on the centre as you turn.",
+            "solution": [
+              "The radius is the distance from the centre of a circle to its edge. Every point on the circle is the same distance from the centre.",
+              "Use a ruler to open your pair of compasses so the pencil tip is exactly 3 cm from the sharp point. The radius here is given as 3 cm.",
+              "Mark a dot for the centre.",
+              "Put the sharp point on the centre. Hold it still and turn the compasses all the way round once, so the pencil draws a closed circle.",
+              "Check: measure from the centre to any point on the circle. It should be 3 cm.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b2375"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Construct a circle with diameter 13 cm.",
+            "mode": "self-check",
+            "answerKey": "Note that the diagrams below are not drawn to the correct length. Use a ruler to draw your constructions to the correct length.",
+            "answerPictures": [
+              "answers-t2/image21.png"
+            ],
+            "hint": "The compasses must be set to the radius, not the diameter. Remember the radius is half of the diameter. Measure it on a ruler before you draw.",
+            "solution": [
+              "The diameter is a straight line across a circle through its centre. The radius goes from the centre to the edge, so it is half of the diameter.",
+              "Find the radius: radius $=$ diameter $\\div 2$, so $13\\div2=6.5$ cm.",
+              "Use a ruler to open your pair of compasses to exactly 6.5 cm.",
+              "Mark a dot for the centre.",
+              "Put the sharp point on the centre and turn the compasses all the way round once to draw the circle.",
+              "Check: a straight line across the circle through the centre should measure 13 cm.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-101 Practice 1-4: the answer key is only drawings (answers-t2/image18.png to image21.png) plus a note that they are not to scale. The note is used as answerKey and each drawing is shown under its question with the caption 'Answer key drawing'. Ideally the app should show the drawing only after the learner taps to check.",
+      "PHM-07-101: block b2346 holds two pictures (pupil-t2/image212.png and image213.png) that are the same file (identical md5): a paper strip compass. They are shown in the 'Compasses from paper' step, where they belong; one copy could be dropped by a person if the check allowed it.",
+      "PHM-07-101 Example 1, step 4: the handbook says 'Keep the pair of compasses at a distance of 12 cm'; it should be 7 cm, the radius asked for in this example. Corrected in the interactive lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-101",
+    "title": "Construction of Circles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to construct a circle using a pair of compasses."
+    ],
+    "teachingAids": "Ruler and a compass",
+    "preparation": "1. Find a ruler and a compass.\n2. Ask pupils to bring a mathematics set to class. Ask pupils to bring mathematical sets (ruler and pair of compasses) to class. If they do not have mathematical sets, use string or paper. See the following page on how to make compasses.",
+    "sections": [
+      {
+        "name": "Before the lesson",
+        "minutes": null,
+        "items": [
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image24.png]"
+          },
+          {
+            "kind": "picture",
+            "text": "[img:plan-t2/image25.png]"
+          }
+        ],
+        "source": []
+      },
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a circle on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name the parts of a circle they know",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: centre, radius, diameter and circumference)."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to come to the board to label each part of the circle.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will construct a circle with a certain radius using a pair of compasses.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2906",
+          "b2907",
+          "b2908",
+          "b2909",
+          "b2910",
+          "b2911"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Hold up the pair of compasses for the pupils to see.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will use this tool to draw circles. Can anyone tell me what this tool is called?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to give the answer and tell them it’s called a ‘pair of compasses’.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image45.png]Say: We will use this pair of compasses to construct a circle with radius 12 cm.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils how to set the radius of the pair of compasses: measure the distance between the point and the chalk. Make sure it’s 12 cm.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label a point O on the board. Tell pupils this will be the centre of the circle.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Place the point of the compass on O.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Keep the pair of compasses at a distance of 12 cm, and move it round to draw a circle on the board:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image46.png][img:plan-t2/image50.png]"
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have constructed a circle of radius 12 cm.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use the pair of compasses to construct another circle of radius 10 cm.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Before people had mathematical sets, a circle was constructed using a piece of string. We can still use string when we do not have geometry sets.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image47.png] Show pupils how to construct a circle with string (or use a piece of paper see the following page for instructions):",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tie the string to the piece of chalk. Choose your radius (for example, 24 cm), and find that distance away from the chalk on the string.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Hold one end of the string at O and move the chalk round, keeping the string tight. Construct a circle as in the diagram.",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2912",
+          "b2913",
+          "b2914",
+          "b2915",
+          "b2916",
+          "b2917",
+          "b2918",
+          "b2919",
+          "b2920",
+          "b2921",
+          "b2922",
+          "b2923",
+          "b2924",
+          "b2925",
+          "b2926",
+          "b2927"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work either in pairs or seatmates and use a pair of compasses (or string/paper) to construct a circle with centre A and radius of their own.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If enough pupils have rulers, you can ask them to construct a circle with a given radius. For example: Construct a circle with radius 6 cm.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round the class, supervising and directing the pupils",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pairs to exchange their work, discuss the answers and make any corrections.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2928",
+          "b2929",
+          "b2930",
+          "b2931",
+          "b2932"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If you do not have enough materials in your classroom, pupils may continue to work with pairs or seatmates to share materials.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Construct a circle with centre B.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If there are rulers available, ask pupils to find the length of the radius and diameter, and write them down.",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their work with their neighbours.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2933",
+          "b2934",
+          "b2935",
+          "b2936",
+          "b2937",
+          "b2938"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to label the circle they drew in independent practice.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now you will draw and label a diameter and radii on your circle.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw and label the following:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Centre B",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Diameter $\\overline{CD}$",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Two radii $\\overline{BE}$ and $\\overline{BF}$",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Example answer →",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to make sure pupils understand the parts of a circle.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[MAKING TEACHING AIDS PAIR OF COMPASSES]"
+          },
+          {
+            "kind": "do",
+            "text": "You can do geometry construction without a pair of compasses. You can use material available in your community to draw circles. Follow the instructions below to make a circle using string or paper. Either of these methods can be used with chalk on the board, or with a pen/pencil on paper. Use these materials in your lesson as needed."
+          },
+          {
+            "kind": "do",
+            "text": "Using string to make a pair of compasses:"
+          },
+          {
+            "kind": "do",
+            "text": "Cut a piece of string long than the radius of the circle you will make.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tie one end of the string to a piece of chalk (or pencil).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Hold the string to the board (or paper). The distance between the place you hold and the chalk will be the radius of the circle. In the diagram, the radius of the circle is 24 cm The distance between the centre of the circle and the piece of chalk is 24 cm",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image47.png]Use one hand to hold the string to the same place on the board. Use the other hand to move the chalk around and draw a circle.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Pupils can use string to make a pair of compasses with their pencil or pen. They can use it to construct circles in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Using paper to make a pair of compasses:"
+          },
+          {
+            "kind": "do",
+            "text": "Cut or tear any piece of paper, longer than the radius of the circle you will make.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make two small holes in the paper. The distance between the two holes will be the radius of your circle. In the diagram below, the radius of the circle is 12 cm",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Put something sharp (a pen or pencil will work) through one hole. Place this in your exercise book, at the centre of the circle you will draw.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image48.png][img:plan-t2/image53.png]Put your pen or pencil through the other hole, and move it in a circle on your paper.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2939",
+          "b2940",
+          "b2941",
+          "b2942",
+          "b2943",
+          "b2944",
+          "b2945",
+          "b2946",
+          "b2947",
+          "b2948",
+          "b2949",
+          "b2950",
+          "b2951",
+          "b2952",
+          "b2953",
+          "b2954",
+          "b2955",
+          "b2956",
+          "b2957",
+          "b2958",
+          "b2959",
+          "b2960"
+        ]
+      }
+    ]
+  }
+}

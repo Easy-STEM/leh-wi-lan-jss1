@@ -1,0 +1,712 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-094",
+  "code": "PHL-07-094",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 94,
+  "title": "Prose",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-094.png",
+    "alt": "A small boy labelled 'James, main character' standing beside a huge peach labelled 'giant peach'."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Understand the main events in a story.",
+      "2. Describe the main characters in a story."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What prose is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Prose** includes many different types of writing. A novel or story is an example of prose."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Main events",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you read a story, it is important to be able to understand the main events. You need to know what happened in the story and how that affected the different characters."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Main characters",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You also need to understand the main characters. These are the most important characters in a story."
+          },
+          {
+            "kind": "text",
+            "text": "When you read, think about the characters. You want to be able to describe what they look like, how they behave and what their characteristics are."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Today’s story",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you will read part of the summary of a novel called James and the Giant Peach."
+          },
+          {
+            "kind": "text",
+            "text": "This is a British novel written for young people in 1961 by Roald Dahl."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Vocabulary",
+        "source": [
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following definitions can help you understand the vocabulary in the story:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "orphan: a child with no parents",
+              "cruel: mean, not kind",
+              "magic: with supernatural powers",
+              "giant: very, very big",
+              "secretly: without other people knowing",
+              "insects: very, very small animals, usually with lots of legs"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following text about the story."
+          },
+          {
+            "kind": "text",
+            "text": "James and the Giant Peach"
+          },
+          {
+            "kind": "text",
+            "text": "by Roald Dahl"
+          },
+          {
+            "kind": "text",
+            "text": "Once upon a time there was a young boy called James. He became an orphan when a rhinoceros ate his parents, so he went to live with his two old aunts. They were very cruel to him and he was very lonely. One day a kind, friendly man appeared and gave James a bag of magic beans. He put them in the ground near a tree and very soon the beans produced a peach on the tree. The peach started to grow, and grow, and grow and didn’t stop growing. His aunts told him to stay away from the strange giant peach but one night he secretly visited it. He saw a hole at the bottom of the peach and he climbed inside. It was a giant magic peach and inside it James met lots of giant magic insects, but James was not afraid. He was very brave and ..."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 3)",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the excerpt from the story. Look back at the text in Activity 1."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the excerpt from the story: What happened to James’s parents?",
+            "mode": "choice",
+            "answerKey": "1. James’s parents were eaten by a rhinoceros.",
+            "choices": [
+              {
+                "text": "James’s parents were eaten by a rhinoceros.",
+                "correct": true,
+                "feedback": "Yes. ‘He became an orphan when a rhinoceros ate his parents.’"
+              },
+              {
+                "text": "James’s parents went to live with his aunts.",
+                "correct": false,
+                "feedback": "Good try. It was James who went to live with his two old aunts, after his parents died."
+              },
+              {
+                "text": "James’s parents gave him a bag of magic beans.",
+                "correct": false,
+                "feedback": "Good try. A kind, friendly man gave James the magic beans, not his parents."
+              }
+            ],
+            "hint": "Read the second sentence of the text. It tells you why James became an orphan.",
+            "solution": [
+              "An orphan is a child with no parents.",
+              "The text says: ‘He became an orphan when a rhinoceros ate his parents.’",
+              "So the answer is: James’s parents were eaten by a rhinoceros."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the excerpt from the story: What happened to the magic beans?",
+            "mode": "self-check",
+            "answerKey": "2. The magic beans grew into a peach tree after James put them in the ground.",
+            "hint": "Find the sentence that starts with ‘He put them in the ground…’.",
+            "solution": [
+              "The text says: ‘He put them in the ground near a tree and very soon the beans produced a peach on the tree.’",
+              "So the beans were planted and they made a peach grow on the tree.",
+              "So the answer is: The magic beans produced a peach on the tree after James put them in the ground."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the excerpt from the story: When did the peach stop growing?",
+            "mode": "choice",
+            "answerKey": "3. The peach did not stop growing.",
+            "choices": [
+              {
+                "text": "The peach did not stop growing.",
+                "correct": true,
+                "feedback": "Yes. The text says the peach ‘didn’t stop growing’."
+              },
+              {
+                "text": "The peach stopped growing when James climbed inside.",
+                "correct": false,
+                "feedback": "Good try. The text never says it stopped. Read the sentence about it growing again."
+              },
+              {
+                "text": "The peach stopped growing after one night.",
+                "correct": false,
+                "feedback": "Good try. The text never says it stopped. Read the sentence about it growing again."
+              }
+            ],
+            "hint": "Read the sentence that says ‘The peach started to grow, and grow, and grow…’. How does it end?",
+            "solution": [
+              "The text says: ‘The peach started to grow, and grow, and grow and didn’t stop growing.’",
+              "So there is no time when it stopped. This is a trick question.",
+              "So the answer is: The peach did not stop growing."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (4 to 6)",
+        "source": [
+          "b24",
+          "b25",
+          "b26"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the excerpt from the story: What did James do when his aunts told him to stay away from the peach?",
+            "mode": "self-check",
+            "answerKey": "4. James secretly visited it at night. He found a hole at the bottom and went inside.",
+            "hint": "Find the sentence about what the aunts told him. Read what he did ‘one night’, and the sentence after it.",
+            "solution": [
+              "The text says: ‘His aunts told him to stay away from the strange giant peach but one night he secretly visited it.’",
+              "Next: ‘He saw a hole at the bottom of the peach and he climbed inside.’",
+              "Secretly means without other people knowing.",
+              "So: James secretly visited it at night. He found a hole at the bottom and went inside."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the excerpt from the story: What did James find inside?",
+            "mode": "choice",
+            "answerKey": "5. James found a lot of giant magic insects.",
+            "choices": [
+              {
+                "text": "James found a lot of giant magic insects.",
+                "correct": true,
+                "feedback": "Yes. Inside the peach, James met lots of giant magic insects."
+              },
+              {
+                "text": "James found a lot of magic beans.",
+                "correct": false,
+                "feedback": "Good try. The magic beans were planted in the ground. Read what he met inside the peach."
+              },
+              {
+                "text": "James found his two old aunts.",
+                "correct": false,
+                "feedback": "Good try. The aunts told him to stay away. Read what he met inside the peach."
+              }
+            ],
+            "hint": "Read the sentence after he climbs inside. Who did James meet?",
+            "solution": [
+              "The text says: ‘inside it James met lots of giant magic insects’.",
+              "Insects are very, very small animals, usually with lots of legs, but these were giant.",
+              "So the answer is: James found a lot of giant magic insects."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions about the excerpt from the story: What do you think will happen next?",
+            "mode": "self-check",
+            "answerKey": "6. Answers will vary. Example: James will live in the giant peach.",
+            "hint": "The text stops at ‘He was very brave and…’. Think about what a brave boy might do next with a giant magic peach and the insects.",
+            "solution": [
+              "The text stops in the middle of a sentence, so you decide what happens.",
+              "Use what you know: James is lonely, his aunts are cruel, and he is brave and not afraid of the insects.",
+              "Write one or two sentences about what you think he does next.",
+              "Answers will vary. Example: James will live in the giant peach."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the following vocabulary words in a sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Use the following vocabulary words in a sentence: orphan",
+            "mode": "self-check",
+            "answerKey": "1. The orphan had many friends at school.",
+            "hint": "Remember what the word means, from the vocabulary list. Think of a child it describes.",
+            "solution": [
+              "‘orphan’ means: a child with no parents.",
+              "Think of a person, animal or thing that fits this meaning, and write one sentence about it with ‘orphan’ in it.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: The orphan had many friends at school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Use the following vocabulary words in a sentence: cruel",
+            "mode": "self-check",
+            "answerKey": "2. I do not like it when I see people being cruel to animals.",
+            "hint": "Remember the meaning from the vocabulary list. Who in the story was like this?",
+            "solution": [
+              "‘cruel’ means: mean, not kind.",
+              "Think of someone who was mean or not kind, and write one sentence about them with ‘cruel’ in it.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: I do not like it when I see people being cruel to animals."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Use the following vocabulary words in a sentence: giant",
+            "mode": "self-check",
+            "answerKey": "3. The man was as tall as a giant!",
+            "hint": "Remember the meaning from the vocabulary list. Think of something very, very big.",
+            "solution": [
+              "‘giant’ means: very, very big.",
+              "Think of a person, animal or thing that fits this meaning, and write one sentence about it with ‘giant’ in it.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: The man was as tall as a giant!"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Use the following vocabulary words in a sentence: secretly",
+            "mode": "self-check",
+            "answerKey": "4. My sister secretly gave me another piece of cake.",
+            "hint": "Remember the meaning from the vocabulary list. Think of something done when nobody else was looking.",
+            "solution": [
+              "‘secretly’ means: without other people knowing.",
+              "Think of something someone did without other people knowing, and write one sentence about it with ‘secretly’ in it.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: My sister secretly gave me another piece of cake."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Use the following vocabulary words in a sentence: insects",
+            "mode": "self-check",
+            "answerKey": "5. My mother hates insects and is always sweeping them out the door.",
+            "hint": "Remember the meaning from the vocabulary list. Think of small creatures you see at home.",
+            "solution": [
+              "‘insects’ means: very, very small animals, usually with lots of legs.",
+              "Think of a person, animal or thing that fits this meaning, and write one sentence about it with ‘insects’ in it.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. Example: My mother hates insects and is always sweeping them out the door."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-094 Activity 1 (reading the text) has nothing to check, so it has no question block.",
+      "PHL-07-094 Activity 2 Q2: the answer key ‘The magic beans grew into a peach tree after James put them in the ground.’ is wrong: the text says James put them ‘near a tree’ and the beans ‘produced a peach on the tree’. It should be ‘The magic beans produced a peach on the tree after James put them in the ground.’ Corrected in Sensebod (corrections file).",
+      "PHL-07-094 Activity 1: in Roald Dahl’s novel the old man gives James magic green crystals, not ‘magic beans’ (beans come from Jack and the Beanstalk). Left as in the handbook, since the questions are answered from this text.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-094",
+    "title": "Prose",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Understand the main events in a story.",
+      "2. Describe the main characters in a story."
+    ],
+    "teachingAids": "1. Story summary at the end of the lesson plan\n2. Words and meanings at the end of the lesson plan",
+    "preparation": "1. Write the story at the end of the lesson plan on the board.\n2. Write the new words and meanings at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Have you ever seen a peach? What is a peach? Listen to pupils’ answers. If they do not know what a peach is, explain that it is a type of fruit.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read part of a story called James and the Giant Peach. Think about the title. What do you think the story could be about? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1800",
+          "b1801",
+          "b1802"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the story aloud (found at the end of the lesson).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read slowly and clearly with expression to make the text interesting.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the story silently to themselves. Give them time to read.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "James lived with his parents.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "James’s aunts were very nice.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The man gave James a bag of ordinary beans.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The peach was an ordinary peach.",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are these sentences correct or incorrect? (Answer: all incorrect)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we fix these sentences? Let’s fix them together.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Did James live with his parents? (Answer: No) Ask: Whom did James live with? (Answer his aunts) Write the sentence correctly on the board.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to help you fix the rest of the sentences. (Answers: a. James lived with his aunts. b. James’s aunts were not very nice. They were cruel. c. The man gave James a bag of magic beans. d. The peach was a giant magic peach.)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1803",
+          "b1804",
+          "b1805",
+          "b1806",
+          "b1807",
+          "b1808",
+          "b1809",
+          "b1810",
+          "b1811",
+          "b1812",
+          "b1813",
+          "b1814",
+          "b1815"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the vocabulary words on the board. Say: I want you to match the word from the story with its meaning.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: orphan - a child/someone with no parents; cruel - not kind; magic - with supernatural powers; giant - very, very big; secretly - without other people knowing; insects - very, very small animals, usually with lots of legs)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the new words into their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to work with your partner to write sentences using the new words. For example, ‘The garden is full of giant insects.’",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1816",
+          "b1817",
+          "b1818",
+          "b1819",
+          "b1820",
+          "b1821",
+          "b1822"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these adjectives on the board: young, cruel, lonely, sad, kind, brave, old, friendly.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who are the characters in the story? (Answer: James, the aunts, the man with the beans)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these characters on the board: James, the aunts, the man with the beans.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the characters and adjectives in their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to match the character with words that describe that person. For example, we know that James is brave.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers with the whole class. (Answers: James - young, lonely, sad, brave; the aunts - old, cruel, the man with the beans - kind, friendly)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the opposite of young? (Answer: old) What is the opposite of cruel? (Answer: kind) What is the opposite of sad? (Answer: happy) What is the opposite of afraid? (Answer: brave)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What adjectives does the writer use to describe the peach? (Answer: giant, magic, strange)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1823",
+          "b1824",
+          "b1825",
+          "b1826",
+          "b1827",
+          "b1828",
+          "b1829",
+          "b1830",
+          "b1831",
+          "b1832"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The story is not complete. Ask: What do you think happened next? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[STORY: SUMMARY OF JAMES AND THE GIANT PEACH BY ROALD DAHL]"
+          },
+          {
+            "kind": "do",
+            "text": "Once upon a time there was a young boy called James. He became an orphan when a rhinoceros ate his parents so he went to live with his two old aunts. They were very cruel to him and he was very lonely. One day a kind, friendly man appeared and gave James a bag of magic beans. He put them in the ground near a tree and very soon the beans produced a peach on the tree. The peach started to grow, and grow, and grow and didn’t stop growing. His aunts told him to stay away from the strange giant peach but one night he secretly visited it. He saw a hole at the bottom of the peach and he climbed inside. It was a giant magic peach and inside it James met lots of giant magic insects but James was not afraid. He was very brave and …"
+          },
+          {
+            "kind": "do",
+            "text": "[VOCABULARY]"
+          },
+          {
+            "kind": "do",
+            "text": "orphan      very, very big"
+          },
+          {
+            "kind": "do",
+            "text": "cruel      without other people knowing"
+          },
+          {
+            "kind": "do",
+            "text": "magic      a child/someone with no parents"
+          },
+          {
+            "kind": "do",
+            "text": "giant      with supernatural powers"
+          },
+          {
+            "kind": "do",
+            "text": "secretly      not kind"
+          },
+          {
+            "kind": "do",
+            "text": "insects      very, very small animals, usually with lots of legs"
+          }
+        ],
+        "source": [
+          "b1833",
+          "b1834",
+          "b1835",
+          "b1836",
+          "b1837",
+          "b1838",
+          "b1839",
+          "b1840",
+          "b1841",
+          "b1842",
+          "b1843"
+        ]
+      }
+    ]
+  }
+}

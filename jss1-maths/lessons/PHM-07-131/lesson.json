@@ -1,0 +1,918 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-131",
+  "code": "PHM-07-131",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 131,
+  "title": "Interpret Line Graphs",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-131.png",
+    "alt": "A line graph over 5 days whose highest point, 35, and lowest point, 27, are marked, with the difference 35 − 27 = 8."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to make comparisons and draw conclusions from line graphs."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Reading a line graph",
+        "source": [
+          "b970"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will learn how to make comparisons and draw conclusions from a line graph."
+          },
+          {
+            "kind": "text",
+            "text": "You can use a line graph to answer many different types of questions."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b972",
+          "b973",
+          "b974",
+          "b975",
+          "b976",
+          "b977",
+          "b978",
+          "b979",
+          "b980",
+          "b981",
+          "b982",
+          "b983"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The graph of Hawa’s height from the previous lesson is below. Use it to answer the questions below."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-131-hawas-height.png",
+            "alt": "Line graph titled Hawa's Height: age 1 to 7 years, height 70, 85, 95, 100, 110, 115 and 120 cm"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. How tall was Hawa on her first birthday?",
+              "b. How tall was Hawa on her third birthday?",
+              "c. How much did Hawa grow between her first birthday and her third birthday?",
+              "d. How much did Hawa grow between her first and seventh birthdays?",
+              "e. In which year of her life did Hawa grow the most?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. On her first birthday, Hawa was 70 cm tall.",
+              "To find this, start at year 1 on the x-axis. From the point plotted at year 1, find the corresponding value on the y-axis. It is 70 cm.",
+              "b. On her third birthday, Hawa was 95 cm tall.",
+              "c. To find how much Hawa grew, subtract her height on her first birthday from her height on her third birthday.",
+              "Hawa’s growth: 95 – 70 = 25 cm.",
+              "d. Subtract her height on her first birthday from her height on her seventh birthday.",
+              "Hawa’s growth: 120 – 70 = 50 cm.",
+              "e. Find the largest change from one year to the next. In this graph, the largest change is from 1 year to 2 years.",
+              "She grew 15 cm when she was 1 year old."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b984",
+          "b985",
+          "b986",
+          "b987",
+          "b988",
+          "b989",
+          "b990",
+          "b991",
+          "b992",
+          "b993",
+          "b994",
+          "b995"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The line graph below gives the temperature in Freetown in degrees Celsius during the first 6 days of the year. Use the graph to answer the questions below."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-131-freetown-temperature.png",
+            "alt": "Line graph titled Temperature in Freetown: 1 to 6 January, 28, 29, 27, 31, 35 and 28 degrees Celsius"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Which day was the hottest?",
+              "b. Which day was the coldest?",
+              "c. What was the temperature difference between the hottest day and coldest day?",
+              "d. Were any 2 dates the same temperature? If so, which dates?",
+              "e. What was the greatest temperature change from one day to the next?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. January 5 was the hottest day, because it is the highest on the graph at 35 degrees.",
+              "b. January 3 was the coldest day, because it is the lowest on the graph at 27 degrees.",
+              "c. Subtract to find the temperature difference: 35 – 27 = 8 degrees.",
+              "d. Yes, 1 and 6 January were the same temperature, 28 degrees.",
+              "e. The greatest temperature change was from January 5 to January 6.",
+              "The temperature dropped from 35 to 28 degrees, a change of 7 degrees."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1: chimpanzees",
+        "source": [
+          "b997",
+          "b998",
+          "b999",
+          "b1000",
+          "b1001",
+          "b1002"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Chimpanzees live at a sanctuary when they cannot survive in the wild. When the chimpanzees are ready, they are released into the wild."
+          },
+          {
+            "kind": "text",
+            "text": "The graph below shows how many chimpanzees lived in a certain sanctuary during the first 6 years of operation. Use the graph to answer the questions below."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-131-chimpanzees.png",
+            "alt": "Line graph titled Chimpanzees in the Sanctuary: years 1 to 6, number of chimpanzees from 26 to 36"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "How many chimpanzees lived in the sanctuary during the fourth year of operation?",
+            "mode": "choice",
+            "answerKey": "32 chimpanzees",
+            "choices": [
+              {
+                "text": "32 chimpanzees",
+                "correct": true,
+                "feedback": "Yes. Start at year 4 on the x-axis and find the corresponding value on the y-axis."
+              },
+              {
+                "text": "30 chimpanzees",
+                "correct": false,
+                "feedback": "Good try. That is the value for year 3. Start at year 4 on the x-axis."
+              },
+              {
+                "text": "27 chimpanzees",
+                "correct": false,
+                "feedback": "Good try. That is the value for year 5. Start at year 4 on the x-axis."
+              }
+            ],
+            "hint": "Put your finger on the year on the bottom axis. Move straight up to the point, then straight across to the side axis and read the number.",
+            "solution": [
+              "A line graph shows how something changes. The x-axis is the line across the bottom. The y-axis is the line up the side.",
+              "Here the x-axis shows the years 1 to 6. The y-axis shows the number of chimpanzees.",
+              "Find year 4 on the x-axis. The fourth year of operation means year 4.",
+              "Move straight up from year 4 until you reach the point on the line.",
+              "Move straight across from that point to the y-axis. The point is level with 32.",
+              "So 32 chimpanzees lived in the sanctuary in the fourth year."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "What is the greatest number of chimpanzees that lived in the sanctuary in year 1?",
+            "mode": "choice",
+            "answerKey": "28 chimpanzees",
+            "choices": [
+              {
+                "text": "28 chimpanzees",
+                "correct": true,
+                "feedback": "Yes. From the point plotted at year 1, find the corresponding value on the y-axis."
+              },
+              {
+                "text": "35 chimpanzees",
+                "correct": false,
+                "feedback": "Good try. That is the highest point on the whole graph, in year 2. Look only at year 1."
+              },
+              {
+                "text": "29 chimpanzees",
+                "correct": false,
+                "feedback": "Good try. That is the value for year 6. Look at the point plotted at year 1."
+              }
+            ],
+            "hint": "Find year 1 on the bottom axis. Go up to the point and then across to the side axis. Look only at year 1, not the whole graph.",
+            "solution": [
+              "A line graph shows how something changes. The x-axis is the line across the bottom. The y-axis is the line up the side.",
+              "Each year has one point. The height of the point gives the number of chimpanzees in that year.",
+              "Find year 1 on the x-axis and move straight up to its point.",
+              "Move straight across to the y-axis. The point is level with 28.",
+              "Do not use the highest point of the whole graph. That point is in year 2, not year 1.",
+              "So the number in year 1 was 28 chimpanzees."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "In which year did the greatest number of chimpanzees live in the sanctuary?",
+            "mode": "choice",
+            "answerKey": "the second year",
+            "choices": [
+              {
+                "text": "the second year",
+                "correct": true,
+                "feedback": "Yes. The point for year 2 is the highest on the graph."
+              },
+              {
+                "text": "the fourth year",
+                "correct": false,
+                "feedback": "Good try. Year 4 is high, but one point is higher. Find the highest point on the graph."
+              },
+              {
+                "text": "the sixth year",
+                "correct": false,
+                "feedback": "Good try. The last year is not always the greatest. Find the highest point on the graph."
+              }
+            ],
+            "hint": "The greatest number is shown by the highest point on the line. Run your eye along all 6 points and find the one nearest the top.",
+            "solution": [
+              "On a line graph, a higher point means a bigger number.",
+              "Read each point: year 1 is 28, year 2 is 35, year 3 is 30, year 4 is 32, year 5 is 27 and year 6 is 29.",
+              "Compare the numbers. 35 is bigger than all the others.",
+              "The number 35 belongs to year 2.",
+              "So the greatest number of chimpanzees lived there in the second year."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "In which year did the lowest number of chimpanzees live in the sanctuary?",
+            "mode": "choice",
+            "answerKey": "the fifth year",
+            "choices": [
+              {
+                "text": "the fifth year",
+                "correct": true,
+                "feedback": "Yes. The point for year 5 is the lowest on the graph."
+              },
+              {
+                "text": "the first year",
+                "correct": false,
+                "feedback": "Good try. The first year is not always the lowest. Find the lowest point on the graph."
+              },
+              {
+                "text": "the third year",
+                "correct": false,
+                "feedback": "Good try. Year 3 dips down, but one point is lower. Find the lowest point on the graph."
+              }
+            ],
+            "hint": "The lowest number is shown by the lowest point on the line. Look at all 6 points and find the one nearest the bottom.",
+            "solution": [
+              "On a line graph, a lower point means a smaller number.",
+              "Read each point: year 1 is 28, year 2 is 35, year 3 is 30, year 4 is 32, year 5 is 27 and year 6 is 29.",
+              "Compare the numbers. 27 is smaller than all the others.",
+              "The number 27 belongs to year 5.",
+              "So the lowest number of chimpanzees lived there in the fifth year."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1e",
+            "prompt": "How many more chimpanzees lived in the sanctuary during the second year than the first year?",
+            "mode": "choice",
+            "answerKey": "7 chimpanzees",
+            "choices": [
+              {
+                "text": "7 chimpanzees",
+                "correct": true,
+                "feedback": "Yes. The words “how many more” tell us to subtract: $35-28=7$ chimpanzees."
+              },
+              {
+                "text": "35 chimpanzees",
+                "correct": false,
+                "feedback": "Good try. That is the number in the second year. The words “how many more” tell us to subtract to find the difference."
+              },
+              {
+                "text": "63 chimpanzees",
+                "correct": false,
+                "feedback": "Good try. You added the two years. The words “how many more” tell us to subtract to find the difference."
+              }
+            ],
+            "hint": "“How many more” means find the difference. Read the number for each of the two years, then take the smaller from the bigger.",
+            "solution": [
+              "“How many more” asks for the difference between two numbers. We find a difference by subtracting.",
+              "Read year 2 from the graph: the point is level with 35 chimpanzees.",
+              "Read year 1 from the graph: the point is level with 28 chimpanzees.",
+              "Subtract the smaller number from the bigger number: $35-28=7$.",
+              "So 7 more chimpanzees lived there in the second year than in the first year."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2: rainfall in Bo",
+        "source": [
+          "b1003",
+          "b1004",
+          "b1005",
+          "b1006",
+          "b1007",
+          "b1008"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Emmanuel likes to study the weather. He measured the rainfall in Bo during 1 week in August and recorded it in the graph below. Use the graph to answer the questions."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/phm07-131-rainfall-bo.png",
+            "alt": "Line graph titled Rainfall in Bo: 1 to 7 August, rainfall in cm from 0 to 6"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "How much did it rain on August 6?",
+            "mode": "choice",
+            "answerKey": "2 cm",
+            "choices": [
+              {
+                "text": "2 cm",
+                "correct": true,
+                "feedback": "Yes. Start at August 6 on the x-axis and find the corresponding value on the y-axis."
+              },
+              {
+                "text": "5 cm",
+                "correct": false,
+                "feedback": "Good try. That is the rainfall on August 5. Start at August 6 on the x-axis."
+              },
+              {
+                "text": "1 cm",
+                "correct": false,
+                "feedback": "Good try. That is the rainfall on August 7. Start at August 6 on the x-axis."
+              }
+            ],
+            "hint": "Find the date on the bottom axis. Go straight up to the point, then straight across to the side axis to read the rainfall in cm.",
+            "solution": [
+              "A line graph shows how something changes. The x-axis is the line across the bottom. The y-axis is the line up the side.",
+              "Here the x-axis shows the dates August 1 to August 7. The y-axis shows the rainfall in centimetres (cm).",
+              "Find August 6 on the x-axis and move straight up to its point.",
+              "Move straight across to the y-axis. The point is level with 2.",
+              "So it rained 2 cm on August 6."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "On which date did it rain the most?",
+            "mode": "choice",
+            "answerKey": "5 August",
+            "choices": [
+              {
+                "text": "5 August",
+                "correct": true,
+                "feedback": "Yes. August 5 is the highest point on the graph."
+              },
+              {
+                "text": "3 August",
+                "correct": false,
+                "feedback": "Good try. August 3 is high, but one point is higher. Find the highest point on the graph."
+              },
+              {
+                "text": "7 August",
+                "correct": false,
+                "feedback": "Good try. August 7 is one of the lowest points. Find the highest point on the graph."
+              }
+            ],
+            "hint": "The most rain is shown by the highest point on the line. Check all 7 dates and find the point nearest the top.",
+            "solution": [
+              "On a line graph, a higher point means more rain.",
+              "Read each date: August 1 is 1 cm, August 2 is 2 cm, August 3 is 4 cm, August 4 is 3 cm, August 5 is 5 cm, August 6 is 2 cm and August 7 is 1 cm.",
+              "Compare the numbers. 5 cm is bigger than all the others.",
+              "The 5 cm belongs to August 5.",
+              "So it rained the most on 5 August."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "On which date did it rain the least?",
+            "mode": "choice",
+            "answerKey": "1 August and 7 August",
+            "choices": [
+              {
+                "text": "1 August and 7 August",
+                "correct": true,
+                "feedback": "Yes. The points for August 1 and August 7 are both the lowest on the graph, at the same height."
+              },
+              {
+                "text": "1 August only",
+                "correct": false,
+                "feedback": "Good try. August 1 is one of the lowest points, but another date has the same rainfall. Check every date."
+              },
+              {
+                "text": "6 August",
+                "correct": false,
+                "feedback": "Good try. August 6 is low, but other dates are lower. Find the lowest points on the graph."
+              }
+            ],
+            "hint": "The least rain is shown by the lowest point on the line. Check every date: two points can be at the same height.",
+            "solution": [
+              "On a line graph, a lower point means less rain.",
+              "Read each date: August 1 is 1 cm, August 2 is 2 cm, August 3 is 4 cm, August 4 is 3 cm, August 5 is 5 cm, August 6 is 2 cm and August 7 is 1 cm.",
+              "The smallest number is 1 cm.",
+              "Two dates have 1 cm: August 1 and August 7. Their points are at the same height.",
+              "So it rained the least on 1 August and 7 August. Give both dates, not only one."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "How much more did it rain on August 5 than on August 4?",
+            "mode": "choice",
+            "answerKey": "2 cm",
+            "choices": [
+              {
+                "text": "2 cm",
+                "correct": true,
+                "feedback": "Yes. The words “how much more” tell us to subtract the rainfall on August 4 from the rainfall on August 5."
+              },
+              {
+                "text": "8 cm",
+                "correct": false,
+                "feedback": "Good try. You added the two days. The words “how much more” tell us to subtract to find the difference."
+              },
+              {
+                "text": "5 cm",
+                "correct": false,
+                "feedback": "Good try. That is the rainfall on August 5. Subtract the rainfall on August 4 to find the difference."
+              }
+            ],
+            "hint": "“How much more” means find the difference. Read the rainfall on each of the two dates, then subtract the smaller from the bigger.",
+            "solution": [
+              "“How much more” asks for the difference between two amounts. We find a difference by subtracting.",
+              "Read August 5 from the graph: the point is level with 5 cm.",
+              "Read August 4 from the graph: the point is level with 3 cm.",
+              "Subtract the smaller amount from the bigger amount: $5-3=2$.",
+              "So it rained 2 cm more on August 5 than on August 4."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2e",
+            "prompt": "How much less did it rain on August 7 than on August 5?",
+            "mode": "choice",
+            "answerKey": "4 cm",
+            "choices": [
+              {
+                "text": "4 cm",
+                "correct": true,
+                "feedback": "Yes. Subtract the rainfall on August 7 from the rainfall on August 5 to find the difference."
+              },
+              {
+                "text": "6 cm",
+                "correct": false,
+                "feedback": "Good try. You added the two days. The words “how much less” tell us to subtract to find the difference."
+              },
+              {
+                "text": "1 cm",
+                "correct": false,
+                "feedback": "Good try. That is the rainfall on August 7. Subtract it from the rainfall on August 5."
+              }
+            ],
+            "hint": "“How much less” also means find the difference. Read the rainfall on both dates and subtract the smaller from the bigger.",
+            "solution": [
+              "“How much less” asks for the difference between two amounts. We find a difference by subtracting.",
+              "Read August 5 from the graph: the point is level with 5 cm.",
+              "Read August 7 from the graph: the point is level with 1 cm.",
+              "Subtract the smaller amount from the bigger amount: $5-1=4$.",
+              "So it rained 4 cm less on August 7 than on August 5."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-131: the four line graphs (Word charts missing from the source) are redrawn from pages/pupil-t3/page-073.jpg to page-075.jpg as redraws/pupil-t3/phm07-131-*.svg, using the printed values (Hawa 70, 85, 95, 100, 110, 115, 120 cm; Freetown 28, 29, 27, 31, 35, 28 degrees; chimpanzees 28, 35, 30, 32, 27, 29; Bo 1, 2, 4, 3, 5, 2, 1 cm).",
+      "PHM-07-131 Practice 1b: the handbook asks for \"the greatest number of chimpanzees that lived in the sanctuary in year 1\"; the graph has one value per year, so it should be read as \"How many chimpanzees lived in the sanctuary in year 1?\" (28). Odd but not wrong, so left as the handbook has it.",
+      "PHM-07-131 Practice 2c: the handbook asks \"On which date did it rain the least?\" but two dates tie (1 and 7 August, 1 cm each); a clearer wording should be \"On which date or dates\". Odd but not wrong, so left as the handbook has it; the key gives both dates."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-131",
+    "title": "Interpret Line Graphs",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to make comparisons and draw conclusions from line graphs."
+    ],
+    "teachingAids": "Line graph",
+    "preparation": "Draw the line graph in the Introduction to New Material and Guided Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Pupils open-ended questions.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to share their ideas before arriving at the answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What did we learn yesterday? (Display collected data in a line graph).",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How can we get information from a line graph? (Expected Answers: by observation, calculation, estimation)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to make comparisons and draw conclusions from a line graphs.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1329",
+          "b1330",
+          "b1331",
+          "b1332",
+          "b1333",
+          "b1334"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at this line graph on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Together we are going to use the line to answer questions. We can make a lot of observations about one line graph.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils open-ended-questions, allow them to give their answers, and discuss:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is being measured? (Answer: Daily Temperature from January 1st to 7th).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is on the horizontal axis? (Answer: Days)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is on the vertical axis?  (Answer: Temperature).",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What was the highest temperature recorded? (Answer: 33oC)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What was the lowest temperature recorded? (Answer: 26oC).",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the difference between the highest and lowest temperatures?",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: 33oC – 26oC = 7oC)."
+          },
+          {
+            "kind": "do",
+            "text": "On what day did the highest temperature occur? (Answer: January 3rd)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Did any 2 days have the same temperature? Which days?",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Yes; 5th and 6th January, 2nd and 7th of January)"
+          },
+          {
+            "kind": "do",
+            "text": "What was the temperature on the 5th January? (Answer: 26oC).",
+            "label": "•",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1335",
+          "b1336",
+          "b1337",
+          "b1338",
+          "b1339",
+          "b1340",
+          "b1341",
+          "b1342",
+          "b1343",
+          "b1344",
+          "b1345",
+          "b1346",
+          "b1347",
+          "b1348",
+          "b1349"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at this line graph below on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each year, the forest rangers of Sierra Leone count the number of wild elephants in Gola National Park and put their findings in a line graph.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work with a partner. Use the line graph to answer the questions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write questions on the board for pupils to answer in their groups. Choose a number of questions that your pupils can complete in 10 minutes:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many elephants were in Gola National Park in 2010? (Answer: 190 elephants)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many elephants were counted in 2015? (Answer: 230 elephants)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many more elephant were counted in 2014 than 2010? (Answer: 10 elephants)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In which year was the greatest number of elephants counted? (Answer: 2017)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What was the ratio of elephants in 2009 to that in 2012? (Answer: 20:21).",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the difference in the elephant population between 2009 and 2013? (Answer: 30)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which year had the lowest number of elephants? (Answer: 2010)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different group to present each answer on the board.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1350",
+          "b1351",
+          "b1352",
+          "b1353",
+          "b1354",
+          "b1355",
+          "b1356",
+          "b1357",
+          "b1358",
+          "b1359",
+          "b1360",
+          "b1361",
+          "b1362",
+          "b1363"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw the line graph below on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The line graph shows the sales of pens between 8 AM and 1 PM one day in a shop.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Answer the questions independently.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write questions on the board. Choose a number of questions that your pupils can complete in 10 minutes.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many pens were sold at 1:00 PM? (Answer: 29)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many more pens were sold at 12:00 PM than 8:00 AM? (Answer: 25)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What time had the highest sale? (Answer: 12:00 PM)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What was the difference in sales between 10:00 and 1:00? (Answer: 4)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many pens were sold at 11:00? (Answer: 21)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What was the ratio in sale at 10:00 AM to that of 12:00 PM? (Answer: 5:7)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many pens were sold in total from 8:00 AM to 1:00 PM? (Answer: 133)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the classroom to make sure pupils understand the task and are working.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the questions out loud and ask different pupils to share their answers. Discuss each answer.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1364",
+          "b1365",
+          "b1366",
+          "b1367",
+          "b1368",
+          "b1369",
+          "b1370",
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374",
+          "b1375",
+          "b1376",
+          "b1377"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why are line graphs useful?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Line graphs are useful in displaying data or information that changes continuously over time.)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use bar graphs and line graphs?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Bar graphs are used to compare amounts while line graphs are used to show the change of something over time.)"
+          }
+        ],
+        "source": [
+          "b1378",
+          "b1379",
+          "b1380",
+          "b1381",
+          "b1382"
+        ]
+      }
+    ]
+  }
+}

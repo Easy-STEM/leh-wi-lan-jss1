@@ -1,0 +1,774 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-042",
+  "code": "PHM-07-042",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 42,
+  "title": "Percentage Decrease",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-042.png",
+    "alt": "Two bars: 20 made of 5 blue parts and 8 made of 2 blue parts with 3 parts removed, labelled a 60% decrease."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the percentage decrease, given two numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Same formula as increase",
+        "source": [
+          "b1665",
+          "b1666",
+          "b1667"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Finding percentage decrease is similar to finding percentage increase, which was the topic of the previous lesson. We use the same formula."
+          },
+          {
+            "kind": "text",
+            "text": "To find percentage decrease, express the change in quantity as a fraction of the original quantity and then multiply by 100."
+          },
+          {
+            "kind": "text",
+            "text": "The formula for calculating percentage change is:"
+          },
+          {
+            "kind": "tip",
+            "text": "$Percentage change=\\frac{change in quantity}{original quantity}×100$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Change for a decrease",
+        "source": [
+          "b1668"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The difference is how we find the change in quantity."
+          },
+          {
+            "kind": "text",
+            "text": "To calculate change in quantity for a decrease, subtract the new quantity from the original quantity (original quantity – new quantity). This is the opposite of what we did to find the change in quantity for an increase."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Summary of the change",
+        "source": [
+          "b1669",
+          "b1670",
+          "b1671",
+          "b1672"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In summary, this is how to find the change in quantity for each:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Increase: new quantity – original quantity",
+              "Decrease: original quantity – new quantity"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Note that we always subtract the smaller number from the larger number."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1674",
+          "b1675",
+          "b1676",
+          "b1677",
+          "b1678"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mustapha is a farmer. Last week, he sold his cassava for Le 4,000.00 per kilogramme. This week, there is more cassava on the market. He could only sell his cassava for Le 3,800.00 per kilogramme. What is the percentage decrease in the price?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Calculate the change in quantity: $4,000-3,800=Le 200.00$",
+              "Step 2. Calculate percentage decrease using the formula:",
+              "Percentage decrease = $\\frac{200}{4,000}×100=\\frac{200}{40}=\\frac{20}{4}=5\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1679",
+          "b1680",
+          "b1681",
+          "b1682",
+          "b1683"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A new health centre was built in a particular town and the number of babies dying per month decreased from 20 to 8. Calculate the percentage decrease."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Calculate the change in quantity: $20-8=12$ babies",
+              "Step 2. Calculate percentage decrease using the formula:",
+              "Percentage decrease = $\\frac{12}{20}×100=\\frac{120}{2}=60\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1684",
+          "b1685",
+          "b1686",
+          "b1687",
+          "b1688"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The population of a village was 800 people. Twenty young people moved away to enrol in university. What is the percentage decrease?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. The change in quantity is given in the problem. It is 20.",
+              "Step 2. Calculate the percentage decrease using the formula:",
+              "Percentage decrease = $\\frac{20}{800}×100=\\frac{20}{8}=2.5\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1690"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Fatu scored 90 marks on her previous maths exam. She was very happy with her score, and she did not study for the next exam. She scored 45 marks on her next exam. What was the percentage decrease of her score?",
+            "mode": "choice",
+            "answerKey": "50%",
+            "choices": [
+              {
+                "text": "50%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity (original quantity – new quantity), express it as a fraction of the original quantity, 90, and multiply by 100."
+              },
+              {
+                "text": "45%",
+                "correct": false,
+                "feedback": "Good try. 45 is the change in marks. Now express it as a fraction of the original quantity, 90, and multiply by 100."
+              },
+              {
+                "text": "100%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new score. Express the change as a fraction of the original quantity, 90."
+              }
+            ],
+            "hint": "For a decrease, take the new score away from the old score. Then divide by the old score, 90, and multiply by 100.",
+            "solution": [
+              "Percentage decrease means how much smaller a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original score is 90 marks. The new score is 45 marks.",
+              "Change: $90-45=45$ marks.",
+              "Fraction of the original: $\\frac{45}{90}=\\frac{1}{2}$.",
+              "Multiply by 100: $\\frac{1}{2}\\times100=50$.",
+              "Choosing 45% is wrong: 45 is the number of marks lost, not the percentage.",
+              "The percentage decrease is 50%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1691"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "A litre of petrol cost Le 8,000.00, and the price decreased to Le 7,400.00. What was the percentage decrease?",
+            "mode": "choice",
+            "answerKey": "7.5%",
+            "choices": [
+              {
+                "text": "7.5%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, Le 8,000.00, and multiply by 100."
+              },
+              {
+                "text": "8.11%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new price. Express the change as a fraction of the original price, Le 8,000.00."
+              },
+              {
+                "text": "600%",
+                "correct": false,
+                "feedback": "Good try. Le 600.00 is the change in quantity. Now express it as a fraction of the original quantity and multiply by 100."
+              }
+            ],
+            "hint": "Subtract the new price from the old price to find the drop. Write the drop over the old price, Le 8,000.00, then multiply by 100.",
+            "solution": [
+              "Percentage decrease means how much smaller a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original price is Le 8,000.00. The new price is Le 7,400.00.",
+              "Change: $8000-7400=600$, so the price fell by Le 600.00.",
+              "Fraction of the original: $\\frac{600}{8000}=\\frac{6}{80}=\\frac{3}{40}$.",
+              "Multiply by 100: $\\frac{3}{40}\\times100=\\frac{300}{40}=7.5$.",
+              "Do not divide by the new price, Le 7,400.00. Always divide by the original.",
+              "The percentage decrease is 7.5%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1692"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "The population of a village decreased from 640 to 560. Calculate the percentage decrease.",
+            "mode": "choice",
+            "answerKey": "12.5%",
+            "choices": [
+              {
+                "text": "12.5%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, 640, and multiply by 100."
+              },
+              {
+                "text": "14.29%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new population. Express the change as a fraction of the original quantity, 640."
+              },
+              {
+                "text": "80%",
+                "correct": false,
+                "feedback": "Good try. 80 is the change in quantity. Now express it as a fraction of the original quantity, 640, and multiply by 100."
+              }
+            ],
+            "hint": "Find how many fewer people there are. Divide by the old population, 640, then multiply by 100. Note that 640 divides evenly by 80.",
+            "solution": [
+              "Percentage decrease means how much smaller a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original population is 640. The new population is 560.",
+              "Change: $640-560=80$ people.",
+              "Fraction of the original: $\\frac{80}{640}=\\frac{1}{8}$, because $80\\times8=640$.",
+              "Multiply by 100: $\\frac{1}{8}\\times100=\\frac{100}{8}=12.5$.",
+              "Choosing 80% is wrong: 80 is the number of people lost, not the percentage.",
+              "The percentage decrease is 12.5%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1693"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Last year, there were 8,000 patients treated at a certain hospital. This year, 7,600 patients were treated at the same hospital. What is the percentage decrease?",
+            "mode": "choice",
+            "answerKey": "5%",
+            "choices": [
+              {
+                "text": "5%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, 8,000, and multiply by 100."
+              },
+              {
+                "text": "400%",
+                "correct": false,
+                "feedback": "Good try. 400 is the change in quantity. Now express it as a fraction of the original quantity, 8,000, and multiply by 100."
+              },
+              {
+                "text": "5.26%",
+                "correct": false,
+                "feedback": "Good try. You divided by this year’s number. Express the change as a fraction of the original quantity, 8,000."
+              }
+            ],
+            "hint": "Last year is the original number. Subtract to find how many fewer patients there were, divide by last year's number, then multiply by 100.",
+            "solution": [
+              "Percentage decrease means how much smaller a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original is last year: 8,000 patients. The new number is this year: 7,600 patients.",
+              "Change: $8000-7600=400$ patients.",
+              "Fraction of the original: $\\frac{400}{8000}=\\frac{1}{20}$.",
+              "Multiply by 100: $\\frac{1}{20}\\times100=5$.",
+              "Choosing 400% is wrong: 400 is the number of patients, not the percentage.",
+              "The percentage decrease is 5%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1694"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Hawa sells oranges at the market. She had 100 oranges, and she sold 51 of them. Calculate the percentage decrease.",
+            "mode": "choice",
+            "answerKey": "51%",
+            "choices": [
+              {
+                "text": "51%",
+                "correct": true,
+                "feedback": "Yes. The change in quantity is the 51 oranges she sold. Express it as a fraction of the original quantity, 100, and multiply by 100."
+              },
+              {
+                "text": "49%",
+                "correct": false,
+                "feedback": "Good try. 49 is the number of oranges left. The change in quantity is the number she sold."
+              }
+            ],
+            "hint": "The change is the number of oranges that went away, not the number left. When the original is 100, the change is already out of 100.",
+            "solution": [
+              "Percentage decrease means how much smaller a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original number is 100 oranges. She sold 51, so 51 oranges went away.",
+              "Change: 51 oranges. The number left is $100-51=49$, but that is not the change.",
+              "Fraction of the original: $\\frac{51}{100}$.",
+              "Multiply by 100: $\\frac{51}{100}\\times100=51$.",
+              "Choosing 49% is wrong: 49 is the number of oranges left.",
+              "The percentage decrease is 51%."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-042 Example 2: the handbook says 'Calculate percentage increase using the formula' in a percentage decrease example; it should be 'percentage decrease'. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-042",
+    "title": "Percentage Decrease",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate the percentage decrease given 2 numbers."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board: The number of class 1 pupils in a school increased from 50 to 100. Calculate the percentage increase.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1-2 minutes to solve in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind them of the formula from the previous lesson if needed: $Percentage increase=\\frac{change in quantity}{original quantity}×100\\%$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call a pupil to come to the board to solve the question. (Answer:  $\\frac{50}{50}×\\frac{100\\%}{1}=100\\%$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There was a 100% increase in class 1 pupils at the school.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to calculate percentage decrease given 2 numbers.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1975",
+          "b1976",
+          "b1977",
+          "b1978",
+          "b1979",
+          "b1980",
+          "b1981"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:\nA village started using mosquito nets and the number of children with malaria decreased from 30 each month to 12 each month. Calculate the percentage decrease.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we mean by decrease?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their own ideas. (Example answer: decrease means that a quantity goes down, or gets reduced).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $Percentage decrease=\\frac{change in quantity}{original quantity}×100\\%$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is the same equation that we used for percentage increase.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To calculate change in quantity for a decrease, subtract the new quantity from the original quantity (original quantity – new quantity). This is the opposite of what we did to find the change in quantity for an increase.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Increase: new quantity – original quantity"
+          },
+          {
+            "kind": "do",
+            "text": "Decrease: original quantity – new quantity"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the original quantity of children with malaria? (Answer: 30)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the new quantity of children with malaria? (Answer: 12)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the decrease in quantity on the board: $30-12=18$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the percentage decrease on the board: $\\frac{18}{30}×\\frac{100\\%}{1}=\\frac{180\\%}{3}=60\\%$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There was a 60% decrease in children with malaria.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read this question on the board:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The number of pupils enrolled in a school one year was 600, and the following year it was 540. Calculate the percentage decrease."
+          },
+          {
+            "kind": "do",
+            "text": "In the question above ask pupils to tell the original quantity and the new quantity. (Answer: original quantity = 600, new quantity = 540)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain how to find the size of the decrease. (Answer: Subtract the new quantity from the original quantity)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $600-540=60$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to tell you the next steps. (Answer: Divide by the original value and multiply by 100%.)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve on the board: $\\frac{60}{600}×\\frac{100\\%}{1}=\\frac{60\\%}{6}=10\\%$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The number of pupils in the school decreased by 10%.",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1982",
+          "b1983",
+          "b1984",
+          "b1985",
+          "b1986",
+          "b1987",
+          "b1988",
+          "b1989",
+          "b1990",
+          "b1991",
+          "b1992",
+          "b1993",
+          "b1994",
+          "b1995",
+          "b1996",
+          "b1997",
+          "b1998",
+          "b1999",
+          "b2000",
+          "b2001",
+          "b2002",
+          "b2003",
+          "b2004"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Bendu sells oranges by the road. In the morning she had 80 oranges, and at the end of the day she only had 60. Calculate the percentage decrease."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to compare and discuss their answers with the one on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $80-60=20; \\frac{20}{80}×\\frac{100\\%}{1}=25\\%$)"
+          }
+        ],
+        "source": [
+          "b2005",
+          "b2006",
+          "b2007",
+          "b2008",
+          "b2009",
+          "b2010",
+          "b2011",
+          "b2012"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A businesswoman sells her lappa for le 20,000 per yard, but she sold one yard to her friend for le 15,000. Calculate the percentage decrease.",
+            "label": "i.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "In one year, the number of people who own cell phones in one village increased from 40 people to 60 people. Calculate the percentage increase.",
+            "label": "ii.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: One of the problems is on increase, and one is on decrease. You will use what you learned in the previous lesson and today’s lesson.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on two pupils to come on the board and work out the problems.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to compare and discuss their answers with the ones on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: i. $\\frac{5,000}{20,000}×\\frac{100\\%}{1}=25\\%$; ii. $\\frac{20}{40}×\\frac{100\\%}{1}=50\\%$)"
+          }
+        ],
+        "source": [
+          "b2013",
+          "b2014",
+          "b2015",
+          "b2016",
+          "b2017",
+          "b2018",
+          "b2019",
+          "b2020",
+          "b2021",
+          "b2022"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask open-ended questions to review percentage increase and decrease. Allow pupils to share their ideas and discuss.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the difference in meaning between increase and decrease? (If a quantity increases it becomes more; if a quantity decreases it becomes less.)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which two numbers must we subtract before finding the percentage decrease? (original quantity – new quantity)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which two numbers must we subtract before finding the percentage increase? (new quantity – original quantity).",
+            "label": "c.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2023",
+          "b2024",
+          "b2025",
+          "b2026",
+          "b2027"
+        ]
+      }
+    ]
+  }
+}

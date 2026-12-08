@@ -1,0 +1,849 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-094",
+  "code": "PHM-07-094",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 94,
+  "title": "Finding Unknown Angles in Triangles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-094.png",
+    "alt": "A triangle with angles of 64 degrees and 57 degrees and an unknown angle x, worked out as x = 180 - 121 = 59 degrees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that the sum of the angles in a triangle is 180°.",
+      "2. Find unknown angles in triangle."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Interior angles of a triangle",
+        "source": [
+          "b2078",
+          "b2079"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image159.JPG",
+            "alt": "A triangle with interior angles marked a, b and c"
+          },
+          {
+            "kind": "text",
+            "text": "In the triangle on the right, the angles $a, b,$ and $c$ are called interior angles."
+          },
+          {
+            "kind": "text",
+            "text": "The sum of the interior angles of any triangle is equal to $180°$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of triangles",
+        "source": [
+          "b2080",
+          "b2081"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "These are examples of triangles. You can try adding the angle measures – they always sum to $180°$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image160.png",
+            "alt": "A triangle with its three angle measures marked"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image161.png",
+            "alt": "A second triangle with its three angle measures marked"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image162.png",
+            "alt": "A third triangle with its three angle measures marked"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Finding an unknown angle",
+        "source": [
+          "b2082"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When the measure of an angle is unknown, you can find its measure by subtracting the known angles from $180°$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2084",
+          "b2085",
+          "b2086",
+          "b2087",
+          "b2088",
+          "b2089",
+          "b2090"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the measure of the angle marked $x$ in the triangle below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image163.png",
+            "alt": "A triangle with angles x, 64° and 57°"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. The sum of the interior angles of a triangle is $180°$.",
+            "lines": [
+              "$x+64°+57°$ $=$ $180°$",
+              "$x+121°$ $=$ $180°$",
+              "$x$ $=$ $180°-121°$",
+              "$x$ $=$ $59°$",
+              "Check: You can always check your answer by adding the 3 angle measures together. They should sum to $180°$:",
+              "$64°+57°+59°=180°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2091",
+          "b2092",
+          "b2093",
+          "b2094",
+          "b2095"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the measure of angle $y$ in the right-angled triangle below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image164.png",
+            "alt": "A right-angled triangle with angles y, a right angle and 27°"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Remember that the right angle is 90.",
+            "lines": [
+              "$y+90°+27°$ $=$ $180°$",
+              "$y+117°$ $=$ $180°$",
+              "$y$ $=$ $180°-117°$",
+              "$y$ $=$ $63°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b2096",
+          "b2097",
+          "b2098",
+          "b2099",
+          "b2100",
+          "b2101",
+          "b2102"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the measure of angles $a$ and $b$ in the isosceles triangle below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image165.png",
+            "alt": "An isosceles triangle with equal sides marked, angles a, b and 70°"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Remember that an isosceles triangle has 2 sides of equal length. These are marked in the diagram with small lines.",
+            "lines": [
+              "An isosceles triangle also has 2 equal angles. The angles between each of the equal sides and the 3rd side are equal.",
+              "In this triangle, $a = 70°$.",
+              "We know 2 of the angles because $a = 70°$. Use this to solve for $b$:",
+              "$b+70°+70°$ $=$ $180°$",
+              "$b+140°$ $=$ $180°$",
+              "$b$ $=$ $180°-140°$",
+              "$b$ $=$ $40°$",
+              "The answer is $a = 70°$ and $b = 40°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b2103",
+          "b2104",
+          "b2105",
+          "b2106",
+          "b2107",
+          "b2108",
+          "b2109"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the measure of angle $a$ in the equilateral triangle below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image166.png",
+            "alt": "An equilateral triangle with each angle marked a"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Remember that an equilateral triangle has all 3 sides of equal length. The 3 angle measures are also equal.",
+            "lines": [
+              "Thus, we have $a+a+a=180°$ or $3a=180°$.",
+              "Solve for $a$:",
+              "$3a$ $=$ $180°$",
+              "$a$ $=$ $\\frac{180°}{3}$ (Divide both sides by 3)",
+              "$a$ $=$ $60°$",
+              "The angles of any equilateral triangle are all $60°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2111",
+          "b2112"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the lettered angles in the diagrams below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image167.png",
+            "alt": "A triangle with angles x, 60° and 53°",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "a. Find the value of the lettered angle in the diagram.",
+            "mode": "choice",
+            "answerKey": "$x=67°$",
+            "hint": "Add the two angles you know. Then take that total away from $180°$.",
+            "solution": [
+              "Rule: the 3 angles inside any triangle add up to $180°$.",
+              "Write the rule for this triangle: $x+60°+53°=180°$.",
+              "Add the known angles: $60+53=113$. So $x+113°=180°$.",
+              "Take $113°$ away from both sides: $x=180°-113°$.",
+              "Work it out: $180-113=67$.",
+              "Check: $67+60+53=180$. So $x=67°$."
+            ],
+            "choices": [
+              {
+                "text": "$x=67°$",
+                "correct": true,
+                "feedback": "Yes. Subtract the known angles from $180°$. Check: the 3 angle measures sum to $180°$."
+              },
+              {
+                "text": "$x=113°$",
+                "correct": false,
+                "feedback": "Good try. $60°+53°=113°$ is the sum of the known angles. Now subtract it from $180°$."
+              },
+              {
+                "text": "$x=120°$",
+                "correct": false,
+                "feedback": "Good try. You subtracted only one of the known angles. Subtract both known angles from $180°$."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image168.png",
+            "alt": "An isosceles triangle with equal sides marked, a top angle of 56° and a base angle y",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "b. Find the value of the lettered angle in the diagram.",
+            "mode": "self-check",
+            "answerKey": "$x=62°$",
+            "hint": "The marks show two equal sides, so the two base angles are equal. Take the top angle away from $180°$, then share what is left equally between the two base angles.",
+            "solution": [
+              "Rule: the 3 angles inside any triangle add up to $180°$.",
+              "The two sides with marks are equal, so the triangle is isosceles. The two base angles are equal. Call each one $y$.",
+              "Write the rule: $y+y+56°=180°$.",
+              "Take $56°$ away from $180°$: $180-56=124$. So the two base angles together are $124°$.",
+              "Share equally between the two base angles: $124\\div2=62$.",
+              "Check: $62+62+56=180$.",
+              "Each base angle is $62°$. So the lettered angle is $y=62°$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image169.png",
+            "alt": "An equilateral triangle with each angle marked x",
+            "caption": "c."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "c. Find the value of the lettered angle in the diagram.",
+            "mode": "choice",
+            "answerKey": "$x=60°$",
+            "hint": "All three angles have the same letter, so they are all equal. Share the total of the angles in a triangle into 3 equal parts.",
+            "solution": [
+              "Rule: the 3 angles inside any triangle add up to $180°$.",
+              "All 3 angles are marked $x$. This is an equilateral triangle: all sides and all angles are equal.",
+              "Write the rule: $x+x+x=180°$, which is $3x=180°$.",
+              "Divide both sides by 3: $180\\div3=60$.",
+              "Check: $60+60+60=180$. It is not 90, because there is no right angle here.",
+              "So $x=60°$."
+            ],
+            "choices": [
+              {
+                "text": "$x=90°$",
+                "correct": false,
+                "feedback": "Good try. There is no right angle here. All 3 sides are equal, so the 3 angles are equal: $3x=180°$."
+              },
+              {
+                "text": "$x=60°$",
+                "correct": true,
+                "feedback": "Yes. This is an equilateral triangle, so $3x=180°$. Divide both sides by 3."
+              },
+              {
+                "text": "$x=180°$",
+                "correct": false,
+                "feedback": "Good try. $180°$ is the sum of all 3 angles. Divide it by 3 to find one angle."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2113",
+          "b2114"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image170.png",
+            "alt": "A right-angled triangle with angles 37°, a right angle and b"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the measure of angle $b$ in the triangle below:",
+            "mode": "choice",
+            "answerKey": "$b=53°$",
+            "hint": "The small square in the corner stands for an angle you already know. Add it to $37°$, then take the total away from $180°$.",
+            "solution": [
+              "Rule: the 3 angles inside any triangle add up to $180°$.",
+              "The small square in the corner means a right angle, which is $90°$.",
+              "Write the rule: $b+37°+90°=180°$.",
+              "Add the known angles: $37+90=127$. So $b+127°=180°$.",
+              "Take $127°$ away from both sides: $180-127=53$.",
+              "Check: $53+37+90=180$. So $b=53°$."
+            ],
+            "choices": [
+              {
+                "text": "$b=143°$",
+                "correct": false,
+                "feedback": "Good try. You forgot the right angle. Remember that the right angle is 90, and subtract both known angles from $180°$."
+              },
+              {
+                "text": "$b=53°$",
+                "correct": true,
+                "feedback": "Yes. Remember that the right angle is 90. Subtract the known angles from $180°$."
+              },
+              {
+                "text": "$b=37°$",
+                "correct": false,
+                "feedback": "Good try. This triangle is not isosceles, so $b$ is not equal to the other angle. Subtract the known angles from $180°$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2115",
+          "b2116"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image171.png",
+            "alt": "A triangle with angles p, 120° and 42°"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the measure of angle $p$:",
+            "mode": "choice",
+            "answerKey": "$p=18°$",
+            "hint": "Add the two angles you know. Then take that total away from $180°$. The answer will be small, because one angle is already very big.",
+            "solution": [
+              "Rule: the 3 angles inside any triangle add up to $180°$.",
+              "Write the rule for this triangle: $p+120°+42°=180°$.",
+              "Add the known angles: $120+42=162$. So $p+162°=180°$.",
+              "Take $162°$ away from both sides: $p=180°-162°$.",
+              "Work it out: $180-162=18$.",
+              "Check: $18+120+42=180$. So $p=18°$."
+            ],
+            "choices": [
+              {
+                "text": "$p=18°$",
+                "correct": true,
+                "feedback": "Yes. Subtract the known angles from $180°$. Check: the 3 angle measures sum to $180°$."
+              },
+              {
+                "text": "$p=162°$",
+                "correct": false,
+                "feedback": "Good try. $120°+42°=162°$ is the sum of the known angles. Now subtract it from $180°$."
+              },
+              {
+                "text": "$p=60°$",
+                "correct": false,
+                "feedback": "Good try. You subtracted only one of the known angles. Subtract both known angles from $180°$."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-094 Practice 1b: the handbook answer key says x = 62°; it should be y = 62°, because the picture (image168.png) labels the base angle y. The value 62° is right; only the letter is wrong. Corrected through the corrections file."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-094",
+    "title": "Finding Unknown Angles in Triangles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify that the sum of the angles in a triangle is 1800.",
+      "2. Find unknown angles in triangle."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the first pupil activity, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board: Draw the following triangles: (a) right-angled triangle  (b) equilateral triangle  (c) Isosceles triangle",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils a minute to draw the triangles in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to each draw one of the triangles on the board.\nExamples:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have been learning about angles. Today we will learn how to find unknown angles in triangles.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2540",
+          "b2541",
+          "b2542",
+          "b2543",
+          "b2544"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The sum of the angles in any triangle is 180 degrees.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Angles in a triangle = 180°",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the right-angled triangle on the board with letters a and b →",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point at the right angle.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many degrees does this right angle have? (Answer: 900).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $90° + a + b = 180°$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The sum of the angles must be 1800. We can use this to solve problems.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the angle $a$as 45 degrees.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we know two of the angles in a triangle we can find the third angle. This is because we know their sum is 180",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $90° + 45°+ b = 180°$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve for b: $135°+ b = 180°$ → $b=180°-135°=45°$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label angle b on the diagram.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw an isosceles triangle on the board, as shown. →",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you know about isosceles triangles? (Answer: they have 2 equal sides)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: They also have 2 equal angles. These curves with a line through them show that the two angles are equal.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label one of the equal angles with 70°, and the other angles with c and d. →",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can anyone tell me the measure of angle d?",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: It is 70 degrees, because it equals the other marked angle)"
+          },
+          {
+            "kind": "do",
+            "text": "Label angle d as 70° in the diagram.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we find the measure of angle c?",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Add the two known angles together and subtract them from 180)"
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $c+70°+70°=180°$ → $c+140°=180°$ → $c=180°-140°=40°$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label angle c as 40° in the diagram. →",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a scalene triangle on the board, labelled as below.",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we find the missing angle, x?",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm and share their ideas with the class.",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can add the known angles together and subtract them from 180.",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the measure of x in their exercise books. Ask one pupil to give the answer after a moment. (Answer: $x=30°$)",
+            "label": "26.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board: $x+50°+100°=180°$ → $x+150°=180°$ → $x=180°-150°=30°$",
+            "label": "27.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can apply these steps to find unknown angles in any triangle.",
+            "label": "28.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2545",
+          "b2546",
+          "b2547",
+          "b2548",
+          "b2549",
+          "b2550",
+          "b2551",
+          "b2552",
+          "b2553",
+          "b2554",
+          "b2555",
+          "b2556",
+          "b2557",
+          "b2558",
+          "b2559",
+          "b2560",
+          "b2561",
+          "b2562",
+          "b2563",
+          "b2564",
+          "b2565",
+          "b2566",
+          "b2567",
+          "b2568",
+          "b2569",
+          "b2570",
+          "b2571",
+          "b2572",
+          "b2573",
+          "b2574",
+          "b2575"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: Find the unknown angles in the triangles below:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check for pupils understanding and clear any misconceptions in their work.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to go to the board to solve (a). (Answer: $y=50°$ because it is equal to the known angle; $x+50°+50°=180°$ → $x+100°=180°$ → $x=180°-100°=80°$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pair to solve (b). (Answer: $z+60°+90°=180°$ → $z+150°=180°$ →$z=180°-150°=30°$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2576",
+          "b2577",
+          "b2578",
+          "b2579",
+          "b2580",
+          "b2581"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: Find the unknown angles in the diagrams:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around, check for pupils understanding and clear any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their neighbours and compare their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answers on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a)  $x+40°+90°=180°$ → $x+130°=180°$ → $x=180°-130°=50°$"
+          },
+          {
+            "kind": "do",
+            "text": "(b) $b+40°+75°=180°$ → $b+115°=180°$ → $b=180°-115°=65°$)"
+          }
+        ],
+        "source": [
+          "b2582",
+          "b2583",
+          "b2584",
+          "b2585",
+          "b2586",
+          "b2587",
+          "b2588",
+          "b2589"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to do an exit ticket problem.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the triangle on the board and ask them to find the measure of angle a:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk round and briefly check pupils’ work to make sure they understood the topic.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to stand and give their answer. (Answer: 80°)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2590",
+          "b2591",
+          "b2592",
+          "b2593",
+          "b2594"
+        ]
+      }
+    ]
+  }
+}

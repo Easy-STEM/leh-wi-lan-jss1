@@ -1,0 +1,531 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-150",
+  "code": "PHM-07-150",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 150,
+  "title": "Writing Probability Story Problems",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-150.png",
+    "alt": "A bag holding 3 red, 7 blue and 5 yellow balls, 15 in all, with the chance of blue or yellow shown as 12/15."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to write story problems involving the probability of an event happening."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Writing your own problems",
+        "source": [
+          "b1691"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will write your own story problems involving the probability of an event happening."
+          },
+          {
+            "kind": "text",
+            "text": "We can talk about the probability of many different types of events happening in our lives. Some are impossible, and others are certain. There are also likely and unlikely events."
+          },
+          {
+            "kind": "text",
+            "text": "We now know how to do calculations on different types of events."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "A good probability problem",
+        "source": [
+          "b1692",
+          "b1693",
+          "b1694",
+          "b1695",
+          "b1696"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "These are characteristics of a good probability problem:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "It has enough detail to find the probability of a certain event (colour, type, characteristics of items).",
+              "We can find the total number of items for the denominator of the probability fraction.",
+              "We can identify if a statement is impossible or certain.",
+              "It gives all of the information needed to answer each question asked."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Solve and check",
+        "source": [
+          "b1697"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Find the solution to each story problem you write. Ask your classmates or teacher to check your probability problems and solutions."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1699",
+          "b1700",
+          "b1701",
+          "b1702",
+          "b1703"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a probability story problem that involves red, blue and yellow balls. Find the solution to your problem."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. You may write any story problem involving balls of the 3 given colours. Make sure you give the number of each colour of balls. Make sure the question can be answered with the information in your problem.",
+            "lines": [
+              "Example problem: There are 3 red balls, 7 blue balls and 5 yellow balls in a bag. If a ball is selected at random, what is the probability that it is either blue or yellow?",
+              "Answer: Add the probability of choosing a blue ball and the probability of choosing a yellow ball:",
+              "$\\frac{7}{15}+\\frac{5}{15}=\\frac{12}{15}=\\frac{4}{5}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1704",
+          "b1705",
+          "b1706",
+          "b1707",
+          "b1708"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a probability story problem that involves male and female pupils. Find the solution to your problem."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. You may write any story problem involving male and female pupils. Make sure you give the number of each gender of pupils. Make sure the question can be answered with the information in your problem.",
+            "lines": [
+              "Example problem: There are 3 boy pupils and 2 girl pupils working in a group. If the teacher randomly selects one pupil to write the solution on the board, what is the probability that she selects a boy?",
+              "Answer: Find the probability of selecting a boy: $\\frac{3}{5}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1710"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write your own problem and solution in your exercise book, then compare with the example."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Write a probability story problem that involves red and blue bicycles. Find the solution to your problem.",
+            "mode": "self-check",
+            "answerKey": "Martin will buy a new bicycle. There are 3 red bicycles and 4 blue bicycles at the store. If he selects one at random, what is the probability that it is red? (Answer: $\\frac{3}{7}$)",
+            "hint": "Choose how many red and how many blue bicycles there are, and say who picks one at random. Ask for one colour. Then put that colour over the total.",
+            "solution": [
+              "A probability story problem tells a short story, gives the numbers, and asks how likely one thing is.",
+              "Choose your numbers. For example: a shop has 3 red bicycles and 4 blue bicycles.",
+              "Write the story and question: Martin will buy a bicycle. If he selects one at random, what is the probability that it is red?",
+              "To solve it, count all the bicycles: $3+4=7$.",
+              "There are 3 red bicycles, so the probability is red over total.",
+              "The answer to this example is $\\frac{3}{7}$. Your own problem may use other numbers. Check that you put the right count over the total."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1711"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write your own problem and solution in your exercise book, then compare with the example."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Write a probability story problem that involves male and female teachers. Find the solution to your problem.",
+            "mode": "self-check",
+            "answerKey": "There are 12 male teachers and 10 female teachers in a school. If the principal randomly selects one to lead the teacher meeting, what is the probability that she selects a male? (Answer: $\\frac{6}{11}$)",
+            "hint": "Pick a number of male teachers and a number of female teachers. Say someone chooses one at random, and ask for male or female. Remember to make the fraction as small as you can.",
+            "solution": [
+              "A probability story problem tells a short story, gives the numbers, and asks how likely one thing is.",
+              "Choose your numbers. For example: a school has 12 male teachers and 10 female teachers.",
+              "Write the story and question: the principal randomly selects one teacher to lead the meeting. What is the probability that she selects a male?",
+              "To solve it, count all the teachers: $12+10=22$.",
+              "There are 12 male teachers, so the probability is $\\frac{12}{22}$.",
+              "Both 12 and 22 can be divided by 2: $12\\div2=6$ and $22\\div2=11$.",
+              "The answer to this example is $\\frac{6}{11}$. Your own problem may use other numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1712"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write your own problem and solution in your exercise book, then compare with the example."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Write a probability story problem that involves maths books, science books and geography books. Find the solution to your problem.",
+            "mode": "self-check",
+            "answerKey": "There are 3 maths books, 4 science books and 5 French books in a pile. If Fatu selects one at random, what is the probability that it is either a maths book or a French book? (Answer: $\\frac{2}{3}$)",
+            "hint": "Give a number for each kind of book. You can ask for one kind, or for \"either this or that\". For \"either … or\", add the two kinds for the top.",
+            "solution": [
+              "A probability story problem tells a short story, gives the numbers, and asks how likely one thing is.",
+              "Choose your numbers. For example: a pile has 3 maths books, 4 science books and 5 geography books.",
+              "Write the question: if Fatu selects one at random, what is the probability that it is either a maths book or a geography book?",
+              "To solve it, count all the books: $3+4+5=12$.",
+              "Maths or geography means either kind is fine: $3+5=8$. So the probability is $\\frac{8}{12}$.",
+              "Both 8 and 12 can be divided by 4: $8\\div4=2$ and $12\\div4=3$.",
+              "The answer to this example is $\\frac{2}{3}$. Your problem may use other numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1713"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Write your own probability story problem on any topic, and find the solution.",
+            "mode": "self-check",
+            "answerKey": "Write a problem on any topic of your choice.",
+            "hint": "Pick something you know well, like fruit in a basket or animals on a farm. Give a number for each kind, choose one at random, and ask for one kind.",
+            "solution": [
+              "A probability story problem tells a short story, gives the numbers, and asks how likely one thing is.",
+              "Pick a topic and choose numbers. For example: a basket has 5 mangoes and 15 oranges.",
+              "Write the question: if Aminata takes one fruit at random, what is the probability that it is a mango?",
+              "To solve it, count all the fruit: $5+15=20$. There are 5 mangoes, so the probability is $\\frac{5}{20}$.",
+              "Both 5 and 20 can be divided by 5: $5\\div5=1$ and $20\\div5=4$. So this example gives $\\frac{1}{4}$.",
+              "Write a problem on any topic of your choice, and solve it the same way: the count you want over the total."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-150 Practice 3: the question asks for maths, science and geography books, but the handbook's example answer uses French books; it should be geography books (the maths, 8 of 12 = 2/3, is right). Corrected in the corrections file and in the solution steps."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-150",
+    "title": "Writing Probability Story Problems",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupil will be able to write story problems involving the probability of an event happening."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write question, in the Opening Introduction to the New Material and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board: There are 3 red balls, 5 yellow balls and 7 green balls in a bag. Find the probability that a randomly selected ball will be yellow.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their answers and discuss. (Answer: $\\frac{5}{15}=\\frac{1}{3}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it likely that a yellow ball will be selected? Why or why not? (Answer: No, it is unlikely because the fraction is less than half.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will practise writing our own story problems involving the probability of an event happening.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2339",
+          "b2340",
+          "b2341",
+          "b2342",
+          "b2343",
+          "b2344"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We can talk about the probability of many different types of events happening in our lives. Some are impossible, and others are certain. There are also likely and unlikely events. We now know how to do calculations on different types of events.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: A woman has 5 clean shirts. 2 are blue and 3 are red.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read each question below to pupils. Ask them to give their answer based on the information on the board. Allow them to discuss each:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If she selects one shirt at random, what is the probability that it is blue? (Answer: $\\frac{2}{5}$)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If she selects one shirt at random, what is the probability that it is either blue or red? (Answer: Certain, 1)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If she selects one at random, what is the probability that it is yellow?",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: impossible, zero)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today you will write your own probability problems.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What information is included in a good probability problem?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers and discuss them as a class. For example:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "It has enough detail to find the probability of a certain event (colour, type, characteristics of items)",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "We can find the total number of items for the denominator of the probability fraction",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "We can identify if a statement is impossible or certain",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "It gives all of the information needed to answer each question asked.",
+            "label": "•",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2345",
+          "b2346",
+          "b2347",
+          "b2348",
+          "b2349",
+          "b2350",
+          "b2351",
+          "b2352",
+          "b2353",
+          "b2354",
+          "b2355",
+          "b2356",
+          "b2357",
+          "b2358",
+          "b2359"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask each pair or group to write one probability problem. It can have one or more questions. It can be about any situation they can think of.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to check for understanding and clear any misconceptions. Make sure they are writing clear and correct probability problems.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1 group to stand and read their problem. Ask the other groups in the class to find the answer to the problem.  Allow them to discuss.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another group to read their problem for the class to solve if time permits.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2360",
+          "b2361",
+          "b2362",
+          "b2363",
+          "b2364",
+          "b2365"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually to write a probability story problem. After they write the problem, they will exchange exercise books with a partner and solve the problem written by their partner.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear any misconceptions. Make sure they are writing clear and correct probability problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After the pupils solve the problem written by their partner, they should discuss their questions together with their partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1 pupil to share his or her problem and answer with the class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to share a problem if time permits.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2366",
+          "b2367",
+          "b2368",
+          "b2369",
+          "b2370",
+          "b2371"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are some times in our lives when understanding probability could be useful?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their own ideas. (Example answers: When discussing weather/ the possibility of rain, when discussing the chances of a sports team winning or losing, community leaders can use probability of different events happening to plan and invest in resources)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t3/image19.png]"
+          }
+        ],
+        "source": [
+          "b2372",
+          "b2373",
+          "b2374",
+          "b2375"
+        ]
+      }
+    ]
+  }
+}

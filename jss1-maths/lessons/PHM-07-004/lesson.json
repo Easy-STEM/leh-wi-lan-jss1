@@ -1,0 +1,662 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-004",
+  "code": "PHM-07-004",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 4,
+  "title": "Common Factors",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-004.png",
+    "alt": "Factors of 9 (1, 3, 9) above factors of 12 (1, 2, 3, 4, 6, 12), with the common factors 1 and 3 joined and shaded gold."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify common factors of given numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a common factor is",
+        "source": [
+          "b141"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If two numbers have a factor that is the same, that factor is a common factor of the numbers."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider the factors of 9 and 12:"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Common factors of 9 and 12",
+        "source": [
+          "b142",
+          "b143",
+          "b144"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "lines": [
+              "9: 1, 3, 9",
+              "12: 1, 2, 3, 4, 6, 12"
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "The numbers 1 and 3 are in both lists. Therefore, 1 and 3 are common factors of 9 and 12."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "1 is always common",
+        "source": [
+          "b145"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "All numbers have a common factor of 1."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1a and 1b",
+        "source": [
+          "b147",
+          "b148",
+          "b149",
+          "b150",
+          "b151",
+          "b152",
+          "b153",
+          "b154",
+          "b155",
+          "b156",
+          "b157",
+          "b158",
+          "b159"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the common factors of the following sets of numbers: a. 6 and 15, b. 24 and 32, c. 12 and 60, d. 20 and 100"
+          },
+          {
+            "kind": "text",
+            "text": "Solutions. List the factors of each number, and identify the ones in common. You may circle the common factors as you identify them."
+          },
+          {
+            "kind": "reveal",
+            "intro": "a. 6 and 15",
+            "lines": [
+              "Factors of 6: ①, 2, ③, 6",
+              "Factors of 15: ①, ③, 5, 15",
+              "Common factors of 6 and 15: 1, 3"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "b. 24 and 32",
+            "lines": [
+              "Factors of 24: ①, ②, 3, ④, 6, ⑧, 12, 24",
+              "Factors of 32: ①, ②, ④, ⑧, 16, 32",
+              "Common factors of 24 and 32: 1, 2, 4, 8"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1c and 1d",
+        "source": [
+          "b160",
+          "b161",
+          "b162",
+          "b163",
+          "b164"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "c. 12 and 60",
+            "lines": [
+              "Factors of 12: ①, ②, ③, ④, ⑥, ⑫",
+              "Factors of 60: ①, ②, ③, ④, 5, ⑥, 10, ⑫, 15, 20, 30, 60",
+              "Common factors of 12 and 60: 1, 2, 3, 4, 6, 12"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "d. 20 and 100",
+            "lines": [
+              "Factors of 20: ①, ②, ④, ⑤, ⑩, ⑳",
+              "Factors of 100: ①, ②, ④, ⑤, ⑩, ⑳, 25, 50, 100",
+              "Common factors of 20 and 100: 1, 2, 4, 5, 10, 20"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b165",
+          "b166",
+          "b167",
+          "b168",
+          "b169",
+          "b170",
+          "b171"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "List the factors of the following 3 numbers: 6, 12, and 15. Identify all of the factors common to all 3 numbers."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. First, list the factors of each number:",
+            "lines": [
+              "6: 1, 2, 3, 6",
+              "12: 1, 2, 3, 4, 6, 12",
+              "15: 1, 3, 5, 15",
+              "1 and 3 are common factors of all 3 numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b173",
+          "b174",
+          "b175",
+          "b176",
+          "b177"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the common factors of the following sets of numbers. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the common factors of 6 and 20.",
+            "mode": "self-check",
+            "answerKey": "1, 2",
+            "hint": "Write the factors of each number in its own list. Then circle the numbers that are in both lists.",
+            "solution": [
+              "A common factor is a number that is a factor of both numbers. It divides each of them exactly.",
+              "Factors of 6: $1\\times6$ and $2\\times3$. So 1, 2, 3, 6.",
+              "Factors of 20: $1\\times20$, $2\\times10$, $4\\times5$. So 1, 2, 4, 5, 10, 20.",
+              "Look for numbers in both lists. 3 and 6 are not factors of 20.",
+              "So the common factors of 6 and 20 are 1, 2."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the common factors of 8 and 28.",
+            "mode": "self-check",
+            "answerKey": "1, 2, 4",
+            "hint": "List the factors of the smaller number first. Then test each one: does it divide the bigger number exactly?",
+            "solution": [
+              "A common factor is a number that is a factor of both numbers. It divides each of them exactly.",
+              "Factors of 8: $1\\times8$ and $2\\times4$. So 1, 2, 4, 8.",
+              "Factors of 28: $1\\times28$, $2\\times14$, $4\\times7$. So 1, 2, 4, 7, 14, 28.",
+              "Look for numbers in both lists. 8 is not a factor of 28, because 28 is not in the 8 times table.",
+              "So the common factors of 8 and 28 are 1, 2, 4."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Find the common factors of 12 and 48.",
+            "mode": "self-check",
+            "answerKey": "1, 2, 3, 4, 6, 12",
+            "hint": "Notice that $48=12\\times4$. Ask yourself: does every factor of 12 also divide 48? List the factors of 12 and test them.",
+            "solution": [
+              "A common factor is a number that is a factor of both numbers. It divides each of them exactly.",
+              "Factors of 12: $1\\times12$, $2\\times6$, $3\\times4$. So 1, 2, 3, 4, 6, 12.",
+              "Factors of 48: $1\\times48$, $2\\times24$, $3\\times16$, $4\\times12$, $6\\times8$. So 1, 2, 3, 4, 6, 8, 12, 16, 24, 48.",
+              "Every factor of 12 is also in the list for 48, because 12 itself divides 48.",
+              "So the common factors of 12 and 48 are 1, 2, 3, 4, 6, 12."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Find the common factors of 15 and 50.",
+            "mode": "self-check",
+            "answerKey": "1, 5",
+            "hint": "List the factors of each number. A number ending in 0 or 5 can be divided by 5.",
+            "solution": [
+              "A common factor is a number that is a factor of both numbers. It divides each of them exactly.",
+              "Factors of 15: $1\\times15$ and $3\\times5$. So 1, 3, 5, 15.",
+              "Factors of 50: $1\\times50$, $2\\times25$, $5\\times10$. So 1, 2, 5, 10, 25, 50.",
+              "Look for numbers in both lists. 3 and 15 are not factors of 50.",
+              "So the common factors of 15 and 50 are 1, 5."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b178"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Identify all common factors of the 3 numbers: 12, 18, and 32.",
+            "mode": "self-check",
+            "answerKey": "1, 2",
+            "hint": "List the factors of all three numbers. A common factor must be in all three lists, not just two of them.",
+            "solution": [
+              "A common factor of three numbers divides all three of them exactly.",
+              "Factors of 12: $1\\times12$, $2\\times6$, $3\\times4$. So 1, 2, 3, 4, 6, 12.",
+              "Factors of 18: $1\\times18$, $2\\times9$, $3\\times6$. So 1, 2, 3, 6, 9, 18.",
+              "Factors of 32: $1\\times32$, $2\\times16$, $4\\times8$. So 1, 2, 4, 8, 16, 32.",
+              "3 and 6 are not factors of 32. 4 is not a factor of 18. Only two numbers are in all three lists.",
+              "So the common factors of 12, 18 and 32 are 1, 2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b179",
+          "b180",
+          "b181",
+          "b182"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Consider the numbers 24 and 36. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "List the factors of each number, 24 and 36.",
+            "mode": "self-check",
+            "answerKey": "24: 1, 2, 3, 4, 6, 8, 12, 24; 36: 1, 2, 3, 4, 6, 9, 12, 18, 36",
+            "hint": "Find the factors in pairs, starting with 1 times the number. Stop when the pairs meet. A square number has one factor that pairs with itself.",
+            "solution": [
+              "A factor divides a number exactly, with no remainder. Factors come in pairs that multiply to give the number.",
+              "24: $1\\times24$, $2\\times12$, $3\\times8$, $4\\times6$. 5 does not divide 24, and after 5 comes 6, which is already listed.",
+              "So the factors of 24 are 1, 2, 3, 4, 6, 8, 12, 24.",
+              "36: $1\\times36$, $2\\times18$, $3\\times12$, $4\\times9$, $6\\times6$. 5 does not divide 36.",
+              "So the factors of 36 are 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+              "Answer: 24: 1, 2, 3, 4, 6, 8, 12, 24; 36: 1, 2, 3, 4, 6, 9, 12, 18, 36."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Identify the common factors of 24 and 36.",
+            "mode": "self-check",
+            "answerKey": "1, 2, 3, 4, 6, 12",
+            "hint": "Use your two lists of factors. Go through the shorter list and tick each number that is also in the other list.",
+            "solution": [
+              "A common factor is a number that is a factor of both numbers.",
+              "Factors of 24: 1, 2, 3, 4, 6, 8, 12, 24. Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36.",
+              "8 and 24 are not factors of 36. 9, 18 and 36 are not factors of 24.",
+              "So the common factors of 24 and 36 are 1, 2, 3, 4, 6, 12."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Which common factor of 24 and 36 is the greatest number?",
+            "mode": "choice",
+            "answerKey": "12",
+            "choices": [
+              {
+                "text": "12",
+                "correct": true,
+                "feedback": "Yes. The common factors are 1, 2, 3, 4, 6, 12, and 12 is the greatest."
+              },
+              {
+                "text": "36",
+                "correct": false,
+                "feedback": "Good try. 36 is a factor of 36, but it is not a factor of 24. Look only at the common factors."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. 6 is a common factor, but there is a greater one. Look at the whole list of common factors again."
+              }
+            ],
+            "hint": "Look at the list of common factors and pick the biggest one. It cannot be bigger than the smaller of the two numbers.",
+            "solution": [
+              "The greatest common factor is the biggest number that divides both numbers exactly.",
+              "The common factors of 24 and 36 are 1, 2, 3, 4, 6, 12.",
+              "The biggest of these is 12. Check: $12\\times2=24$ and $12\\times3=36$.",
+              "36 is wrong because it does not divide 24. 6 is a common factor, but 12 is greater.",
+              "So the greatest common factor is 12."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-004",
+    "title": "Common Factors",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify common factors of given numbers."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a factor? (Answer: a number that can go into another number without a remainder)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the factors of 6, 10 and 18?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write pupils’ responses on the board. (Answer: 6:  1, 2, 3, 6   10: 1, 2, 5, 10    18: 1, 2, 3, 6, 9, 18)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to identify common factors of given numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b191",
+          "b192",
+          "b193",
+          "b194",
+          "b195"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: 4 and 6.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone tell us the factors of 4? (Answer: 4: 1, 2, 4)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the factors of 4 as the pupil lists the numbers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone tell us the factors of 6? (Answer: 6: 1, 2, 3, 6)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the factors of 6 as the pupil lists the numbers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What numbers are the same for 4 and 6? Circle the numbers that are common.                 (Answer: 4: ①, ②, 4;  6: ①, ②, 3, 6)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The numbers that are factors of both 4 and 6 are common. Therefore, they are called common factors.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b196",
+          "b197",
+          "b198",
+          "b199",
+          "b200",
+          "b201",
+          "b202",
+          "b203"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 8 and 12 on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone tell us the factors of 8? (Answer: 1, 2, 4, 8)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the factors of 8 as the pupil lists the numbers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone tell us the factors of 12? (Answer: 1, 2, 3, 4, 6, 12)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the factors of 12 as the pupil lists the numbers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What numbers are the same for 8 and 12? Circle the numbers that are common.         (Answer: 8: ①, ②, ④,  8     12: ①, ②, 3, ④, 6, 12)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain what a ‘common factor’ is in their own words. (Example answers: factors that two numbers have in common, a number that divides two different numbers, the same number in two lists of factors.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s do another problem.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 9 and 15 on the board.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to list the factors for each number. Allow them 2 minutes to complete the problem in their exercise books. (Answer: 9: 1, 3, 9       15: 1, 3, 5, 15)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for pupils to volunteer to list the factors for each number as you write the numbers on the board.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the common factors of 9 and 15?",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: 9: ①, ③and 9    15: ①, ③, 5 and 15    Common factors: 1 and 3)"
+          }
+        ],
+        "source": [
+          "b204",
+          "b205",
+          "b206",
+          "b207",
+          "b208",
+          "b209",
+          "b210",
+          "b211",
+          "b212",
+          "b213",
+          "b214",
+          "b215",
+          "b216",
+          "b217"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 4 pairs of numbers on the board: (a) 6 and 12     (b) 5 and 10  (c) 8 and 20   (d) 9 and 15",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Find the common factors for the pairs of numbers. Write down the factors of the numbers for each pair and circle the common factors in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their work and help pupils as needed.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils 5 minutes to complete the 4 problems.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange their exercise books with the pupil next to them and compare answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "do",
+            "text": "(a) 6: ①, ②, ③, ⑥ and 12: ①, ②, ③, 4, ⑥, 12"
+          },
+          {
+            "kind": "do",
+            "text": "(b.) 5: ①, ⑤ and 10: ①, 2, ⑤, 10"
+          },
+          {
+            "kind": "do",
+            "text": "(c) 8: ①, ②, ④, 8 and 20: ①, ②, ④, 5, 10, 20"
+          },
+          {
+            "kind": "do",
+            "text": "(d) 9= ①, ③, 9 and 15: ①, ③, 5, 15"
+          }
+        ],
+        "source": [
+          "b218",
+          "b219",
+          "b220",
+          "b221",
+          "b222",
+          "b223",
+          "b224",
+          "b225",
+          "b226",
+          "b227",
+          "b228"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What did you learn from the lesson today? (Example answer: to identify common factors of given numbers)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Explain the word ‘common’ in relation to numbers. (Example answer: Common means things or numbers found everywhere.)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b229",
+          "b230",
+          "b231"
+        ]
+      }
+    ]
+  }
+}

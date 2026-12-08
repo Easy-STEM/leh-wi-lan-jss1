@@ -1,0 +1,421 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-013",
+  "code": "PHL-07-013",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 13,
+  "title": "Writing Compositions: Paragraphs",
+  "theme": "Writing",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-013.png",
+    "alt": "The topic Football linked to the related ideas team sport, exercise and school, with an arrow to a page holding one paragraph."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Explain what a paragraph is.",
+      "2. Compose paragraphs on different topics."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a paragraph is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **paragraph** is a group of sentences with a theme or topic."
+          },
+          {
+            "kind": "text",
+            "text": "A paragraph usually has three to five sentences. The sentences all relate to one topic."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Topic and related ideas",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "One way of organising a paragraph is to think of a topic and list all the things you can think of that relate to it."
+          },
+          {
+            "kind": "text",
+            "text": "Example:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Topic:",
+                "Football"
+              ],
+              [
+                "Related ideas:",
+                "team sport"
+              ],
+              [
+                "",
+                "exercise"
+              ],
+              [
+                "",
+                "play at school"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "From ideas to a paragraph",
+        "source": [
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Next, you create a paragraph of three to five sentences using your topic and related ideas. For example:"
+          },
+          {
+            "kind": "text",
+            "text": "Football is my favourite thing to do. It is a team sport. I run a lot when I play football so it is good exercise. I play it at school with my friends."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Pick a topic and write down 3-4 related ideas. Follow the example from the overview above."
+          },
+          {
+            "kind": "text",
+            "text": "Example topics include: the beach, a favourite game, a food you like, your favourite class in school."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1",
+            "prompt": "Pick a topic and write down 3-4 related ideas. Follow the example from the overview above.",
+            "mode": "self-check",
+            "answerKey": "Topic: | Chocolate\nRelated ideas: | special treat\n | creamy and sweet\n | I save money to buy it",
+            "hint": "Choose a topic you know a lot about. Then ask: what is it like, why do I like it, and when or where do I do it?",
+            "solution": [
+              "The task asks for one topic and 3-4 ideas that relate to it.",
+              "Look at the overview: the topic ‘Football’ has the related ideas ‘team sport’, ‘exercise’ and ‘play at school’.",
+              "Pick your topic, for example one from the list: the beach, a favourite game, a food you like, your favourite class in school.",
+              "Write ‘Topic:’ and your topic. Under ‘Related ideas:’ write 3-4 short things you can think of about it.",
+              "Your outline will be different. The handbook’s example: Topic: Chocolate. Related ideas: special treat; creamy and sweet; I save money to buy it."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Using your ideas from ‘Activity 1’, write a three to five sentence paragraph about your topic. Look at the example in the overview if you need help."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Using your ideas from ‘Activity 1’, write a three to five sentence paragraph about your topic. Look at the example in the overview if you need help.",
+            "mode": "self-check",
+            "answerKey": "I love chocolate. It is a special treat I have sometimes. I think it tastes creamy and sweet. I save my money to buy it from the store.",
+            "hint": "Start with one sentence that names your topic. Then turn each related idea from Activity 1 into its own sentence.",
+            "solution": [
+              "A paragraph is a group of sentences with one topic. It usually has three to five sentences.",
+              "First sentence: say what your topic is, like ‘Football is my favourite thing to do.’",
+              "Next: write one sentence for each related idea from Activity 1, so that every sentence relates to your topic.",
+              "Check that you have three to five sentences, each starting with a capital letter and ending with a full stop.",
+              "Your paragraph will be different. The handbook’s example: I love chocolate. It is a special treat I have sometimes. I think it tastes creamy and sweet. I save my money to buy it from the store."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-013 overview example: ‘It is team sport’ is missing ‘a’; it should be ‘It is a team sport’. Corrected."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-013",
+    "title": "Writing Compositions: Paragraphs",
+    "theme": "Writing",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Explain what a paragraph is.",
+      "2. Compose paragraphs on different topics."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What do you like about this school? Invite pupils to share what they really like about the school.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to write a composition. We will write a composition about ‘My School’.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b538",
+          "b539",
+          "b540"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a circle in the middle of the board. Write ‘My School’ in the middle of the circle. Tell pupils that this is a helpful way to organise their ideas when they write about something.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to write about your school.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to suggest topics about their school. When pupils give you an idea, write it on the board as below. For each idea pupils give you, draw a new line from the circle and write the word at the end of the line. (Example answers: school buildings, subjects, uniform, friends, timetable, teachers)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to write a composition about your school. We will write 1 paragraph for each topic.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is a paragraph? (Answer: a section of writing with 1 theme or topic)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we have 3 topics, how many paragraphs will we write? (Answer: 3)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can you make a sentence for the topic school buildings? Give pupils a chance to make their own sentence.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to read their sentence. If no pupils volunteer, write this sentence on the board: There are many school buildings in my school.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s make another sentence about school buildings. Ask pupils to volunteer their ideas. (Example answer: There are classrooms, the head teacher’s office, the teachers’ room and the school laboratory.) Write a sentence on the board.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you make 1 more sentence about school buildings? Ask pupils to volunteer their ideas. (Example answer: The buildings in my school are old, but I like them.) Write a sentence on the board.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look, now we have 3 sentences about school buildings. Read the 3 sentences on the board aloud.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have written a paragraph about school buildings. Now, let’s write another paragraph about another topic for our composition.",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b541",
+          "b542",
+          "b543",
+          "b544",
+          "b545",
+          "b546",
+          "b547",
+          "b548",
+          "b549",
+          "b550",
+          "b551",
+          "b552",
+          "b553"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs with someone next to them.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to write a paragraph. Tell pupils to look at the topic ‘subjects’ from the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write 3 sentences about the topic ‘subjects’ in their school. Move around the classroom and make sure they understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, invite different pairs of pupils to read their paragraph about ‘subjects’.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many paragraphs do we have now? (Answer: 2) What topics are the paragraphs about? (Answer: school buildings and subjects)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good, now let’s write a final paragraph for our composition.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b554",
+          "b555",
+          "b556",
+          "b557",
+          "b558",
+          "b559",
+          "b560"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to choose a different topic from the board and write 3 sentences about that topic. Move around the classroom and make sure they understand and are doing the task.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs. Tell pupils to share their topic and read their paragraphs to each other.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom and listen to pupils share and compare their work.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b561",
+          "b562",
+          "b563",
+          "b564"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are the parts of a composition called? (Answer: paragraphs)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: How many paragraphs does your composition have? (Answer: 3)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If we write about another topic, how many paragraphs will there be? (Answer: 4)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done! Now you understand what a paragraph is. You can write your own paragraph.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils if they want to practise more they can add another paragraph to their composition ‘My School’ at home.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b565",
+          "b566",
+          "b567",
+          "b568",
+          "b569",
+          "b570"
+        ]
+      }
+    ]
+  }
+}

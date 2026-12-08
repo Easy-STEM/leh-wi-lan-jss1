@@ -1,0 +1,737 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-067",
+  "code": "PHM-07-067",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 67,
+  "title": "Simple Interest",
+  "theme": "Everyday Arithmetic",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-067.png",
+    "alt": "Le 400,000 at 5% earning Le 20,000 in each of 3 years, giving simple interest of Le 60,000."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve problems involving simple interest."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What interest is",
+        "source": [
+          "b970"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Interest is extra money that is charged or paid."
+          },
+          {
+            "kind": "text",
+            "text": "For example, banks sometimes add interest to the amount of money in a savings account. They also add interest to the amount of money a person owes for a loan."
+          },
+          {
+            "kind": "text",
+            "text": "Interest is paid regularly at a certain rate, given as a percentage."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The simple interest formula",
+        "source": [
+          "b971",
+          "b972"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The equation to calculate simple interest is $I=PRT$, where $P$ is the principal, $R$ is the rate, and $T$ is time in years."
+          },
+          {
+            "kind": "text",
+            "text": "Principal is the original amount of money borrowed, lent, or invested at the given rate."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Time in years",
+        "source": [
+          "b973"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In simple interest problems, time should be in years."
+          },
+          {
+            "kind": "tip",
+            "text": "We often see ‘per annum’ in interest problems, which means yearly or annually."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The rate as a fraction",
+        "source": [
+          "b974"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The rate $R$ is a percentage. It should be converted to a fraction before substituting it in the formula."
+          },
+          {
+            "kind": "text",
+            "text": "So, if the rate is 5%, you should convert it to a fraction ($\\frac{5}{100}$) before substituting it into the formula."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b976",
+          "b977",
+          "b978",
+          "b979",
+          "b980"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the simple interest on Le 400,000.00 for 3 years at an interest rate of 5% per annum."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Substitute the given numbers into the formula $I=PRT$ and find the simple interest, $I$.",
+              "$I$ $=$ $PRT$",
+              "$I$ $=$ $400,000×\\frac{5}{100}×3$",
+              "$I$ $=$ $4000×5×3$",
+              "$I$ $=$ Le $60,000.00$",
+              "The simple interest is Le 60,000.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b981",
+          "b982",
+          "b983",
+          "b984",
+          "b985"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the amount of interest on Le 350,000.00 invested in a bank for a period of 4 years at a rate of 12%."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Substitute the given numbers into the formula $I=PRT$ and find the simple interest, $I$.",
+              "$I$ $=$ $PRT$",
+              "$I$ $=$ $350,000×\\frac{12}{100}×4$",
+              "$I$ $=$ $3500×12×4$",
+              "$I$ $=$ Le $168,000.00$",
+              "The simple interest is Le 168,000.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b986",
+          "b987",
+          "b988",
+          "b989",
+          "b990"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "What is the interest paid on Le 45,000.00 borrowed for 3 years at a rate of 10% per annum?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Substitute the given numbers into the formula $I=PRT$ and find the simple interest, $I$.",
+              "$I$ $=$ $PRT$",
+              "$I$ $=$ $45,000×\\frac{10}{100}×3$",
+              "$I$ $=$ $450×10×3$",
+              "$I$ $=$ Le $13,500.00$",
+              "The simple interest is Le 13,500.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b992"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find the interest on Le 500,000.00 for 9 years at 6% interest per annum.",
+            "mode": "choice",
+            "answerKey": "Le 270,000.00",
+            "choices": [
+              {
+                "text": "Le 270,000.00",
+                "correct": true,
+                "feedback": "Yes. Substitute into $I=PRT$: $P$ is Le 500,000.00, $R$ is $\\frac{6}{100}$ and $T$ is 9 years."
+              },
+              {
+                "text": "Le 30,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the interest for 1 year. Remember to multiply by the time, $T$, which is 9 years."
+              },
+              {
+                "text": "Le 770,000.00",
+                "correct": false,
+                "feedback": "Good try. You added the principal. The question asks only for the interest, $I=PRT$."
+              }
+            ],
+            "hint": "Use $I=PRT$ and write the rate as a fraction over 100. Find the interest for 1 year first, then multiply by the number of years.",
+            "solution": [
+              "Simple interest is the extra money paid for using money for some time. The rule is $I=PRT$.",
+              "$P$ is the principal, the money borrowed or saved: Le 500,000.00. $R$ is the rate: 6% means $\\frac{6}{100}$. $T$ is the time: 9 years.",
+              "Substitute the values: $I=500000\\times\\frac{6}{100}\\times9$.",
+              "Divide by 100 first: $500000\\div100=5000$.",
+              "Multiply by the rate: $5000\\times6=30000$. This is the interest for 1 year.",
+              "Multiply by the number of years: $30000\\times9=270000$.",
+              "The interest is Le 270,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b993"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the simple interest on Le 700,000.00 for 5 years at 4% per annum.",
+            "mode": "choice",
+            "answerKey": "Le 140,000.00",
+            "choices": [
+              {
+                "text": "Le 140,000.00",
+                "correct": true,
+                "feedback": "Yes. Substitute into $I=PRT$: $P$ is Le 700,000.00, $R$ is $\\frac{4}{100}$ and $T$ is 5 years."
+              },
+              {
+                "text": "Le 28,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the interest for 1 year. Remember to multiply by the time, $T$, which is 5 years."
+              },
+              {
+                "text": "Le 840,000.00",
+                "correct": false,
+                "feedback": "Good try. You added the principal. The question asks only for the simple interest, $I=PRT$."
+              }
+            ],
+            "hint": "Use $I=PRT$ and write the rate as a fraction over 100. Divide the principal by 100 first to make the numbers smaller.",
+            "solution": [
+              "Simple interest is the extra money paid for using money for some time. The rule is $I=PRT$.",
+              "$P$ is the principal, the money borrowed or saved: Le 700,000.00. $R$ is the rate: 4% means $\\frac{4}{100}$. $T$ is the time: 5 years.",
+              "Substitute the values: $I=700000\\times\\frac{4}{100}\\times5$.",
+              "Divide by 100 first: $700000\\div100=7000$.",
+              "Multiply by the rate: $7000\\times4=28000$. This is the interest for 1 year.",
+              "Multiply by the number of years: $28000\\times5=140000$.",
+              "The interest is Le 140,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b994"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the simple interest on Le 120,000.00 at 2% for 5 years.",
+            "mode": "choice",
+            "answerKey": "Le 12,000.00",
+            "choices": [
+              {
+                "text": "Le 12,000.00",
+                "correct": true,
+                "feedback": "Yes. Substitute into $I=PRT$: $P$ is Le 120,000.00, $R$ is $\\frac{2}{100}$ and $T$ is 5 years."
+              },
+              {
+                "text": "Le 2,400.00",
+                "correct": false,
+                "feedback": "Good try. That is the interest for 1 year. Remember to multiply by the time, $T$, which is 5 years."
+              },
+              {
+                "text": "Le 132,000.00",
+                "correct": false,
+                "feedback": "Good try. You added the principal. The question asks only for the simple interest, $I=PRT$."
+              }
+            ],
+            "hint": "Use $I=PRT$. Find 1% of the principal by dividing by 100, then multiply by the rate and by the number of years.",
+            "solution": [
+              "Simple interest is the extra money paid for using money for some time. The rule is $I=PRT$.",
+              "$P$ is the principal, the money borrowed or saved: Le 120,000.00. $R$ is the rate: 2% means $\\frac{2}{100}$. $T$ is the time: 5 years.",
+              "Substitute the values: $I=120000\\times\\frac{2}{100}\\times5$.",
+              "Divide by 100 first: $120000\\div100=1200$.",
+              "Multiply by the rate: $1200\\times2=2400$. This is the interest for 1 year.",
+              "Multiply by the number of years: $2400\\times5=12000$.",
+              "The interest is Le 12,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b995"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "What is the interest paid on Le 50,000.00 borrowed for 2 years at a rate of 2% per annum?",
+            "mode": "choice",
+            "answerKey": "Le 2,000.00",
+            "choices": [
+              {
+                "text": "Le 2,000.00",
+                "correct": true,
+                "feedback": "Yes. Substitute into $I=PRT$: $P$ is Le 50,000.00, $R$ is $\\frac{2}{100}$ and $T$ is 2 years."
+              },
+              {
+                "text": "Le 1,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the interest for 1 year. Remember to multiply by the time, $T$, which is 2 years."
+              },
+              {
+                "text": "Le 52,000.00",
+                "correct": false,
+                "feedback": "Good try. You added the principal. The question asks only for the interest, $I=PRT$."
+              }
+            ],
+            "hint": "Use $I=PRT$ with the rate written over 100. Remember the time is 2 years, so the interest for 1 year must be doubled.",
+            "solution": [
+              "Simple interest is the extra money paid for using money for some time. The rule is $I=PRT$.",
+              "$P$ is the principal, the money borrowed or saved: Le 50,000.00. $R$ is the rate: 2% means $\\frac{2}{100}$. $T$ is the time: 2 years.",
+              "Substitute the values: $I=50000\\times\\frac{2}{100}\\times2$.",
+              "Divide by 100 first: $50000\\div100=500$.",
+              "Multiply by the rate: $500\\times2=1000$. This is the interest for 1 year.",
+              "Multiply by the number of years: $1000\\times2=2000$.",
+              "The interest is Le 2,000.00."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-067",
+    "title": "Simple Interest",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to solve problems involving simple interest."
+    ],
+    "teachingAids": "Problems",
+    "preparation": "Write the problems, in the Opening,\nIntroduction to the New Material, Guided Practice and Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these 2 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express 5% as a fraction in its lowest term.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is 2% of 500?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come and write the answers on the board. Ask all other pupils to complete the task in their exercise books. (Answers: (a) $5\\%=\\frac{5}{100}=\\frac{1}{20} (b) \\frac{2}{100}×500=\\frac{1000}{100}=10)$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today our lesson topic is to solve problems involving simple interest.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1100",
+          "b1101",
+          "b1102",
+          "b1103",
+          "b1104",
+          "b1105"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abu deposited $Le200$ in an account at his bank. The interest rate is 6% per annum. How much interest will he earn in 3 years?"
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a simple interest problem. Interest is extra money that is charged or paid. For example, banks sometimes add interest to the amount of money in a savings account. They also add interest to the amount of money a person owes for a loan. Interest is paid regularly at a certain rate, given as a percentage.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Principal is the amount of money borrowed, lent, or invested.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We consider time in simple interest problems, and it should be in years. We often see ‘per annum’ in interest problems, which means yearly or annually.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find simple interest, we multiply the principal, rate, and time.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $I=P×R×T=PRT$, where $P$ =principal, $R$ =rate, and $T$ =time in years.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil front the front row to identify the principal in the story problem. (Answer: Le200)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil from the left to identify the rate. (Answer: 6%)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil at the back to identify the time. (Answer: 3 years)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To use this formula, we must rewrite the interest as a fraction.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the middle row to express 6% as a fraction.  ($6\\%=\\frac{6}{100}$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Substitute the values into the formula on the board:  $I=200×\\frac{6}{100}×3$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the multiplication problem:$I=\\frac{200×6×3}{100}=\\frac{3600}{100}=Le 36$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Abu will earn $Le 36$ interest in 3 years. Interest is money that his bank gives him simply for keeping his money in an account there.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board:",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Susan borrows Le900 to fix her car. The bank charges 7% interest for two years. Find the interest she will pay the bank."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the principal, rate and time. (Answer: $P=Le 900, R=7\\%, T=2$)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 7% as a fraction? (Answer: $\\frac{7}{100}$)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different pupil to explain each step while you solve the problem on the board:",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$I=P×R×T$      ← state the formula"
+          },
+          {
+            "kind": "do",
+            "text": "$I=900×\\frac{7}{100}×2$                ←  substitute the values"
+          },
+          {
+            "kind": "do",
+            "text": "$I=\\frac{900×7×2}{100}$                   ← simplify the values"
+          },
+          {
+            "kind": "do",
+            "text": "$I=Le126$                   ← solve"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Susan had to pay Le 126 in interest to borrow money from the bank.",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1106",
+          "b1107",
+          "b1108",
+          "b1109",
+          "b1110",
+          "b1111",
+          "b1112",
+          "b1113",
+          "b1114",
+          "b1115",
+          "b1116",
+          "b1117",
+          "b1118",
+          "b1119",
+          "b1120",
+          "b1121",
+          "b1122",
+          "b1123",
+          "b1124",
+          "b1125",
+          "b1126",
+          "b1127",
+          "b1128",
+          "b1129",
+          "b1130",
+          "b1131"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mohamed lends Abass Le2000 at an interest rate of 5% per year. Find how much interest Abass pays after   a. 2 years  b. 5 years"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and see how the pupils are solving the problems. Clear any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to write the correct answer on the board for (a). (Answer:$I=2000×\\frac{5}{100}×2=Le200)$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pair to write the correct answer on the board for (b). (Answer:$I=2000×\\frac{5}{100}×5=Le500$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If Abass pays back the loan in 2 years, he will pay Le200 in interest. If he pays back the loan in 5 years, he will pay Le500 in interest.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1132",
+          "b1133",
+          "b1134",
+          "b1135",
+          "b1136",
+          "b1137",
+          "b1138",
+          "b1139"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the two problems on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the interest paid on Le2500 borrowed for 3 years at a rate of 5% per annum?",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mary invested Le22,500 for 4 years at a rate of 7% per annum. What interest did she earn?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what ‘invest’ means, and allow them to briefly share their ideas.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Investment is something purchased with the idea that it will gain value or provide income in the future. For example, buying a farm is an investment because you can make farm income in the future.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and see how pupils are solving the problems. Clear any misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to write the correct answers on the board. (Answers: $(a) I=2500×\\frac{5}{100}×3=Le 375.$  ($b) I=22,500×\\frac{7}{100}×4=Le6,300$).",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1140",
+          "b1141",
+          "b1142",
+          "b1143",
+          "b1144",
+          "b1145",
+          "b1146",
+          "b1147",
+          "b1148"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are some careers in which people might use simple interest?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out their answers before leaving the class. (Example answers: bankers, sales representatives, retail managers, sales people)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1149",
+          "b1150",
+          "b1151",
+          "b1152"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,740 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-020",
+  "code": "PHM-07-020",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 20,
+  "title": "Multiplication of Fractions",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-020.png",
+    "alt": "A grid of 12 squares with 3 columns (3/4) and 1 row (1/3) overlapping in 3 green squares shows 1/3 x 3/4 = 3/12 = 1/4."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to multiply two or more fractions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Multiplying 2 fractions",
+        "source": [
+          "b782"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To multiply 2 fractions, multiply the numerators and multiply the denominators."
+          },
+          {
+            "kind": "tip",
+            "text": "Simplify the answer if possible."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiplying more than 2",
+        "source": [
+          "b783"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can also multiply more than 2 fractions."
+          },
+          {
+            "kind": "text",
+            "text": "When multiplying more than 2 fractions, multiply all of the numerators together, and all of the denominators together."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Cancelling to save time",
+        "source": [
+          "b784"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To save time, you may cancel numbers in multiplication problems. Cancelling is done when the numerator and denominator can be divided evenly by the same number."
+          },
+          {
+            "kind": "tip",
+            "text": "We cancel top-to-bottom or diagonally but never across (top with top, or bottom with bottom)."
+          },
+          {
+            "kind": "text",
+            "text": "For example, consider the problem: $\\frac{1}{3} ×\\frac{3}{4}$. The 3s can be cancelled because they are diagonal. This is shown in Solved Example 1."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b786",
+          "b787",
+          "b788",
+          "b789",
+          "b790",
+          "b791",
+          "b792",
+          "b793"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply: $\\frac{1}{3} ×\\frac{3}{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Method 1. Multiply the numerators and denominators. Simplify the result:",
+            "lines": [
+              "$\\frac{1}{3} ×\\frac{3}{4}$ $=\\frac{1×3}{3×4}$ (Multiply numerators and denominators)",
+              "$=\\frac{3}{12}$",
+              "$=\\frac{3÷3}{12÷3}$ (Simplify)",
+              "$=\\frac{1}{4}$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Method 2. Cancel before multiplying the fractions",
+            "lines": [
+              "$\\frac{1}{3} ×\\frac{3}{4}$ $=\\frac{1}{1} ×\\frac{1}{4}$ (Cancel 3)",
+              "$=\\frac{1×1}{1×4}$ (Multiply)",
+              "$=\\frac{1}{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b794",
+          "b795",
+          "b796",
+          "b797",
+          "b798",
+          "b799",
+          "b800"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply: $\\frac{1}{2} × \\frac{3}{4}×\\frac{2}{3}$"
+          },
+          {
+            "kind": "text",
+            "text": "This problem can be solved in different ways. We can multiply the first two fractions first, then multiply the answer by the third fraction."
+          },
+          {
+            "kind": "text",
+            "text": "Another way is to multiply all 3 numerators and denominators together. We can also choose to cancel numbers across all 3 fractions. Two methods are shown below."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Method 1. Without canceling:",
+            "lines": [
+              "$\\frac{1}{2} × \\frac{3}{4}×\\frac{2}{3}$ $=\\frac{1×3×2}{2×4×3}$ (Multiply)",
+              "$=\\frac{6}{24}$",
+              "$=\\frac{6÷6}{24÷6}$ (Simplify)",
+              "$=\\frac{1}{4}$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Method 2. With canceling:",
+            "lines": [
+              "$\\frac{1}{2} × \\frac{3}{4}×\\frac{2}{3}$ $=\\frac{1}{1} × \\frac{1}{4}×\\frac{1}{1}$ (Cancel 2 and 3)",
+              "$=\\frac{1×1×1}{1×1×4}$ (Multiply)",
+              "$=\\frac{1}{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b801",
+          "b802",
+          "b803",
+          "b804",
+          "b805",
+          "b806",
+          "b807"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply the following:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. $\\frac{2}{5} ×\\frac{1}{5}$",
+              "b. $\\frac{3}{10} ×\\frac{5}{6}$",
+              "c. $\\frac{1}{2} ×\\frac{5}{9}×\\frac{2}{5}$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Multiply the fractions and simplify if possible. Cancelling is used in the examples below.",
+            "lines": [
+              "a. $\\frac{2}{5} ×\\frac{1}{5}$ $=\\frac{2×1}{5×5}$ (Multiply)",
+              "$=\\frac{2}{25}$",
+              "b. $\\frac{3}{10} ×\\frac{5}{6}$ $=\\frac{1}{2} ×\\frac{1}{2}$ (Cancel 3 and 5)",
+              "$=\\frac{1×1}{2×2}$",
+              "$=\\frac{1}{4}$",
+              "c. $\\frac{1}{2} ×\\frac{5}{9}×\\frac{2}{5}$ $=\\frac{1}{1} ×\\frac{1}{9}×\\frac{1}{1}$ (Cancel 2 and 5)",
+              "$=\\frac{1×1×1}{1×9×1}$ (Multiply)",
+              "$=\\frac{1}{9}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b809",
+          "b810"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiply the fractions and simplify if possible:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Multiply the fractions and simplify if possible: $\\frac{3}{10} ×\\frac{2}{5}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{25}$",
+            "hint": "Multiply the top numbers together and the bottom numbers together. Then divide top and bottom by the biggest number that goes into both. You can also cancel first: look for a top number and a bottom number that share a factor.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Rule: to multiply fractions, multiply the numerators together and multiply the denominators together. Do not add them.",
+              "Multiply the numerators: $3\\times2=6$.",
+              "Multiply the denominators: $10\\times5=50$. This gives $\\frac{6}{50}$.",
+              "Simplify: 6 and 50 both divide by 2. $6\\div2=3$ and $50\\div2=25$.",
+              "3 and 25 have no common factor except 1. The answer is $\\frac{3}{25}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{3}{25}$",
+                "correct": true,
+                "feedback": "Yes. Cancel 2: $\\frac{3}{5} ×\\frac{1}{5}=\\frac{3×1}{5×5}=\\frac{3}{25}$."
+              },
+              {
+                "text": "$\\frac{6}{50}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied correctly, but $\\frac{6}{50}$ can still be simplified. Divide the numerator and denominator by 2."
+              },
+              {
+                "text": "$\\frac{5}{15}$",
+                "correct": false,
+                "feedback": "Good try. To multiply fractions, multiply the numerators and multiply the denominators. Do not add them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b811"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Multiply the fractions and simplify if possible: $\\frac{1}{2} ×\\frac{6}{15}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{5}$",
+            "hint": "Multiply the top numbers together and the bottom numbers together. Then divide top and bottom by the biggest number that goes into both. You can also cancel first: look for a top number and a bottom number that share a factor.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Rule: to multiply fractions, multiply the numerators together and multiply the denominators together. Do not add them.",
+              "Multiply the numerators: $1\\times6=6$.",
+              "Multiply the denominators: $2\\times15=30$. This gives $\\frac{6}{30}$.",
+              "Simplify: 6 and 30 both divide by 6. $6\\div6=1$ and $30\\div6=5$.",
+              "The answer is $\\frac{1}{5}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{5}$",
+                "correct": true,
+                "feedback": "Yes. Cancel 2 and 3: $\\frac{1}{1} ×\\frac{1}{5}=\\frac{1}{5}$."
+              },
+              {
+                "text": "$\\frac{6}{30}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied correctly, but $\\frac{6}{30}$ can still be simplified. Divide the numerator and denominator by 6."
+              },
+              {
+                "text": "$\\frac{7}{17}$",
+                "correct": false,
+                "feedback": "Good try. To multiply fractions, multiply the numerators and multiply the denominators. Do not add them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b812"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Multiply the fractions and simplify if possible: $\\frac{1}{4} ×\\frac{1}{4}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{16}$",
+            "hint": "Multiply the top numbers together and the bottom numbers together. Be careful: multiply the bottom numbers, do not add them.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Rule: to multiply fractions, multiply the numerators together and multiply the denominators together. Do not add them.",
+              "Multiply the numerators: $1\\times1=1$.",
+              "Multiply the denominators: $4\\times4=16$.",
+              "The answer is $\\frac{1}{16}$. It cannot be simplified, because the numerator is 1."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{16}$",
+                "correct": true,
+                "feedback": "Yes. Multiply the numerators and the denominators: $\\frac{1×1}{4×4}=\\frac{1}{16}$."
+              },
+              {
+                "text": "$\\frac{1}{8}$",
+                "correct": false,
+                "feedback": "Good try. Multiply the denominators too: 4 × 4 = 16, not 8."
+              },
+              {
+                "text": "$\\frac{2}{8}$",
+                "correct": false,
+                "feedback": "Good try. To multiply fractions, multiply the numerators and multiply the denominators. Do not add them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b813"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Multiply the fractions and simplify if possible: $\\frac{2}{3} ×\\frac{1}{4}×\\frac{5}{6}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{5}{36}$",
+            "hint": "Multiply all three top numbers together, then all three bottom numbers together. Then divide top and bottom by a number that goes into both.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Rule: to multiply fractions, multiply the numerators together and multiply the denominators together. Do not add them. This works for three fractions too.",
+              "Multiply the numerators: $2\\times1\\times5=10$.",
+              "Multiply the denominators: $3\\times4\\times6=72$. This gives $\\frac{10}{72}$.",
+              "Simplify: 10 and 72 both divide by 2. $10\\div2=5$ and $72\\div2=36$.",
+              "5 and 36 have no common factor except 1. The answer is $\\frac{5}{36}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{5}{36}$",
+                "correct": true,
+                "feedback": "Yes. Cancel 2: $\\frac{1}{3} ×\\frac{1}{2}×\\frac{5}{6}=\\frac{1×1×5}{3×2×6}=\\frac{5}{36}$."
+              },
+              {
+                "text": "$\\frac{10}{72}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied correctly, but $\\frac{10}{72}$ can still be simplified. Divide the numerator and denominator by 2."
+              },
+              {
+                "text": "$\\frac{8}{13}$",
+                "correct": false,
+                "feedback": "Good try. To multiply fractions, multiply all of the numerators together, and all of the denominators together. Do not add them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b814"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Multiply the fractions and simplify if possible: $\\frac{1}{2} ×\\frac{5}{8}×\\frac{2}{5}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{8}$",
+            "hint": "Multiply all three top numbers together, then all three bottom numbers together. Then divide top and bottom by the biggest number that goes into both.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Rule: to multiply fractions, multiply the numerators together and multiply the denominators together. Do not add them. This works for three fractions too.",
+              "Multiply the numerators: $1\\times5\\times2=10$.",
+              "Multiply the denominators: $2\\times8\\times5=80$. This gives $\\frac{10}{80}$.",
+              "Simplify: 10 and 80 both divide by 10. $10\\div10=1$ and $80\\div10=8$.",
+              "The answer is $\\frac{1}{8}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{8}$",
+                "correct": true,
+                "feedback": "Yes. Cancel 2 and 5: $\\frac{1}{1} ×\\frac{1}{8}×\\frac{1}{1}=\\frac{1}{8}$."
+              },
+              {
+                "text": "$\\frac{10}{80}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied correctly, but $\\frac{10}{80}$ can still be simplified. Divide the numerator and denominator by 10."
+              },
+              {
+                "text": "$\\frac{8}{15}$",
+                "correct": false,
+                "feedback": "Good try. To multiply fractions, multiply all of the numerators together, and all of the denominators together. Do not add them."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-020 Learn tip: the handbook says \"top-to-bottom and or diagonally\"; \"and or\" is wrong and should be \"or\", and \"across\" is now explained as top with top or bottom with bottom. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-020",
+    "title": "Multiplication of Fractions",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to multiply two or more fractions."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Solve $\\frac{1}{4} + \\frac{3}{8}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to solve the problem for 1 minute.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to solve problem on the board. (Answer:  $\\frac{1}{4}+ \\frac{3}{8} = \\frac{2+3}{8} = \\frac{5}{8}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to multiply 2 or more fractions.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b926",
+          "b927",
+          "b928",
+          "b929",
+          "b930"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{2}{3}×\\frac{4}{5}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can you solve this problem?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to brainstorm in pairs for 1 minute and share their ideas.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we multiply fractions, we multiply the numerators and then also multiply the denominators.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $\\frac{2}{3}×\\frac{4}{5}=\\frac{2×4}{3×5}=\\frac{8}{15}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board:$\\frac{2}{7}×\\frac{3}{6}$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How will I find the numerator in the answer? (Answer: Multiply the two numerators, 2x3)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask:  How will I find the denominator in the answer?  (Answer: Multiply the two denominators, 7x6)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $\\frac{2}{7}×\\frac{3}{6}=\\frac{2×3}{7×6}=\\frac{6}{42}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can this answer be simplified? (Answer: Yes)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Guide pupils to simplify $\\frac{6}{42}$. 6 can be canceled from the numerator and denominator.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $\\frac{2}{7}×\\frac{3}{6}=\\frac{2×3}{7×6}=\\frac{6}{42}=\\frac{1}{7}$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{2}{3}×\\frac{3}{6}×\\frac{2}{5}$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This problem multiplies 3 fractions. How do you think we will solve this problem?",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas with the class.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can multiply the first two fractions first, then multiply the answer by the third fraction. Another way is to multiply all 3 numerators and denominators together.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to multiply the first two fractions. (Answer: $\\frac{2}{3}×\\frac{3}{6}=\\frac{2×3}{3×6}=\\frac{6}{18}=\\frac{1}{3}$)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to multiply this answer ($\\frac{1}{3}$) by the third fraction ($\\frac{2}{5}$): $\\frac{1}{3}×\\frac{2}{5}=\\frac{1×2}{3×5}=\\frac{2}{15}$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board next to the problem: $\\frac{2}{3}×\\frac{3}{6}×\\frac{2}{5}=\\frac{2}{15}$",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b931",
+          "b932",
+          "b933",
+          "b934",
+          "b935",
+          "b936",
+          "b937",
+          "b938",
+          "b939",
+          "b940",
+          "b941",
+          "b942",
+          "b943",
+          "b944",
+          "b945",
+          "b946",
+          "b947",
+          "b948",
+          "b949",
+          "b950"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a multiplication problem on the board for them to solve: $\\frac{1}{2} × \\frac{3}{8}×\\frac{2}{3}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils as they work.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to write their answer on the board. (Answer: $\\frac{1}{2}×\\frac{3}{8}=\\frac{1×3}{2×8}=\\frac{3}{16}$ →$\\frac{3}{16}×\\frac{2}{3}=\\frac{6}{48}=\\frac{1}{8}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b951",
+          "b952",
+          "b953",
+          "b954",
+          "b955"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write 2 multiplication problems of their own in their exercise books. Each problem should have two fractions. Each numerator and denominator should be 10 or less. (Examples: $\\frac{4}{3}×\\frac{3}{8}$, $\\frac{5}{10}×\\frac{2}{8}$)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with a neighbour. Pupils should solve the two problems written by their classmate.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions. For example, make sure they understand how to simplify the answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to take their own exercise books and check their partner’s answers. They should discuss in their pairs and arrive at the correct answers. (Example answers: $\\frac{4}{3}×\\frac{3}{8}=\\frac{4×3}{3×8}=\\frac{12}{24}=\\frac{1}{2}$, $\\frac{5}{10}×\\frac{2}{8}=\\frac{5×2}{10×8}=\\frac{10}{80}=\\frac{1}{8}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b956",
+          "b957",
+          "b958",
+          "b959",
+          "b960"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils an exit ticket (a problem to complete before leaving class).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write one question on the board: $\\frac{2}{3} ×\\frac{4}{3}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they should complete it and show you before leaving class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils’ answers as they leave. (Answer:  $\\frac{2}{3}×\\frac{4}{3}= \\frac{8}{9}$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In our next lesson, we will divide fractions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested Homework: Solve: $a. \\frac{3}{5} × \\frac{4}{8} b. \\frac{4}{6}×\\frac{3}{4}$    (Answers: $a. \\frac{3}{10} b. \\frac{1}{2}$ )",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b961",
+          "b962",
+          "b963",
+          "b964",
+          "b965",
+          "b966",
+          "b967"
+        ]
+      }
+    ]
+  }
+}

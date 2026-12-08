@@ -1,0 +1,663 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-010",
+  "code": "PHL-07-010",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 10,
+  "title": "Sentence Building",
+  "theme": "Writing",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-010.png",
+    "alt": "The sentence Mary played in the yard, with Mary marked as the subject (who?) and played marked as the verb (did what?)."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify the parts of speech used in a sentence."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Subject and verb",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are eight parts of speech. A complete sentence does not have to have all eight parts."
+          },
+          {
+            "kind": "text",
+            "text": "However, every sentence must include a subject and a verb."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Eight parts of speech (1)",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Part of speech",
+                "What the part of speech does",
+                "Example words"
+              ],
+              [
+                "Noun",
+                "A noun names a person, place or thing.",
+                "mango, food, brother, school, Hassana, Nigeria"
+              ],
+              [
+                "Pronoun",
+                "A pronoun replaces a noun.",
+                "we, they, it, he, she, you, I"
+              ],
+              [
+                "Adjective",
+                "An adjective modifies (describes) a noun or pronoun.",
+                "smart, funny, large, small, pretty, hard"
+              ],
+              [
+                "Verb",
+                "A verb describes an action, state or happening.",
+                "sit, play, run, sing, go, have, share"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Eight parts of speech (2)",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Part of speech",
+                "What the part of speech does",
+                "Example words"
+              ],
+              [
+                "Adverb",
+                "An adverb modifies (describes) a verb.",
+                "easily, fast, badly, beautifully"
+              ],
+              [
+                "Preposition",
+                "A preposition connects a noun to other words in a sentence. They tell us place, position, direction.",
+                "in, to, at, on, behind"
+              ],
+              [
+                "Conjunction",
+                "A conjunction connects sentences or parts of sentences.",
+                "and, but, so, yet"
+              ],
+              [
+                "Interjection",
+                "An interjection shows strong emotion. It is often followed by an exclamation mark.",
+                "oh dear, wow, yikes"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 4)",
+        "source": [
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the part of speech written in brackets in each of the sentences below."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: Mary played in the yard. (verb)",
+            "mode": "choice",
+            "answerKey": "played",
+            "choices": [
+              {
+                "text": "played",
+                "correct": true,
+                "feedback": "Yes. ‘Played’ is what Mary did: it is the action."
+              },
+              {
+                "text": "yard",
+                "correct": false,
+                "feedback": "Good try. A yard is a place, so it is a noun. Look for what Mary did."
+              },
+              {
+                "text": "in",
+                "correct": false,
+                "feedback": "Good try. ‘In’ tells us place: it is a preposition. Look for what Mary did."
+              }
+            ],
+            "hint": "Ask: what did Mary do? The word for the action is the answer.",
+            "solution": [
+              "A verb describes an action, state or happening.",
+              "‘Played’ is what Mary did: it is the action.",
+              "So the verb is ‘played’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: I walked home quickly. (adverb)",
+            "mode": "choice",
+            "answerKey": "quickly",
+            "choices": [
+              {
+                "text": "quickly",
+                "correct": true,
+                "feedback": "Yes. ‘Quickly’ tells us how I walked, so it describes the verb ‘walked’."
+              },
+              {
+                "text": "walked",
+                "correct": false,
+                "feedback": "Good try. ‘Walked’ is the action, a verb. Look for the word that tells how I walked."
+              },
+              {
+                "text": "home",
+                "correct": false,
+                "feedback": "Good try. ‘Home’ is where I walked. Look for the word that tells how."
+              }
+            ],
+            "hint": "Ask: how did I walk? The word that tells how describes the verb.",
+            "solution": [
+              "An adverb modifies (describes) a verb.",
+              "‘Quickly’ tells us how I walked, so it describes the verb ‘walked’.",
+              "So the adverb is ‘quickly’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: Mother went to the store. (preposition)",
+            "mode": "choice",
+            "answerKey": "to",
+            "choices": [
+              {
+                "text": "to",
+                "correct": true,
+                "feedback": "Yes. ‘To’ connects ‘the store’ to ‘went’ and tells us the direction Mother went."
+              },
+              {
+                "text": "went",
+                "correct": false,
+                "feedback": "Good try. ‘Went’ is the action, a verb. Look for the word that tells direction."
+              },
+              {
+                "text": "store",
+                "correct": false,
+                "feedback": "Good try. ‘Store’ is a place, a noun. Look for the small word that connects it to ‘went’."
+              }
+            ],
+            "hint": "Ask: which small word tells the direction Mother went in?",
+            "solution": [
+              "A preposition connects a noun to other words in a sentence. They tell us place, position, direction.",
+              "‘To’ connects ‘the store’ to ‘went’ and tells us the direction Mother went.",
+              "So the preposition is ‘to’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: Wow, that was a great goal! (interjection)",
+            "mode": "choice",
+            "answerKey": "wow",
+            "choices": [
+              {
+                "text": "wow",
+                "correct": true,
+                "feedback": "Yes. ‘Wow’ shows strong emotion about the great goal."
+              },
+              {
+                "text": "great",
+                "correct": false,
+                "feedback": "Good try. ‘Great’ describes the goal, so it is an adjective. Look for the word that shows strong emotion."
+              },
+              {
+                "text": "goal",
+                "correct": false,
+                "feedback": "Good try. ‘Goal’ is a thing, a noun. Look for the word that shows strong emotion."
+              }
+            ],
+            "hint": "Which word shows a strong feeling about the goal?",
+            "solution": [
+              "An interjection shows strong emotion. It is often followed by an exclamation mark.",
+              "‘Wow’ shows strong emotion about the great goal.",
+              "So the interjection is ‘wow’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (5 to 8)",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: We took a trip to Turtle Island. (noun)",
+            "mode": "choice",
+            "answerKey": "Turtle Island, trip",
+            "choices": [
+              {
+                "text": "Turtle Island, trip",
+                "correct": true,
+                "feedback": "Yes. ‘Trip’ names a thing and ‘Turtle Island’ names a place. ‘We’ is a pronoun and ‘took’ is a verb."
+              },
+              {
+                "text": "Turtle Island",
+                "correct": false,
+                "feedback": "Good try. ‘Turtle Island’ is a noun, but there is another one: what did we take?"
+              },
+              {
+                "text": "We, trip",
+                "correct": false,
+                "feedback": "Good try. ‘Trip’ is a noun, but ‘We’ replaces a noun: it is a pronoun. Look for the place too."
+              }
+            ],
+            "hint": "A noun names a person, place or thing. Look for every place and every thing in the sentence, not just one.",
+            "solution": [
+              "A noun names a person, place or thing.",
+              "‘Trip’ names a thing and ‘Turtle Island’ names a place. ‘We’ is a pronoun and ‘took’ is a verb.",
+              "So the nouns are: Turtle Island, trip."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: They were in a hurry. (pronoun)",
+            "mode": "choice",
+            "answerKey": "They",
+            "choices": [
+              {
+                "text": "They",
+                "correct": true,
+                "feedback": "Yes. ‘They’ is used in place of the names of the people who were in a hurry."
+              },
+              {
+                "text": "hurry",
+                "correct": false,
+                "feedback": "Good try. ‘Hurry’ here names a thing (being in a hurry). Look for the word that stands in for people’s names."
+              },
+              {
+                "text": "were",
+                "correct": false,
+                "feedback": "Good try. ‘Were’ is a verb (a state). Look for the word that stands in for people’s names."
+              }
+            ],
+            "hint": "Which word stands in place of the names of the people who were in a hurry?",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘They’ is used in place of the names of the people who were in a hurry.",
+              "So the pronoun is ‘They’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: Her house was beautiful. (adjective)",
+            "mode": "choice",
+            "answerKey": "beautiful, her",
+            "choices": [
+              {
+                "text": "beautiful, her",
+                "correct": true,
+                "feedback": "Yes. ‘Beautiful’ describes the house, and ‘her’ tells us whose house it is, so both describe the noun ‘house’."
+              },
+              {
+                "text": "beautiful",
+                "correct": false,
+                "feedback": "Good try. ‘Beautiful’ is an adjective, but there is another word that tells us about the house: whose house is it?"
+              },
+              {
+                "text": "house",
+                "correct": false,
+                "feedback": "Good try. ‘House’ is a thing, a noun. Look for the words that describe it."
+              }
+            ],
+            "hint": "An adjective describes a noun. Look at the noun ‘house’: which words tell you something about it? There may be more than one.",
+            "solution": [
+              "An adjective modifies (describes) a noun or pronoun.",
+              "‘Beautiful’ describes the house, and ‘her’ tells us whose house it is, so both describe the noun ‘house’.",
+              "So the adjectives are: beautiful, her."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Identify the part of speech written in brackets in each of the sentences below: I went to the store but there were no tomatoes. (conjunction)",
+            "mode": "choice",
+            "answerKey": "but",
+            "choices": [
+              {
+                "text": "but",
+                "correct": true,
+                "feedback": "Yes. ‘But’ joins ‘I went to the store’ to ‘there were no tomatoes’."
+              },
+              {
+                "text": "to",
+                "correct": false,
+                "feedback": "Good try. ‘To’ tells direction: it is a preposition. Look for the word that joins the two parts."
+              },
+              {
+                "text": "no",
+                "correct": false,
+                "feedback": "Good try. ‘No’ tells us about the tomatoes. Look for the word that joins the two parts."
+              }
+            ],
+            "hint": "Which word joins the two parts: ‘I went to the store’ and ‘there were no tomatoes’?",
+            "solution": [
+              "A conjunction connects sentences or parts of sentences.",
+              "‘But’ joins ‘I went to the store’ to ‘there were no tomatoes’.",
+              "So the conjunction is ‘but’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write three sentences of your own. For each sentence, identify which parts of speech you used."
+          },
+          {
+            "kind": "text",
+            "text": "Example: My (adjective) sister (noun) likes (verb) sweet (adjective) pineapples (noun)."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write three sentences of your own. For each sentence, identify which parts of speech you used.",
+            "mode": "self-check",
+            "answerKey": "1. Hassan (noun) ran (verb) quickly (adverb) to (preposition) school (noun).\n2. She (pronoun) has (verb) my (adjective) big (adjective), blue (adjective) ball (noun).\n3. I (pronoun) shared (verb) some (adjective) fruit (noun).",
+            "hint": "Start each sentence with a subject (who) and a verb (what they do). Then add a word that tells how, where or what kind. Use the table to name each word.",
+            "solution": [
+              "Every sentence must include a subject and a verb, so start with those: who is doing something, and what they do.",
+              "Add more words to make it longer: a describing word for a noun (adjective), a word that tells how (adverb), or a word that tells place or direction (preposition).",
+              "Write three sentences like this in your exercise book.",
+              "Go through each sentence one word at a time. Use the table to find each word’s part of speech, and write it in brackets after the word.",
+              "Your sentences will be different. One of the handbook’s examples: Hassan (noun) ran (verb) quickly (adverb) to (preposition) school (noun)."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-010 Activity 1 Q7: the key gives ‘her’ as an adjective (in ‘Her house’), as PHL-07-004 does for ‘my’. The lesson does not explain this; the solution says ‘her’ tells us whose house it is.",
+      "PHL-07-010 table: ‘An adverb modifies (describes) a verb’, as in PHL-07-004; kept as printed."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-010",
+    "title": "Sentence Building",
+    "theme": "Writing",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to identify the parts of speech used in a sentence."
+    ],
+    "teachingAids": "Parts of Speech table",
+    "preparation": "Write the ‘Parts of Speech’ table from the end of the lesson plan on the board. (Leave the second column blank. Pupils will complete the table during the lesson.)",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Who can remember the two types of nouns we learnt yesterday? (Answer: common nouns and proper nouns)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘country’ and ‘Sierra Leone’ on the board. Ask: Which is a common noun and which is a proper noun? (Answer: country is a common noun; Sierra Leone is a proper noun because it is the name of a specific country)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we know how to use common and proper nouns. Today we are going to practise building our own sentences using the different parts of speech.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b408",
+          "b409",
+          "b410",
+          "b411"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Remind pupils that in English grammar there are 8 parts of speech: noun, verb, pronoun, adjective, adverb, preposition, determiner and conjunction.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: She bought Joseph a big football and some chocolate for his birthday and quickly went to his house.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pupil to come to the board and underline the proper and common nouns. (Answers: proper noun - Joseph; common nouns - football, chocolate, birthday, house)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember every sentence must have a verb. Ask: Can anyone tell me what a verb does? (Answer: Verbs describe an action, state or happening)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pupil to come to the board and underline the verbs in the sentence. (Answer: bought, went)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘big’ in the sentence. Ask: Can anyone tell me what part of speech this word is? (Answer: adjective) Ask: And what does this part of speech do? (Answer: It describes the noun) Ask: What does ’big’ describe? (Answer: football)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘quickly’ in the sentence. Ask: Can anyone tell what part of speech this word is? (Answer: adverb) Ask: And what does this part of speech do? (Answer: It describes the verb) Ask: What does quickly describe? (Answer: went)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘and’ in the sentence. Ask: Can anyone tell what part of speech this word is? (Answer: conjunction) Remind pupils that conjunctions connect two parts of a sentence. Ask: What does ‘and’ connect? (Answer: big football and some chocolate)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘some’ in the sentence. Ask: Can anyone tell what part of speech this word is? (Answer: determiner) Ask: And what does a determiner do? (Answer: It tells us about the noun. For example, the number or quantity) Ask: What does ‘some’ tell us? (Answer: It tells us the quantity of chocolate.)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘to’ in the sentence. Ask: Can anyone tell what part of speech this word is? (Answer: preposition) Ask: And what does a preposition do? (Answer: It connects words and tells us about place, position and direction) Ask: What does ‘to’ tell us? (Answer: direction she is going)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘She’ in the sentence. Ask: Can anyone tell what part of speech this word is? (Answer: pronoun) Ask: And what does a pronoun do? (Answer: We use it instead of a noun) Ask: What does she replace? (Answer: a female name)",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b412",
+          "b413",
+          "b414",
+          "b415",
+          "b416",
+          "b417",
+          "b418",
+          "b419",
+          "b420",
+          "b421",
+          "b422",
+          "b423"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: Mariama lives in a beautiful house. Every morning she gets up quickly, eats a banana and some bread and goes to school.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the Parts of Speech table on the board. Remember that the second column should be blank. Pupils will complete the table during the lesson.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to copy the sentences and the table in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell them to read the sentences. Tell them to put the different words in the sentences in the correct place in the table.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the first sentence as an example with the class. Write the word ‘Mariama’ in the second column next to ‘Noun’. Make sure pupils understand. Do another example if necessary.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, check their answers and write the answers on the board correctly. (Answers: Pronoun – she, Verbs - lives, gets up, eats, goes, Nouns - Mariama, house, banana, bread, school, Adjective – beautiful, Adverb – quickly, Prepositions - in, to, Determiners - a, some, Conjunction - and)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b424",
+          "b425",
+          "b426",
+          "b427",
+          "b428",
+          "b429",
+          "b430"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils for more examples for each of the 8 parts of speech and add them to the table on the board. (Example answers: five, play, I, friend, loudly, interesting, but, on)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write 5 sentences using the different parts of speech. Move around the classroom to check pupils’ understanding and progress completing the task.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs and read their sentences to each other. Walk around and check their work.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b431",
+          "b432",
+          "b433",
+          "b434"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask 1-2 volunteers to read a sentence that they wrote. Write the sentence on the board. Ask pupils to identify the parts of speech in the sentence.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we know the 8 parts of speech and we can write sentences using them.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE: PARTS OF SPEECH]"
+          }
+        ],
+        "source": [
+          "b435",
+          "b436",
+          "b437",
+          "b438"
+        ]
+      }
+    ]
+  }
+}

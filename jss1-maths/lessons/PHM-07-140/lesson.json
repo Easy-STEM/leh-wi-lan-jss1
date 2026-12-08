@@ -1,0 +1,557 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-140",
+  "code": "PHM-07-140",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 140,
+  "title": "Statistics Story Problems",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-140.png",
+    "alt": "Six football players drawn by height from 167 cm to 180 cm, with a bracket showing the range 180 − 167 = 13 cm."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems involving mean, median, mode and range."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Solving statistics story problems",
+        "source": [
+          "b1281"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve story problems involving mean, median, mode and range."
+          },
+          {
+            "kind": "text",
+            "text": "You will practise the skills from the previous 2 lessons."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1283",
+          "b1284",
+          "b1285",
+          "b1286",
+          "b1287",
+          "b1288"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Six football players want to buy new uniforms. They each measured their height to find the correct size. Their heights (in centimetres) were 170, 167, 180, 175, 176, 170. Find the mean, median, mode and range of their heights."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Mean: Add the heights and divide by 6: $\\frac{170+167+180+175+176+170}{6}=\\frac{1038}{6}=173$ cm.",
+              "Median: Write the heights in order: 167, 170, 170, 175, 176, 180.",
+              "There are 2 heights in the middle: 170 and 175. Find their mean: $\\frac{170+175}{2}=\\frac{345}{2}=172.5$ cm.",
+              "Mode: The mode is 170 cm, because it occurs twice.",
+              "Range: Subtract the shortest height from the tallest height. Range $=180-167=13$ cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1289",
+          "b1290",
+          "b1291",
+          "b1292",
+          "b1293",
+          "b1294",
+          "b1295"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The principal of a senior secondary school took a survey to understand which pupils were offering geography. The results of his survey are in the bar chart. Help the principal by finding the mean, median, mode and range of the number of pupils offering geography per level."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image66.png",
+            "alt": "Bar chart titled Pupils Offering Geography, with one bar each for SSS1, SSS2, SSS3 and SSS4."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Mean: Add the heights of the bars and divide by 4: $\\frac{45+25+35+15}{4}=\\frac{120}{4}=30$ pupils.",
+              "Median: Find the bar with the height in the middle. There are 2 bars with height in the middle: SSS2 and SSS3.",
+              "Find the average of their heights: $\\frac{25+35}{2}=\\frac{60}{2}=30$ pupils.",
+              "Mode: There is no mode, because all of the bars are different heights.",
+              "Range: Subtract the shortest bar from the tallest bar. Range $=45-15=30$ pupils."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1297"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Mustapha plays football with his friends every weekend. He recorded the number of goals he scored each weekend for the previous 10 weeks: 2, 4, 1, 6, 3, 8, 2, 5, 2, 7. Find the mean, median, mode and range.",
+            "mode": "self-check",
+            "answerKey": "Mean: 4 goals; Median: 3.5 goals; Mode: 2 goals; Range: 7 goals",
+            "hint": "Put the 10 numbers in order first. With 10 values, the median is halfway between the 5th and 6th. For the mean, add them and divide by 10.",
+            "solution": [
+              "The mean is the average: add all the values, then divide by how many values there are.",
+              "Add: $2+4+1+6+3+8+2+5+2+7=40$. Divide by 10: $40\\div10=4$. The mean is 4 goals.",
+              "The median is the middle value when the values are put in order from smallest to largest.",
+              "In order: 1, 2, 2, 2, 3, 4, 5, 6, 7, 8. The two middle values are the 5th and 6th: 3 and 4.",
+              "Halfway: $(3+4)\\div2=7\\div2=3.5$. The median is 3.5 goals.",
+              "The mode is the value that appears most often. 2 appears 3 times, so the mode is 2 goals.",
+              "The range is the largest value minus the smallest value. $8-1=7$.",
+              "Answer: Mean: 4 goals; Median: 3.5 goals; Mode: 2 goals; Range: 7 goals."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1298",
+          "b1299"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image67.png",
+            "alt": "Bar chart titled Pupil Population, with one bar for each class from JSS 1 to SSS 4."
+          },
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The bar chart below gives the number of pupils attending a certain secondary school. Use the chart to calculate the mean, median, mode and range of the data.",
+            "mode": "self-check",
+            "answerKey": "Mean: 30 pupils; Median: 30 pupils; Mode: 35 pupils and 25 pupils; Range: 20 pupils",
+            "hint": "Each square on the side stands for 5 pupils, so read each bar carefully. Write the 7 numbers as a list in order before you start.",
+            "solution": [
+              "Read each bar: JSS 1 35, JSS 2 40, JSS 3 35, SSS 1 30, SSS 2 25, SSS 3 25, SSS 4 20.",
+              "The mean is the average: add all the values, then divide by how many values there are.",
+              "Add: $35+40+35+30+25+25+20=210$. Divide by 7: $210\\div7=30$. The mean is 30 pupils.",
+              "The median is the middle value when the values are put in order from smallest to largest.",
+              "In order: 20, 25, 25, 30, 35, 35, 40. With 7 values the middle one is the 4th, which is 30.",
+              "The mode is the value that appears most often.",
+              "35 appears 2 times and 25 appears 2 times. They tie, so there are two modes: 35 and 25.",
+              "The range is the largest value minus the smallest value.",
+              "Tallest bar minus shortest bar: $40-20=20$.",
+              "Answer: Mean: 30 pupils; Median: 30 pupils; Mode: 35 pupils and 25 pupils; Range: 20 pupils."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1300",
+          "b1301"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image68.png",
+            "alt": "Bar chart titled Kilograms of Rice Sold by Fatu, with one bar for each day from Monday to Saturday."
+          },
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Fatu sells rice in her shop. She has kept track of the amount that she sold this week in the graph below. Help Fatu by calculating the mean, median, mode and range of the amount she sold each day.",
+            "mode": "self-check",
+            "answerKey": "Mean: 6 kg; Median: 6.5 kg; Mode: 8 kg; Range: 5 kg",
+            "hint": "Read the 6 bars, one for each day. Put the amounts in order; with 6 values the median is halfway between the 3rd and 4th.",
+            "solution": [
+              "Read each bar: Mon 4, Tues 8, Wed 3, Thurs 8, Fri 7, Sat 6.",
+              "The mean is the average: add all the values, then divide by how many values there are.",
+              "Add: $4+8+3+8+7+6=36$. Divide by 6: $36\\div6=6$. The mean is 6 kg.",
+              "The median is the middle value when the values are put in order from smallest to largest.",
+              "In order: 3, 4, 6, 7, 8, 8. The 3rd and 4th are 6 and 7. Halfway: $(6+7)\\div2=13\\div2=6.5$.",
+              "The mode is the value that appears most often.",
+              "8 appears 2 times (Tuesday and Thursday), so the mode is 8 kg.",
+              "The range is the largest value minus the smallest value.",
+              "Tallest bar minus shortest bar: $8-3=5$.",
+              "Answer: Mean: 6 kg; Median: 6.5 kg; Mode: 8 kg; Range: 5 kg."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-140",
+    "title": "Statistics Story Problems",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to solve story problems involving mean, median, mode and range."
+    ],
+    "teachingAids": "Story problem",
+    "preparation": "Write the story problem, in the Introduction to the New Material, Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this on the board: 10, 8, 5, 12, 5",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write the numbers from smallest to greatest on the board. Ask all other pupils to do the task in their exercise books. (Answer: 5, 5, 8, 10, 12)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the median? Why? (Answer: 8, because it’s in the middle)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the mode? Why? (Answer: 5, because it appears more than the other numbers)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to find the range on the board. Ask all other pupils to do the task in their exercise books. (Answer: Range $=12-5=7$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to solve story problems involving mean, median, mode and range.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1787",
+          "b1788",
+          "b1789",
+          "b1790",
+          "b1791",
+          "b1792",
+          "b1793"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "do",
+            "text": "1. Read the story problem on the board:"
+          },
+          {
+            "kind": "do",
+            "text": "A scientist did a butterfly count, and recorded the number of butterflies she observed each week. During 8 weeks, she recorded: 13, 20, 15, 14, 16, 20, 10, and 20. Find the mean, median, mode and range."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we calculate the mean number of butterflies she observed in a week?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Find the total number of butterflies and divide by 8, the number of weeks)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to calculate the total number of butterflies she counted during the 8 weeks in their exercise books. Ask them to give the answers. (Answer: 128)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to calculate the mean number of butterflies counted and give the answer.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Mean$= \\frac{128}{8}$ $=16$ )"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we find the median number of butterflies? (Answer: Write the numbers in order and find the number in the middle, or find the mean of the two numbers in the middle)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to arrange the numbers in order of size on the board. Ask all other pupils to do the task in their exercise books. (Answer: 10, 13, 14, 15, 16, 20, 20, 20)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and calculate the median number. Ask all other pupils to do the task in their exercise books. (Answer: Median $= \\frac{15+16}{2}$ $=\\frac{31}{2}$ $=15.5$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we find the mode number of butterflies? (Answer: it is the number that appears the most)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identity the mode in the numbers. (Answer: 20)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain how to calculate the range of the numbers.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Identify the highest and the lowest numbers and find their difference)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What will be the range in the numbers of butterflies observed? (Answer: 20 – 13 = 7)",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1794",
+          "b1795",
+          "b1796",
+          "b1797",
+          "b1798",
+          "b1799",
+          "b1800",
+          "b1801",
+          "b1802",
+          "b1803",
+          "b1804",
+          "b1805",
+          "b1806",
+          "b1807",
+          "b1808",
+          "b1809"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the story problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A restaurant owner tallied the number of plates of rice ordered in her restaurant for the last 10 days: 21, 22, 21, 20, 18, 21, 25, 23, 20, 19"
+          },
+          {
+            "kind": "do",
+            "text": "Find the (a) mean (b) median (c) mode and (d) range of the numbers",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check for understanding and clarify any misconception.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pairs to write the answers for (a) and (b) on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: (a) Mean$= \\frac{210}{10}$ $=21$; Median$= \\frac{21+21}{2} = \\frac{42}{2} =21$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another 2 pairs to give the answers for (c) and (d) verbally.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Mode $= 21$. Range $=25 –18=7$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many plates of rice does the owner sell each day, on average?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: She sells 21 plates on average)"
+          }
+        ],
+        "source": [
+          "b1810",
+          "b1811",
+          "b1812",
+          "b1813",
+          "b1814",
+          "b1815",
+          "b1816",
+          "b1817",
+          "b1818",
+          "b1819",
+          "b1820",
+          "b1821"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "One day a distributor was supplied with crates of soft drinks as follows:"
+          },
+          {
+            "kind": "do",
+            "text": "Sprite 15 crates, Coke 20 crates, Mega cola 10 crates, Vimto 5 crates, Apple Sidra 20 crates, Fanta 25 crates, Maltina 10 crates."
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the mean, median, mode, and range of the information."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually and solve the problem in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check on pupils work and clear any misconception.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss their answers with the next pupil.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do corrections together with pupils on the board. (Answers: Mean$=\\frac{105}{7}$ = 15 Median = 15 Mode = 10 and 20 Range = 25 – 5 = 20)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1822",
+          "b1823",
+          "b1824",
+          "b1825",
+          "b1826",
+          "b1827",
+          "b1828",
+          "b1829",
+          "b1830"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: The mean, median and mode are basic measures of central tendency. They tell us where the centre of the data tends to be, or where the centre is approximately.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You have learned about central tendency for 5 lessons.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why is it useful to understand measures of central tendency such as mean, median, and mode?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers and discuss. (For example: Helps to interpret data, Makes tables and graphs easier to understand, Helps in further statistical analysis, Helps make meaningful comparisons).",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1831",
+          "b1832",
+          "b1833",
+          "b1834",
+          "b1835"
+        ]
+      }
+    ]
+  }
+}

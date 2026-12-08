@@ -1,0 +1,782 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-138",
+  "code": "PHM-07-138",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 138,
+  "title": "Statistical Calculations from a List of Data",
+  "theme": "Statistics",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-138.png",
+    "alt": "Seven numbers from 2.3 to 4.0 in order above four cards: mean 3.2, median 3.4, mode 3.5 and range 1.7."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the mean, median, mode and range of data from a list."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Practise the four measures",
+        "source": [
+          "b1202"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will practise what you learned in the previous 2 lessons. You will calculate the mean, median, mode and range of data from a list."
+          },
+          {
+            "kind": "text",
+            "text": "It is important that you remember the meaning of each of these measures, and how to calculate it. Here they are again:"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Mean, median, mode, range",
+        "source": [
+          "b1203",
+          "b1204",
+          "b1205",
+          "b1206"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Mean: a number that estimates where the middle of the data is. To find the mean, add the numbers together and divide the total by the number of items.",
+              "Median: the number in the middle when the numbers are listed in order.",
+              "Mode: the number that appears most often.",
+              "Range: the difference between the highest and lowest numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Measures of central tendency",
+        "source": [
+          "b1207"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You will notice that mean, median and mode are often numbers that are very close to each other."
+          },
+          {
+            "kind": "text",
+            "text": "These are called measures of central tendency. They tell us approximately where the centre of the data is."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1209",
+          "b1210",
+          "b1211",
+          "b1212",
+          "b1213",
+          "b1214",
+          "b1215",
+          "b1216"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Eleven pupils estimated the length of a classroom in metres as follows: $6, 9, 11, 11, 12, 12, 12, 12, 13, 15, 19$."
+          },
+          {
+            "kind": "text",
+            "text": "Find the following for their estimates: a. Mode, b. Median, c. Mean, d. Range"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. The mode is $12$ m, since 12 is the most frequent number.",
+              "b. The median is 12 m, which is in the middle of the list.",
+              "c. The mean is $\\frac{6+9+11+11+12+12+12+12+13+15+19}{11}=\\frac{132}{11}=12$ m.",
+              "d. The range is $19-6=13$ m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1217",
+          "b1218",
+          "b1219",
+          "b1220",
+          "b1221",
+          "b1222",
+          "b1223"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Foday is a doctor. Today he delivered 7 babies and recorded their weights in kilogrammes: 2.8, 4.0, 3.4, 3.5, 3.5, 2.9, 2.3."
+          },
+          {
+            "kind": "text",
+            "text": "Calculate the mean, median, mode and range of the babies’ weights."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "First, write the numbers in ascending order: 2.3, 2.8, 2.9, 3.4, 3.5, 3.5, 4.0.",
+              "Mean: $\\frac{2.3+2.8+ 2.9+ 3.4+ 3.5+ 3.5+ 4.0}{7}=\\frac{22.4}{7}=3.2$ kg",
+              "Median: The median is 3.4 kg, which is in the middle of the list.",
+              "Mode: The mode is 3.5 kg, which appears most often.",
+              "Range: Subtract $4.0-2.3=1.7$ kg."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1224",
+          "b1225",
+          "b1226",
+          "b1227",
+          "b1228",
+          "b1229",
+          "b1230",
+          "b1231"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The number of pairs of shoes a trader sells per day for a week are: 2, 5, 6, 3, 6, 9, 4."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Find the median pair of shoes sold per day.",
+              "b. Find the modal pair of shoes sold per day."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. These questions are stated differently, but they are simply asking you to find the median and mode of the numbers.",
+            "lines": [
+              "List the numbers in ascending order: 2, 3, 4, 5, 6, 6, 9",
+              "a. The median pair of shoes per day is 5 pairs.",
+              "b. The modal pair of shoes per day is 6 pairs."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1233",
+          "b1234"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A group of pupils measured their pepper seedlings in the school garden. They obtained the following results: 10.8 cm,10.9 cm, 10.7 cm, 10.8 cm, 10.8 cm, 10.7 cm, 11.8 cm, 10.7 cm, 10.9 cm and 10.8 cm. Calculate the following, correct to 1 decimal place:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Calculate the median, correct to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "10.8 cm",
+            "choices": [
+              {
+                "text": "10.8 cm",
+                "correct": true,
+                "feedback": "Yes. List the heights in order. The 2 heights in the middle are both 10.8 cm, so the median is 10.8 cm."
+              },
+              {
+                "text": "10.7 cm",
+                "correct": false,
+                "feedback": "Good try. 10.7 cm is the lowest height, not the middle one. Write the heights in order and find the middle."
+              },
+              {
+                "text": "10.9 cm",
+                "correct": false,
+                "feedback": "Good try. 10.9 cm is the mean. The median is the number in the middle when the numbers are listed in order."
+              }
+            ],
+            "hint": "Write the 10 heights in order first. With 10 values there are two middle ones, the 5th and 6th; find the number halfway between them.",
+            "solution": [
+              "The median is the middle value when the values are put in order from smallest to largest.",
+              "Put the heights in order: 10.7, 10.7, 10.7, 10.8, 10.8, 10.8, 10.8, 10.9, 10.9, 11.8.",
+              "There are 10 heights, an even number, so the two middle ones are the 5th and 6th. Both are 10.8.",
+              "Halfway between them: $(10.8+10.8)\\div2=21.6\\div2=10.8$.",
+              "The median is 10.8 cm."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Calculate the mode, correct to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "10.8 cm",
+            "choices": [
+              {
+                "text": "10.7 cm",
+                "correct": false,
+                "feedback": "Good try. 10.7 cm appears 3 times, but another height appears more often. Count each height again."
+              },
+              {
+                "text": "10.8 cm",
+                "correct": true,
+                "feedback": "Yes. 10.8 cm appears 4 times, more than any other height, so it is the mode."
+              },
+              {
+                "text": "11.8 cm",
+                "correct": false,
+                "feedback": "Good try. 11.8 cm is the highest height, but it appears only once. The mode is the number that appears most often."
+              }
+            ],
+            "hint": "Count how many times each height appears. The height with the biggest count is the mode.",
+            "solution": [
+              "The mode is the value that appears most often.",
+              "Count each height: 10.7 appears 3 times, 10.8 appears 4 times, 10.9 appears 2 times and 11.8 appears 1 time.",
+              "10.8 appears most often, so the mode is 10.8 cm.",
+              "11.8 cm is the largest height, not the most common one."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Calculate the mean, correct to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "10.9 cm",
+            "choices": [
+              {
+                "text": "10.8 cm",
+                "correct": false,
+                "feedback": "Good try. 10.8 cm is the median and the mode. For the mean, add all the heights and divide the total by 10."
+              },
+              {
+                "text": "10.9 cm",
+                "correct": true,
+                "feedback": "Yes. Add the 10 heights together and divide the total by 10. Correct to 1 decimal place, the mean is 10.9 cm."
+              },
+              {
+                "text": "11.3 cm",
+                "correct": false,
+                "feedback": "Good try. This is the middle of the lowest and highest heights. Add all the heights and divide the total by the number of items."
+              }
+            ],
+            "hint": "Group equal heights to add faster: for example, multiply 10.8 by the number of times it appears. Divide the total by 10, then round to 1 decimal place.",
+            "solution": [
+              "The mean is the average: add all the values, then divide by how many values there are.",
+              "Group equal heights: $10.7\\times3=32.1$, $10.8\\times4=43.2$, $10.9\\times2=21.8$, and 11.8 once.",
+              "Add the groups: $32.1+43.2+21.8+11.8=108.9$.",
+              "There are 10 heights, so divide by 10: $108.9\\div10=10.89$.",
+              "To round 10.89 to 1 decimal place, look at the 2nd decimal digit. It is 9, which is 5 or more, so round up to 10.9.",
+              "The mean is 10.9 cm. 10.8 cm is the median and mode, not the mean."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Calculate the range, correct to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "1.1 cm",
+            "choices": [
+              {
+                "text": "1.1 cm",
+                "correct": true,
+                "feedback": "Yes. Subtract the lowest height from the highest height: 11.8 cm − 10.7 cm gives 1.1 cm."
+              },
+              {
+                "text": "1.0 cm",
+                "correct": false,
+                "feedback": "Good try. 11.8 − 10.8 = 1.0 uses the mode, not the lowest height. Subtract the lowest number from the highest number."
+              },
+              {
+                "text": "0.2 cm",
+                "correct": false,
+                "feedback": "Good try. 10.9 − 10.7 = 0.2 forgets the highest height, 11.8 cm. Use the highest and lowest numbers."
+              }
+            ],
+            "hint": "Find the tallest and the shortest height in the list. Subtract the shortest from the tallest.",
+            "solution": [
+              "The range is the largest value minus the smallest value.",
+              "The largest height is 11.8 cm and the smallest is 10.7 cm.",
+              "Subtract: $11.8-10.7=1.1$.",
+              "The range is 1.1 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1235"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "The marks that 7 pupils obtained on an exam are: 80, 84, 67, 90, 72, 78, 89. Calculate the mean, median, mode and range of their marks.",
+            "mode": "self-check",
+            "answerKey": "Mean: 80 marks; Median: 80 marks; Mode: None; Range: 23 marks",
+            "hint": "Order the marks first: this gives the median, the largest and the smallest. For the mean, add all 7 marks and divide by 7.",
+            "solution": [
+              "The mean is the average: add all the values, then divide by how many values there are.",
+              "Add the marks: $80+84+67+90+72+78+89=560$. Divide by 7: $560\\div7=80$.",
+              "The median is the middle value when the values are put in order from smallest to largest.",
+              "Put the marks in order: 67, 72, 78, 80, 84, 89, 90. With 7 marks the middle one is the 4th, which is 80.",
+              "The mode is the value that appears most often.",
+              "Each mark appears only once, so there is no mode.",
+              "The range is the largest value minus the smallest value.",
+              "Largest minus smallest: $90-67=23$.",
+              "Answer: Mean: 80 marks; Median: 80 marks; Mode: None; Range: 23 marks."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1236"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "There are 6 boys. Two of them weigh 42 kg, one of them weighs 39 kg, and the other 3 all weigh 45 kg. Calculate the mean, median, mode and range of their weights.",
+            "mode": "self-check",
+            "answerKey": "Mean: 43 kg; Median: 43.5 kg; Mode: 45 kg; Range: 6 kg",
+            "hint": "First write out all 6 weights as a list, writing 42 twice and 45 three times. Then put them in order and work out each measure.",
+            "solution": [
+              "List the 6 weights in order: 39, 42, 42, 45, 45, 45.",
+              "The mean is the average: add all the values, then divide by how many values there are.",
+              "Add: $39+42+42+45+45+45=258$. Divide by 6: $258\\div6=43$. The mean is 43 kg.",
+              "The median is the middle value when the values are put in order from smallest to largest.",
+              "With 6 weights the middle two are the 3rd and 4th: 42 and 45. Halfway: $(42+45)\\div2=87\\div2=43.5$.",
+              "The mode is the value that appears most often.",
+              "45 appears 3 times, more than any other, so the mode is 45 kg.",
+              "The range is the largest value minus the smallest value.",
+              "Largest minus smallest: $45-39=6$.",
+              "Answer: Mean: 43 kg; Median: 43.5 kg; Mode: 45 kg; Range: 6 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1237"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "The shoe sizes of 10 pupils are: 37, 39, 35, 36, 34, 35, 39, 40, 33, 35. Find the modal shoe size.",
+            "mode": "choice",
+            "answerKey": "Size 35",
+            "choices": [
+              {
+                "text": "Size 35",
+                "correct": true,
+                "feedback": "Yes. Size 35 appears 3 times, more than any other size, so it is the modal shoe size."
+              },
+              {
+                "text": "Size 39",
+                "correct": false,
+                "feedback": "Good try. Size 39 appears only twice. Count how many times each size appears."
+              },
+              {
+                "text": "Size 36",
+                "correct": false,
+                "feedback": "Good try. Size 36 is near the middle, but the modal size is the one that appears most often."
+              }
+            ],
+            "hint": "The modal size is the mode. Put the sizes in order so equal sizes sit together, then count each one.",
+            "solution": [
+              "The modal shoe size means the mode: the size that appears most often.",
+              "Put the sizes in order: 33, 34, 35, 35, 35, 36, 37, 39, 39, 40.",
+              "Count: 35 appears 3 times, 39 appears 2 times, and every other size appears once.",
+              "35 appears most often, so the modal shoe size is Size 35.",
+              "Size 39 appears only 2 times, so it is not the mode."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-138",
+    "title": "Statistical Calculations from a List of Data",
+    "theme": "Statistics",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate the mean, median, mode and range of data from a list."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "1. Write the questions, in the Opening, Guided Practice and the Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ages of 10 college students are: 18, 24, 20, 35, 19, 23, 29, 23, 19, and 20"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and arrange the ages from youngest to oldest. Ask all other pupils to complete the task in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: 18, 19, 19, 20, 20, 23, 23, 24, 29, 35)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the past two classes we learned four different statistical calculations: mean, median, mode, and range. Today, we will practise calculating all of them together on a list of data.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1684",
+          "b1685",
+          "b1686",
+          "b1687",
+          "b1688",
+          "b1689"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let’s calculate the mean, median, mode, and range of the numbers on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone tell me how to calculate the mean? (Answer: Add the numbers together and divide by the number of items [10]).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the sum of the numbers in their exercise books. Ask one pupil to give his or her answer. (Answer: 230)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 230 divided by 10? (Answer: 23)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Review division by 10 as needed.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: The mean age of the college students is 23 years.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils how they interpret this information, and allow them to share their ideas. (For Example answers: 23 years is the average age, or it is approximately in the middle of the ages of the 10 college students)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will find the median.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the 2 middle numbers? (Answer: 20 and 23).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please find the median in your exercise books.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the answer on the board while the others work. (Answer:$\\frac{20+23}{2}=\\frac{43}{2}=21.5$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils how they interpret this information, and allow them to share their ideas. (For Example answers: 21.5 also tell us the approximate middle of the ages of the 10 college students. Half of the pupils are younger than 21.5 and half of them are older.)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will find the mode.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which number is in the list appears most often? (Answer: 19, 20, and 23 are all in the list once).",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This list of data has 3 modes. They are 19, 20, and 23.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we calculate the range of the data? (Answer: subtract the youngest age from the oldest age)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to calculate the range on the board. Ask all other pupils to calculate the range in their exercise books. (Answer: $35-18=17$)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The range in ages of the 10 students is 17 years.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the 4 statistical values together on the board in summary:",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mean $= 23$  Median $= 21.5$    Mode$=19, 20, 23$  Range$=17$"
+          }
+        ],
+        "source": [
+          "b1690",
+          "b1691",
+          "b1692",
+          "b1693",
+          "b1694",
+          "b1695",
+          "b1696",
+          "b1697",
+          "b1698",
+          "b1699",
+          "b1700",
+          "b1701",
+          "b1702",
+          "b1703",
+          "b1704",
+          "b1705",
+          "b1706",
+          "b1707",
+          "b1708",
+          "b1709",
+          "b1710"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ages of a group of cousins is: 13, 18, 13, 14, 13, 16, 14, 21, and 13.  Find the mean, median, mode, and range of their ages."
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and correct misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 different pairs to come to the board and write the answers for the 4 calculations (Answers: Mean$=\\frac{13+18+13+14+13+16+14+21+13}{9}=\\frac{135}{9}=15$; Median$=14$ Mode$=13$ Range $21-13=8$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask all other pupils to check their answers with those on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1711",
+          "b1712",
+          "b1713",
+          "b1714",
+          "b1715",
+          "b1716",
+          "b1717"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the mean, median, mode and range from the list of numbers: 8, 9, 10, 10, 10, 11, 11, 11, 12, and 13."
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After several minutes, ask pupils to turn to their pair and compare answers for 1 minute.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 different pupils to come to the board and give the answers. (Answers: Mean $=\\frac{8+9+10+10+10+11+11+11+12+13}{10}=\\frac{105}{10}=10.5$; Median $=\\frac{10+11}{2}=\\frac{21}{2}=10.5$; Mode $=10, 11$; Range $=13-8=5$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask all other pupils to check their answers with those on the board.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1718",
+          "b1719",
+          "b1720",
+          "b1721",
+          "b1722",
+          "b1723",
+          "b1724",
+          "b1725"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions about the topic to review. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How can we find the range of a list of numbers?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Subtract the least number from the greatest number)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How can we interpret the mean of a list of numbers?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: it is approximately in the middle, it is the average)",
+            "label": "d.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1726",
+          "b1727",
+          "b1728",
+          "b1729",
+          "b1730",
+          "b1731"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,585 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-065",
+  "code": "PHL-07-065",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 65,
+  "title": "Pronunciation: Consonant Sounds",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-065.png",
+    "alt": "Two cards for consonant sounds: b with pressed lips and the words boy and bird, and d with the tongue behind the teeth and dog and desk."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify and produce consonant sounds, specifically ‘b’ and ‘d’ sounds.",
+      "2. Differentiate between words with these two consonant sounds."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Consonants and vowels",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are two types of letters in the English alphabet, consonants and vowels. Vowels are the letters a, e, i, o, u. Consonants are all other letters."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Consonant sounds",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Consonant sounds** are the sounds that consonants make when we say them."
+          },
+          {
+            "kind": "text",
+            "text": "We can make consonant sounds by stopping the air coming from our mouths in different ways. We use our lips, tongues and teeth."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The ‘b’ and ‘d’ sounds",
+        "source": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you will study two consonants, ‘b’ and ‘d’. Practise making these sounds."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Press your lips together when you make the ‘b’ sound. Say: boy, blue, bird.",
+              "Feel your tongue on the back of your teeth when you make the ‘d’ sound. Say: dog, dark, desk."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: tongue twisters",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Practise reading the following tongue twisters aloud."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "A big brown bat bit a big blue bug and made the big blue bug bleed.",
+              "Did Daniel dance while Dennis drummed or did Dennis dance while Daniel drummed?",
+              "A beautiful bossy bird with a blue beak batted its big brown wings.",
+              "Dizzy Daisy went to dance daily at dusk.",
+              "Bees buzz, buzz, buzz behind the beehive in the barn.",
+              "Does Dara dally down in the ditch and dream of daffodils during the dreary day?"
+            ],
+            "ordered": true
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the word bank to fill in the sentences with the correct word. Then read the sentences aloud to practise the ‘b’ and ‘d’ sounds."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "burned",
+                "dusk",
+                "beach"
+              ],
+              [
+                "delicious",
+                "bread",
+                "disaster"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Use the word bank to fill in the sentences with the correct word (word bank: burned, dusk, beach, delicious, bread, disaster): I would like __________ with my dinner.",
+            "mode": "choice",
+            "answerKey": "bread",
+            "choices": [
+              {
+                "text": "bread",
+                "correct": true,
+                "feedback": "Yes. You eat bread with a meal, and ‘I would like bread with my dinner’ makes sense."
+              },
+              {
+                "text": "delicious",
+                "correct": false,
+                "feedback": "Good try. ‘Delicious’ describes food, but the blank needs the name of a food."
+              },
+              {
+                "text": "beach",
+                "correct": false,
+                "feedback": "Good try. A beach is a place. You cannot have it with your dinner."
+              }
+            ],
+            "hint": "What could you eat with your dinner? Look for a food in the word bank that is a thing, not a describing word.",
+            "solution": [
+              "Read the sentence and think about what kind of word fits the blank: a thing, an action or a describing word.",
+              "You eat bread with a meal, and ‘I would like bread with my dinner’ makes sense.",
+              "Try it in the sentence and read it aloud. ‘bread’ starts with the ‘b’ sound.",
+              "So the answer is bread."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Use the word bank to fill in the sentences with the correct word (word bank: burned, dusk, beach, delicious, bread, disaster): My sister ___________ our meal. It was ruined!",
+            "mode": "choice",
+            "answerKey": "burned",
+            "choices": [
+              {
+                "text": "burned",
+                "correct": true,
+                "feedback": "Yes. ‘Burned’ is an action: if my sister burned our meal, it was ruined."
+              },
+              {
+                "text": "disaster",
+                "correct": false,
+                "feedback": "Good try. ‘Disaster’ is a thing, not an action. The blank needs what my sister did."
+              },
+              {
+                "text": "delicious",
+                "correct": false,
+                "feedback": "Good try. If the meal was delicious, it would not be ruined."
+              }
+            ],
+            "hint": "The meal was ruined. Which action word from the bank tells what went wrong when cooking it?",
+            "solution": [
+              "Read the sentence and think about what kind of word fits the blank: a thing, an action or a describing word.",
+              "‘Burned’ is an action: if my sister burned our meal, it was ruined.",
+              "Try it in the sentence and read it aloud. ‘burned’ starts with the ‘b’ sound.",
+              "So the answer is burned."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Use the word bank to fill in the sentences with the correct word (word bank: burned, dusk, beach, delicious, bread, disaster): That car ran into my uncle’s car. What a ___________!",
+            "mode": "choice",
+            "answerKey": "disaster",
+            "choices": [
+              {
+                "text": "disaster",
+                "correct": true,
+                "feedback": "Yes. When one car runs into another, it is a disaster: a very bad event."
+              },
+              {
+                "text": "dusk",
+                "correct": false,
+                "feedback": "Good try. Dusk is a time of day, not a bad event."
+              },
+              {
+                "text": "burned",
+                "correct": false,
+                "feedback": "Good try. ‘Burned’ is an action. After ‘What a…’ we need a thing."
+              }
+            ],
+            "hint": "One car ran into another. Find the word in the bank for a very bad event.",
+            "solution": [
+              "Read the sentence and think about what kind of word fits the blank: a thing, an action or a describing word.",
+              "When one car runs into another, it is a disaster: a very bad event.",
+              "Try it in the sentence and read it aloud. ‘disaster’ starts with the ‘d’ sound.",
+              "So the answer is disaster."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Use the word bank to fill in the sentences with the correct word (word bank: burned, dusk, beach, delicious, bread, disaster): I wish I could sleep on the _________ all day.",
+            "mode": "choice",
+            "answerKey": "beach",
+            "choices": [
+              {
+                "text": "beach",
+                "correct": true,
+                "feedback": "Yes. A beach is a place by the sea where you could lie and sleep all day."
+              },
+              {
+                "text": "bread",
+                "correct": false,
+                "feedback": "Good try. Bread is a food, not a place where you could sleep."
+              },
+              {
+                "text": "dusk",
+                "correct": false,
+                "feedback": "Good try. Dusk is a time of day, not a place."
+              }
+            ],
+            "hint": "You sleep ‘on the’ something. Which word in the bank is a place?",
+            "solution": [
+              "Read the sentence and think about what kind of word fits the blank: a thing, an action or a describing word.",
+              "A beach is a place by the sea where you could lie and sleep all day.",
+              "Try it in the sentence and read it aloud. ‘beach’ starts with the ‘b’ sound.",
+              "So the answer is beach."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Use the word bank to fill in the sentences with the correct word (word bank: burned, dusk, beach, delicious, bread, disaster): Right after the sun sets is called _________.",
+            "mode": "choice",
+            "answerKey": "dusk",
+            "choices": [
+              {
+                "text": "dusk",
+                "correct": true,
+                "feedback": "Yes. Dusk is the time right after the sun sets, as it gets dark."
+              },
+              {
+                "text": "beach",
+                "correct": false,
+                "feedback": "Good try. A beach is a place, not a time of day."
+              },
+              {
+                "text": "disaster",
+                "correct": false,
+                "feedback": "Good try. A disaster is a very bad event, not a time of day."
+              }
+            ],
+            "hint": "The sentence describes a time of day. Which word in the bank names a time?",
+            "solution": [
+              "Read the sentence and think about what kind of word fits the blank: a thing, an action or a describing word.",
+              "Dusk is the time right after the sun sets, as it gets dark.",
+              "Try it in the sentence and read it aloud. ‘dusk’ starts with the ‘d’ sound.",
+              "So the answer is dusk."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Use the word bank to fill in the sentences with the correct word (word bank: burned, dusk, beach, delicious, bread, disaster): That juicy mango looks _____________.",
+            "mode": "choice",
+            "answerKey": "delicious",
+            "choices": [
+              {
+                "text": "delicious",
+                "correct": true,
+                "feedback": "Yes. ‘Delicious’ is a describing word for food that tastes very good, like a juicy mango."
+              },
+              {
+                "text": "bread",
+                "correct": false,
+                "feedback": "Good try. Bread is a food, not a describing word. After ‘looks’ we need a describing word."
+              },
+              {
+                "text": "disaster",
+                "correct": false,
+                "feedback": "Good try. ‘Looks disaster’ does not make sense. We need a describing word."
+              }
+            ],
+            "hint": "After ‘looks’ you need a describing word. Which word in the bank describes tasty food?",
+            "solution": [
+              "Read the sentence and think about what kind of word fits the blank: a thing, an action or a describing word.",
+              "‘Delicious’ is a describing word for food that tastes very good, like a juicy mango.",
+              "Try it in the sentence and read it aloud. ‘delicious’ starts with the ‘d’ sound.",
+              "So the answer is delicious."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-065 Activity 1 (read tongue twisters aloud) has nothing to check: kept as a practice step with no question.",
+      "PHL-07-065 Activity 2 also asks the learner to read the sentences aloud; only the word choices are checked.",
+      "PHL-07-065 Activity 2 Q5: ‘Right before the sun sets is called dusk.’ is wrong: dusk is the time just after the sun sets, as it gets dark. It should be ‘Right after the sun sets is called dusk.’ Corrected in Sensebod (the answer, ‘dusk’, is unchanged)."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-065",
+    "title": "Pronunciation: Consonant Sounds",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify and produce consonant sounds, specifically ‘b’ and ‘d’ sounds.",
+      "2. Differentiate between words with these two consonant sounds."
+    ],
+    "teachingAids": "Tongue twisters",
+    "preparation": "Write the tongue twisters in the Guided Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say or sing the alphabet with pupils.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the two types of letters in the English alphabet? (Answer: consonants and vowels)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to study two consonants, ‘b’ and ‘d’.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b463",
+          "b464",
+          "b465",
+          "b466"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Consonant sounds are the sounds that consonants make when we say them. We can make consonant sounds by stopping the air coming from our mouths in different ways. We use our lips, our tongues and our teeth.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Say ‘b’ as in ‘boy’. Pause as pupils repeat the sound. Say: Press your lips together when you make the ‘b’ sound.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Now Say: ‘d’ as in ‘dog’. Pause as pupils repeat the sound. Say: Feel your tongue on the back of your teeth when you make the ‘d’ sound.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘b’ and ‘d’ as headings on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Who can tell me some words that start with the letter ‘b’ or ‘d’. Listen to pupils’ answers and write them on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the words written on the board. Read the words slowly emphasising the ‘b’ or ‘d’ sound.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the words on the board slowly with you. Tell them to pay attention to the way they pronounce the ‘b’ and ‘d’ sounds.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b467",
+          "b468",
+          "b469",
+          "b470",
+          "b471",
+          "b472",
+          "b473",
+          "b474"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I am going to write 2 sentences on the board. These sentences are called ‘tongue twisters’. A tongue twister is a sentence with sounds that are difficult to say together.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Tongue twisters can help us with our pronunciation. These tongue twisters will help us with the ‘b’ and ‘d’ consonant sounds.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these tongue twisters on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A big brown bat bit a big blue bug and made the big blue bug bleed.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Did Daniel dance while Dennis drummed or did Dennis dance while Daniel drummed?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Model the pronunciation of each tongue twister. Ask pupils to repeat the words after you. Tell them to copy the sentences into their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Practise saying the tongue twisters together as a class.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask pupils to practise saying the tongue twisters to each other. Tell pupils to say the tongue twisters slowly first and then try and say them faster and faster. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b475",
+          "b476",
+          "b477",
+          "b478",
+          "b479",
+          "b480",
+          "b481",
+          "b482",
+          "b483"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils what job they will do in the future. Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a list on the board of jobs beginning with ‘b’ and ‘d’ (Example answers: bank manager, builder, baker, barber, biology teacher, butcher, bus driver, doctor, dentist, dancer, decorator, detective, dressmaker, driver)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Model the pronunciation of each job. Ask pupils to repeat the words after you.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to create their own tongue twisters.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to make your own tongue twister about jobs using the ‘b’ and ‘d’ sounds. Here is my example, ‘Bob the builder builds buildings.’",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that there are many ‘d’ and ‘b’ words on the board that they can use.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to make 2 tongue twisters and practise them with their partner.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b484",
+          "b485",
+          "b486",
+          "b487",
+          "b488",
+          "b489",
+          "b490",
+          "b491"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 1-2 pupils to share their tongue twister with the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the pupils’ tongue twisters on the board and practise them as a class.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b492",
+          "b493",
+          "b494"
+        ]
+      }
+    ]
+  }
+}

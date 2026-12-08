@@ -1,0 +1,802 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-075",
+  "code": "PHL-07-075",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 75,
+  "title": "Pronunciation: Long and Short ‘u’ Sounds",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-075.png",
+    "alt": "Short u in tub and hug beside long u in tube and huge, with a short mark and a long mark over the u."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify and produce the long and short vowel sounds for ‘u’.",
+      "2. Differentiate between words with these sounds."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Long and short vowel sounds",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are two different types of vowel sounds: long vowel sounds and short vowel sounds."
+          },
+          {
+            "kind": "text",
+            "text": "A long vowel sound is when the vowel sounds like its letter name."
+          },
+          {
+            "kind": "text",
+            "text": "The sound a vowel makes in a word depends on its position in the word and the other letters around it."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The short ‘u’ sound",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the long and short ‘u’ sounds:"
+          },
+          {
+            "kind": "text",
+            "text": "The short ‘u’ sound is made by saying ‘u’ ‘u’ ‘u’ while quickly bringing your hand to your mouth each time."
+          },
+          {
+            "kind": "text",
+            "text": "Example words: tub, hug, sun"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The long ‘u’ sound",
+        "source": [
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The long ‘u’ sound is made by saying ‘u:’ ‘u:’ ‘U:’ while slowly taking your hand away from your mouth as if you were pulling chewing gum."
+          },
+          {
+            "kind": "text",
+            "text": "Example words: tube, huge, boot"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Practise saying the following words aloud. Notice the difference between the short and long ‘u’ sounds."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "long",
+                "short"
+              ],
+              [
+                "fool",
+                "full"
+              ],
+              [
+                "pool",
+                "put"
+              ],
+              [
+                "Luke",
+                "pull"
+              ],
+              [
+                "fruit",
+                "fun"
+              ],
+              [
+                "food",
+                "book"
+              ]
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Note: only ‘fun’ in the short column has the short ‘u’ of tub, hug and sun. The ‘u’ in full, put and pull, and the ‘oo’ in book, make a different short sound, the short ‘oo’ of book. So ‘put’ does not rhyme with ‘but’."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 6)",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether the following words are long ‘u’ or short ‘u’ sounds."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. mule",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘mule’ is stretched out, like in tube, huge and boot."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘mule’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "Look at the end of the word: is there an ‘e’ you do not hear? Say the word slowly and listen: does the ‘u’ say its letter name?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Mule’ has u, then one consonant (l), then an ‘e’ we do not hear.",
+              "The silent ‘e’ makes the ‘u’ say its letter name, ‘you’: m-you-l.",
+              "So ‘mule’ has a long ‘u’ sound: long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. mug",
+            "mode": "choice",
+            "answerKey": "short",
+            "choices": [
+              {
+                "text": "long",
+                "correct": false,
+                "feedback": "Good try. Say ‘mug’ again. The ‘u’ is quick, like in tub and sun, not stretched out like in tube."
+              },
+              {
+                "text": "short",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘mug’ is quick, like in tub, hug and sun."
+              }
+            ],
+            "hint": "Say the word quickly with your hand coming to your mouth. Does it sound like the ‘u’ in hug and sun, or the ‘u’ in huge and tube?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Mug’ has u between two consonants (m and g) and no ‘e’ at the end.",
+              "The ‘u’ is a quick sound, the same as in hug and tub.",
+              "So ‘mug’ has a short ‘u’ sound: short."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. bus",
+            "mode": "choice",
+            "answerKey": "short",
+            "choices": [
+              {
+                "text": "long",
+                "correct": false,
+                "feedback": "Good try. Say ‘bus’ again. The ‘u’ is quick, like in tub and sun, not stretched out like in tube."
+              },
+              {
+                "text": "short",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘bus’ is quick, like in tub, hug and sun."
+              }
+            ],
+            "hint": "Say the word and listen to the middle sound. Is it like the ‘u’ in sun, or like the ‘u’ in tube?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Bus’ has u between two consonants (b and s) and no ‘e’ at the end.",
+              "The ‘u’ is a quick sound, the same as in sun and tub.",
+              "So ‘bus’ has a short ‘u’ sound: short."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. glue",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘glue’ is stretched out, like in tube, huge and boot."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘glue’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "Say the word slowly, pulling your hand away from your mouth. Does the ‘u’ stretch out like the sound in boot, or is it quick like in hug?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "In ‘glue’ the letters ‘ue’ come at the end of the word.",
+              "The ‘u’ is stretched out, ‘oo’, like the sound in boot and food.",
+              "So ‘glue’ has a long ‘u’ sound: long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. hug",
+            "mode": "choice",
+            "answerKey": "short",
+            "choices": [
+              {
+                "text": "long",
+                "correct": false,
+                "feedback": "Good try. Say ‘hug’ again. The ‘u’ is quick, like in tub and sun, not stretched out like in tube."
+              },
+              {
+                "text": "short",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘hug’ is quick, like in tub and sun."
+              }
+            ],
+            "hint": "This word is one of the example words in the overview. Find it there.",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "The overview gives example words for each sound. ‘Hug’ is with tub and sun.",
+              "The ‘u’ in ‘hug’ is quick: u between two consonants (h and g) and no ‘e’ at the end.",
+              "So ‘hug’ has a short ‘u’ sound: short."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. cut",
+            "mode": "choice",
+            "answerKey": "short",
+            "choices": [
+              {
+                "text": "long",
+                "correct": false,
+                "feedback": "Good try. Say ‘cut’ again. The ‘u’ is quick, like in tub and sun, not stretched out like in tube."
+              },
+              {
+                "text": "short",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘cut’ is quick, like in tub, hug and sun."
+              }
+            ],
+            "hint": "Is there an ‘e’ at the end? Say the word quickly with your hand coming to your mouth. Is the ‘u’ like the one in sun?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Cut’ has u between two consonants (c and t) and no ‘e’ at the end.",
+              "The ‘u’ is a quick sound, the same as in sun and tub.",
+              "So ‘cut’ has a short ‘u’ sound: short."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (7 to 12)",
+        "source": [
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. cute",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘cute’ is stretched out, like in tube, huge and boot."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘cute’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "Compare it with ‘cut’. What does the ‘e’ at the end do to the sound of the ‘u’?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Cute’ is ‘cut’ with a silent ‘e’ added at the end.",
+              "The silent ‘e’ makes the ‘u’ say its letter name, ‘you’: c-you-t, like tube and huge.",
+              "So ‘cute’ has a long ‘u’ sound: long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q8",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. root",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘root’ is stretched out, like in tube, huge and boot."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘root’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "Say the word slowly, pulling your hand away from your mouth. Does it sound like boot, or like hug?",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Root’ is spelt with ‘oo’, and it rhymes with boot, one of the example words.",
+              "The sound is stretched out, ‘oo’, like in boot, pool and food.",
+              "So ‘root’ has a long ‘u’ sound: long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q9",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. huge",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘huge’ is stretched out, like in tube and boot."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘huge’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "This word is one of the example words in the overview. Find it there.",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "The overview gives example words for each sound. ‘Huge’ is with tube and boot.",
+              "‘Huge’ has a silent ‘e’ at the end, and the ‘u’ says its letter name: h-you-ge.",
+              "So ‘huge’ has a long ‘u’ sound: long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q10",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. loot",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘loot’ is stretched out, like in tube, huge and boot."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘loot’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "What other word in the lesson rhymes with this one? Use that word’s sound to decide.",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Loot’ is spelt with ‘oo’, and it rhymes with boot, one of the example words.",
+              "The sound is stretched out, ‘oo’, like in boot and root.",
+              "So ‘loot’ has a long ‘u’ sound: long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q11",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. rub",
+            "mode": "choice",
+            "answerKey": "short",
+            "choices": [
+              {
+                "text": "long",
+                "correct": false,
+                "feedback": "Good try. Say ‘rub’ again. The ‘u’ is quick, like in tub and sun, not stretched out like in tube."
+              },
+              {
+                "text": "short",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘rub’ is quick, like in tub, hug and sun."
+              }
+            ],
+            "hint": "Which example word in the overview rhymes with this one? Use that word’s sound to decide.",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "‘Rub’ rhymes with tub, one of the example words.",
+              "‘Rub’ has u between two consonants (r and b) and no ‘e’ at the end, so the ‘u’ is a quick sound.",
+              "So ‘rub’ has a short ‘u’ sound: short."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q12",
+            "prompt": "Determine whether the following words are long ‘u’ or short ‘u’ sounds. boot",
+            "mode": "choice",
+            "answerKey": "long",
+            "choices": [
+              {
+                "text": "long",
+                "correct": true,
+                "feedback": "Yes. The ‘u’ in ‘boot’ is stretched out, like in tube and huge."
+              },
+              {
+                "text": "short",
+                "correct": false,
+                "feedback": "Good try. Say ‘boot’ again slowly. The ‘u’ is stretched out, like in tube and boot, not quick like in sun."
+              }
+            ],
+            "hint": "This word is one of the example words in the overview. Find it there.",
+            "solution": [
+              "A long vowel sound is when the vowel sounds like its letter name, or is stretched out (u:). A short ‘u’ is quick, like the ‘u’ in tub, hug and sun.",
+              "The overview gives example words for each sound. ‘Boot’ is with tube and huge.",
+              "The ‘oo’ in ‘boot’ is stretched out, as if you were pulling chewing gum.",
+              "So ‘boot’ has a long ‘u’ sound: long."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-075 Activity 1 (saying the words aloud) has nothing to check in the answer key: kept as a practice step with the word table, and no question block.",
+      "PHL-07-075 overview: the long ‘u’ is defined as the letter name, but the examples (boot) and the key (root, loot, glue) also count the stretched ‘oo’ sound (u:) as long. Kept as in the Word file; the worked solutions describe the long sound as the letter name or the stretched u: sound, as the overview does.",
+      "PHL-07-075 Activity 1: the table’s short column (full, put, pull, fun, book) is wrong for the short ‘u’ the lesson teaches (tub, hug, sun): only ‘fun’ has that sound; full, put, pull and book have the short ‘oo’ sound. It should use words like fun, cup, bus, run, duck. The words are kept and a note under the table explains the difference (corrected in Sensebod)."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-075",
+    "title": "Pronunciation: Long and Short ‘u’ Sounds",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify and produce the long and short vowel sounds for ‘u’.",
+      "2. Differentiate between words with these sounds."
+    ],
+    "teachingAids": "Rhyme at the end of the lesson plan.",
+    "preparation": "Write the rhyme at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "sun      put"
+          },
+          {
+            "kind": "do",
+            "text": "boot      tube"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about what these pairs of words have in common. Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each pair of words has the same sound. One sound is short and the other sound is long.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to study long and short ‘u’ sounds.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b907",
+          "b908",
+          "b909",
+          "b910",
+          "b911",
+          "b912",
+          "b913"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Long and Short Vowel Sounds: U’ on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to practise the sounds ‘u’ (as in put) and ‘u:’ (as in tube).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils how to make the short ‘u’ sound by saying ‘u’ ‘u’ ‘u’ while quickly bringing your hand to your mouth each time. This shows pupils that ‘u’ is a short vowel sound.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils how to make the long ‘u:’ sound by saying ‘u:’ ‘u:’ ‘u:’ while slowly taking your hand away from your mouth as if you were pulling chewing gum!",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the rhyme on the board (found at the end of the lesson plan).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say the rhyme twice. Ask pupil to listen for the short ‘u’ and long ‘u:’ sounds.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline the short ‘u’ sounds in the rhyme. (Answers: cook, book, took)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle the long ‘u:’ sounds in the rhyme. (Answers: Lucy, huge, blue, school, who)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to say the rhyme together.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Copy this rhyme into your exercise books. Underline the short ‘u’ sounds and circle the long ‘u:’ sounds.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b914",
+          "b915",
+          "b916",
+          "b917",
+          "b918",
+          "b919",
+          "b920",
+          "b921",
+          "b922",
+          "b923",
+          "b924"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: look, pool, fool, full, Luke, pull.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am going to say some of these words. Please listen and tell me if the sound is long or short.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say the words: look, pool, fool, full, Luke, pull.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After each word, ask the class to say if the sound is long or short.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answers on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "long",
+                "short"
+              ],
+              [
+                "fool\nLuke\npool",
+                "full\nlook\npull"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b925",
+          "b926",
+          "b927",
+          "b928",
+          "b929",
+          "b930",
+          "b931"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 headings on the board: long/short.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these words on the board: boot, good, put, fruit, food, look, book, shoot.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the first word, boot. Ask: Is the sound long or short? (Answer: long)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to copy the words on the board into their exercise books under the correct heading.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the word ‘long’. Ask pupils to write the words with the long sound here.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the word ‘short’. Ask pupils to write the words with the short sound here.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers as a whole class. (Answers: long – boot, fruit, food, shoot; short – good, put, look, book)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say the words and ask pupils to repeat the words after you.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write a tongue twister. Write one funny sentence in your exercise book that includes as many of these ‘u’ sounds as possible. For example, Lucy said, ‘Look! Luke is a fool because he’s sitting in a pool.’",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b932",
+          "b933",
+          "b934",
+          "b935",
+          "b936",
+          "b937",
+          "b938",
+          "b939",
+          "b940",
+          "b941"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite pupils to read out their funny sentences to the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check their pronunciation of the long and short vowel sounds.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[RHYME]"
+          },
+          {
+            "kind": "do",
+            "text": "Lucy had a great cook book."
+          },
+          {
+            "kind": "do",
+            "text": "She made a huge blue cake."
+          },
+          {
+            "kind": "do",
+            "text": "She took it to her friends at school,"
+          },
+          {
+            "kind": "do",
+            "text": "Who all got stomachache."
+          }
+        ],
+        "source": [
+          "b942",
+          "b943",
+          "b944",
+          "b945",
+          "b946",
+          "b947",
+          "b948",
+          "b949"
+        ]
+      }
+    ]
+  }
+}

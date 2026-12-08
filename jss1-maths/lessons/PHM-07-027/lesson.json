@@ -1,0 +1,868 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-027",
+  "code": "PHM-07-027",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 27,
+  "title": "Rounding off Decimal Numbers to Stated Decimal Places",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-027.png",
+    "alt": "The digits of 6.47 in boxes: the 7 is 5 or more, so 1 is added to the 4, giving 6.5 to 1 decimal place."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to round decimal numbers to a given number of decimal places."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Same approach as before",
+        "source": [
+          "b1038"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the same approach as in the previous lesson to round a decimal to a given number of decimal places."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that if a digit is less than 5, we round down. If a digit is 5 or more, we round up."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Look at the next digit",
+        "source": [
+          "b1039"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To round to a given decimal place, look at the digit after the decimal place you are rounding to."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example, consider 6.47.",
+            "lines": [
+              "To round to 1 decimal place, look at the digit in the second decimal place (7).",
+              "7 is greater than 5, so we round up.",
+              "Add 1 to the digit in the first decimal place.",
+              "6.47 rounded to 1 decimal place is 6.5."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1041",
+          "b1042",
+          "b1043",
+          "b1044",
+          "b1045",
+          "b1046",
+          "b1047",
+          "b1048"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round 21.2391 to: a. 1 decimal place, b. 2 decimal places, c. 3 decimal places"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "a. The digit in the 2nd decimal place is 3, so we round down: 21.2",
+              "b. The digit in the 3rd decimal place is 9, so we round up: 21.24",
+              "c. The digit in the 4th decimal place is 1, so we round down: 21.239"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1049",
+          "b1050",
+          "b1051",
+          "b1052"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round 4.97 to 1 decimal place."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The digit in the 2nd decimal place is 7, so we round up.",
+              "When we add 1 to the 9 in the first decimal place, we get 10. This carries over.",
+              "We add 1 to the whole number 4, and leave 0 in the first decimal place.",
+              "Answer: 5.0"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1053",
+          "b1054",
+          "b1055",
+          "b1056",
+          "b1057",
+          "b1058",
+          "b1059",
+          "b1060",
+          "b1061",
+          "b1062",
+          "b1063"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round the following numbers to the nearest hundredth: a. 312.201, b. 54.058, c. 0.58291, d. 1.2763"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Recall that the hundredths place is the second place after the decimal point. We want to round to 2 decimal places.",
+            "lines": [
+              "a. Round down: 312.20",
+              "b. Round up: 54.06",
+              "c. Round down: 0.58",
+              "d. Round up: 1.28"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1064",
+          "b1065",
+          "b1066",
+          "b1067",
+          "b1068"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Dr. Bangura delivered 5 babies today. She recorded their weights in the table below. Round each weight to 1 decimal place."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "BABY",
+                "WEIGHT (KG)",
+                "WEIGHT (KG) TO 1 DECIMAL PLACE"
+              ],
+              [
+                "1",
+                "3.125",
+                ""
+              ],
+              [
+                "2",
+                "2.987",
+                ""
+              ],
+              [
+                "3",
+                "2.45",
+                ""
+              ],
+              [
+                "4",
+                "3.001",
+                ""
+              ],
+              [
+                "5",
+                "2.78",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Round each decimal number up or down based on the digit in the second decimal place. Write all of your answers in the table as shown (BABY | WEIGHT (KG) | WEIGHT (KG) TO 1 DECIMAL PLACE).",
+            "lines": [
+              "1 | 3.125 | 3.1",
+              "2 | 2.987 | 3.0",
+              "3 | 2.45 | 2.5",
+              "4 | 3.001 | 3.0",
+              "5 | 2.78 | 2.8"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1070"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Round 2.1982 to 1 decimal place.",
+            "mode": "choice",
+            "answerKey": "2.2",
+            "choices": [
+              {
+                "text": "2.2",
+                "correct": true,
+                "feedback": "Yes. The digit in the 2nd decimal place is 9, so we round up. Add 1 to the digit in the first decimal place."
+              },
+              {
+                "text": "2.1",
+                "correct": false,
+                "feedback": "Good try. Look at the digit in the 2nd decimal place, 9. It is 5 or more, so round up."
+              },
+              {
+                "text": "2.19",
+                "correct": false,
+                "feedback": "Good try. 1 decimal place means only one digit after the decimal point."
+              }
+            ],
+            "hint": "Underline the first digit after the decimal point. Then look at the digit just to its right to decide whether to round up or down.",
+            "solution": [
+              "1 decimal place means the answer has only one digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $2.1982$ the digit in the 1st decimal place is 1. The digit just to its right, in the 2nd decimal place, is 9.",
+              "9 is 5 or more, so we round up. Add 1 to the 1: $1+1=2$.",
+              "Drop all the digits after the 1st decimal place.",
+              "The answer is 2.2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1071"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Round 0.981 to the nearest tenth.",
+            "mode": "choice",
+            "answerKey": "1.0",
+            "choices": [
+              {
+                "text": "1.0",
+                "correct": true,
+                "feedback": "Yes. The digit in the 2nd decimal place is 8, so we round up. Adding 1 to the 9 gives 10, which carries over, as in Solved Example 2."
+              },
+              {
+                "text": "0.9",
+                "correct": false,
+                "feedback": "Good try. The digit in the 2nd decimal place is 8, so round up."
+              },
+              {
+                "text": "0.10",
+                "correct": false,
+                "feedback": "Good try. When adding 1 to 9 gives 10, this carries over. Add 1 to the whole number and leave 0 in the first decimal place."
+              }
+            ],
+            "hint": "The tenths place is the first digit after the decimal point. If adding 1 to a 9 gives 10, write 0 in that place and carry 1 to the place on its left.",
+            "solution": [
+              "The nearest tenth means 1 decimal place. The tenths place is the 1st digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $0.981$ the tenths digit is 9. The digit just to its right is 8.",
+              "8 is 5 or more, so we round up. Add 1 to the 9: $9+1=10$.",
+              "10 does not fit in one place. Write 0 in the tenths place and carry 1 to the ones place: $0+1=1$.",
+              "Keep the 0 in the tenths place to show 1 decimal place. 0.10 is wrong: it is the same as 0.1, which is much too small.",
+              "The answer is 1.0."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1072",
+          "b1073",
+          "b1074",
+          "b1075",
+          "b1076",
+          "b1077"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Round the following numbers to the nearest thousandth:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Round the following number to the nearest thousandth: 2.10481",
+            "mode": "choice",
+            "answerKey": "2.105",
+            "choices": [
+              {
+                "text": "2.105",
+                "correct": true,
+                "feedback": "Yes. The digit in the 4th decimal place is 8, so we round up."
+              },
+              {
+                "text": "2.104",
+                "correct": false,
+                "feedback": "Good try. The digit in the 4th decimal place is 8. It is 5 or more, so round up."
+              },
+              {
+                "text": "2.10",
+                "correct": false,
+                "feedback": "Good try. The thousandths place is the third place after the decimal point, so the answer has 3 decimal places."
+              }
+            ],
+            "hint": "Count 3 digits after the decimal point and draw a line. Look at the next digit to decide whether to round up or down.",
+            "solution": [
+              "The nearest thousandth means 3 decimal places. The thousandths place is the 3rd digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $2.10481$ the digits after the point are 1, 0, 4, 8, 1. The 3rd digit is 4. The digit just to its right is 8.",
+              "8 is 5 or more, so we round up. Add 1 to the 4: $4+1=5$.",
+              "Drop all the digits after the 3rd decimal place.",
+              "The answer is 2.105."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Round the following number to the nearest thousandth: 0.59198",
+            "mode": "choice",
+            "answerKey": "0.592",
+            "choices": [
+              {
+                "text": "0.592",
+                "correct": true,
+                "feedback": "Yes. The digit in the 4th decimal place is 9, so we round up."
+              },
+              {
+                "text": "0.591",
+                "correct": false,
+                "feedback": "Good try. The digit in the 4th decimal place is 9. It is 5 or more, so round up."
+              },
+              {
+                "text": "0.59",
+                "correct": false,
+                "feedback": "Good try. The thousandths place is the third place after the decimal point, so the answer has 3 decimal places."
+              }
+            ],
+            "hint": "The thousandths place is the 3rd digit after the point. Look at the 4th digit after the point to decide whether to round up or down.",
+            "solution": [
+              "The nearest thousandth means 3 decimal places. The thousandths place is the 3rd digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $0.59198$ the digits after the point are 5, 9, 1, 9, 8. The 3rd digit is 1. The digit just to its right is 9.",
+              "9 is 5 or more, so we round up. Add 1 to the 1: $1+1=2$.",
+              "Drop all the digits after the 3rd decimal place.",
+              "The answer is 0.592."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Round the following number to the nearest thousandth: 21.021021",
+            "mode": "choice",
+            "answerKey": "21.021",
+            "choices": [
+              {
+                "text": "21.021",
+                "correct": true,
+                "feedback": "Yes. The digit in the 4th decimal place is 0, so we round down."
+              },
+              {
+                "text": "21.022",
+                "correct": false,
+                "feedback": "Good try. The digit in the 4th decimal place is 0. It is less than 5, so round down."
+              },
+              {
+                "text": "21.02",
+                "correct": false,
+                "feedback": "Good try. The thousandths place is the third place after the decimal point, so the answer has 3 decimal places."
+              }
+            ],
+            "hint": "Count 3 digits after the decimal point. Only the 4th digit after the point decides; the digits after that do not matter.",
+            "solution": [
+              "The nearest thousandth means 3 decimal places. The thousandths place is the 3rd digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $21.021021$ the digits after the point are 0, 2, 1, 0, 2, 1. The 3rd digit is 1. The digit just to its right is 0.",
+              "0 is less than 5, so we round down. The 1 stays as it is.",
+              "Drop all the digits after the 3rd decimal place. Keep 3 decimal places, so 21.02 is not enough.",
+              "The answer is 21.021."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "Round the following number to the nearest thousandth: 9.090909",
+            "mode": "choice",
+            "answerKey": "9.091",
+            "choices": [
+              {
+                "text": "9.091",
+                "correct": true,
+                "feedback": "Yes. The digit in the 4th decimal place is 9, so we round up."
+              },
+              {
+                "text": "9.090",
+                "correct": false,
+                "feedback": "Good try. The digit in the 4th decimal place is 9. It is 5 or more, so round up."
+              },
+              {
+                "text": "9.09",
+                "correct": false,
+                "feedback": "Good try. The thousandths place is the third place after the decimal point, so the answer has 3 decimal places."
+              }
+            ],
+            "hint": "Write the digits after the point one by one and count to the 3rd. Then look at the 4th digit to decide.",
+            "solution": [
+              "The nearest thousandth means 3 decimal places. The thousandths place is the 3rd digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $9.090909$ the digits after the point are 0, 9, 0, 9, 0, 9. The 3rd digit is 0. The digit just to its right is 9.",
+              "9 is 5 or more, so we round up. Add 1 to the 0: $0+1=1$.",
+              "Drop all the digits after the 3rd decimal place.",
+              "The answer is 9.091."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3e",
+            "prompt": "Round the following number to the nearest thousandth: 310.3579",
+            "mode": "choice",
+            "answerKey": "310.358",
+            "choices": [
+              {
+                "text": "310.358",
+                "correct": true,
+                "feedback": "Yes. The digit in the 4th decimal place is 9, so we round up."
+              },
+              {
+                "text": "310.357",
+                "correct": false,
+                "feedback": "Good try. The digit in the 4th decimal place is 9. It is 5 or more, so round up."
+              },
+              {
+                "text": "310.36",
+                "correct": false,
+                "feedback": "Good try. The thousandths place is the third place after the decimal point, so the answer has 3 decimal places."
+              }
+            ],
+            "hint": "The whole number part does not change here. Find the 3rd digit after the point, then look at the digit just after it.",
+            "solution": [
+              "The nearest thousandth means 3 decimal places. The thousandths place is the 3rd digit after the decimal point.",
+              "The rule: look at the digit just to the right of the place you keep. If it is 5 or more, add 1 to the kept digit. If it is less than 5, keep the digit as it is.",
+              "In $310.3579$ the digits after the point are 3, 5, 7, 9. The 3rd digit is 7. The digit just to its right is 9.",
+              "9 is 5 or more, so we round up. Add 1 to the 7: $7+1=8$.",
+              "Drop all the digits after the 3rd decimal place.",
+              "The answer is 310.358."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1078",
+          "b1079"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "DAY",
+                "FUEL USED (L)",
+                "FUEL (L) TO 1 DECIMAL PLACE"
+              ],
+              [
+                "Monday",
+                "4.578",
+                ""
+              ],
+              [
+                "Tuesday",
+                "3.45",
+                ""
+              ],
+              [
+                "Wednesday",
+                "5.093",
+                ""
+              ],
+              [
+                "Thursday",
+                "0.995",
+                ""
+              ],
+              [
+                "Friday",
+                "3.72",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Mustapha has a small shop. He runs his generator every evening. He recorded the amount of fuel that he used each day. Round each number to 1 decimal place.",
+            "mode": "self-check",
+            "answerKey": "Completed table: DAY | FUEL USED (L.) | FUEL (L) TO 1 DECIMAL PLACE\nMonday | 4.578 | 4.6\nTuesday | 3.45 | 3.5\nWednesday | 5.093 | 5.1\nThursday | 0.995 | 1.0\nFriday | 3.72 | 3.7",
+            "hint": "Do one day at a time. Keep the first digit after the point, and look at the second digit to decide whether to round up or down. Watch out for a 9 that becomes 10.",
+            "solution": [
+              "1 decimal place means one digit after the decimal point. Look at the 2nd digit after the point: 5 or more means add 1 to the 1st digit; less than 5 means keep it.",
+              "Monday: $4.578$. The 1st decimal digit is 5 and the next digit is 7, so round up: $5+1=6$. This gives 4.6.",
+              "Tuesday: $3.45$. The 1st decimal digit is 4 and the next digit is 5, so round up: $4+1=5$. This gives 3.5.",
+              "Wednesday: $5.093$. The 1st decimal digit is 0 and the next digit is 9, so round up: $0+1=1$. This gives 5.1.",
+              "Thursday: $0.995$. The 1st decimal digit is 9 and the next digit is 9, so round up: $9+1=10$. Write 0 and carry 1 to the ones: $0+1=1$. This gives 1.0.",
+              "Friday: $3.72$. The 1st decimal digit is 7 and the next digit is 2, so round down. This gives 3.7.",
+              "The last column reads: Monday 4.6, Tuesday 3.5, Wednesday 5.1, Thursday 1.0, Friday 3.7."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-027",
+    "title": "Rounding Off Decimal Numbers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to round decimal number to a given number of decimal places."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review decimals and rounding to whole numbers:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many decimal places are there in 2.0106?   (Answer: 4 decimal places)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How many digits are there in 2.0106?  (Answer: 5 digits)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is 2.0106 rounded to the nearest whole number? (Answer: 2)",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to extend the work you have already done on rounding whole numbers. We will round off decimal numbers to a given number of decimal places.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1245",
+          "b1246",
+          "b1247",
+          "b1248",
+          "b1249",
+          "b1250"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: You can use the same approach as in the last lesson to round a decimal to a given number of decimal places.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which numbers tell us to round down? (Answer: 0, 1, 2, 3, 4)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which numbers tell us to round up? (Answer: 5, 6, 7, 8, 9)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 6.47",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 6.47 when rounded to 1 decimal place?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about it for a moment, then discuss in pairs. Finally, ask them to share their ideas with the class.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say:  To round to 6.47 to one decimal place, we must look at the digit in the second decimal place. The digit in the second place is 7, which is greater than 5. We add 1 to the digit in the first decimal place (4). Therefore, 6.47 rounds up to 6.5",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Round to 1 decimal place: (a) 25.27    (b) 25.72",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the two answers and explain their reason.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "25. 27 = 25.3 $←$ The second decimal place is 7, which is 5 or more, so round up",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "25.72 = 25.7 $←$ The second decimal place is 2, which is less than 5, so round down",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: To round to a given number of decimal places, count that number of decimal places from the decimal point. Look at the next digit on. If it is 5 or more, you need to round up. Otherwise, leave off this digit and any that follow it.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Round to 3 decimal places: 4.4315",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give their ideas about how to solve it.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 4.4315 → 4.431",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The digit after the 3rd decimal place is 5, so round up and the 1 in the third decimal place becomes 2.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Work 2 more problems on the board, and make sure pupils understand rounding to a given decimal place.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Round 7.3962 to 2 decimal places. (Answer: 7.40)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Round 5.93582 to 3 decimal places. (Answer: 5.936)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1251",
+          "b1252",
+          "b1253",
+          "b1254",
+          "b1255",
+          "b1256",
+          "b1257",
+          "b1258",
+          "b1259",
+          "b1260",
+          "b1261",
+          "b1262",
+          "b1263",
+          "b1264",
+          "b1265",
+          "b1266",
+          "b1267",
+          "b1268",
+          "b1269",
+          "b1270"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Round 9.04681 to 2 decimal places.",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Round 51.0196 to 1 decimal place.",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and clear misconceptions. For example, in (b) it is important to write the zero (51.0196 → 51.0) to hold the one decimal place that they are asked to round to.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 different pairs to show their work and explain their reasons on the board. (Answers: (a) The next digit after the second decimal place is 6. As this more than 5, we round the 4 up to 5. So 9.04681 → 9.05.  (b) The next digit after the first decimal place is 1. As this is less than 5, we round down to 0. So 51.0196 → 51.0).",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1271",
+          "b1272",
+          "b1273",
+          "b1274",
+          "b1275",
+          "b1276",
+          "b1277"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the exercises below on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Round to the number of decimal place given in brackets:"
+          },
+          {
+            "kind": "do",
+            "text": "7.263 (2)      (b) 73.0448 (2)       (c) 0.04168  (3)     (d) 0.7208 (3)",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 different pupils to say their answers. (Answers: (a) 7.263 → 7.26 (b) 73.0448 → 73.04 (c) 0.04168 → 0.042 (d) 0.7208 → 0.0721)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1278",
+          "b1279",
+          "b1280",
+          "b1281",
+          "b1282",
+          "b1283",
+          "b1284"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are some examples from everyday life of times when we would write a number correct to a given number of decimal places?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas with the class. (Example answer: When you find a fraction of an amount of money, you may need to round the answer to two decimal places.)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1285",
+          "b1286",
+          "b1287"
+        ]
+      }
+    ]
+  }
+}

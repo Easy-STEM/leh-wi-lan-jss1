@@ -1,0 +1,785 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-011",
+  "code": "PHM-07-011",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 11,
+  "title": "Multiplying Two Indices",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-011.png",
+    "alt": "Seven squares each holding 7, three blue and four green, show that 7 cubed times 7 to the power 4 equals 7 to the power 7."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to simplify multiplication of two indices less than 10."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Same base: add the powers",
+        "source": [
+          "b453"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To multiply two or more indices with the same base, add the powers."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example,",
+            "lines": [
+              "$3^{2}×3^{5}=3^{2+5}=3^{7}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Why adding works",
+        "source": [
+          "b454",
+          "b455"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To see why this is true, write each index in its expanded form:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$3^{2}×3^{5}$ $=$ $3×3 × 3×3×3×3×3$",
+              "Now $=$ $3^{7}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "First law of indices",
+        "source": [
+          "b456"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This is what we refer to as the first law of indices, which has the general formula $a^{m}×a^{n}=a^{m+n}$."
+          },
+          {
+            "kind": "text",
+            "text": "Here $m$ and $n$ are the powers of $a$, and $a$ is the base."
+          },
+          {
+            "kind": "tip",
+            "text": "This rule only works if the bases are the same."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b458",
+          "b459",
+          "b460"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $7^{3}×7^{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the powers:",
+            "lines": [
+              "$7^{3}×7^{4}=7^{3+4}=7^{7}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b461",
+          "b462",
+          "b463"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $r^{3}×r^{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$r^{3}×r^{4}=r^{3+4}=r^{7}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b464",
+          "b465",
+          "b466",
+          "b467"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $3^{7}×3$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that a number without a power on it is the same as that number raised to the power of 1. In this problem, $3=3^{1}$.",
+              "$3^{7}×3=3^{7}×3^{1}=3^{7+1}=3^{8}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b468",
+          "b469",
+          "b470"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $2^{8}×2^{5}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$2^{8}×2^{5} =2^{8+5}=2^{13}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b471",
+          "b472",
+          "b473"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $2^{3}×3^{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "These indices cannot be combined because the bases are different.",
+              "This expression is already in its simplest form."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b474",
+          "b475",
+          "b476"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify:  $5^{4} × 5^{0}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$5^{4} × 5^{0} = 5^{4+0} = 5^{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1 to 3",
+        "source": [
+          "b478",
+          "b479",
+          "b480",
+          "b481"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Simplify: $a^{12}×a^{3}$",
+            "mode": "choice",
+            "answerKey": "$a^{15}$",
+            "choices": [
+              {
+                "text": "$a^{15}$",
+                "correct": true,
+                "feedback": "Yes. The bases are the same, so add the powers: $a^{12+3}=a^{15}$."
+              },
+              {
+                "text": "$a^{36}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the powers. To multiply indices with the same base, add the powers."
+              },
+              {
+                "text": "$a^{9}$",
+                "correct": false,
+                "feedback": "Good try. You took away the powers. To multiply indices with the same base, add the powers."
+              }
+            ],
+            "hint": "Check that both bases are the same letter. Then keep that letter and add the small numbers at the top. Do not multiply them.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you multiply indices with the same base, keep the base and add the powers.",
+              "Both bases are a, so the rule works here. Keep the base a.",
+              "Add the powers: $12+3=15$.",
+              "The answer is $a^{15}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Simplify: $u^{4}×u^{3}$",
+            "mode": "choice",
+            "answerKey": "$u^{7}$",
+            "choices": [
+              {
+                "text": "$u^{7}$",
+                "correct": true,
+                "feedback": "Yes. The bases are the same, so add the powers: $u^{4+3}=u^{7}$."
+              },
+              {
+                "text": "$u^{12}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the powers. To multiply indices with the same base, add the powers."
+              },
+              {
+                "text": "$u^{1}$",
+                "correct": false,
+                "feedback": "Good try. You took away the powers. To multiply indices with the same base, add the powers."
+              }
+            ],
+            "hint": "You can check by writing it out: $u^{4}$ is four u's multiplied, and $u^{3}$ is three more. Count how many u's there are in all.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you multiply indices with the same base, keep the base and add the powers.",
+              "Both bases are u, so the rule works here. Keep the base u.",
+              "Add the powers: $4+3=7$.",
+              "The answer is $u^{7}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Simplify: $9^{8}×9^{3}$",
+            "mode": "choice",
+            "answerKey": "$9^{11}$",
+            "choices": [
+              {
+                "text": "$9^{11}$",
+                "correct": true,
+                "feedback": "Yes. The bases are the same, so add the powers: $9^{8+3}=9^{11}$."
+              },
+              {
+                "text": "$9^{24}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the powers. To multiply indices with the same base, add the powers."
+              },
+              {
+                "text": "$81^{11}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Keep the base 9 and add the powers."
+              }
+            ],
+            "hint": "Keep the base 9 as it is. Do not multiply 9 by 9. Only the powers change: add them.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you multiply indices with the same base, keep the base and add the powers.",
+              "Both bases are 9, so the rule works here. Keep the base 9.",
+              "Add the powers: $8+3=11$.",
+              "The answer is $9^{11}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4 to 6",
+        "source": [
+          "b482",
+          "b483",
+          "b484"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Simplify: $4^{4}×4$",
+            "mode": "choice",
+            "answerKey": "$4^{5}$",
+            "choices": [
+              {
+                "text": "$4^{5}$",
+                "correct": true,
+                "feedback": "Yes. A number without a power is that number raised to the power of 1, so $4=4^{1}$. Add the powers: $4^{4+1}=4^{5}$."
+              },
+              {
+                "text": "$4^{4}$",
+                "correct": false,
+                "feedback": "Good try. Remember that 4 on its own is $4^{1}$. Add its power too."
+              },
+              {
+                "text": "$16^{4}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Write 4 as $4^{1}$ and add the powers."
+              }
+            ],
+            "hint": "The 4 on its own still has a power. It is $4^{1}$. Now keep the base and add the powers.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you multiply indices with the same base, keep the base and add the powers.",
+              "A number or letter with no power written has the power 1. So $4=4^{1}$.",
+              "Both bases are 4, so the rule works here. Keep the base 4.",
+              "Add the powers: $4+1=5$.",
+              "The answer is $4^{5}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Simplify: $9^{6}×9^{6}$",
+            "mode": "choice",
+            "answerKey": "$9^{12}$",
+            "choices": [
+              {
+                "text": "$9^{12}$",
+                "correct": true,
+                "feedback": "Yes. The bases are the same, so add the powers: $9^{6+6}=9^{12}$."
+              },
+              {
+                "text": "$9^{36}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the powers. To multiply indices with the same base, add the powers."
+              },
+              {
+                "text": "$81^{6}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Keep the base 9 and add the powers."
+              }
+            ],
+            "hint": "The two powers are the same, but you still add them, not multiply them. Keep the base 9.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you multiply indices with the same base, keep the base and add the powers.",
+              "Both bases are 9, so the rule works here. Keep the base 9.",
+              "Add the powers: $6+6=12$.",
+              "The answer is $9^{12}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Simplify: $7×7^{9}$",
+            "mode": "choice",
+            "answerKey": "$7^{10}$",
+            "choices": [
+              {
+                "text": "$7^{10}$",
+                "correct": true,
+                "feedback": "Yes. A number without a power is that number raised to the power of 1, so $7=7^{1}$. Add the powers: $7^{1+9}=7^{10}$."
+              },
+              {
+                "text": "$7^{9}$",
+                "correct": false,
+                "feedback": "Good try. Remember that 7 on its own is $7^{1}$. Add its power too."
+              },
+              {
+                "text": "$49^{9}$",
+                "correct": false,
+                "feedback": "Good try. The base stays the same. Write 7 as $7^{1}$ and add the powers."
+              }
+            ],
+            "hint": "Write the first 7 as $7^{1}$. Then keep the base 7 and add the powers.",
+            "solution": [
+              "A power (or index) is the small number at the top. It tells you how many times the base is multiplied by itself. For example, $a^{3}=a×a×a$.",
+              "Rule: when you multiply indices with the same base, keep the base and add the powers.",
+              "A number or letter with no power written has the power 1. So $7=7^{1}$.",
+              "Both bases are 7, so the rule works here. Keep the base 7.",
+              "Add the powers: $1+9=10$.",
+              "The answer is $7^{10}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-011",
+    "title": "Multiplying Two Indices",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to simplify multiplication of two indices with base less than 10."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the problem in the opening on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write one problem on the board: $2^{2}×2$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm a way to rewrite this. Remind them that$2^{2}=2×2$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2^{2}×2=2×2×2=2^{3}=8$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today’s topic is multiplying two indices.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b508",
+          "b509",
+          "b510",
+          "b511",
+          "b512"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 1 problem on the board:  Simplify: $2^{2}×2^{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s simplify by writing out the multiplication of each 2.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2^{2}×2^{3}=2×2×2×2×2=2^{5}$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board:  Simplify: $3^{4}$×$3^{2}$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer: $3^{4}×3^{2}=3×3×3×3×3×3=3^{6}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they noticed. Allow them to share their ideas.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When multiplying two indices with the same base, simply add the powers. This is the first law of indices.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the first law of indices on the board:$a^{m}$×$a^{n}$=$a^{m+n}$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: $m$ and $n$ are the powers of $a$, and $a$ is the base. This rule only works if two bases are the same.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $4^{3}×4^{2}$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the base? (Answer: 4) What are the powers? (Answer: 2 and 3)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn and discuss the answer to this problem with a partner.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Simplify$4^{3}×4^{2}$.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for a pupil to call out the answer. Allow them to discuss. (Answer: $4^{5}$)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board: $4^{3}×4^{2}=4^{3+2}=4^{5}$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a problem with variables on the board: $y^{2}×y^{3}$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to call out and explain the answer. (Answer: $y^{5}$, because the sum of the powers is 5)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board: $y^{2}×y^{3}=y^{2+3}=y^{5}$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You can use this law ($a^{m}$×$a^{n}$=$a^{m+n}$) to solve many different math problems involving indices.",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b513",
+          "b514",
+          "b515",
+          "b516",
+          "b517",
+          "b518",
+          "b519",
+          "b520",
+          "b521",
+          "b522",
+          "b523",
+          "b524",
+          "b525",
+          "b526",
+          "b527",
+          "b528",
+          "b529",
+          "b530",
+          "b531",
+          "b532"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify the following. Leave your answer in index form:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$4^{2}$×4        (b)  $2^{3}$×$2^{4}$",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the two problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on a pupil to solve (a) on the board: (Answer: $4^{2}×4=4^{2}×4^{1}=4^{2+1}=4^{3}$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call another pupil to solve (b) on the board: (Answer: $2^{3}×2^{4}=2^{3+4}=2^{7}$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b533",
+          "b534",
+          "b535",
+          "b536",
+          "b537",
+          "b538",
+          "b539"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Simplify the following. Leave your answer in index form:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$2^{4}$×$2^{3}$           (b) $5^{2}$×5",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share ideas in pairs if needed.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round the class to check their exercise books. Clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the back to come and solve (a) on the board. (Answer=$2^{4}×2^{3}=2^{4+3}=2^{7}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil in front to solve (b) on the board. (Answer=$5^{2}×5=5^{2}×5^{1}=5^{2+1}=5^{3}$)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b540",
+          "b541",
+          "b542",
+          "b543",
+          "b544",
+          "b545",
+          "b546",
+          "b547"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils an exit ticket (a problem to complete before leaving class).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write one question on the board: Simplify $2^{6}$×$2^{3}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they should complete it and show you before leaving class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils’ answers before they leave the class. (Answer: $2^{6}$×$2^{3}$=$2^{6+3}$=$2^{9}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b548",
+          "b549",
+          "b550",
+          "b551",
+          "b552"
+        ]
+      }
+    ]
+  }
+}

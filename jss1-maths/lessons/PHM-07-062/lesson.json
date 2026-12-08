@@ -1,0 +1,1022 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-062",
+  "code": "PHM-07-062",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 62,
+  "title": "Multiplication of Integers Using",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-062.png",
+    "alt": "A number line with three jumps of -2 from 0 to -6, showing 3 x (-2) = -6."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to multiply positive and negative integers using number line."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Multiplication on the number line",
+        "source": [
+          "b755"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Multiplication is a short way of writing repeated addition."
+          },
+          {
+            "kind": "text",
+            "text": "We can solve multiplication problems on the number line in a similar way to addition."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiplying two positive numbers",
+        "source": [
+          "b756"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To multiply a positive number by a positive number, we start from zero and move to the right along the number line."
+          },
+          {
+            "kind": "text",
+            "text": "This is normal multiplication of positive numbers that you are familiar with. See Solved Example 1."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Moving right or left",
+        "source": [
+          "b757"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we multiply with negative numbers, we may move to the right or left, depending on the signs of both of the numbers. The table below gives rules for multiplying negative numbers."
+          },
+          {
+            "kind": "text",
+            "text": "If the result is positive, move in the positive direction on the number line (to the right). If the result is negative, move in the negative direction on the number line (to the left)."
+          },
+          {
+            "kind": "tip",
+            "text": "Always start from zero."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rules for the signs",
+        "source": [
+          "b758",
+          "b759"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are some rules for multiplying positive and negative numbers."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive × Positive = Positive",
+                "$(+)×(+)=+$"
+              ],
+              [
+                "Negative × Negative = Positive",
+                "$(-)×(-)=+$"
+              ],
+              [
+                "Positive × Negative = Negative",
+                "$(+)×(-)=-$"
+              ],
+              [
+                "Negative × Positive = Negative",
+                "$(-)×(+)=-$"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b761",
+          "b762",
+          "b763",
+          "b764",
+          "b765",
+          "b766"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to multiply $3×2$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image25.png",
+            "alt": "A blank number line with zero in the middle"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$3×2$ is the same as the repeated addition problem $2 + 2 + 2$.",
+              "Three times 2 means we add three 2’s.",
+              "We can show this on the number line by counting by 2’s three times.",
+              "Answer: $3×2=6$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image26.png",
+            "alt": "Number line with three jumps of 2 to the right, from 0 to 6",
+            "caption": "Counting by 2’s three times"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b767",
+          "b768",
+          "b769",
+          "b770",
+          "b771",
+          "b772",
+          "b773"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to multiply $3×(-2)$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image25.png",
+            "alt": "A blank number line with zero in the middle"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$3×(-2)$ is the same as the repeated addition problem $(-2)+(-2)+(-2)$.",
+              "This means we subtract three 2’s.",
+              "We can show this on the number line by counting 2’s in the negative direction.",
+              "Also note that from the table in the Overview, $(+)×(-)$ → $-$.",
+              "This rule tells us that we will move in the negative direction, to the left.",
+              "Answer: $3×(-2)=-6$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image27.png",
+            "alt": "Number line with three jumps of 2 to the left, from 0 to -6",
+            "caption": "Counting 2’s in the negative direction"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b774",
+          "b775",
+          "b776",
+          "b777",
+          "b778",
+          "b779"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to multiply $-3×2$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image25.png",
+            "alt": "A blank number line with zero in the middle"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Note that from the table in the Overview, $(-)×(+)$ → $-$.",
+              "This rule tells us that we will move in the negative direction, to the left.",
+              "Answer: $-3×2=-6$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image28.png",
+            "alt": "Number line with jumps of 2 to the left, from 0 to -6",
+            "caption": "Moving in the negative direction, to the left"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b780",
+          "b781",
+          "b782",
+          "b783",
+          "b784",
+          "b785"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the number line below to multiply $(-3)×(-2)$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image25.png",
+            "alt": "A blank number line with zero in the middle"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Note that from the table in the Overview, $(-)×(-)$ → $+$.",
+              "This rule tells us that we will move in the positive direction, to the right.",
+              "Answer: $(-3)×(-2)=6$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image29.png",
+            "alt": "Number line with jumps of 2 to the right, from 0 to 6",
+            "caption": "Moving in the positive direction, to the right"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b787",
+          "b788"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a number line and use it to solve each of the following problems."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Draw a number line and use it to solve: $-3×3$",
+            "mode": "choice",
+            "answerKey": "$-9$",
+            "choices": [
+              {
+                "text": "$-9$",
+                "correct": true,
+                "feedback": "Yes. $(-)×(+)=-$, so we move to the left from zero, three steps of 3."
+              },
+              {
+                "text": "$9$",
+                "correct": false,
+                "feedback": "Good try. Look at the signs: a negative times a positive is negative, so move to the left."
+              },
+              {
+                "text": "$-6$",
+                "correct": false,
+                "feedback": "Good try. That is only two jumps of 3. Make three jumps of 3 to the left from zero."
+              }
+            ],
+            "hint": "Use the sign table first to decide if you move left or right. Then make equal jumps from zero and count where you land.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$-3×3$ is a negative times a positive, so the answer is negative. Move to the left.",
+              "Make three jumps of 3 to the left from 0: you land on $-3$, then $-6$, then $-9$.",
+              "Check the size: $3×3=9$.",
+              "The answer is $-3×3=-9$. It is not $-6$: that is only two jumps of 3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b789"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw a number line and use it to solve: $2×(-5)$",
+            "mode": "choice",
+            "answerKey": "$-10$",
+            "choices": [
+              {
+                "text": "$-10$",
+                "correct": true,
+                "feedback": "Yes. $(+)×(-)=-$, so we count two 5’s in the negative direction, to the left."
+              },
+              {
+                "text": "$10$",
+                "correct": false,
+                "feedback": "Good try. A positive times a negative is negative, so move to the left from zero."
+              },
+              {
+                "text": "$-3$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead: count 5’s two times."
+              }
+            ],
+            "hint": "Decide the direction from the signs first. Then count jumps of 5 from zero, as many jumps as the first number says.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$2×(-5)$ is a positive times a negative, so the answer is negative. Move to the left.",
+              "Make two jumps of 5 to the left from 0: you land on $-5$, then $-10$.",
+              "Check the size: $2×5=10$.",
+              "The answer is $2×(-5)=-10$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b790"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Draw a number line and use it to solve: $-1×4$",
+            "mode": "choice",
+            "answerKey": "$-4$",
+            "choices": [
+              {
+                "text": "$-4$",
+                "correct": true,
+                "feedback": "Yes. $(-)×(+)=-$, so we move 4 to the left from zero."
+              },
+              {
+                "text": "$4$",
+                "correct": false,
+                "feedback": "Good try. A negative times a positive is negative, so move to the left."
+              },
+              {
+                "text": "$3$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead, and check the sign with the table."
+              }
+            ],
+            "hint": "Look at the signs to choose left or right. Then make jumps from zero and see where you stop.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$-1×4$ is a negative times a positive, so the answer is negative. Move to the left.",
+              "Make one jump of 4 to the left from 0: you land on $-4$.",
+              "Check the size: $1×4=4$.",
+              "The answer is $-1×4=-4$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b791"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Draw a number line and use it to solve: $3×(-1)$",
+            "mode": "choice",
+            "answerKey": "$-3$",
+            "choices": [
+              {
+                "text": "$-3$",
+                "correct": true,
+                "feedback": "Yes. $(+)×(-)=-$, so we count three 1’s in the negative direction, to the left."
+              },
+              {
+                "text": "$3$",
+                "correct": false,
+                "feedback": "Good try. A positive times a negative is negative, so move to the left."
+              },
+              {
+                "text": "$2$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead: count 1’s three times."
+              }
+            ],
+            "hint": "Use the sign table to pick the direction. Then make small jumps of the same size from zero, one for each count.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$3×(-1)$ is a positive times a negative, so the answer is negative. Move to the left.",
+              "Make three jumps of 1 to the left from 0: you land on $-1$, then $-2$, then $-3$.",
+              "Check the size: $3×1=3$.",
+              "The answer is $3×(-1)=-3$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b792"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Draw a number line and use it to solve: $2×3$",
+            "mode": "choice",
+            "answerKey": "$6$",
+            "choices": [
+              {
+                "text": "$6$",
+                "correct": true,
+                "feedback": "Yes. $(+)×(+)=+$, so start from zero and count 3’s two times to the right."
+              },
+              {
+                "text": "$-6$",
+                "correct": false,
+                "feedback": "Good try. A positive times a positive is positive, so move to the right."
+              },
+              {
+                "text": "$5$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiplication is repeated addition: count 3’s two times."
+              }
+            ],
+            "hint": "Both numbers are positive, so move to the right. Make equal jumps from zero and count where you land.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$2×3$ is a positive times a positive, so the answer is positive. Move to the right.",
+              "Make two jumps of 3 to the right from 0: you land on 3, then 6.",
+              "Check: $3+3=6$.",
+              "The answer is $2×3=6$. It is not $5$: that adds the numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b793"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Draw a number line and use it to solve: $-4×(-2)$",
+            "mode": "choice",
+            "answerKey": "$8$",
+            "choices": [
+              {
+                "text": "$8$",
+                "correct": true,
+                "feedback": "Yes. $(-)×(-)=+$, so we move in the positive direction, to the right."
+              },
+              {
+                "text": "$-8$",
+                "correct": false,
+                "feedback": "Good try. A negative times a negative is positive, so move to the right."
+              },
+              {
+                "text": "$-6$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead, and use the rule $(-)×(-)=+$."
+              }
+            ],
+            "hint": "Look at the sign table: what does a negative times a negative give? That tells you which way to jump from zero.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$-4×(-2)$ is a negative times a negative, so the answer is positive. Move to the right.",
+              "Make four jumps of 2 to the right from 0: you land on 2, 4, 6 and then 8.",
+              "Check the size: $4×2=8$.",
+              "The answer is $-4×(-2)=8$. It is not $-8$: two negatives give a positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b794"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Draw a number line and use it to solve: $-4×2$",
+            "mode": "choice",
+            "answerKey": "$-8$",
+            "choices": [
+              {
+                "text": "$-8$",
+                "correct": true,
+                "feedback": "Yes. $(-)×(+)=-$, so we move in the negative direction, to the left."
+              },
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. A negative times a positive is negative, so move to the left."
+              },
+              {
+                "text": "$-2$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead, and check the sign with the table."
+              }
+            ],
+            "hint": "Use the sign table to choose the direction. Then make equal jumps from zero and count.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$-4×2$ is a negative times a positive, so the answer is negative. Move to the left.",
+              "Make four jumps of 2 to the left from 0: you land on $-2$, $-4$, $-6$ and then $-8$.",
+              "Check the size: $4×2=8$.",
+              "The answer is $-4×2=-8$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b795"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Draw a number line and use it to solve: $-3×(0)$",
+            "mode": "choice",
+            "answerKey": "$0$",
+            "choices": [
+              {
+                "text": "$0$",
+                "correct": true,
+                "feedback": "Yes. Adding 0 three times does not move you from zero, so the answer is 0."
+              },
+              {
+                "text": "$-3$",
+                "correct": false,
+                "feedback": "Good try. Any number times 0 is 0. You stay at zero on the number line."
+              },
+              {
+                "text": "$3$",
+                "correct": false,
+                "feedback": "Good try. Any number times 0 is 0, so you never move away from zero."
+              }
+            ],
+            "hint": "Think about how long each jump is here. If every jump has no length, where do you end up?",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "$-3×(0)$ means three jumps, and each jump has size 0.",
+              "A jump of size 0 does not move you at all. You start at 0 and stay at 0.",
+              "Any number times 0 is 0, whatever its sign.",
+              "The answer is $-3×(0)=0$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b796"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Draw a number line and use it to solve: $-5×(-2)$",
+            "mode": "choice",
+            "answerKey": "10",
+            "choices": [
+              {
+                "text": "$10$",
+                "correct": true,
+                "feedback": "Yes. $(-)×(-)=+$, so we move in the positive direction, to the right."
+              },
+              {
+                "text": "$-10$",
+                "correct": false,
+                "feedback": "Good try. A negative times a negative is positive, so move to the right."
+              },
+              {
+                "text": "$-7$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead, and use the rule $(-)×(-)=+$."
+              }
+            ],
+            "hint": "Check the sign table for a negative times a negative. Then make equal jumps from zero in that direction.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$-5×(-2)$ is a negative times a negative, so the answer is positive. Move to the right.",
+              "Make five jumps of 2 to the right from 0: you land on 2, 4, 6, 8 and then 10.",
+              "Check the size: $5×2=10$.",
+              "The answer is 10. It is not $-10$: two negatives give a positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 10",
+        "source": [
+          "b797"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Draw a number line and use it to solve: $(+2)×(-2)$",
+            "mode": "choice",
+            "answerKey": "- 4",
+            "choices": [
+              {
+                "text": "$-4$",
+                "correct": true,
+                "feedback": "Yes. $(+)×(-)=-$, so we count two 2’s in the negative direction, to the left."
+              },
+              {
+                "text": "$4$",
+                "correct": false,
+                "feedback": "Good try. A positive times a negative is negative, so move to the left."
+              },
+              {
+                "text": "$0$",
+                "correct": false,
+                "feedback": "Good try. This adds the numbers. Multiply instead: count 2’s two times to the left."
+              }
+            ],
+            "hint": "Use the sign table: a positive times a negative tells you which way to jump. Then make equal jumps from zero.",
+            "solution": [
+              "Multiplication is repeated addition. On a number line, always start at 0 and jump the same size each time.",
+              "The sign rules: $(+)×(+)=+$, $(-)×(-)=+$, $(+)×(-)=-$, $(-)×(+)=-$. A positive answer means move right; a negative answer means move left.",
+              "$(+2)×(-2)$ is a positive times a negative, so the answer is negative. Move to the left.",
+              "Make two jumps of 2 to the left from 0: you land on $-2$, then $-4$.",
+              "Check the size: $2×2=4$.",
+              "The answer is $-4$. It is not 0: that adds the numbers."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-062: the source writes the × in the rules table and the → in the rule lines of Examples 2–4 with Symbol-font characters (U+F0B4, U+F0E0) that a phone cannot show; they are written here as the real × and → symbols.",
+      "PHM-07-062: the lesson title \"Multiplication of Integers Using\" looks cut short (probably \"... Using Number Line\"). Kept as the source has it.",
+      "PHM-07-062 Practice 9 and 10: the answer key prints the answers as plain text, and Practice 10 as \"- 4\" with a space after the minus; it should be the maths $-4$ (and $10$). The answerKey is kept as printed because it must be copied exactly; the choices learners see are now written as maths ($10$, $-10$, $-7$; $-4$, $4$, $0$)."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-062",
+    "title": "Multiplication of Integers Using Number Line",
+    "theme": "Numbers and Numeration",
+    "minutes": null,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able      to multiply positive and negative integers using number line."
+    ],
+    "teachingAids": "Number line",
+    "preparation": "Draw the number line, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 multiplication problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "5x8    (b) 4x6",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to read out their answers to the class. (Answer: (a) 40  (b) 24)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you will learn how to multiply positive and negative integers using the number line.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b842",
+          "b843",
+          "b844",
+          "b845",
+          "b846",
+          "b847"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these problems the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$4×2=$   (b) $4×(-2)$",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the integers in the problems. (Answer: In (a), 2 and 4 are positive integers, but in (b) 4 is positive while (-2) is negative)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Multiplication is a short way of writing repeated additions. We can solve multiplication problems on the number line in a similar way to addition.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the number line from -10 to 10:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To multiply by a negative number, we start from zero and move to the left. To multiply by a positive number, we start from zero and move to the right along the number line.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at problem (a).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Four times two means we add four 2’s. We can show this on the number line by counting by 2’s four times.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw on the number line:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: (a) $4×2=8$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process to show pupils problem (b) $4×(-2)$.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A positive times a negative is a negative. To solve this problem, we move along the number line in the negative direction.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We count by 2’s four times in the negative direction (left).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw on the number line:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: (b) $4×(-2)=-8$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $(-4)×(-2)$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A negative times a negative is a positive. To solve this problem, we move along the number line in the positive direction. Remember that we moved in a negative direction to multiply a negative by a positive. Two negatives makes us go in the opposite, positive direction.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board:$(-4)×(-2)=8$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the two integers have the same sign, their product is positive. If the two integers have different signs, their product is negative.",
+            "label": "18.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b848",
+          "b849",
+          "b850",
+          "b851",
+          "b852",
+          "b853",
+          "b854",
+          "b855",
+          "b856",
+          "b857",
+          "b858",
+          "b859",
+          "b860",
+          "b861",
+          "b862",
+          "b863",
+          "b864",
+          "b865",
+          "b866",
+          "b867"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the following problems.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Use the number line to solve: (a) $3×3$    (b) $3×(-3)$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check pupils work, make sure they are drawing the number lines correctly, labelling with the correct multiples and taking the steps along the number line in the correct directions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pairs to present their answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) $3×3=9$ (b)$3×(-3)=-9$, see diagrams below)"
+          }
+        ],
+        "source": [
+          "b868",
+          "b869",
+          "b870",
+          "b871",
+          "b872",
+          "b873"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually and solve these problems.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Use the number line to solve: (a) $2×3$   (b) $2×(-3)$   (c) $(-2)×(-3)$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their neighbour and compare their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask three different pupils to stand and say their answers. (Answers: (a) $2×3=6$; (b) $2×(-3)=-6$; (c) $(-2)×(-3)=6$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw the number lines on the board to show their answers if there is enough time.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b874",
+          "b875",
+          "b876",
+          "b877",
+          "b878",
+          "b879",
+          "b880"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write some multiplication problems on the board. For example:\n(a)  $5×(-8)$  (b) $(-15)×(-15)$      (c) $(-20)×(40)$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to tell whether each product will be positive or negative. (Answers: (a) negative, (b) positive, (c) negative)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that the product is positive when two integers have the same sign. The product is negative when two integers had different signs.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b881",
+          "b882",
+          "b883",
+          "b884"
+        ]
+      }
+    ]
+  }
+}

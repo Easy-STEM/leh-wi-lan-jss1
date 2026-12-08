@@ -1,0 +1,820 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-014",
+  "code": "PHM-07-014",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 14,
+  "title": "Introduction to Fractions",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-014.png",
+    "alt": "A circle cut into 4 equal parts with 3 shaded, beside the fraction 3/4 with its numerator and denominator labelled."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to recognise and name fractional parts of a whole."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a fraction is",
+        "source": [
+          "b542"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fractions describe part of a whole."
+          },
+          {
+            "kind": "text",
+            "text": "A fraction is shown with 2 numbers: the numerator and denominator. The numerator is on top and the denominator is on the bottom."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Numerator and denominator",
+        "source": [
+          "b543",
+          "b544"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, the fraction below is ‘one half’. The numerator is 1, and the denominator is 2."
+          },
+          {
+            "kind": "text",
+            "text": "$\\frac{1}{2} \\frac{←numerator}{←denominator}$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Showing a fraction with shapes",
+        "source": [
+          "b545"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can draw a shape and shade part of it to show the size of a fraction."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "The shape should be divided into pieces that are equal in size.",
+              "The number of pieces should equal the number in the denominator.",
+              "The numerator tells you how many parts are shaded."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "For example, this rectangle shows $\\frac{1}{2}$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/half-rectangle.png",
+            "alt": "A rectangle cut into 2 equal parts, with 1 part shaded"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading fractions",
+        "source": [
+          "b546",
+          "b547"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 2 ways to read fractions. The table below shows how to read some common fractions."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "$\\frac{1}{2}$",
+                "“One half”",
+                "“1 over 2”"
+              ],
+              [
+                "$\\frac{2}{3}$",
+                "“Two thirds”",
+                "“2 over 3”"
+              ],
+              [
+                "$\\frac{1}{4}$",
+                "“One fourth”\n(or “one quarter”)",
+                "“1 over 4”"
+              ],
+              [
+                "$\\frac{3}{5}$",
+                "“Three fifths”",
+                "“3 over 5”"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b549",
+          "b550",
+          "b551",
+          "b552",
+          "b553",
+          "b554"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the fraction for each shape:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image12.png",
+            "alt": "Shape a, divided into equal parts with some shaded",
+            "caption": "a."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image13.png",
+            "alt": "Shape b, divided into equal parts with some shaded",
+            "caption": "b."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image14.png",
+            "alt": "Shape c, divided into equal parts with some shaded",
+            "caption": "c."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Count the total number of pieces in each shape, and write that number in the denominator. Count the number of shaded pieces, and write that number in the numerator.",
+            "lines": [
+              "Answers:",
+              "a. $\\frac{2}{3}$",
+              "b. $\\frac{1}{4}$",
+              "c. $\\frac{3}{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b555",
+          "b556",
+          "b557",
+          "b558",
+          "b559",
+          "b560",
+          "b561",
+          "b562"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw and shade the circle to show $\\frac{3}{4}$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image15.png",
+            "alt": "An empty circle"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. To divide a circle into equal parts, draw lines straight across. The lines should intersect at the centre of the circle. Make sure all 4 parts are the same size."
+          },
+          {
+            "kind": "text",
+            "text": "Example answers:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image16.png",
+            "alt": "A tick mark",
+            "caption": "Correct"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image17.png",
+            "alt": "A circle cut into 4 equal parts by two lines through the centre, with 3 parts shaded"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image18.png",
+            "alt": "Another circle cut into 4 equal parts, with 3 parts shaded"
+          },
+          {
+            "kind": "text",
+            "text": "If you divide the circle into 4 unequal parts, your answer will not be correct because a fraction is an equal part of a whole. For example:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image19.png",
+            "alt": "A cross mark",
+            "caption": "Not correct"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image20.png",
+            "alt": "A circle cut into 4 unequal parts with 3 parts shaded"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image21.png",
+            "alt": "Another circle cut into 4 unequal parts with 3 parts shaded"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b563",
+          "b564",
+          "b565",
+          "b566",
+          "b567"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw shapes to show the following fractions: a. $\\frac{1}{3}$  b. $\\frac{3}{6}$  c. $\\frac{1}{5}$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. You may draw any shape to show the fractions. It is important that all of the parts are the same size."
+          },
+          {
+            "kind": "text",
+            "text": "Example answers:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image22.png",
+            "alt": "A shape in 3 equal parts with 1 part shaded",
+            "caption": "a."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image23.png",
+            "alt": "A shape in 6 equal parts with 3 parts shaded",
+            "caption": "b."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image24.png",
+            "alt": "A shape in 5 equal parts with 1 part shaded",
+            "caption": "c."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b569",
+          "b570"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the fraction for each shape:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image25.png",
+            "alt": "A circle cut into 6 equal parts with 1 part shaded",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Write the fraction for shape a.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{6}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{6}$",
+                "correct": true,
+                "feedback": "Yes. There are 6 pieces in total, so the denominator is 6. 1 piece is shaded, so the numerator is 1."
+              },
+              {
+                "text": "$\\frac{1}{5}$",
+                "correct": false,
+                "feedback": "Good try. You counted only the pieces that are not shaded. The denominator is the total number of pieces."
+              },
+              {
+                "text": "$\\frac{6}{1}$",
+                "correct": false,
+                "feedback": "Good try. The numerator and denominator are swapped. The shaded pieces go on top; the total number of pieces goes on the bottom."
+              }
+            ],
+            "hint": "Count all the pieces first: that is the bottom number. Then count only the shaded pieces: that is the top number.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "Count all the pieces in the circle. There are 6 equal pieces, so the denominator is 6.",
+              "Count the shaded pieces. 1 piece is shaded, so the numerator is 1.",
+              "Write the shaded pieces over all the pieces. The answer is $\\frac{1}{6}$.",
+              "Do not write $\\frac{1}{5}$: the 5 pieces that are not shaded are not the whole."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image26.png",
+            "alt": "A rectangle cut into 10 equal parts with 3 parts shaded",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Write the fraction for shape b.",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{3}{10}$",
+                "correct": true,
+                "feedback": "Yes. There are 10 pieces in total, so the denominator is 10. 3 pieces are shaded, so the numerator is 3."
+              },
+              {
+                "text": "$\\frac{3}{7}$",
+                "correct": false,
+                "feedback": "Good try. You counted only the pieces that are not shaded. The denominator is the total number of pieces."
+              },
+              {
+                "text": "$\\frac{3}{5}$",
+                "correct": false,
+                "feedback": "Good try. Count every piece in both rows. The denominator is the total number of pieces."
+              }
+            ],
+            "hint": "Count every piece in the rectangle, shaded and not shaded, for the bottom number. Then count the shaded pieces for the top number.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "Count all the pieces in the rectangle. There are 10 equal pieces, so the denominator is 10.",
+              "Count the shaded pieces. 3 pieces are shaded, so the numerator is 3.",
+              "Write the shaded pieces over all the pieces. The answer is $\\frac{3}{10}$.",
+              "Do not use 7 at the bottom: 7 is only the pieces that are not shaded, not the whole."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image27.png",
+            "alt": "A rectangle cut into 3 equal parts with 1 part shaded",
+            "caption": "c."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Write the fraction for shape c.",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{3}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": true,
+                "feedback": "Yes. There are 3 pieces in total, so the denominator is 3. 1 piece is shaded, so the numerator is 1."
+              },
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": false,
+                "feedback": "Good try. You counted only the pieces that are not shaded. The denominator is the total number of pieces."
+              },
+              {
+                "text": "$\\frac{2}{3}$",
+                "correct": false,
+                "feedback": "Good try. That is the part that is not shaded. The numerator tells you how many parts are shaded."
+              }
+            ],
+            "hint": "The bottom number is all the pieces. The top number is the shaded pieces only. Do not count the unshaded pieces on top.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "Count all the pieces in the rectangle. There are 3 equal pieces, so the denominator is 3.",
+              "Count the shaded pieces. 1 piece is shaded, so the numerator is 1.",
+              "Write the shaded pieces over all the pieces. The answer is $\\frac{1}{3}$.",
+              "$\\frac{2}{3}$ is the part that is not shaded, so it is not the answer."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b571",
+          "b572"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image15.png",
+            "alt": "An empty circle"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw and shade the circle to show $\\frac{3}{8}$:",
+            "mode": "self-check",
+            "answerKey": "$\\frac{3}{8}$: [img:answers-t1/image2.png]",
+            "answerPictures": [
+              "answers-t1/image2.png"
+            ],
+            "hint": "Cut the circle in half, then cut each half in half again, and again. Check that all the pieces are the same size before you shade.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "For $\\frac{3}{8}$, the denominator is 8, so the circle needs 8 equal pieces.",
+              "Draw a line across the middle of the circle. This makes 2 equal pieces.",
+              "Draw a second line across the middle, at a right angle to the first. This makes 4 equal pieces.",
+              "Draw two more lines through the centre, halfway between the first two. This makes 8 equal pieces.",
+              "The numerator is 3, so shade 3 of the 8 pieces.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b573"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw shapes for the following fractions. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Draw a shape for the fraction $\\frac{5}{6}$.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t1/image3.png]",
+            "answerPictures": [
+              "answers-t1/image3.png"
+            ],
+            "hint": "Use the bottom number to decide how many equal pieces to draw. A rectangle is the easiest shape to cut into equal pieces. Then shade using the top number.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "For $\\frac{5}{6}$, the denominator is 6, so the shape needs 6 equal pieces.",
+              "Draw a simple shape, such as a rectangle or a circle. Cut it into 6 pieces that are all the same size.",
+              "The numerator is 5, so shade 5 of the 6 pieces.",
+              "Check: count all the pieces (6) and the shaded pieces (5).",
+              "Compare your drawing with the answer picture."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Draw a shape for the fraction $\\frac{1}{4}$.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t1/image4.png]",
+            "answerPictures": [
+              "answers-t1/image4.png"
+            ],
+            "hint": "Draw a square or circle and cut it into equal pieces using the bottom number. Then shade as many pieces as the top number.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "For $\\frac{1}{4}$, the denominator is 4, so the shape needs 4 equal pieces.",
+              "Draw a simple shape, such as a rectangle or a circle. Cut it into 4 pieces that are all the same size.",
+              "The numerator is 1, so shade 1 of the 4 pieces.",
+              "Check: count all the pieces (4) and the shaded pieces (1).",
+              "Compare your drawing with the answer picture."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Draw a shape for the fraction $\\frac{5}{8}$.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t1/image5.png]",
+            "answerPictures": [
+              "answers-t1/image5.png"
+            ],
+            "hint": "Cutting in half again and again makes equal pieces quickly. Then shade as many pieces as the top number says.",
+            "solution": [
+              "A fraction shows part of a whole. The bottom number (denominator) is how many equal pieces the whole is cut into. The top number (numerator) is how many pieces are shaded.",
+              "For $\\frac{5}{8}$, the denominator is 8, so the shape needs 8 equal pieces.",
+              "Draw a simple shape, such as a rectangle or a circle. Cut it into 8 pieces that are all the same size.",
+              "The numerator is 5, so shade 5 of the 8 pieces.",
+              "Check: count all the pieces (8) and the shaded pieces (5).",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-014 Practice 2 and 3: the answer key is pictures (answers-t1/image2.png for 3/8 of a circle; answers-t1/image3.png, image4.png, image5.png for 5/6, 1/4, 5/8). answerKey holds those picture references, so the app must render [img:...] in an answer key, or a person should replace them.",
+      "PHM-07-014 Example 2: the source table shows the tick (image16) and cross (image19) twice each, one per example circle; each is shown once here, before its pair of circles."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-014",
+    "title": "Introduction to Fractions",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to recognise and name fractional parts of a whole."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I have 2000 Leones, and I want to give half of it to my son for transport. How much will I give to my son?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their seatmates and discuss the question and find the answer.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to share their answers with the class. (Answer: I will give 1000 to my son, because 1000 Leones is half of 2000 Leones)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: ‘Half’ is a word that we use in our everyday lives. It means to divide something into two equal parts. We can use ‘half’ to talk about sharing something between two people.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Half is also a fraction in mathematics.  You studied fractions in primary school, and today we will review them.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b644",
+          "b645",
+          "b646",
+          "b647",
+          "b648",
+          "b649"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How can I express half with numbers?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas with the class. (Example answer: as a fraction with 1 on top and 2 on bottom)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{1}{2}$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This fraction is ‘one-half’ it has a one in the denominator, and a 2 in the denominator.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the numerator and denominator on the board: $\\frac{1}{2} \\frac{←numerator}{←denominator}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Fractions describe part of a whole. We can draw a shape and shade part of it to show the size of a fraction.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a shape on the board showing $\\frac{1}{2}$:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This rectangle shows one-half. To show a fraction with a shape, divide the shape into pieces that are equal in size. The number of pieces should equal the number in the denominator. Shade the number of pieces in the numerator.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw 3 more shapes on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write down the fraction for each shape in their exercise books. (Answers: (a) $\\frac{2}{3}$ (b) $\\frac{1}{2}$ (c) $\\frac{3}{4}$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pupils to call out the name of each fraction. As they call them out, write the fraction under each diagram. Repeat the name correctly, and ask the whole class to repeat the name of the fraction. (Answers: (a) ‘two-thirds’ (b) ‘one-half’ (c) ‘three-fourths’ or ‘three-quarters’)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the numerator and denominator in some of the fractions on the board. For example:",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the numerator in (a)? (Answer: 2)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the denominator in (c)? (Answer: 4)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b650",
+          "b651",
+          "b652",
+          "b653",
+          "b654",
+          "b655",
+          "b656",
+          "b657",
+          "b658",
+          "b659",
+          "b660",
+          "b661",
+          "b662",
+          "b663",
+          "b664"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or with seatmates.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw shapes to show the following fractions: (a) $\\frac{1}{3}$    (b) $\\frac{3}{8}$    (c) $\\frac{5}{6}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions. Pupils may use any shape to show the fractions, such as square, rectangle, or circle. Remind them to make all of the parts equal in size.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different groups to come to the board and each draw one of the diagrams. They may be in any shape, but some examples are below.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b665",
+          "b666",
+          "b667",
+          "b668",
+          "b669"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask each pupil to write 3 fractions in their exercise books. Ask them not to use any number greater than 10 in the numerator or denominator. Remind them to make the numerator less than the denominator.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After they have written 3 fractions, ask them to exchange exercise books with their partner. Ask them to draw shapes to show each fraction written by their partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their partners’ answers when they both finish drawing.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a few pairs to write their example fractions and diagrams on the board if there is enough time.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b670",
+          "b671",
+          "b672",
+          "b673",
+          "b674",
+          "b675",
+          "b676"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the story problem below and ask pupils to listen carefully.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Mr. Kamara has a big farm. He has 5 people who work for him on the farm. He wants to divide the farm evenly to give each person a part to work on. How much will each person get? Write your answer as a fraction.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the fraction in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their answers and make sure they understand.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to stand and give the answer. (Answer: $\\frac{1}{5}$ One-fifth)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b677",
+          "b678",
+          "b679",
+          "b680",
+          "b681",
+          "b682"
+        ]
+      }
+    ]
+  }
+}

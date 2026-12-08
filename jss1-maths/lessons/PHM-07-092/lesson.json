@@ -1,0 +1,596 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-092",
+  "code": "PHM-07-092",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 92,
+  "title": "Right Angles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-092.png",
+    "alt": "A rectangle with a right-angle square in each corner, each marked 90 degrees, and 4 times 90 degrees equals 360 degrees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that each angle of a rectangle or square measures 90°.",
+      "2. Measure 90° angles with a protractor."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What right angles are",
+        "source": [
+          "b2023"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on right angles. Recall from the previous lesson that right angles measure exactly 90."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The protractor",
+        "source": [
+          "b2024",
+          "b2025"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use a tool called a protractor to measure and draw angles. Angles are measured in degrees, and this protractor can measure any angle less than 180 degrees."
+          },
+          {
+            "kind": "text",
+            "text": "Look at the numbers on the protractor. They count by tens from 0 to 180. This is like a ruler, but instead of measuring length, we use it to measure how much an angle opens."
+          },
+          {
+            "kind": "tip",
+            "text": "You will be using a protractor in this lesson to measure right angles. If you do not have a protractor, you can make one with paper. Trace the protractor below with a pen onto another piece of paper."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image139.png",
+            "alt": "A protractor with numbers counting by tens from 0 to 180"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Measuring a right angle",
+        "source": [
+          "b2026",
+          "b2027"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To measure an angle, place a protractor over one arm so that its centre is exactly over the vertex of the angle and the baseline is exactly along one line of the angle."
+          },
+          {
+            "kind": "text",
+            "text": "In the diagram below, a protractor is measuring a right angle. It is exactly 90."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image140.png",
+            "alt": "A protractor placed on a right angle, showing 90"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Squares and rectangles",
+        "source": [
+          "b2028"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Note that the angles of squares and rectangles are always 90. This is one of the characteristics of both squares and rectangles."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2030",
+          "b2031",
+          "b2032",
+          "b2033",
+          "b2034",
+          "b2035",
+          "b2036",
+          "b2037"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use a protractor to measure each angle of the square below. Record the angle measures. The measure of angle A is given below."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image141.png",
+            "alt": "A square with corners labelled A, B, C and D"
+          },
+          {
+            "kind": "text",
+            "text": "$∠A=90°$     $∠B=________$    $∠C=________$    $∠D=_________$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Use the protractor to measure each angle of the square as shown:",
+            "lines": [
+              "The answers are:",
+              "$∠A=90°$",
+              "$∠B=90°$",
+              "$∠C=90°$",
+              "$∠D=90°$"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image142.png",
+            "alt": "A protractor measuring each corner of the square ABCD"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2038",
+          "b2039",
+          "b2040",
+          "b2041",
+          "b2042",
+          "b2043"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Draw a rectangle and use a protractor to measure its angles. Find the sum of the angles of the rectangle."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Your rectangle may have any shape and size. It is important that all of the angles are right angles. For example:",
+            "lines": [
+              "If you measure the angles of your rectangle, you should find that each angle is equal to 90.",
+              "Find the sum of the angles: $90°+90°+90°+90°=4×90°=360°$.",
+              "The sum of the angles of a rectangle is $360°$.",
+              "Note that this is always true for any rectangle."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image143.png",
+            "alt": "An example rectangle with a right angle at each corner"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2045",
+          "b2046",
+          "b2047"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image144.png",
+            "alt": "A rectangle with corners labelled Q, R, S and T"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Use a protractor to measure each angle of the rectangle below. Record the angle measures. The measure of angle Q is given below. $∠Q=90°$     $∠R=________$    $∠S=________$    $∠T=_________$",
+            "mode": "self-check",
+            "answerKey": "$∠Q=90°$, $∠R=90°$, $∠S=90°$, $∠T=90°$",
+            "hint": "Put the centre of the protractor on the corner and the baseline along one side. A rectangle has four square corners, so expect the same reading each time.",
+            "solution": [
+              "A rectangle is a shape with 4 straight sides and 4 corners. Opposite sides are equal.",
+              "To measure an angle, put the centre of the protractor on the corner (the vertex).",
+              "Line up the baseline of the protractor with one side of the rectangle.",
+              "Start from 0 on that side, and read the number where the other side crosses the scale.",
+              "Do this at corners R, S and T. Each side crosses the scale at 90, so each corner is $90°$.",
+              "All the corners of a rectangle are right angles. So $∠Q=90°$, $∠R=90°$, $∠S=90°$, $∠T=90°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2048",
+          "b2049"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Draw a square and label it WXYZ. Find the measure of each of the angles using a protractor and give them below: $∠W=________$    $∠X=________$    $∠Y=________$    $∠Z=_________$",
+            "mode": "self-check",
+            "answerKey": "See square below; $∠W=90°$, $∠X=90°$, $∠Y=90°$, $∠Z=90°$",
+            "hint": "Use a ruler and draw 4 equal sides. Make each corner square, like the corner of your book. Then measure each corner with the protractor.",
+            "solution": [
+              "A square has 4 equal straight sides and 4 square corners.",
+              "Use a ruler to draw one side, for example 5 cm long. Label its ends W and X.",
+              "At X, use the protractor to mark $90°$ and draw a side 5 cm long. Label its end Y.",
+              "At Y, mark $90°$ again and draw a side 5 cm long. Label its end Z. Join Z to W.",
+              "Measure each corner: centre of the protractor on the corner, baseline along one side, read from 0.",
+              "Each side crosses the scale at 90. So $∠W=90°$, $∠X=90°$, $∠Y=90°$, $∠Z=90°$.",
+              "Compare your drawing with the answer picture."
+            ],
+            "answerPictures": [
+              "answers-t2/image17.png"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-092",
+    "title": "Right Angles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify that each angle of a rectangle or square measures 90°.",
+      "2. Measure 90° angles with a protractor."
+    ],
+    "teachingAids": "1. Protractors (see the attached page)",
+    "preparation": "1. Find protractors, pupils have been asked to bring mathematical sets to class. For pupils who do not have them, see the following pages on how to make them.\n2. Draw the 3 shapes, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the 3 shapes (a, b, and c) on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe each shape in their own words and discuss them. Example answers:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A right angle, angle XYZ, an angle equal to 900",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A rectangle, it has 4 right angles and 4 sides, but two sides are long and the two sides are short, it has right angles, rectangle QRST.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "A square. It has 4 right angles and 4 equal sides, it has right angles, square ABCD",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to measure angles in rectangles and squares.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2457",
+          "b2458",
+          "b2459",
+          "b2460",
+          "b2461",
+          "b2462",
+          "b2463"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are the units we use to measure angles? (Answer: Degrees).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Right angles are 90o degrees.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Hold up a protractor (either a plastic or paper one).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think this is called? (Answer: It is called a protractor).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think it’s used for? (Answer: it is used for measuring angles in degrees).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A protractor is used to measure angles. Angles are measured in degrees, and this protractor can measure any angle less than 180 degrees. Look at the numbers on the protractor. They count by tens from 0 to 180. This is like a ruler, but instead of measuring length we use it to measure how much an angle opens.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will use this protractor to measure angle XYZ on the board.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image30.png][img:plan-t2/image35.png]Say: place the protractor on the angle with its centre on Y, is exactly over the vertex of the angle. The bottom of the protractor is exactly along one line of the angle. It touches the line YZ.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now look at the other line of the angle, XY. It crosses the protractor at a number. That number is the angle’s measure in degrees. Let’s count the degrees between the two lines of this angle.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show pupils that line XY crosses the protractor at 90°. Count by tens from 0° (line YZ) to 90° (line XY).",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Record the angle measure on the board: $∠XYZ=90°$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s measure the angles in rectangle QRST.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Place the protractor on the angle T and show pupils that it measures $90°$. Turn the protractor and place it on angle S. Show pupils that angle S also measures $90°$.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image32.png][img:plan-t2/image37.png][img:plan-t2/image34.png][img:plan-t2/image39.png]Write on the board: $∠T=90°$ and $∠S=90°$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What did you notice about rectangle QRST?",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share their ideas with the class. (For example, each angle is $90°$).",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: we can apply the same steps to measure angles in a square.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Refer pupils to diagram (c) on the board.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think is the measure of these angles? (Answer: 90°)",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2464",
+          "b2465",
+          "b2466",
+          "b2467",
+          "b2468",
+          "b2469",
+          "b2470",
+          "b2471",
+          "b2472",
+          "b2473",
+          "b2474",
+          "b2475",
+          "b2476",
+          "b2477",
+          "b2478",
+          "b2479",
+          "b2480",
+          "b2481",
+          "b2482",
+          "b2483"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or seatmates. You can make their group sizes depending on how many protractors you have in your class, so that each group has one protractor.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw a rectangle and use the protractor to measure each of its angles.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for pupils understanding of the concept and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair or group to draw their rectangle on the board and measure one of its angles.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2484",
+          "b2485",
+          "b2486",
+          "b2487",
+          "b2488"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently. If they do not all have protractors, they may share with their seatmates for the measurement part of this exercise.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Draw a square. Measure each of its 4 angles. Find the sum of the four angles of the square.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions in their answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn to their seatmates and compare answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to draw a square on the board and measure each angles (900).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call another pupil to add the angles. (Answer:$90°+90°+90°+90°=180°+180°=360°$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The 4 angles in a rectangle or square always add up to 360 degrees.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2489",
+          "b2490",
+          "b2491",
+          "b2492",
+          "b2493",
+          "b2494",
+          "b2495",
+          "b2496"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to come to the board and each sketch one of the following angles: acute, obtuse, right. Ask all other pupils to complete the task in their exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the angles on the board. (Example: acute angles are smaller than $90°$, obtuse angles are bigger than $90°$, and right angles are exactly $90°$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[MAKING TEACHING AIDS PROTRACTORS]"
+          },
+          {
+            "kind": "do",
+            "text": "Teachers can use the large protractor below to show pupils how to measure angles on the board. Pupils can use the small protractors on the next page to measure angles in their exercise books. Teachers do not need to cut out the protractors from this book. These can be traced with a pen onto a sheet of paper, and then cut out with scissors. Teachers do not need to trace each of the 180 lines. If you trace the tens lines (0, 10, 20) it will be enough to estimate the measure of angles. The page with small protractors can also be photocopied to provide protractors to more pupils."
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image36.png]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "[img:plan-t2/image36.png][img:plan-t2/image36.png][img:plan-t2/image36.png]"
+              ],
+              [
+                "[img:plan-t2/image36.png][img:plan-t2/image36.png][img:plan-t2/image36.png]"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b2497",
+          "b2498",
+          "b2499",
+          "b2500",
+          "b2501",
+          "b2502",
+          "b2503"
+        ]
+      }
+    ]
+  }
+}

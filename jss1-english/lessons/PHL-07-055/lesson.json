@@ -1,0 +1,720 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-055",
+  "code": "PHL-07-055",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 55,
+  "title": "A Selected Poem",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-055.png",
+    "alt": "Two poem lines: Six strong sharks swam south with each s marked as alliteration, and Your bag weighs a tonne as hyperbole beside a heavy weight."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify more literary terms in poems (e.g. alliteration, hyperbole)."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What makes a poem",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Poems** are different than everyday writing. They often rhyme, use description and usually have lines, not sentences."
+          },
+          {
+            "kind": "text",
+            "text": "They include literary devices like similes, metaphors and personification."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Similes",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember, **similes** are when you make a comparison using the words ‘like’ or ‘as’."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "He moved like a turtle.",
+              "The baby’s skin is as soft as silk."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Hyperbole",
+        "source": [
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following are some other literary devices that you find in poems:"
+          },
+          {
+            "kind": "text",
+            "text": "A **hyperbole** is a big exaggeration. You can use a hyperbole to emphasise what you are saying."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "‘Your bag weighs a tonne.’ The bag probably does not actually weigh a tonne, but the writer is trying to show that the bag is very, very heavy.",
+              "‘His brain is the size of a pea.’ No person’s brain is actually the size of a pea, but the writer is trying to show that someone is not very clever."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Alliteration",
+        "source": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Alliteration** is when a writer repeats the same sound in a line of a sentence. Tongue twisters are an example of alliteration."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Six strong sharks swam south.",
+              "The big black bug bit a big brown bear."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. Peter Piper picked a peck of pickled peppers.",
+            "mode": "choice",
+            "answerKey": "alliteration",
+            "choices": [
+              {
+                "text": "alliteration",
+                "correct": true,
+                "feedback": "Yes. The ‘p’ sound repeats: Peter, Piper, picked, peck, pickled, peppers."
+              },
+              {
+                "text": "hyperbole",
+                "correct": false,
+                "feedback": "Good try. Nothing in this line is a big exaggeration."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. There is no comparison using ‘like’ or ‘as’ in this line."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "Alliteration is when a writer repeats the same sound in a line of a sentence.",
+              "The ‘p’ sound repeats: Peter, Piper, picked, peck, pickled, peppers.",
+              "So the line is an example of alliteration."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. My shoes are killing me.",
+            "mode": "choice",
+            "answerKey": "hyperbole",
+            "choices": [
+              {
+                "text": "hyperbole",
+                "correct": true,
+                "feedback": "Yes. Shoes cannot really kill anyone. The writer exaggerates to show the shoes hurt a lot."
+              },
+              {
+                "text": "alliteration",
+                "correct": false,
+                "feedback": "Good try. The words do not start with the same sound again and again."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. There is no comparison using ‘like’ or ‘as’ in this line."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "A hyperbole is a big exaggeration, used to emphasise what you are saying.",
+              "Shoes cannot really kill anyone. The writer exaggerates to show the shoes hurt a lot.",
+              "So the line is an example of hyperbole."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. She sells sea shells by the sea shore.",
+            "mode": "choice",
+            "answerKey": "alliteration",
+            "choices": [
+              {
+                "text": "alliteration",
+                "correct": true,
+                "feedback": "Yes. The ‘s’ and ‘sh’ sounds repeat: she, sells, sea, shells, sea, shore."
+              },
+              {
+                "text": "hyperbole",
+                "correct": false,
+                "feedback": "Good try. Nothing in this line is a big exaggeration."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. There is no comparison using ‘like’ or ‘as’ in this line."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "Alliteration is when a writer repeats the same sound in a line of a sentence.",
+              "The ‘s’ and ‘sh’ sounds repeat: she, sells, sea, shells, sea, shore.",
+              "So the line is an example of alliteration."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. He is as happy as a clam.",
+            "mode": "choice",
+            "answerKey": "simile",
+            "choices": [
+              {
+                "text": "simile",
+                "correct": true,
+                "feedback": "Yes. It compares him to a clam using the word ‘as’."
+              },
+              {
+                "text": "alliteration",
+                "correct": false,
+                "feedback": "Good try. The words do not start with the same sound again and again."
+              },
+              {
+                "text": "hyperbole",
+                "correct": false,
+                "feedback": "Good try. Look for the words ‘like’ or ‘as’: this line makes a comparison."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "A simile is when you make a comparison using the words ‘like’ or ‘as’.",
+              "It compares him to a clam using the word ‘as’.",
+              "So the line is an example of simile."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. I must have walked a hundred miles!",
+            "mode": "choice",
+            "answerKey": "hyperbole",
+            "choices": [
+              {
+                "text": "hyperbole",
+                "correct": true,
+                "feedback": "Yes. The speaker did not really walk a hundred miles. The writer exaggerates to show the walk was very long."
+              },
+              {
+                "text": "alliteration",
+                "correct": false,
+                "feedback": "Good try. The words do not start with the same sound again and again."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. There is no comparison using ‘like’ or ‘as’ in this line."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "A hyperbole is a big exaggeration, used to emphasise what you are saying.",
+              "The speaker did not really walk a hundred miles. The writer exaggerates to show the walk was very long.",
+              "So the line is an example of hyperbole."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. I am so hungry I could eat a horse.",
+            "mode": "choice",
+            "answerKey": "hyperbole",
+            "choices": [
+              {
+                "text": "hyperbole",
+                "correct": true,
+                "feedback": "Yes. No person could eat a whole horse. The writer exaggerates to show they are very, very hungry."
+              },
+              {
+                "text": "alliteration",
+                "correct": false,
+                "feedback": "Good try. The words do not start with the same sound again and again."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. There is no comparison using ‘like’ or ‘as’ in this line."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "A hyperbole is a big exaggeration, used to emphasise what you are saying.",
+              "No person could eat a whole horse. The writer exaggerates to show they are very, very hungry.",
+              "So the line is an example of hyperbole."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. Bintu bought beans and biscuits.",
+            "mode": "choice",
+            "answerKey": "alliteration",
+            "choices": [
+              {
+                "text": "alliteration",
+                "correct": true,
+                "feedback": "Yes. The ‘b’ sound repeats: Bintu, bought, beans, biscuits."
+              },
+              {
+                "text": "hyperbole",
+                "correct": false,
+                "feedback": "Good try. Nothing in this line is a big exaggeration."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. There is no comparison using ‘like’ or ‘as’ in this line."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "Alliteration is when a writer repeats the same sound in a line of a sentence.",
+              "The ‘b’ sound repeats: Bintu, bought, beans, biscuits.",
+              "So the line is an example of alliteration."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Identify whether the following lines are an example of alliteration, hyperbole, simile or more than one of these literary terms. She ran like a gazelle.",
+            "mode": "choice",
+            "answerKey": "simile",
+            "choices": [
+              {
+                "text": "simile",
+                "correct": true,
+                "feedback": "Yes. It compares her running to a gazelle using the word ‘like’."
+              },
+              {
+                "text": "alliteration",
+                "correct": false,
+                "feedback": "Good try. The words do not start with the same sound again and again."
+              },
+              {
+                "text": "hyperbole",
+                "correct": false,
+                "feedback": "Good try. Look for the words ‘like’ or ‘as’: this line makes a comparison."
+              }
+            ],
+            "hint": "Ask three questions: Does a sound repeat at the start of the words? Is it a big exaggeration that cannot really be true? Is there a comparison using ‘like’ or ‘as’?",
+            "solution": [
+              "Alliteration repeats a sound. A hyperbole is a big exaggeration. A simile compares using ‘like’ or ‘as’.",
+              "A simile is when you make a comparison using the words ‘like’ or ‘as’.",
+              "It compares her running to a gazelle using the word ‘like’.",
+              "So the line is an example of simile."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write an example for each of the literary devices: hyperbole, alliteration and simile."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write an example for each of the literary devices: hyperbole, alliteration and simile.",
+            "mode": "self-check",
+            "answerKey": "1. hyperbole – That man is as big as a house.\n2. alliteration – The pesky parrot pranced through the park.\n3. simile – She ate like a tiger.",
+            "hint": "Write three sentences. For one, exaggerate a lot. For one, start most words with the same sound. For one, compare two things using ‘like’ or ‘as’.",
+            "solution": [
+              "A hyperbole is a big exaggeration. Write a sentence that says something much bigger or smaller than it really is.",
+              "Alliteration repeats the same sound. Choose a sound, such as ‘b’, and start most of the words with it.",
+              "A simile makes a comparison using ‘like’ or ‘as’. Compare a person or thing to something else.",
+              "Label each sentence with the device it shows.",
+              "Your sentences will be different. The handbook’s examples: simile and hyperbole – That man is as big as a house. alliteration – The pesky parrot pranced through the park. simile – She ate like a tiger."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-055 Activity 1 Q3: the handbook says ‘She sells seas shells by the sea shore.’; it should be ‘sea shells’. Corrected in Sensebod.",
+      "PHL-07-055 Activity 1 Q1: the handbook says ‘Peter piper’; it should be ‘Peter Piper’ (a name). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-055",
+    "title": "A Selected Poem",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "At the end of the lesson, pupils will be able to identify more literary terms in poems (e.g. alliteration, hyperbole)."
+    ],
+    "teachingAids": "Lines at the end of the lesson plan",
+    "preparation": "Write the lines at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How are poems different than everyday writing? (Example answers: they rhyme, they use description, they have lines not sentences, each line can be only two or three words, they use similes, metaphors and personification)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to look at some poetry to learn more about literary terms.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2298",
+          "b2299",
+          "b2300"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Your bag weighs a tonne.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "She is as old as the hills.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "His brain is the size of a pea.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think this sentence means? ‘Your bag weighs a tonne.’ Ask: How heavy is a tonne? (Answer: 1000 kilos) Ask: Do you think the bag is really 1000 kilos? (Answer: No) Ask: What is the writer saying? (Answer: The bag is very, very heavy.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think this sentence means? ‘She is as old as the hills.’ Ask: How old are the hills? (Answer: thousands and thousands of years) Ask: Do you think she is really thousands of years old? (Answer: No) Ask: What is the writer saying? (Answer: She is very old.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think this sentence means? ‘His brain is the size of a pea.’ Ask: How big is a brain? (Show with your hands.) Ask: How big is a pea? (Show with your fingers.) Ask: Do you think his brain is really that small? (Answer: No) Ask: What is the writer saying? (Answer: He isn’t clever.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: All of these sentences are examples of hyperboles. A hyperbole is a big exaggeration. We use hyperboles to emphasis what we are saying.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Six strong sharks swam south.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Say this sentence. What sound can you hear? (Answer: lots of ‘s’ sounds)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When a writer repeats the same sound in a line of a sentence we call it alliteration. Tongue twisters are another example of alliteration.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you remember what similes are? (Answer: comparing something to something else using the words ‘like’ or ‘as’)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Here is an example, ‘He moved like a turtle.’ Ask: How does a turtle move? (Answer: slowly)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write hyperbole, alliteration and simile on the board.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2301",
+          "b2302",
+          "b2303",
+          "b2304",
+          "b2305",
+          "b2306",
+          "b2307",
+          "b2308",
+          "b2309",
+          "b2310",
+          "b2311",
+          "b2312",
+          "b2313",
+          "b2314",
+          "b2315"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the lines of poetry on the board (found at the end of the lesson plan).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s look at these lines of poetry. We need to decide if these lines have hyperboles, alliteration, similes or more than one of these literary terms.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the lines into their exercise book. Give the pupils time to read the lines on the board and write them down.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: ‘The day is past, the sun is set, And the white stars are in the sky.’ Ask: What is this? (Answer: alliteration) Ask: What is the repeated sound? (Answer: s)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s look at the next lines. ‘The world is so full of a number of things, I'm sure we should be as happy as kings.’ Ask: What is this? (Answer: Simile) Ask: Where is the simile? (Answer: as happy as kings) Ask: What does ‘as happy as kings’ mean? (Answer: very happy)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s look at the next lines. ‘He would go to work and bore me near to death.’ Ask: What is this? (Answer: hyperbole) Ask: Where is the hyperbole? (Answer: bore me near to death) Ask: Why is this a hyperbole? (Answer: he was very boring but the speaker would not actually die from being with a boring person)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s see the last lines. ‘An emerald is as green as grass, A ruby red as blood.’ Ask: What is this? (Answer: alliteration and simile) Ask: What are the repeated sounds? (Answer: ‘g’ and ‘r’) Ask: What are the similes? (Answer: as green as grass, red as blood) Ask: What do the similes mean? (Answer: very green and very red)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2316",
+          "b2317",
+          "b2318",
+          "b2319",
+          "b2320",
+          "b2321",
+          "b2322",
+          "b2323"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write an example of each: hyperbole, alliteration, simile.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write your own sentences or lines with hyperboles, alliteration and similes. They can be about anything you like, but try to make them interesting like they do in poems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs to share and compare their sentences.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2324",
+          "b2325",
+          "b2326",
+          "b2327",
+          "b2328"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite pupils to read their sentences to the class. Ask the rest of the class to identify the similes, alliteration or hyperbole in each sentence.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[LINES]"
+          },
+          {
+            "kind": "do",
+            "text": "The day is past, the sun is set,"
+          },
+          {
+            "kind": "do",
+            "text": "And the white stars are in the sky – Thomas Miller"
+          },
+          {
+            "kind": "do",
+            "text": "The world is so full of a number of things,"
+          },
+          {
+            "kind": "do",
+            "text": "I'm sure we should be as happy as kings. – Robert Louis Stevenson"
+          },
+          {
+            "kind": "do",
+            "text": "An emerald is as green as grass,"
+          },
+          {
+            "kind": "do",
+            "text": "A ruby red as blood - Christina Rossetti"
+          },
+          {
+            "kind": "do",
+            "text": "He would go to work and bore me near to death … - Mark Twain"
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t1/image16.png][img:plan-t1/image17.png][img:plan-t1/image18.png][img:plan-t1/image19.png][img:plan-t1/image20.png][img:plan-t1/image21.png]"
+          }
+        ],
+        "source": [
+          "b2329",
+          "b2330",
+          "b2331",
+          "b2332",
+          "b2333",
+          "b2334",
+          "b2335",
+          "b2336",
+          "b2337",
+          "b2338",
+          "b2339"
+        ]
+      }
+    ]
+  }
+}

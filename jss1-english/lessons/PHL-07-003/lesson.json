@@ -1,0 +1,520 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-003",
+  "code": "PHL-07-003",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 3,
+  "title": "Fluent Reading Exercises",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-003.png",
+    "alt": "The first line of The Important Chief with the words very and Chief in bold, above a voice wave."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to read fluently with appropriate voice and modulation."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What reading fluency is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Reading aloud **fluently** is an important skill to learn."
+          },
+          {
+            "kind": "text",
+            "text": "Reading fluency is the ability to read a text accurately, at an appropriate speed, and with expression."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Good oral reading fluency",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When someone has good oral reading fluency they:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Do not read too quickly",
+              "Do not read too slowly",
+              "Read clearly and are easy to understand",
+              "Have good pronunciation",
+              "Stress or emphasise interesting words so that they stand out"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Pause at full stops and commas",
+        "source": [
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you read too quickly, it can be hard for listeners to understand you."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember, the punctuation in the text tells you when to pause. When you are reading aloud, always pause if there is a full stop or comma in the text."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Make important words stand out",
+        "source": [
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Making your voice stand out while reading important words makes what you are reading more interesting."
+          },
+          {
+            "kind": "text",
+            "text": "When listeners are interested in what you are saying, they will pay close attention."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the text below aloud. Practise pausing when you reach a full stop or comma. Make the words in **bold** stand out when you read them."
+          },
+          {
+            "kind": "text",
+            "text": "The Important Chief"
+          },
+          {
+            "kind": "text",
+            "text": "Once upon a time there was a **very** important **Chief**. He was **so frightening** that **everybody** was **afraid** of him and **nobody** liked him. Often he got **so angry** that his **face** became **very** red. **Everybody** tried to **stay away** from him. **Even in the Chief’s compound, everybody** was afraid of him. The **only** person who was **not afraid** was his **wife**."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the text."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "What happened to the Chief’s face when he got mad?",
+            "mode": "choice",
+            "answerKey": "The Chief’s face turned red.",
+            "choices": [
+              {
+                "text": "The Chief’s face turned red.",
+                "correct": true,
+                "feedback": "Yes. The text says his face became very red."
+              },
+              {
+                "text": "The Chief’s face turned white.",
+                "correct": false,
+                "feedback": "Good try. Read the sentence that begins ‘Often he got so angry…’ again: it names the colour."
+              },
+              {
+                "text": "The Chief’s face became happy.",
+                "correct": false,
+                "feedback": "Good try. He was angry, not happy. Read the sentence that begins ‘Often he got so angry…’ again."
+              }
+            ],
+            "hint": "‘Mad’ means angry. Find the sentence in the text that says what happened when he got so angry.",
+            "solution": [
+              "‘Mad’ here means angry.",
+              "Find the sentence about him being angry: ‘Often he got so angry that his face became very red.’",
+              "So the Chief’s face turned red."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Did anybody like the Chief?",
+            "mode": "choice",
+            "answerKey": "No.",
+            "choices": [
+              {
+                "text": "No.",
+                "correct": true,
+                "feedback": "Yes. The text says nobody liked him."
+              },
+              {
+                "text": "Yes.",
+                "correct": false,
+                "feedback": "Good try. His wife was not afraid of him, but the text says nobody liked him."
+              }
+            ],
+            "hint": "Look at the second sentence of the text. Find the word that means ‘not one person’.",
+            "solution": [
+              "Look for the word ‘liked’ in the text: ‘everybody was afraid of him and nobody liked him.’",
+              "‘Nobody’ means not one person.",
+              "So the answer is No."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Name one word that should stand out from the first sentence when reading aloud.",
+            "mode": "choice",
+            "answerKey": "very or Chief",
+            "choices": [
+              {
+                "text": "very or Chief",
+                "correct": true,
+                "feedback": "Yes. These two words are in bold in the first sentence."
+              },
+              {
+                "text": "once or upon",
+                "correct": false,
+                "feedback": "Good try. These words start the story but they are not in bold. Look for the bold words."
+              },
+              {
+                "text": "a or was",
+                "correct": false,
+                "feedback": "Good try. Small words like these do not stand out. Look for the bold words."
+              }
+            ],
+            "hint": "The words that should stand out are printed in bold in the text. Look only at the first sentence.",
+            "solution": [
+              "The words that should stand out are the important, interesting words. In this text they are printed in bold.",
+              "The first sentence is: ‘Once upon a time there was a **very** important **Chief**.’",
+              "The bold words in it are ‘very’ and ‘Chief’.",
+              "So the answer is very or Chief."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "When should you pause when reading?",
+            "mode": "choice",
+            "answerKey": "You should pause at a comma or full stop.",
+            "choices": [
+              {
+                "text": "At a comma or full stop",
+                "correct": true,
+                "feedback": "Yes. Punctuation tells you when to pause: at a full stop or a comma."
+              },
+              {
+                "text": "At the end of every line",
+                "correct": false,
+                "feedback": "Good try. A line can end in the middle of a sentence. Look at the punctuation instead."
+              },
+              {
+                "text": "After every important word",
+                "correct": false,
+                "feedback": "Good try. Important words are made to stand out with your voice. Pausing is about the punctuation."
+              }
+            ],
+            "hint": "Remember what the punctuation in a text tells you when you read aloud.",
+            "solution": [
+              "Punctuation marks are signs in a text, such as the full stop (.) and the comma (,).",
+              "The lesson says the punctuation tells you when to pause: always pause if there is a full stop or comma.",
+              "So you should pause at a comma or full stop."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Why is it important to make your voice stand out with important words?",
+            "mode": "self-check",
+            "answerKey": "It is important so that listeners will be interested and pay attention.",
+            "hint": "Think about what happens to listeners when what you read sounds interesting.",
+            "solution": [
+              "Making your voice stand out on important words makes what you read more interesting.",
+              "When listeners are interested in what you are saying, they pay close attention.",
+              "So it is important so that listeners will be interested and pay attention."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the text aloud three times. Identify the words that should stand out when you read."
+          },
+          {
+            "kind": "text",
+            "text": "The Important Chief Part 2"
+          },
+          {
+            "kind": "text",
+            "text": "The Chief thought the people would only respect him if they were afraid. At home he never got angry or yelled. That is why his wife was not afraid. His wife asked him to try to be nice instead. He was surprised that it worked! Everybody respected him more."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Read the text aloud three times. Identify the words that should stand out when you read.",
+            "mode": "self-check",
+            "answerKey": "The **Chief** thought the people would **only** respect him if they were **afraid**. At **home** he **never** got angry or **yelled**. That is why his **wife** was **not afraid**. His wife asked him to **try** to be **nice** instead. He was **surprised** that it **worked**! **Everybody** respected him **more**.",
+            "hint": "Look for the words that carry the meaning: who the people are, how they feel and what they do. Small words like ‘the’ and ‘to’ do not stand out.",
+            "solution": [
+              "Words that stand out are the important or interesting words in each sentence.",
+              "Go through the text one sentence at a time and ask: which words tell the main idea?",
+              "First sentence: ‘The Chief thought the people would only respect him if they were afraid.’ ‘Chief’, ‘only’ and ‘afraid’ carry the meaning.",
+              "Do the same for each sentence, then read the text aloud, making those words stand out.",
+              "Your words can be a little different. The handbook’s example answer shows these words in bold: Chief, only, afraid, home, never, yelled, wife, not afraid, try, nice, surprised, worked, Everybody, more."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-003 outcome: the Word file and lesson plan say ‘appropriate voice and modulation’; the printed handbook (page 6) says ‘appropriate voice modulation’. The outcome is kept word for word from the Word file.",
+      "PHL-07-003: the Word file says ‘Do not read too fast / too slow’ and ‘If you read too fast’; ‘too slow’ is wrong after ‘read’ (it needs an adverb), and these should be ‘too quickly / too slowly’ and ‘If you read too quickly’, as the printed handbook (page 6) has them. Corrected in Sensebod.",
+      "PHL-07-003 Activity 1 is reading aloud: the answer key has nothing for it, so it is a practice step without a question (RULES.md, English lessons).",
+      "Bold words are written **like this** (the handbook prints them in bold, and the practice depends on them); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-01-003",
+    "title": "Fluent Reading Exercises",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to read fluently with appropriate voice and modulation."
+    ],
+    "teachingAids": "Text at the end of the lesson plan.",
+    "preparation": "Write the text at the end of lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Reading Aloud’ at the top of the board. Say: Today we are going to practise reading aloud.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you tell me which people need to read aloud in their jobs? (Example answers: pupil, student, teacher, professor, radio or TV presenter, actor) Write pupils’ answers on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good! All of these people need to read aloud well.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b137",
+          "b138",
+          "b139",
+          "b140"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What do we mean when we say someone is good at reading aloud? Invite pupils to give answers. (Example answers: clear, easy to understand, not too fast, not too slow, good pronunciation, makes interesting words stand out)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that they are going to learn how to read aloud well. Ask pupils to look at the text on the board. Ask questions to check that pupils understand the text.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who is the man in the story? (Answer: the Chief) Ask: Who is the woman? (Answer: his wife) Ask: Why doesn’t anybody like the Chief? (Answer: He is frightening) Ask: Who isn’t afraid of the Chief? (Answer: his wife)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Practise pronouncing these words correctly: chief, frightening, lonely, often. Say the words slowly and clearly and have pupils repeat after you.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text on the board aloud very fast without stopping or pausing and in a flat voice.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Did you understand that? (Answer: No, it was very fast.)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We need to read slowly and when there is a full stop (.) or a comma (,) we need to pause. Point to the full stop and comma on the board when discussing them. Say: We also need to use our voice to make what we read more interesting.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the text aloud again. Pause at the full stops and commas. Make your voice interesting by making important words stand out. The underlined words are important when you read:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Once upon a time there was a very important Chief. But he was so frightening that everybody was afraid of him and nobody liked him. Often he got so angry that his face went very red. So, everybody tried to stay away from him. Even in the Chief’s compound, everybody was afraid of him. The only person who wasn’t afraid was his wife."
+          },
+          {
+            "kind": "do",
+            "text": "When you finish reading the text, Ask: Did you understand what I read? (Answer: Yes) Was it interesting? (Answer: Yes) Did I pause? (Answer: Yes). Ask: Where did I pause? (Answer: When there is a comma (,) or a full stop (.)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b141",
+          "b142",
+          "b143",
+          "b144",
+          "b145",
+          "b146",
+          "b147",
+          "b148",
+          "b149",
+          "b150",
+          "b151"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the text again. Pause at the end of each sentence. Ask pupils to listen and then repeat each sentence after you. Ask pupils to try and copy your voice. Be sure to speak slowly, clearly and with expression.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the text in their exercise books.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b152",
+          "b153",
+          "b154"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask them to practise reading the text to each other. Move around the classroom listening to different pairs reading aloud together and help them when needed.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils that to read aloud fluently they need to try and understand the meaning of the text, check the pronunciation of difficult words, pause when there is a full stop or comma and make important words stand out.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, invite one male and one female pupil to stand up and read the text to the class.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b155",
+          "b156",
+          "b157",
+          "b158"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "1.   Ask: What have you learned today? (Answer: to read aloud fluently)"
+          },
+          {
+            "kind": "do",
+            "text": "2.   Say: That’s right! You can now read fluently and use your voice to make what you are reading aloud interesting and easy to understand."
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Once upon a time there was a very important Chief. But he was so frightening that everybody was afraid of him and nobody liked him. Often he got so angry that his face went very red. So, everybody tried to stay away from him. Even in the Chief’s compound, everybody was afraid of him. The only person who wasn’t afraid was his wife."
+          }
+        ],
+        "source": [
+          "b159",
+          "b160",
+          "b161",
+          "b162",
+          "b163"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,854 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-041",
+  "code": "PHL-07-041",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 41,
+  "title": "Countable and Uncountable Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-041.png",
+    "alt": "Two panels: a countable noun shown as 4 gold balls, and an uncountable noun shown as a glass of water."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define countable and uncountable nouns.",
+      "2. Identify them in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Two types of nouns",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you will learn about two different types of nouns."
+          },
+          {
+            "kind": "text",
+            "text": "Nouns that you can count are called **countable nouns**. Nouns that you cannot count are called **uncountable nouns**."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Countable nouns",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Countable nouns** have a singular and a plural form. You usually make nouns plural by adding an ‘-s’, ‘-es’ or ‘-ies’ at the end of the word."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "a ball, four ball**s**",
+              "a chicken, three chicken**s**",
+              "one potato, five potato**es**",
+              "a party, two part**ies**"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Uncountable nouns",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Uncountable nouns** cannot be made plural. You cannot count them with numbers. You must always use a singular verb with uncountable nouns."
+          },
+          {
+            "kind": "text",
+            "text": "Abstract ideas like beauty and anger are uncountable. Objects that are very small, liquids and gases are also uncountable. For example: air, water, tea."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "meat, some meat",
+              "sugar, some sugar",
+              "rice, some rice",
+              "water, some water"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Nouns that can be both",
+        "source": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are some nouns that can be countable and uncountable, depending on how they are used. Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Hair. Countable: There are two hairs in my soup. Uncountable: I don’t have much hair on my head.",
+              "Light. Countable: There are two lights in our room. Uncountable: There’s too much light in here."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Put the words below in the correct column."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "tomato",
+                "milk",
+                "flour",
+                "hair"
+              ],
+              [
+                "mango",
+                "coffee",
+                "water",
+                "orange"
+              ],
+              [
+                "Countable nouns",
+                "Uncountable nouns",
+                "Both"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1",
+            "prompt": "Put the words below in the correct column: tomato, milk, flour, hair, mango, coffee, water, orange (Countable nouns, Uncountable nouns, Both).",
+            "mode": "self-check",
+            "answerKey": "Countable nouns | Uncountable nouns | Both\ntomato | milk | coffee\nmango | water | hair\norange | flour |",
+            "hint": "For each word, try counting it: ‘one …, two …’. Liquids and very small things are uncountable. Look back at the nouns the lesson says can be both.",
+            "solution": [
+              "Countable nouns can be counted and made plural. Uncountable nouns cannot. Some nouns can be both, depending on how they are used.",
+              "Tomato, mango and orange can be counted: one tomato, two tomatoes. They are countable nouns.",
+              "Milk and water are liquids, and flour is very small powder. They are uncountable nouns.",
+              "Hair can be both: ‘two hairs in my soup’ and ‘much hair on my head’. Coffee can be both too: ‘some coffee’ (the drink) and ‘two coffees’ (two cups).",
+              "So the answer is: Countable nouns: tomato, mango, orange. Uncountable nouns: milk, water, flour. Both: coffee, hair."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun: Please bring me ________ milk.",
+            "mode": "choice",
+            "answerKey": "some",
+            "choices": [
+              {
+                "text": "some",
+                "correct": true,
+                "feedback": "Yes. ‘milk’ is uncountable, so we use ‘some’."
+              },
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "Good try. ‘milk’ is uncountable, so ‘a’ does not fit. Milk is a liquid. Objects that are very small or liquid are uncountable: we cannot say ‘two milks’."
+              }
+            ],
+            "hint": "Find the noun after the gap. Try counting it: can you say ‘one …, two …’? If you can, it is countable.",
+            "solution": [
+              "Nouns that you can count are countable nouns. Nouns that you cannot count are uncountable nouns.",
+              "The noun in this sentence is ‘milk’. Milk is a liquid. Objects that are very small or liquid are uncountable: we cannot say ‘two milks’.",
+              "We use ‘a’ with a countable noun and ‘some’ with an uncountable noun.",
+              "So the answer is some: ‘Please bring me some milk.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun: I want ________ dress.",
+            "mode": "choice",
+            "answerKey": "a",
+            "choices": [
+              {
+                "text": "a",
+                "correct": true,
+                "feedback": "Yes. ‘dress’ is countable, so we use ‘a’."
+              },
+              {
+                "text": "some",
+                "correct": false,
+                "feedback": "Good try. ‘dress’ is countable, so ‘some’ does not fit. We can count dresses: one dress, two dresses. So ‘dress’ is countable."
+              }
+            ],
+            "hint": "Find the noun after the gap. Try counting it: can you say ‘one …, two …’? If you can, it is countable.",
+            "solution": [
+              "Nouns that you can count are countable nouns. Nouns that you cannot count are uncountable nouns.",
+              "The noun in this sentence is ‘dress’. We can count dresses: one dress, two dresses. So ‘dress’ is countable.",
+              "We use ‘a’ with a countable noun and ‘some’ with an uncountable noun.",
+              "So the answer is a: ‘I want a dress.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun: There’s _________ mouse in the house.",
+            "mode": "choice",
+            "answerKey": "a",
+            "choices": [
+              {
+                "text": "a",
+                "correct": true,
+                "feedback": "Yes. ‘mouse’ is countable, so we use ‘a’."
+              },
+              {
+                "text": "some",
+                "correct": false,
+                "feedback": "Good try. ‘mouse’ is countable, so ‘some’ does not fit. We can count mice: one mouse, two mice. So ‘mouse’ is countable."
+              }
+            ],
+            "hint": "Find the noun after the gap. Try counting it: can you say ‘one …, two …’? If you can, it is countable.",
+            "solution": [
+              "Nouns that you can count are countable nouns. Nouns that you cannot count are uncountable nouns.",
+              "The noun in this sentence is ‘mouse’. We can count mice: one mouse, two mice. So ‘mouse’ is countable.",
+              "We use ‘a’ with a countable noun and ‘some’ with an uncountable noun.",
+              "So the answer is a: ‘There’s a mouse in the house.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun: My mother gave me _________ money.",
+            "mode": "choice",
+            "answerKey": "some",
+            "choices": [
+              {
+                "text": "some",
+                "correct": true,
+                "feedback": "Yes. ‘money’ is uncountable, so we use ‘some’."
+              },
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "Good try. ‘money’ is uncountable, so ‘a’ does not fit. We cannot say ‘one money, two moneys’. We count coins or notes, not money itself, so ‘money’ is uncountable."
+              }
+            ],
+            "hint": "Find the noun after the gap. Try counting it: can you say ‘one …, two …’? If you can, it is countable.",
+            "solution": [
+              "Nouns that you can count are countable nouns. Nouns that you cannot count are uncountable nouns.",
+              "The noun in this sentence is ‘money’. We cannot say ‘one money, two moneys’. We count coins or notes, not money itself, so ‘money’ is uncountable.",
+              "We use ‘a’ with a countable noun and ‘some’ with an uncountable noun.",
+              "So the answer is some: ‘My mother gave me some money.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun: It looks like there will be _________ rain today.",
+            "mode": "choice",
+            "answerKey": "some",
+            "choices": [
+              {
+                "text": "some",
+                "correct": true,
+                "feedback": "Yes. ‘rain’ is uncountable, so we use ‘some’."
+              },
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "Good try. ‘rain’ is uncountable, so ‘a’ does not fit. Rain is a liquid (water). We cannot say ‘two rains’, so ‘rain’ is uncountable."
+              }
+            ],
+            "hint": "Find the noun after the gap. Try counting it: can you say ‘one …, two …’? If you can, it is countable.",
+            "solution": [
+              "Nouns that you can count are countable nouns. Nouns that you cannot count are uncountable nouns.",
+              "The noun in this sentence is ‘rain’. Rain is a liquid (water). We cannot say ‘two rains’, so ‘rain’ is uncountable.",
+              "We use ‘a’ with a countable noun and ‘some’ with an uncountable noun.",
+              "So the answer is some: ‘It looks like there will be some rain today.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun: Hand me _______ cup.",
+            "mode": "choice",
+            "answerKey": "a",
+            "choices": [
+              {
+                "text": "a",
+                "correct": true,
+                "feedback": "Yes. ‘cup’ is countable, so we use ‘a’."
+              },
+              {
+                "text": "some",
+                "correct": false,
+                "feedback": "Good try. ‘cup’ is countable, so ‘some’ does not fit. We can count cups: one cup, two cups. So ‘cup’ is countable."
+              }
+            ],
+            "hint": "Find the noun after the gap. Try counting it: can you say ‘one …, two …’? If you can, it is countable.",
+            "solution": [
+              "Nouns that you can count are countable nouns. Nouns that you cannot count are uncountable nouns.",
+              "The noun in this sentence is ‘cup’. We can count cups: one cup, two cups. So ‘cup’ is countable.",
+              "We use ‘a’ with a countable noun and ‘some’ with an uncountable noun.",
+              "So the answer is a: ‘Hand me a cup.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b32",
+          "b33",
+          "b34",
+          "b35",
+          "b36",
+          "b37"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences with the correct word from the options in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Complete the sentences with the correct word from the options in brackets: They have two _____________ (cat/cats) in their home.",
+            "mode": "choice",
+            "answerKey": "cats",
+            "choices": [
+              {
+                "text": "cats",
+                "correct": true,
+                "feedback": "Yes. ‘Two’ is a number above one, so the countable noun ‘cat’ must be plural. We make it plural by adding ‘-s’."
+              },
+              {
+                "text": "cat",
+                "correct": false,
+                "feedback": "Good try. ‘Two’ means more than one, so the noun must be plural."
+              }
+            ],
+            "hint": "Look for a number word or ‘so much’ or ‘some’ near the gap. A number above one needs a plural; uncountable nouns cannot be made plural.",
+            "solution": [
+              "Countable nouns have a singular and a plural form. Uncountable nouns cannot be made plural.",
+              "‘Two’ is a number above one, so the countable noun ‘cat’ must be plural. We make it plural by adding ‘-s’.",
+              "So the answer is cats."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Complete the sentences with the correct word from the options in brackets: I had so much ___________ (tea/teas) today!",
+            "mode": "choice",
+            "answerKey": "tea",
+            "choices": [
+              {
+                "text": "tea",
+                "correct": true,
+                "feedback": "Yes. Tea is a liquid, so it is uncountable. Uncountable nouns cannot be made plural."
+              },
+              {
+                "text": "teas",
+                "correct": false,
+                "feedback": "Good try. Tea is a liquid, so it is uncountable and cannot be made plural."
+              }
+            ],
+            "hint": "Look for a number word or ‘so much’ or ‘some’ near the gap. A number above one needs a plural; uncountable nouns cannot be made plural.",
+            "solution": [
+              "Countable nouns have a singular and a plural form. Uncountable nouns cannot be made plural.",
+              "Tea is a liquid, so it is uncountable. Uncountable nouns cannot be made plural.",
+              "So the answer is tea."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Complete the sentences with the correct word from the options in brackets: We played between the three _____________ (tree/trees).",
+            "mode": "choice",
+            "answerKey": "trees",
+            "choices": [
+              {
+                "text": "trees",
+                "correct": true,
+                "feedback": "Yes. ‘Three’ is a number above one, so the countable noun ‘tree’ must be plural. We make it plural by adding ‘-s’."
+              },
+              {
+                "text": "tree",
+                "correct": false,
+                "feedback": "Good try. ‘Three’ means more than one, so the noun must be plural."
+              }
+            ],
+            "hint": "Look for a number word or ‘so much’ or ‘some’ near the gap. A number above one needs a plural; uncountable nouns cannot be made plural.",
+            "solution": [
+              "Countable nouns have a singular and a plural form. Uncountable nouns cannot be made plural.",
+              "‘Three’ is a number above one, so the countable noun ‘tree’ must be plural. We make it plural by adding ‘-s’.",
+              "So the answer is trees."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Complete the sentences with the correct word from the options in brackets: My mother gave us some ____________(money/moneys) for the ride.",
+            "mode": "choice",
+            "answerKey": "money",
+            "choices": [
+              {
+                "text": "money",
+                "correct": true,
+                "feedback": "Yes. We cannot count money with numbers, so it is uncountable. Uncountable nouns cannot be made plural."
+              },
+              {
+                "text": "moneys",
+                "correct": false,
+                "feedback": "Good try. Money is uncountable, so it cannot be made plural."
+              }
+            ],
+            "hint": "Look for a number word or ‘so much’ or ‘some’ near the gap. A number above one needs a plural; uncountable nouns cannot be made plural.",
+            "solution": [
+              "Countable nouns have a singular and a plural form. Uncountable nouns cannot be made plural.",
+              "We cannot count money with numbers, so it is uncountable. Uncountable nouns cannot be made plural.",
+              "So the answer is money."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Complete the sentences with the correct word from the options in brackets: Five of the ___________ (girl/girls) in my class were invited to the party.",
+            "mode": "choice",
+            "answerKey": "girls",
+            "choices": [
+              {
+                "text": "girls",
+                "correct": true,
+                "feedback": "Yes. ‘Five of the …’ means more than one girl, so the countable noun ‘girl’ must be plural. We make it plural by adding ‘-s’."
+              },
+              {
+                "text": "girl",
+                "correct": false,
+                "feedback": "Good try. ‘Five of the …’ means more than one, so the noun must be plural."
+              }
+            ],
+            "hint": "Look for a number word or ‘so much’ or ‘some’ near the gap. A number above one needs a plural; uncountable nouns cannot be made plural.",
+            "solution": [
+              "Countable nouns have a singular and a plural form. Uncountable nouns cannot be made plural.",
+              "‘Five of the …’ means more than one girl, so the countable noun ‘girl’ must be plural. We make it plural by adding ‘-s’.",
+              "So the answer is girls."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-041 Activity 1: the answer key puts ‘coffee’ under Both; the lesson only gives hair and light as examples of Both, so the solution explains coffee (the drink, or a cup of it).",
+      "PHL-07-041 Uncountable nouns: the handbook says ‘Objects that are very small or liquid are also uncountable. For example: air, water, tea.’ Air is a gas, so it should be ‘Objects that are very small, liquids and gases are also uncountable.’ Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-041",
+    "title": "Countable and Uncountable Nouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define countable and uncountable nouns.",
+      "2. Identify them in sentences."
+    ],
+    "teachingAids": "1. Countable and Uncountable Nouns rule\n2. Sentences",
+    "preparation": "1. Write the Countable and Uncountable Nouns rule, in the Introduction to the New Material, on the board.\n2. Write the sentences at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: air, pineapple.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If you go to the market can you count pineapples? (Answer: Yes)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If you go to the market can you count air? (Answer: No)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Pineapples are countable nouns and air is an uncountable noun. Today we are going to learn about these 2 types of nouns.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1700",
+          "b1701",
+          "b1702",
+          "b1703",
+          "b1704"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw a ball on the board. Ask: How many balls are there? (Answer: one)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw three balls on the board. Ask: How many balls are there? (Answer: three)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can count balls. Nouns which we can count are called countable nouns. They have a singular and plural form.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Under the drawing write these sentences: ‘a ball, three balls’",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we usually make nouns plural? (Answer: add -s)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a bowl of fruit on the board. Ask: What is it? (Answer: fruit) Say: We can count the pieces of fruit in the bowl. We can count the number of bananas or the number of pineapples, but the word ‘fruit’ is a general word for all the different kinds of fruit together. We don’t usually say ‘a fruit’ or ‘ten fruits,’ we say ‘fruit’ or ‘some fruit’. Fruit is an uncountable noun.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Under the drawing write ‘fruit, some fruit’.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a chicken on the board. Ask: How many chickens are there? (Answer: one)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw two chickens on the board. Ask: How many chickens are there? (Answer: two)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can count chickens. Under the drawing write ‘a chicken, two chickens’.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw meat on a plate. Say: We do not usually eat a whole cow for dinner, do we? We eat some meat. We eat part of a goat, not all of it.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Under the drawing write ‘meat, some meat’.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this rule on the board:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Nouns we can count are called countable nouns. Nouns we cannot count are called uncountable nouns. Some nouns are countable and uncountable. We can make countable nouns plural and they end in -s, -es and -ies. We cannot make uncountable nouns plural. We must use a singular verb with uncountable nouns."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the rule in their exercise books.",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1705",
+          "b1706",
+          "b1707",
+          "b1708",
+          "b1709",
+          "b1710",
+          "b1711",
+          "b1712",
+          "b1713",
+          "b1714",
+          "b1715",
+          "b1716",
+          "b1717",
+          "b1718",
+          "b1719",
+          "b1720"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Some nouns are countable only, some nouns are uncountable only and some are both depending on how we are talking about them.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these words on the board: test, homework, cow, beef, tea, electricity, energy, light bulb. Write the table below on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Countable nouns",
+                "Uncountable nouns",
+                "Both"
+              ]
+            ]
+          },
+          {
+            "kind": "say",
+            "text": "Say: Is a test countable? Can we have one test or two tests? (Answer: Yes) Write test in the first column under countable nouns.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and put the rest of the nouns in the correct column of the table: countable, uncountable or both.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to volunteer their answers. (Answers: countable nouns-test, cow, light bulb; uncountable nouns-homework, beef, electricity, energy; both-tea, because we can say ‘a tea’ when we specifically mean ‘a cup of tea’ or ‘some tea’ when we are talking about it more generally)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1721",
+          "b1722",
+          "b1723",
+          "b1724",
+          "b1725",
+          "b1726",
+          "b1727"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the sentences in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Complete the sentences with ‘a’ if it is a countable noun or ‘some’ if it is an uncountable noun.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs to share and compare their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to come to the board and complete the sentences. (Answers: a. a, b. some, c. some, d. a, e. some, f. a)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1728",
+          "b1729",
+          "b1730",
+          "b1731",
+          "b1732",
+          "b1733"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a countable noun? (Answer: a noun which we can count)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is an uncountable noun? (Answer: a noun which we cannot count)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will say a noun and you tell me if it is countable or uncountable.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say these nouns and have pupils identify whether they are countable or uncountable nouns: banana, work, help, carrot, beauty. (Answers: banana-countable, work-uncountable, help-uncountable, carrot-countable, beauty-uncountable)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "We have _____ cow.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I had _____ beef for dinner last night.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We need _____ electricity to charge our mobile phones.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My mother bought _____ light bulb at the market.",
+            "label": "d.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I cannot go out this evening. I have _____ homework to do.",
+            "label": "e.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We had _____ history test last week.",
+            "label": "f.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1734",
+          "b1735",
+          "b1736",
+          "b1737",
+          "b1738",
+          "b1739",
+          "b1740",
+          "b1741",
+          "b1742",
+          "b1743",
+          "b1744",
+          "b1745"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,697 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-108",
+  "code": "PHM-07-108",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 108,
+  "title": "Completing Number Patterns",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-108.png",
+    "alt": "The pattern 9, 12, 15, 18, 21, 24, 27 with the missing terms 15 and 27 filled in green."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Provide the next terms of a number pattern.",
+      "2. Provide missing terms of a number pattern."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Completing number patterns",
+        "source": [
+          "b85"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The lesson today is completing number patterns and providing missing terms in a given sequence."
+          },
+          {
+            "kind": "text",
+            "text": "In completing a number pattern or finding the missing terms of arithmetic pattern, we need to know the rule of the given sequence."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Steps to find missing numbers",
+        "source": [
+          "b85",
+          "b86",
+          "b87"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Follow these steps to find missing numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Use the given numbers to find the common difference.",
+              "Use the common difference to find the missing numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b89",
+          "b90",
+          "b91",
+          "b92",
+          "b93",
+          "b94",
+          "b95"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the next 3 terms of the sequence 3, 13, 23, …"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. First, find the rule in the pattern. Subtract to find the common difference:",
+            "lines": [
+              "13 – 3 = 10",
+              "23 – 13 = 10",
+              "The common difference is 10. Add 10 to find the next 3 numbers:",
+              "23 + 10 = 33",
+              "33 + 10 = 43",
+              "43 + 10 = 53",
+              "The next 3 terms of the sequence are 33, 43, 53."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2a",
+        "source": [
+          "b96",
+          "b97",
+          "b100",
+          "b101",
+          "b102",
+          "b103",
+          "b104"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the common difference and write the missing numbers in each pattern:"
+          },
+          {
+            "kind": "text",
+            "text": "a. 5, 10, 15, ___, ____, ____, 35, 40"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Subtract consecutive numbers to find the common difference:",
+            "lines": [
+              "10 – 5 = 5",
+              "15 – 10 = 5",
+              "The common difference is 5. Add 5 to find each missing number:",
+              "5, 10, 15, 20, 25, 30, 35, 40"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2b",
+        "source": [
+          "b98",
+          "b105",
+          "b106",
+          "b107",
+          "b108"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "b. 2, 4, 6, ____, 10, ____, _____, 16"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Subtract consecutive numbers to find the common difference:",
+            "lines": [
+              "4 – 2 = 2",
+              "6 – 4 = 2",
+              "The common difference is 2. Add 2 to find each missing number:",
+              "2, 4, 6, 8, 10, 12, 14, 16"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2c",
+        "source": [
+          "b99",
+          "b109",
+          "b110",
+          "b111",
+          "b112"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "c. 9, 12, ____, 18, 21, 24, _____"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Subtract consecutive numbers to find the common difference:",
+            "lines": [
+              "12 – 9 = 3",
+              "21 – 18 = 3",
+              "The common difference is 3. Add 3 to find each missing number:",
+              "9, 12, 15, 18, 21, 24, 27"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b114",
+          "b115",
+          "b116",
+          "b117",
+          "b118"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the next 4 terms of each sequence. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Write the next 4 terms of the sequence: 15, 10, 5, …",
+            "mode": "self-check",
+            "answerKey": "0, –5, –10, –15",
+            "hint": "First find the gap by taking one term away from the next. The numbers are going down, so the gap is negative. Keep going past zero.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$10-15=-5$ and $5-10=-5$. The common difference is $-5$, so take away 5 each time.",
+              "$5-5=0$, $0-5=-5$.",
+              "$-5-5=-10$, $-10-5=-15$.",
+              "Answer: 0, –5, –10, –15"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Write the next 4 terms of the sequence: –9, –6, –3, …",
+            "mode": "self-check",
+            "answerKey": "0, 3, 6, 9",
+            "hint": "Find the gap between two terms next to each other. Here the numbers go up, from below zero towards zero and past it.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$-6-(-9)=3$ and $-3-(-6)=3$. The common difference is 3, so add 3 each time.",
+              "$-3+3=0$, $0+3=3$.",
+              "$3+3=6$, $6+3=9$.",
+              "Answer: 0, 3, 6, 9"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Write the next 4 terms of the sequence: 4, 10, 16, …",
+            "mode": "self-check",
+            "answerKey": "22, 28, 34, 40",
+            "hint": "Find the gap by taking the first term from the second. Then add that gap to the last term, again and again.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$10-4=6$ and $16-10=6$. The common difference is 6, so add 6 each time.",
+              "$16+6=22$, $22+6=28$.",
+              "$28+6=34$, $34+6=40$.",
+              "Answer: 22, 28, 34, 40"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Write the next 4 terms of the sequence: 8, 6, 4, …",
+            "mode": "self-check",
+            "answerKey": "2, 0, –2, –4",
+            "hint": "The numbers are getting smaller, so the gap is negative. Keep taking it away, even after you reach zero.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$6-8=-2$ and $4-6=-2$. The common difference is $-2$, so take away 2 each time.",
+              "$4-2=2$, $2-2=0$.",
+              "$0-2=-2$, $-2-2=-4$.",
+              "Answer: 2, 0, –2, –4"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b119",
+          "b120",
+          "b121",
+          "b122"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the common difference and write the missing numbers in each pattern. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Find the common difference and write the missing numbers in the pattern: 6, 12, ____, 24, 30, ____, _____, 48",
+            "mode": "self-check",
+            "answerKey": "Common difference: 6; Pattern: 6, 12, 18, 24, 30, 36, 42, 48",
+            "hint": "Use two terms that sit next to each other, like the first two, to find the gap. Then fill each blank by adding the gap to the term before it.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$12-6=6$. Check with another pair: $30-24=6$. The common difference is 6.",
+              "Fill each blank by adding 6 to the term before it.",
+              "$12+6=18$. Check: $18+6=24$, which matches the next term.",
+              "$30+6=36$ and $36+6=42$. Check: $42+6=48$, which matches the last term.",
+              "Answer: Common difference: 6; Pattern: 6, 12, 18, 24, 30, 36, 42, 48"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Find the common difference and write the missing numbers in the pattern: 3, 6, 9, ____, ____, _____",
+            "mode": "self-check",
+            "answerKey": "Common difference: 3; Pattern: 3, 6, 9, 12, 15, 18",
+            "hint": "Find the gap from the first two terms and check it with the next pair. Then add the gap to fill the three blanks.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$6-3=3$ and $9-6=3$. The common difference is 3.",
+              "Fill each blank by adding 3 to the term before it.",
+              "$9+3=12$, $12+3=15$, $15+3=18$.",
+              "Answer: Common difference: 3; Pattern: 3, 6, 9, 12, 15, 18"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Find the common difference and write the missing numbers in the pattern: 35, 40, _____, 50, _____, _____, 65",
+            "mode": "self-check",
+            "answerKey": "Common difference: 5; Pattern: 35, 40, 45, 50, 55, 60, 65",
+            "hint": "Find the gap from the first two terms. Fill each blank, and check that adding the gap to your last blank gives the final number.",
+            "solution": [
+              "First find the common difference: take a term away from the term after it.",
+              "$40-35=5$. The common difference is 5.",
+              "Fill each blank by adding 5 to the term before it.",
+              "$40+5=45$. Check: $45+5=50$, which matches the next term.",
+              "$50+5=55$ and $55+5=60$. Check: $60+5=65$, which matches the last term.",
+              "Answer: Common difference: 5; Pattern: 35, 40, 45, 50, 55, 60, 65"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-108",
+    "title": "Completing Number Patterns",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupil will be able to:",
+      "1. Provide the next terms of an arithmetic pattern.",
+      "2. Provide missing terms of an arithmetic pattern."
+    ],
+    "teachingAids": "Number patterns",
+    "preparation": "Write the number patterns, in the Opening, Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board: 18, 21, 24, 27, 30",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: identify the rule in this arithmetic pattern.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to describe the pattern to the class. (Example answers: The rule is to add 3 to the preceding term to get the next term; there is a common difference of 3)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think the next term of the pattern is?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think for a moment before giving their answer and reason.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: 33 is next because we add the common difference of 3 (30+3=33))"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The lesson today is completing number patterns and providing missing terms in a given sequence.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b164",
+          "b165",
+          "b166",
+          "b167",
+          "b168",
+          "b169",
+          "b170",
+          "b171"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: In completing a number pattern or finding the missing terms of arithmetic pattern, we need to know the rule of the given sequence.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the following on the board: Find the next four terms in the arithmetic pattern 50, 48, 46…",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can identify the rule in the arithmetic pattern above?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss with their neighbour.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to state the rule of the pattern.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: The rule is to subtract 2 from each preceding term to get the next term, it is a common factor of -2)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: So we will now follow the rule to have the next four terms.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the next term in the sequence? Why? (Answer: 44; it is found by subtracting 2 from 46, the preceding term)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process and have pupils give the next 3 terms of the sequence. As they give the terms, write them on the board. (Answer: 50, 48, 46, 44, 42, 40, 38)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the following on the board: 6, 12, __, 24, 30, __, 42",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will find the missing numbers in this sequence.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the rule for this pattern? (Answer: 6 is added to each number; there is a common difference of 6)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to find the two missing numbers.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 different pairs to give their answers for each of the missing numbers and explain their reason. (Answers: The first one is 18, because 12+6=18; the second one is 36, because 30+6=36)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write their answers on the board: 6, 12, 18, 24, 30, 36, 42",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the following on the board: 9, 6, __, 0, -3, __, -9, -12",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the rule for this pattern? (Answer: 3 is subtracted from each number; there is a common difference of -3)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to find the two missing numbers.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 different pairs to give their answers for each of the missing numbers and explain their reason. (Answers: The first one is 3, because 6-3=3; the second one is -6, because -3-3=-6)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write their answers on the board: 9, 6, 3, 0, -3, -6, -9, -12",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b172",
+          "b173",
+          "b174",
+          "b175",
+          "b176",
+          "b177",
+          "b178",
+          "b179",
+          "b180",
+          "b181",
+          "b182",
+          "b183",
+          "b184",
+          "b185",
+          "b186",
+          "b187",
+          "b188",
+          "b189",
+          "b190",
+          "b191",
+          "b192"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the next 4 terms of the arithmetic pattern: 1, 4, 7, __, __, __, __",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the missing terms: 35, 30, __, __, __, 10, 5, 0",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think and discuss.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pair to share their answer for (a) and explain. (Answer: 1, 4, 7, 10, 13, 16, 19; the common difference is 3)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pair to share their answer for (b) and explain. (Answer: 35, 30, 25, 20, 25, 10, 5, 0; the common difference is -5)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b193",
+          "b194",
+          "b195",
+          "b196",
+          "b197",
+          "b198",
+          "b199",
+          "b200"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the first 3 terms: __, __, __, 48, 60, 72",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the missing terms: -3, -8, __, -18, -23, -28, __, -38",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the next 3 terms: 150, 300, 450, __, __, __",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to turn around and discuss with neighbours.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pupils to give their answers to the 3 problems. (Answers: (a) 12, 24, 36, 48, 60, 72; (b) -3, -8, -13, -18, -23, -28, -33, -38; (c) 150, 300, 450, 600, 750, 900)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b201",
+          "b202",
+          "b203",
+          "b204",
+          "b205",
+          "b206",
+          "b207",
+          "b208",
+          "b209"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions to review the topic. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When is the common difference of an arithmetic pattern negative? (Example answers: When the pattern counts down; when the difference is subtracted each time)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How can we find the missing terms in an arithmetic pattern? (Example answer: Find the common difference and add or subtract it to the term before or after the unknown term)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b210",
+          "b211",
+          "b212",
+          "b213"
+        ]
+      }
+    ]
+  }
+}

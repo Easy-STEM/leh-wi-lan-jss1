@@ -1,0 +1,797 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-069",
+  "code": "PHM-07-069",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 69,
+  "title": "Commission",
+  "theme": "Everyday Arithmetic",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-069.png",
+    "alt": "A 100-square grid with 2 squares shaded for 2%, next to 2% of Le 7,000,000 = Le 140,000."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate commission on a given sum of money."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What commission is",
+        "source": [
+          "b1045"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Commission is an amount of money that someone receives when they sell something."
+          },
+          {
+            "kind": "text",
+            "text": "Commission is usually a percent of the sale that has been made."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Real estate agents",
+        "source": [
+          "b1046"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, real estate agents are often paid commission. Real estate agents are people who sell other people’s houses."
+          },
+          {
+            "kind": "text",
+            "text": "They often earn a percentage of the sales price of each house. If the house they sell is more expensive, they earn more money."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The commission formula",
+        "source": [
+          "b1047",
+          "b1048",
+          "b1049"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To calculate commission, use the formula:"
+          },
+          {
+            "kind": "text",
+            "text": "$Commission=Selling price×Rate of commission$"
+          },
+          {
+            "kind": "tip",
+            "text": "Note that rate is given as a percentage, but should be written as a fraction in the formula. For example, $10\\%=\\frac{10}{100}$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1051",
+          "b1052",
+          "b1053",
+          "b1054",
+          "b1055"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Alice works as a real estate agent. She has just sold a house for Le 7,000,000.00. If Alice makes a 2% commission, how much money did she make when she sold the house?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Apply the commission formula:",
+              "$Commission$ $=$ $Selling price×Rate of commission$",
+              "$Commission$ $=$ $7,000,000×\\frac{2}{100}$",
+              "$Commission$ $=$ $70,000×2$",
+              "$Commission$ $=$ $140,000$",
+              "Alice’s commission was Le 140,000.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1056",
+          "b1057",
+          "b1058",
+          "b1059",
+          "b1060"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu works in a mobile phone store. She earns a 5% commission on each phone she sells. Today she sold a phone for Le 650,000.00. What commission did she earn?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Apply the commission formula:",
+              "$Commission$ $=$ $Selling price×Rate of commission$",
+              "$Commission$ $=$ $650,000×\\frac{5}{100}$",
+              "$Commission$ $=$ $6,500×5$",
+              "$Commission$ $=$ $32,500$",
+              "Fatu’s commission was Le 32,500.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3a",
+        "source": [
+          "b1061",
+          "b1062",
+          "b1063",
+          "b1064",
+          "b1065",
+          "b1066",
+          "b1067",
+          "b1068"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Abass works as a real estate agent and earns a commission of 3%. Last month, he sold 3 houses for the following amounts. Find his commission for each house:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Le 9,000,000.00",
+              "b. Le 5,500,000.00",
+              "c. Le 12,000,000.00"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Use the same rate, 3%, to find the commission for each house:",
+            "lines": [
+              "a. 3% commission on a Le 9,000,000.00 house:",
+              "$Commission$ $=$ $Selling price×Rate of commission$",
+              "$Commission$ $=$ $9,000,000×\\frac{3}{100}$",
+              "$Commission$ $=$ $90,000×3$",
+              "$Commission$ $=$ Le 270,000.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3b",
+        "source": [
+          "b1069",
+          "b1070"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "b. 3% commission on a Le 5,500,000.00 house:",
+            "lines": [
+              "$Commission$ $=$ $Selling price×Rate of commission$",
+              "$Commission$ $=$ $5,500,000×\\frac{3}{100}$",
+              "$Commission$ $=$ $55,000×3$",
+              "$Commission$ $=$ Le $165,000.00$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3c",
+        "source": [
+          "b1071",
+          "b1072"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "c. 3% commission on a Le 12,000,000.00 house:",
+            "lines": [
+              "$Commission$ $=$ $Selling price×Rate of commission$",
+              "$Commission$ $=$ $12,000,000×\\frac{3}{100}$",
+              "$Commission$ $=$ $120,000×3$",
+              "$Commission$ $=$ Le $360,000.00$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1074"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Martin works in a furniture shop. He is paid 5% commission on his sales. One day he made the following 3 sales: a bed for Le 200,000.00, a table for Le 400,000.00 and a chair for Le 100,000.00. What was Martin’s commission on his total sales?",
+            "mode": "choice",
+            "answerKey": "Le 35,000.00",
+            "choices": [
+              {
+                "text": "Le 35,000.00",
+                "correct": true,
+                "feedback": "Yes. Add the 3 sales to find his total sales, then multiply by the rate of commission, $\\frac{5}{100}$."
+              },
+              {
+                "text": "Le 10,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the commission on the bed only. Add all 3 sales first."
+              },
+              {
+                "text": "Le 700,000.00",
+                "correct": false,
+                "feedback": "Good try. That is his total sales. Now multiply it by the rate of commission, $\\frac{5}{100}$."
+              }
+            ],
+            "hint": "Add the three sales first to get the total sales. Then find 5% of the total: divide by 100, then multiply by 5.",
+            "solution": [
+              "Commission is money a seller is paid for selling. Commission = total sales × rate of commission.",
+              "Add the 3 sales: $200000+400000+100000=700000$. His total sales are Le 700,000.00.",
+              "5% means $\\frac{5}{100}$, so commission $=700000\\times\\frac{5}{100}$.",
+              "Divide by 100 first: $700000\\div100=7000$.",
+              "Then multiply by 5: $7000\\times5=35000$.",
+              "His commission is Le 35,000.00. (Le 10,000.00 is only the commission on the bed.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1075"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Sia is a real estate agent. Today she sold a house for Le 9,800,000.00. If her rate of commission is 6%, how much money did she make?",
+            "mode": "choice",
+            "answerKey": "Le 588,000.00",
+            "choices": [
+              {
+                "text": "Le 588,000.00",
+                "correct": true,
+                "feedback": "Yes. $Commission=Selling price×Rate of commission$, with the rate written as $\\frac{6}{100}$."
+              },
+              {
+                "text": "Le 58,800.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros when you multiply by $\\frac{6}{100}$."
+              },
+              {
+                "text": "Le 5,880,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros: divide by 100 when you write 6% as $\\frac{6}{100}$."
+              }
+            ],
+            "hint": "Write 6% as $\\frac{6}{100}$. Divide the selling price by 100 first, then multiply by 6. Count your zeros carefully.",
+            "solution": [
+              "Commission is money a seller is paid for selling. Commission = selling price × rate of commission.",
+              "6% means $\\frac{6}{100}$, so commission $=9800000\\times\\frac{6}{100}$.",
+              "Divide by 100 first: $9800000\\div100=98000$.",
+              "Then multiply by 6: $98000\\times6=588000$.",
+              "The commission is Le 588,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1076",
+          "b1077",
+          "b1078",
+          "b1079"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Aminata works as a car salesperson and earns a commission of 4%. Last month, she sold 3 cars for the following amounts. Find her commission for each car."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Aminata works as a car salesperson and earns a commission of 4%. Find her commission for the car she sold for Le 25,000,000.00.",
+            "mode": "choice",
+            "answerKey": "Le 1,000,000.00",
+            "choices": [
+              {
+                "text": "Le 1,000,000.00",
+                "correct": true,
+                "feedback": "Yes. Multiply the selling price by the rate of commission, $\\frac{4}{100}$."
+              },
+              {
+                "text": "Le 100,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros when you multiply by $\\frac{4}{100}$."
+              },
+              {
+                "text": "Le 10,000,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros: divide by 100 when you write 4% as $\\frac{4}{100}$."
+              }
+            ],
+            "hint": "Divide the selling price by 100 to find 1% of it. Then multiply by 4 to find 4%.",
+            "solution": [
+              "Commission is money a seller is paid for selling. Commission = selling price × rate of commission.",
+              "4% means $\\frac{4}{100}$, so commission $=25000000\\times\\frac{4}{100}$.",
+              "Divide by 100 first: $25000000\\div100=250000$.",
+              "Then multiply by 4: $250000\\times4=1000000$.",
+              "The commission is Le 1,000,000.00."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Aminata works as a car salesperson and earns a commission of 4%. Find her commission for the car she sold for Le 10,000,000.00.",
+            "mode": "choice",
+            "answerKey": "Le 400,000.00",
+            "choices": [
+              {
+                "text": "Le 400,000.00",
+                "correct": true,
+                "feedback": "Yes. Multiply the selling price by the rate of commission, $\\frac{4}{100}$."
+              },
+              {
+                "text": "Le 40,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros when you multiply by $\\frac{4}{100}$."
+              },
+              {
+                "text": "Le 4,000,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros: divide by 100 when you write 4% as $\\frac{4}{100}$."
+              }
+            ],
+            "hint": "Divide the selling price by 100 to find 1% of it. Then multiply by 4 to find 4%.",
+            "solution": [
+              "Commission is money a seller is paid for selling. Commission = selling price × rate of commission.",
+              "4% means $\\frac{4}{100}$, so commission $=10000000\\times\\frac{4}{100}$.",
+              "Divide by 100 first: $10000000\\div100=100000$.",
+              "Then multiply by 4: $100000\\times4=400000$.",
+              "The commission is Le 400,000.00."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Aminata works as a car salesperson and earns a commission of 4%. Find her commission for the car she sold for Le 8,500,000.00.",
+            "mode": "choice",
+            "answerKey": "Le 340,000.00",
+            "choices": [
+              {
+                "text": "Le 340,000.00",
+                "correct": true,
+                "feedback": "Yes. Multiply the selling price by the rate of commission, $\\frac{4}{100}$."
+              },
+              {
+                "text": "Le 34,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros when you multiply by $\\frac{4}{100}$."
+              },
+              {
+                "text": "Le 3,400,000.00",
+                "correct": false,
+                "feedback": "Good try. Check your zeros: divide by 100 when you write 4% as $\\frac{4}{100}$."
+              }
+            ],
+            "hint": "Divide the selling price by 100 to find 1% of it. Then multiply by 4 to find 4%.",
+            "solution": [
+              "Commission is money a seller is paid for selling. Commission = selling price × rate of commission.",
+              "4% means $\\frac{4}{100}$, so commission $=8500000\\times\\frac{4}{100}$.",
+              "Divide by 100 first: $8500000\\div100=85000$.",
+              "Then multiply by 4: $85000\\times4=340000$.",
+              "The commission is Le 340,000.00."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-069",
+    "title": "Commission",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of this lesson, pupils will be able to calculate commission on a given sum of money."
+    ],
+    "teachingAids": "Problems",
+    "preparation": "Write the story problems, in the Opening,\nIntroduction to the New Material, Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A guitar has an original sales price of Le160, and the store is offering a 25% discount off of everything. What is the sales price?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the solution in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come and write the answer on the board. (Answers: (a)$D=R×T=\\frac{25}{100}×160=\\frac{4000}{100}=Le40$ Sales price $=Le160-Le40=Le120$).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today our lesson topic is to calculate commission on a given sum of money.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1213",
+          "b1214",
+          "b1215",
+          "b1216",
+          "b1217",
+          "b1218"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Luseni works as a real estate agent. He has just sold a house that was Le2,300,000. If Luseni makes a 3% commission, how much money did he make when he sold the house?"
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a commission problem. Commission is an amount of money that someone receives when they sell something.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is usually a percent of the sale that has been made.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The rate of commission is given as a percent, which can be rewritten as a fraction.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To calculate commission it is the selling price multiplied by the rate of commission.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $Commission=Selling price×Rate of commission.$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil front the front row to identify the Selling price in the story problem.   (Answer: Le 2300).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil from the right to identify the rate. (Answer: 3%)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To use this formula, we must rewrite the commission as a fraction.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the middle row to express 3% as a fraction.     ($Answer: 3\\%=\\frac{3}{100}$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Substitute the values into the formula on the board:     (Answer: $C=\\frac{3}{100}×2,300,000$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the multiplication problem:$(Answer:C=\\frac{3×2,300,000}{100}=\\frac{6,900,000}{100}=Le 69,000).$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The commission for the house was $Le69,000$. Luseni receives $Le69,000$ as his commission.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read another problem on the board:",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Juliet is a salesperson at an electronics shop. She earns 5% commission on her total sales. What would be her commission if she sold a Le 2,000,000 plasma television set?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the selling price and the rate.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $selling price=Le2,000,000, R=5\\%$)."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 5% as a fraction? (Answer: $\\frac{5}{100}$)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a different pupil to explain each step while you solve the problem on the board:",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$C=Selling price×Rate$  ← state the formula"
+          },
+          {
+            "kind": "do",
+            "text": "$C=2,000,000×\\frac{5}{100}$                 ←  substitute the values"
+          },
+          {
+            "kind": "do",
+            "text": "$C=\\frac{10,000,000}{100}$                   ← simplify the values"
+          },
+          {
+            "kind": "do",
+            "text": "$C=Le 100,000$     ← solve"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Juliet earns Le100,000 commission after the sales of the plasma television.",
+            "label": "18.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1219",
+          "b1220",
+          "b1221",
+          "b1222",
+          "b1223",
+          "b1224",
+          "b1225",
+          "b1226",
+          "b1227",
+          "b1228",
+          "b1229",
+          "b1230",
+          "b1231",
+          "b1232",
+          "b1233",
+          "b1234",
+          "b1235",
+          "b1236",
+          "b1237",
+          "b1238",
+          "b1239",
+          "b1240",
+          "b1241",
+          "b1242",
+          "b1243",
+          "b1244"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Yayah is a used car salesman who earns 4% commission on every vehicle he sells. One day he sold a car for Le 8,000,000. What was the amount of his commission?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil from a pair to write the correct answer on the board for commission. (Answer:$C=8,000,000×\\frac{4}{100}= \\frac{32,000,000}{100}=Le 320,000).$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The commission of the vehicle is Le 320,000.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1245",
+          "b1246",
+          "b1247",
+          "b1248",
+          "b1249",
+          "b1250"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abass works as a salesperson in a jewellery shop. He is paid on 5% commissions on his sales. One very busy day he made the following four sales; a ladies watch for Le200,000, a diamond necklace for Le500,000, a pair of cufflinks for Le120,000 and a gold bracelet for Le300,000. What was Abass’ commission on his total sales?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to add all the four different sales of items before calculating the commission.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and see how pupils are solving the problems. Clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write the correct answer on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Total sales$=200,000+500,000+120,000+300,000=Le1,120,000$; Commission$=\\frac{5}{100}×1,120,000=\\frac{5,600,000}{100}=Le 56,000$)"
+          }
+        ],
+        "source": [
+          "b1251",
+          "b1252",
+          "b1253",
+          "b1254",
+          "b1255",
+          "b1256",
+          "b1257",
+          "b1258"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is the difference between discount and commission on sales?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out their answers before leaving the class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Example answers:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Sales discount",
+                "Sales commission"
+              ],
+              [
+                "The amounts taken off a regular product price at a time of purchase.",
+                "Money paid to a sales person after a sale."
+              ],
+              [
+                "Offered by sellers in the form of percent off or other method to attract customers.",
+                "It is usually a percent of a sale paid by an employer to a salesperson."
+              ],
+              [
+                "Isn’t paid to anyone, but the money collected by a seller from a customer is reduced.",
+                "A salesperson receives direct payment from his/her employer after selling something."
+              ],
+              [
+                "It is offered prior to a sale and granted when something is sold.",
+                "Is offered to a salesperson ahead of time but he/she receives it only after selling."
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1259",
+          "b1260",
+          "b1261",
+          "b1262",
+          "b1263",
+          "b1264"
+        ]
+      }
+    ]
+  }
+}

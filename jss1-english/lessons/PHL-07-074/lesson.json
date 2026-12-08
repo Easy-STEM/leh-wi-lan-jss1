@@ -1,0 +1,536 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-074",
+  "code": "PHL-07-074",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 74,
+  "title": "Possessive Nouns (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-074.png",
+    "alt": "A small family tree: one mother with two daughters labelled aunt, and the label aunts’ mother with the apostrophe after the s."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Use possessive forms to describe your families.",
+      "2. Write sentences using the possessive form of singular and plural nouns."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a possessive noun is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you will continue learning about possessive nouns."
+          },
+          {
+            "kind": "text",
+            "text": "A **possessive noun** shows ownership or relationship."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Singular and plural",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To make a single noun possessive, add an apostrophe and an ‘s’. For example, ‘He is my friend’s brother.’"
+          },
+          {
+            "kind": "text",
+            "text": "To show possession with plural nouns that end in ‘s’, the apostrophe goes after the ‘s’. ‘She is my aunts’ mother.’"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete your family tree that you started in class. A family tree is a picture that shows the relationship between people in a family."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1",
+            "prompt": "Write sentences to show the relationship between the different people in your family tree. For example, ‘This is Maria. She is my mother’s sister.’",
+            "mode": "self-check",
+            "answerKey": "Fatmata is my father’s aunt.\nKamara is my father’s uncle.\nDoris is my mother’s sister.\nSusan is my mother’s mother.",
+            "hint": "Start with one person in your tree. Say their name, then say whose relative they are, like ‘my father’s …’ or ‘my cousins’ …’.",
+            "solution": [
+              "A family tree is a picture that shows the relationship between people in a family.",
+              "For each person, write their name and how they are related to you, using a possessive noun.",
+              "One owner (singular): add an apostrophe and an ‘s’, as in ‘my mother’s sister’.",
+              "More than one owner (plural): the apostrophe goes after the ‘s’, as in ‘my aunts’ mother’.",
+              "Your sentences will be different. The handbook’s examples: Fatmata is my father’s aunt. Kamara is my father’s uncle. Doris is my mother’s sister. Susan is my mother’s mother."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 3)",
+        "source": [
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences by using the correct possessive form of the noun in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Complete the sentences by using the correct possessive form of the noun in brackets: The _________(ant) trail led to some old food.",
+            "mode": "choice",
+            "answerKey": "The **ants’** trail led to some old food.",
+            "choices": [
+              {
+                "text": "ants’",
+                "correct": true,
+                "feedback": "Yes. A trail is made by many ants, so the noun is plural and the apostrophe goes after the ‘s’."
+              },
+              {
+                "text": "ants",
+                "correct": false,
+                "feedback": "Good try. ‘Ants’ is plural, but a possessive noun needs an apostrophe too."
+              },
+              {
+                "text": "ant’",
+                "correct": false,
+                "feedback": "Good try. An apostrophe on its own goes after an ‘s’ of a plural noun. ‘Ant’ has no ‘s’ yet."
+              }
+            ],
+            "hint": "Ants walk in a long line. Is a trail made by one ant or by many? Then use the rule for that kind of noun.",
+            "solution": [
+              "A possessive noun shows ownership: the trail belongs to the ants.",
+              "An ant trail is made by many ants walking in a line, so we need the plural: ant → ants.",
+              "For a plural noun, the apostrophe goes after the ‘s’: ants + ’.",
+              "So the answer is: The ants’ trail led to some old food."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Complete the sentences by using the correct possessive form of the noun in brackets: My _________(sister) bedroom is a mess!",
+            "mode": "choice",
+            "answerKey": "My **sister’s** bedroom is a mess!",
+            "choices": [
+              {
+                "text": "sister’s",
+                "correct": true,
+                "feedback": "Yes. ‘Sister’ is singular, so add an apostrophe and an ‘s’."
+              },
+              {
+                "text": "sisters",
+                "correct": false,
+                "feedback": "Good try. ‘Sisters’ means more than one sister and has no apostrophe. A possessive noun needs one."
+              },
+              {
+                "text": "sister",
+                "correct": false,
+                "feedback": "Good try. The bedroom belongs to my sister, so the noun must show possession with an apostrophe."
+              }
+            ],
+            "hint": "The noun in brackets is one person. Use the rule for a single noun.",
+            "solution": [
+              "A possessive noun shows ownership: the bedroom belongs to my sister.",
+              "The noun in brackets, ‘sister’, is singular (one sister).",
+              "For a single noun, add an apostrophe and an ‘s’: sister + ’s.",
+              "So the answer is: My sister’s bedroom is a mess!"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Complete the sentences by using the correct possessive form of the noun in brackets: Did you clean up the ________ (cow) pen?",
+            "mode": "choice",
+            "answerKey": "Did you clean up the **cows’** pen?",
+            "choices": [
+              {
+                "text": "cows’",
+                "correct": true,
+                "feedback": "Yes. A pen holds many cows, so the noun is plural and the apostrophe goes after the ‘s’."
+              },
+              {
+                "text": "cows",
+                "correct": false,
+                "feedback": "Good try. ‘Cows’ is plural, but a possessive noun needs an apostrophe too."
+              },
+              {
+                "text": "cow’",
+                "correct": false,
+                "feedback": "Good try. An apostrophe on its own goes after an ‘s’ of a plural noun. ‘Cow’ has no ‘s’ yet."
+              }
+            ],
+            "hint": "A pen is a fenced place where animals are kept. Is it usually for one cow or for many? Then use the rule for that kind of noun.",
+            "solution": [
+              "A possessive noun shows ownership: the pen belongs to the cows.",
+              "A pen is where a farmer keeps the animals, usually many cows, so we need the plural: cow → cows.",
+              "For a plural noun, the apostrophe goes after the ‘s’: cows + ’.",
+              "So the answer is: Did you clean up the cows’ pen?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (4 and 5)",
+        "source": [
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Complete the sentences by using the correct possessive form of the noun in brackets: My __________ (father) clothes are clean.",
+            "mode": "choice",
+            "answerKey": "My **father’s** clothes are clean.",
+            "choices": [
+              {
+                "text": "father’s",
+                "correct": true,
+                "feedback": "Yes. I have one father, so ‘father’ is singular: add an apostrophe and an ‘s’."
+              },
+              {
+                "text": "fathers’",
+                "correct": false,
+                "feedback": "Good try. The apostrophe goes after the ‘s’ only for plural nouns. You have only one father."
+              },
+              {
+                "text": "fathers",
+                "correct": false,
+                "feedback": "Good try. ‘Fathers’ has no apostrophe, so it does not show that the clothes belong to him."
+              }
+            ],
+            "hint": "How many fathers do you have? Use the rule for a single noun or a plural noun.",
+            "solution": [
+              "A possessive noun shows ownership: the clothes belong to my father.",
+              "‘Father’ is singular: I have one father.",
+              "For a single noun, add an apostrophe and an ‘s’: father + ’s.",
+              "So the answer is: My father’s clothes are clean."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Complete the sentences by using the correct possessive form of the noun in brackets: All the __________ (pupil) homework was turned in on time.",
+            "mode": "choice",
+            "answerKey": "All the **pupils’** homework was turned in on time.",
+            "choices": [
+              {
+                "text": "pupils’",
+                "correct": true,
+                "feedback": "Yes. ‘All the’ tells us there are many pupils, so the noun is plural and the apostrophe goes after the ‘s’."
+              },
+              {
+                "text": "pupil’s",
+                "correct": false,
+                "feedback": "Good try. ‘Pupil’s’ is for one pupil. ‘All the’ tells us there are many."
+              },
+              {
+                "text": "pupils",
+                "correct": false,
+                "feedback": "Good try. ‘Pupils’ is plural, but a possessive noun needs an apostrophe too."
+              }
+            ],
+            "hint": "Look at the words before the blank: ‘All the’. Do they tell you one pupil or many?",
+            "solution": [
+              "A possessive noun shows ownership: the homework belongs to the pupils.",
+              "‘All the’ tells us there are many pupils, so we need the plural: pupil → pupils.",
+              "For a plural noun, the apostrophe goes after the ‘s’: pupils + ’.",
+              "So the answer is: All the pupils’ homework was turned in on time."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-074 Activity 1: completing the family tree (a drawing started in class) has nothing to check; the sentences are a self-check question with the key’s example sentences.",
+      "PHL-07-074 Activity 2 Q1 and Q3: the key gives the plural ‘ants’’ and ‘cows’’, though the brackets give ‘ant’ and ‘cow’ and ‘ant’s trail’ or ‘cow’s pen’ would also be correct English. ‘ant’s’ and ‘cow’s’ are therefore not offered as wrong choices; the hint and solution explain why the key uses the plural.",
+      "PHL-07-074 overview: the handbook says ‘To show possession with plural nouns, the apostrophe goes after the ‘s’’; it should say plural nouns that end in ‘s’ (plurals like children add ’s: ‘the children’s toys’). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-074",
+    "title": "Possessive Nouns (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Use possessive forms to describe their families.",
+      "2. Write sentences using the possessive form of singular and plural nouns."
+    ],
+    "teachingAids": "1. A bag made of plastic or cloth\n2. Blank family tree at the end of the lesson plan",
+    "preparation": "1. Bring a bag.\n2. Draw the blank family tree at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Show pupils your bag.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3-4 pupils to give you something small from their pencil case or their school bag. For example, a rubber, a pencil, a purse.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Put each object in the bag and name the object as you do.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Stand at the front of the class. Take out an object. Say: Who does this belong to?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to answer using the possessive apostrophe ‘s’. For example, ‘That is Bintu’s pencil.’",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Take out the other objects. For each, Say: Whom does this belong to? Listen to pupils’ answers.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b869",
+          "b870",
+          "b871",
+          "b872",
+          "b873",
+          "b874",
+          "b875"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Do you remember Favour’s family tree from the last lesson? Today we are going to draw our own family tree.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the empty family tree on the board. Tell them they can use this model to draw their own family tree."
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to add your family members to this family tree.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If you have many brothers and sisters or aunts and uncles then they may not all fit on this family tree. You can choose 3 to put on your family tree or you can make the tree bigger.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b876",
+          "b877",
+          "b878",
+          "b879",
+          "b880",
+          "b881"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to discuss their family tree.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Tell your partner about your family tree. For example, ‘This is Solomon. He’s my uncle. He is my mother’s brother.’",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite selected pupils to tell the class about 1-2 members of their family.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b882",
+          "b883",
+          "b884",
+          "b885",
+          "b886"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write a short description of their family.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write 5 sentences that describe your family. Use the possessive forms of singular and plural nouns.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils have finished writing, ask pupils to work in pairs.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Show your family tree to your partner. Read your description of your family. Your partner should be able to see to the family member you are describing on your family tree.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b887",
+          "b888",
+          "b889",
+          "b890",
+          "b891",
+          "b892"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to describe their family to the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[FAMILY TREE]"
+          },
+          {
+            "kind": "do",
+            "text": "My Family Tree"
+          },
+          {
+            "kind": "do",
+            "text": "He’s my grandad.  _______ ------------------  __________  She’s my grandma."
+          },
+          {
+            "kind": "do",
+            "text": "He is Dad’s father.      ¦          She is Dad’s mother."
+          },
+          {
+            "kind": "do",
+            "text": "--------------------------------------------------------------------------------------------"
+          },
+          {
+            "kind": "do",
+            "text": "¦                           ¦            ¦"
+          },
+          {
+            "kind": "do",
+            "text": "She’s my aunt. ____  He’s my father.  _______  ____  She’s my mother.  ____  She’s my aunt."
+          },
+          {
+            "kind": "do",
+            "text": "She is Dad’s sister.        ¦               She is Dad’s sister."
+          },
+          {
+            "kind": "do",
+            "text": "--------------------------------------------------------------"
+          },
+          {
+            "kind": "do",
+            "text": "¦                    ¦"
+          },
+          {
+            "kind": "do",
+            "text": "He is my brother.  _______        This is me!  _______"
+          }
+        ],
+        "source": [
+          "b893",
+          "b894",
+          "b895",
+          "b896",
+          "b897",
+          "b898",
+          "b899",
+          "b900",
+          "b901",
+          "b902",
+          "b903",
+          "b904",
+          "b905"
+        ]
+      }
+    ]
+  }
+}

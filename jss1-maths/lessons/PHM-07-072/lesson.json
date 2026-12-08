@@ -1,0 +1,1124 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-072",
+  "code": "PHM-07-072",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 72,
+  "title": "Conversion of Length",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-072.png",
+    "alt": "A ruler from 0 to 3 cm with millimetre marks, with one centimetre highlighted to show that 1 cm = 10 mm."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to convert between units of length within the same system."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Units of length",
+        "source": [
+          "b1172",
+          "b1173",
+          "b1174",
+          "b1175"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will convert between different units of length."
+          },
+          {
+            "kind": "text",
+            "text": "Recall that common units for length in the metric system are millimetre (mm), centimetre (cm), metre (m) and kilometre (km)."
+          },
+          {
+            "kind": "text",
+            "text": "These are the relationships between these units:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "10 mm",
+                "=",
+                "1 cm"
+              ],
+              [
+                "100 cm",
+                "=",
+                "1 m"
+              ],
+              [
+                "1,000 mm",
+                "=",
+                "1 m"
+              ],
+              [
+                "1,000 m",
+                "=",
+                "1 km"
+              ]
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "These relationships are what we use to convert units in the measurement of length."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Kilometres",
+        "source": [
+          "b1176"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Of these 4 units, kilometre is the longest."
+          },
+          {
+            "kind": "text",
+            "text": "We use kilometre to measure distance, such as the distance between two villages."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Metres",
+        "source": [
+          "b1177"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Metre is the next longest. The distance between your finger tips and the centre of your body is about one metre."
+          },
+          {
+            "kind": "text",
+            "text": "There are 1,000 metres in one kilometre. Metres are used to measure the length of a football field, or the length of a room."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Centimetres",
+        "source": [
+          "b1178"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Centimetre is the next longest. Look at your fingernails. They are approximately 1 cm wide."
+          },
+          {
+            "kind": "text",
+            "text": "Centimetres are used to measure small items. For example, tailors use centimetres to measure pieces when they make clothing."
+          },
+          {
+            "kind": "text",
+            "text": "Centimetres can be measured using rulers like the one shown below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image33.png",
+            "alt": "A 15 cm ruler marked in centimetres and millimetres"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Millimetres",
+        "source": [
+          "b1179"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Millimetres are very small. The ruler above shows 15 cm. In each centimetre, there are 10 mm. These are shown with the small lines on the ruler."
+          },
+          {
+            "kind": "text",
+            "text": "The ruler above has 150 millimetres!"
+          },
+          {
+            "kind": "text",
+            "text": "Millimetres are used to measure very small objects. For example, a cucumber seed could be measured in millimetres."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Multiply or divide",
+        "source": [
+          "b1180",
+          "b1181",
+          "b1182"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Any length of distance can be given in km, m, cm, or mm. We can convert between units of measurement."
+          },
+          {
+            "kind": "text",
+            "text": "We use the relationship between the 2 units (for example, 1 km = 1,000 m) and we either multiply or divide."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "To change from larger unit to smaller unit: multiply by the power of 10. See Solved Example 1.",
+              "To change from a smaller unit to a larger unit: divide by the power of 10. See Solved Example 2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Powers of 10",
+        "source": [
+          "b1183"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When converting between units in the metric system, you will be multiplying and dividing by powers of 10 (10, 100, 1,000)."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember the rules for multiplying and dividing by 10. These were covered in lessons 29 and 30."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1185",
+          "b1186",
+          "b1187",
+          "b1188",
+          "b1189"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert 25 kilometres to metres."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Use the relationship between kilometres and metres, 1 km = 1,000 m.",
+              "We are converting from a larger unit (km) to a smaller unit (m), so we will multiply.",
+              "$25 km= (25 × 1,000) m=25,000 m$",
+              "25 kilometres is the same as 25,000 metres."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1190",
+          "b1191",
+          "b1192",
+          "b1193",
+          "b1194"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert 350 metres to kilometres."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Use the relationship between kilometres and metres again, 1 km = 1,000 m.",
+              "We are now converting from a smaller unit (m) to a larger unit (km), so we will divide.",
+              "$350 m=(350 ÷1,000) km= 0.35 km$",
+              "350 metres is the same as 0.35 kilometres."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1195",
+          "b1196",
+          "b1197",
+          "b1198",
+          "b1199",
+          "b1200",
+          "b1201",
+          "b1202"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the following measurements to metres: a. 850 cm, b. 75 cm, c. 4 km, d. 0.7 km"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Note that to convert from cm to m, we must divide. To convert from km to m, we must multiply.",
+              "a. $850 cm=(850 ÷100) m= 8.5 m$",
+              "b. $75 cm=(75 ÷100) m= 0.75 m$",
+              "c. $4 km= (4 × 1,000) m=4,000 m$",
+              "d. $0.7 km= (0.7 × 1,000) m=700 m$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1203",
+          "b1204",
+          "b1205",
+          "b1206"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the following measurements, and express your answer in kilometres: 500 m, 700 m, 400 m."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Add the measurements: $500 + 700 + 400 = 1,600 m$",
+              "Step 2. Convert to kilometres: $1,600 m=(1600 ÷1,000) km= 1.6 km$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1208"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Convert 25 mm to cm.",
+            "mode": "choice",
+            "answerKey": "2.5 cm",
+            "choices": [
+              {
+                "text": "2.5 cm",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 10 mm = 1 cm. We are converting from a smaller unit (mm) to a larger unit (cm), so we divide."
+              },
+              {
+                "text": "250 cm",
+                "correct": false,
+                "feedback": "Good try. You multiplied. We are converting from a smaller unit to a larger unit, so we divide."
+              },
+              {
+                "text": "0.25 cm",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 10 mm = 1 cm. Then divide by that power of 10."
+              }
+            ],
+            "hint": "Remember $10$ mm $= 1$ cm. Going to a larger unit gives a smaller number, so divide. Move the decimal point to the left, one place for each zero.",
+            "solution": [
+              "A millimetre (mm) is a smaller unit than a centimetre (cm).",
+              "The rule that links them is $10$ mm $= 1$ cm.",
+              "We change from a smaller unit to a larger unit. We need fewer of the larger unit, so we divide by $10$.",
+              "Dividing by $10$ moves the decimal point 1 place to the left.",
+              "$25\\div10=2.5$",
+              "So 25 mm = 2.5 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1209"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Convert 10 cm to mm.",
+            "mode": "choice",
+            "answerKey": "100 mm",
+            "choices": [
+              {
+                "text": "100 mm",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 10 mm = 1 cm. We are converting from a larger unit (cm) to a smaller unit (mm), so we multiply."
+              },
+              {
+                "text": "1 mm",
+                "correct": false,
+                "feedback": "Good try. You divided. We are converting from a larger unit to a smaller unit, so we multiply."
+              },
+              {
+                "text": "1,000 mm",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 10 mm = 1 cm. Then multiply by that power of 10."
+              }
+            ],
+            "hint": "Remember $10$ mm $= 1$ cm. Going to a smaller unit gives a bigger number, so multiply. Move the decimal point to the right, one place for each zero.",
+            "solution": [
+              "A centimetre (cm) is a larger unit than a millimetre (mm).",
+              "The rule that links them is $10$ mm $= 1$ cm.",
+              "We change from a larger unit to a smaller unit. We need more of the smaller unit, so we multiply by $10$.",
+              "Multiplying by $10$ moves the decimal point 1 place to the right.",
+              "$10\\times10=100$",
+              "So 10 cm = 100 mm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1210"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Convert 220 mm to cm.",
+            "mode": "choice",
+            "answerKey": "22 cm",
+            "choices": [
+              {
+                "text": "22 cm",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 10 mm = 1 cm. We are converting from a smaller unit (mm) to a larger unit (cm), so we divide."
+              },
+              {
+                "text": "2,200 cm",
+                "correct": false,
+                "feedback": "Good try. You multiplied. We are converting from a smaller unit to a larger unit, so we divide."
+              },
+              {
+                "text": "2.2 cm",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 10 mm = 1 cm. Then divide by that power of 10."
+              }
+            ],
+            "hint": "Remember $10$ mm $= 1$ cm. Going to a larger unit gives a smaller number, so divide. Move the decimal point to the left, one place for each zero.",
+            "solution": [
+              "A millimetre (mm) is a smaller unit than a centimetre (cm).",
+              "The rule that links them is $10$ mm $= 1$ cm.",
+              "We change from a smaller unit to a larger unit. We need fewer of the larger unit, so we divide by $10$.",
+              "Dividing by $10$ moves the decimal point 1 place to the left.",
+              "$220\\div10=22$",
+              "So 220 mm = 22 cm."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1211"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Convert 150 cm to m.",
+            "mode": "choice",
+            "answerKey": "1.5 m",
+            "choices": [
+              {
+                "text": "1.5 m",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 100 cm = 1 m. We are converting from a smaller unit (cm) to a larger unit (m), so we divide."
+              },
+              {
+                "text": "15,000 m",
+                "correct": false,
+                "feedback": "Good try. You multiplied. We are converting from a smaller unit to a larger unit, so we divide."
+              },
+              {
+                "text": "15 m",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 100 cm = 1 m. Then divide by that power of 10."
+              }
+            ],
+            "hint": "Remember $100$ cm $= 1$ m. Going to a larger unit gives a smaller number, so divide. Move the decimal point to the left, one place for each zero.",
+            "solution": [
+              "A centimetre (cm) is a smaller unit than a metre (m).",
+              "The rule that links them is $100$ cm $= 1$ m.",
+              "We change from a smaller unit to a larger unit. We need fewer of the larger unit, so we divide by $100$.",
+              "Dividing by $100$ moves the decimal point 2 places to the left.",
+              "$150\\div100=1.5$",
+              "So 150 cm = 1.5 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1212"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Convert 600 m to km.",
+            "mode": "choice",
+            "answerKey": "0.6 km",
+            "choices": [
+              {
+                "text": "0.6 km",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 1 km = 1,000 m. We are converting from a smaller unit (m) to a larger unit (km), so we divide."
+              },
+              {
+                "text": "600,000 km",
+                "correct": false,
+                "feedback": "Good try. You multiplied. We are converting from a smaller unit to a larger unit, so we divide."
+              },
+              {
+                "text": "6 km",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 1 km = 1,000 m. Then divide by that power of 10."
+              }
+            ],
+            "hint": "Remember $1$ km $= 1,000$ m. Going to a larger unit gives a smaller number, so divide. Move the decimal point to the left, one place for each zero. Write a 0 in front if needed.",
+            "solution": [
+              "A metre (m) is a smaller unit than a kilometre (km).",
+              "The rule that links them is $1$ km $= 1,000$ m.",
+              "We change from a smaller unit to a larger unit. We need fewer of the larger unit, so we divide by $1,000$.",
+              "Dividing by $1,000$ moves the decimal point 3 places to the left.",
+              "$600\\div1000=0.6$",
+              "So 600 m = 0.6 km."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1213"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Convert 55 m to km.",
+            "mode": "choice",
+            "answerKey": "0.055 km",
+            "choices": [
+              {
+                "text": "0.055 km",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 1 km = 1,000 m. We are converting from a smaller unit (m) to a larger unit (km), so we divide."
+              },
+              {
+                "text": "55,000 km",
+                "correct": false,
+                "feedback": "Good try. You multiplied. We are converting from a smaller unit to a larger unit, so we divide."
+              },
+              {
+                "text": "0.55 km",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 1 km = 1,000 m. Then divide by that power of 10."
+              }
+            ],
+            "hint": "Remember $1$ km $= 1,000$ m. Going to a larger unit gives a smaller number, so divide. Move the decimal point to the left, one place for each zero. Add zeros in front if you run out of digits.",
+            "solution": [
+              "A metre (m) is a smaller unit than a kilometre (km).",
+              "The rule that links them is $1$ km $= 1,000$ m.",
+              "We change from a smaller unit to a larger unit. We need fewer of the larger unit, so we divide by $1,000$.",
+              "Dividing by $1,000$ moves the decimal point 3 places to the left.",
+              "$55\\div1000=0.055$",
+              "So 55 m = 0.055 km."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b1214"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Convert 7 km to m.",
+            "mode": "choice",
+            "answerKey": "7,000 m",
+            "choices": [
+              {
+                "text": "7,000 m",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 1 km = 1,000 m. We are converting from a larger unit (km) to a smaller unit (m), so we multiply."
+              },
+              {
+                "text": "0.007 m",
+                "correct": false,
+                "feedback": "Good try. You divided. We are converting from a larger unit to a smaller unit, so we multiply."
+              },
+              {
+                "text": "700 m",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 1 km = 1,000 m. Then multiply by that power of 10."
+              }
+            ],
+            "hint": "Remember $1$ km $= 1,000$ m. Going to a smaller unit gives a bigger number, so multiply. Move the decimal point to the right, one place for each zero.",
+            "solution": [
+              "A kilometre (km) is a larger unit than a metre (m).",
+              "The rule that links them is $1$ km $= 1,000$ m.",
+              "We change from a larger unit to a smaller unit. We need more of the smaller unit, so we multiply by $1,000$.",
+              "Multiplying by $1,000$ moves the decimal point 3 places to the right.",
+              "$7\\times1000=7000$",
+              "So 7 km = 7,000 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b1215"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Convert 0.075 km to m.",
+            "mode": "choice",
+            "answerKey": "75 m",
+            "choices": [
+              {
+                "text": "75 m",
+                "correct": true,
+                "feedback": "Yes. Use the relationship 1 km = 1,000 m. We are converting from a larger unit (km) to a smaller unit (m), so we multiply."
+              },
+              {
+                "text": "0.000075 m",
+                "correct": false,
+                "feedback": "Good try. You divided. We are converting from a larger unit to a smaller unit, so we multiply."
+              },
+              {
+                "text": "7.5 m",
+                "correct": false,
+                "feedback": "Good try. Check the relationship between the units: 1 km = 1,000 m. Then multiply by that power of 10."
+              }
+            ],
+            "hint": "Remember $1$ km $= 1,000$ m. Going to a smaller unit gives a bigger number, so multiply. Move the decimal point to the right, one place for each zero.",
+            "solution": [
+              "A kilometre (km) is a larger unit than a metre (m).",
+              "The rule that links them is $1$ km $= 1,000$ m.",
+              "We change from a larger unit to a smaller unit. We need more of the smaller unit, so we multiply by $1,000$.",
+              "Multiplying by $1,000$ moves the decimal point 3 places to the right.",
+              "$0.075\\times1000=75$",
+              "So 0.075 km = 75 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b1216"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Add the following measurements, and give your answer in metres: 20 cm, 8 cm, 75 cm, 10 cm.",
+            "mode": "choice",
+            "answerKey": "1.13 m",
+            "choices": [
+              {
+                "text": "1.13 m",
+                "correct": true,
+                "feedback": "Yes. Add the measurements first. Then convert to metres: 100 cm = 1 m, and we divide because we change from a smaller unit to a larger unit."
+              },
+              {
+                "text": "113 m",
+                "correct": false,
+                "feedback": "Good try. 113 is the total in centimetres. Now convert it to metres by dividing by 100."
+              },
+              {
+                "text": "11.3 m",
+                "correct": false,
+                "feedback": "Good try. Check the relationship: 100 cm = 1 m, so divide by 100, not 10."
+              }
+            ],
+            "hint": "All the lengths are in the same unit, so add them first. Then change the total to metres using $100$ cm $= 1$ m.",
+            "solution": [
+              "All 4 measurements are in centimetres (cm), so we can add them as they are.",
+              "$20+8+75+10=113$, so the total is 113 cm.",
+              "Now change 113 cm to metres. The rule is $100$ cm $= 1$ m.",
+              "A metre is larger than a centimetre. Going to a larger unit, we divide by $100$. This moves the decimal point 2 places to the left.",
+              "$113\\div100=1.13$",
+              "So the total is 1.13 m. (113 m is wrong: that is the total in cm with the unit changed but not the number.)"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-072 Kilometres: the handbook says \"such as the difference between two villages\"; it should be \"the distance between two villages\". Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-072",
+    "title": "Conversion of Length",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to convert between units of length within the same system."
+    ],
+    "teachingAids": "1. Units of measurement\n2. Word problems",
+    "preparation": "1. Write the Units of measurement in the\nIntroduction to the New Material, on the board.\n2. Write the word problems, in the Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to list units for measuring length in the Metric system. (Answers: millimetre, centimetre, metre, kilometre)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask questions to check pupils’ current understanding of measurement:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which is longer: 1 metre or 1 kilometre? (Answer: 1 kilometre)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Which is longer: 1 centimetre or 1 metre? (Answer: 1 metre)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to convert the units of length from one to the other.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1387",
+          "b1388",
+          "b1389",
+          "b1390",
+          "b1391",
+          "b1392"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the relationships among the units of measurement of length on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "10mm     =  1cm"
+          },
+          {
+            "kind": "do",
+            "text": "100cm    =  1m"
+          },
+          {
+            "kind": "do",
+            "text": "1000mm  =  1m"
+          },
+          {
+            "kind": "do",
+            "text": "1000m    =  1km"
+          },
+          {
+            "kind": "say",
+            "text": "Say: These relationships are what we use to convert units in the measurement of length.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Of these 4 units, kilometre is longest. We use kilometre to measure distance, such as the difference between two villages.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Metre is the next longest.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the front of the class and hold their arms out to their sides.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The distance between your finger tips and the centre of your body is about one metre. There are 100 metres in one kilometre.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of things that are approximately one centimetre. (Examples: the width of a pen; width of a fingernail; corn seed).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Centimetres are small, like a piece of corn seed. There are 100 centimetres in one metre.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of things that are approximately one millimetre. (Examples: The tip of a pen; a needle)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Millimetres are even smaller than centimetres. There are 10 millimetres in one centimetre, and 1000 millimetres in one metre.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will solve problems with these measurements.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Change 692km to metres.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many metres are there in a kilometre? (Answer: 1000)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find how many metres there are in 692 kilometres, we need to multiply by 1000.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $692km =$ $(692 × 1000) m=692,000m$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If needed, review the rule for multiplying by a power of 10: write the same number of zeros on the power of 10 after the whole number it’s being multiplied by.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are 692,000 metres in 692 kilometres.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Change 7400 metres to kilometres.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have just changed kilometres to metres. Now we are going the other direction: changing metres to kilometres. We need to divide by 1000.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $7400 m=7400 m ÷1000 km= 7.4 km$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If needed, review the rule for dividing by a power of 10: count the zeros in the power of 10 and move the decimal place to the left the same number of places.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the first problem, we multiplied by 1000. In the second problem, we divided by 1000. There is a way to remember whether to use multiplication or division.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "To change from larger unit to smaller unit: multiply by the power of 10"
+          },
+          {
+            "kind": "do",
+            "text": "To change from a smaller unit to a larger unit: divide by the power of 10"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each metric unit of measurement for length is related to the others by a power of 10 (such as 10, 100, 1000). We need to recall the relationships between the units, and multiply or divide by the correct power of 10.",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Change 135 cm to metres.",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: To change centimetres to metres, will we multiply or divide? Why? (Answer: Divide, because we are changing a smaller unit to a larger unit)",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the relationship between centimetres and metres? (Answer: There are 100 centimetres in 1 metre)",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: So we will divide by 100 to change 135 cm to metres.",
+            "label": "26.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $135cm=135÷100m=1.35m$",
+            "label": "27.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1393",
+          "b1394",
+          "b1395",
+          "b1396",
+          "b1397",
+          "b1398",
+          "b1399",
+          "b1400",
+          "b1401",
+          "b1402",
+          "b1403",
+          "b1404",
+          "b1405",
+          "b1406",
+          "b1407",
+          "b1408",
+          "b1409",
+          "b1410",
+          "b1411",
+          "b1412",
+          "b1413",
+          "b1414",
+          "b1415",
+          "b1416",
+          "b1417",
+          "b1418",
+          "b1419",
+          "b1420",
+          "b1421",
+          "b1422",
+          "b1423",
+          "b1424",
+          "b1425",
+          "b1426",
+          "b1427",
+          "b1428"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Change 6.8km to metres.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to write the answer on the board while other pairs check their work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $6.8km=6.8×1000m=6800m$)"
+          }
+        ],
+        "source": [
+          "b1429",
+          "b1430",
+          "b1431",
+          "b1432",
+          "b1433",
+          "b1434"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the following independently:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Change 8243 mm to metres. Round your answer to one decimal place.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Add 703cm, 956cm and 168cm. Then, express your answer in metres.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class checking for understanding and clear misconceptions. For example, you may need to review rounding decimals.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange their work with seatmates.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to work the questions on the board one after the other. Ask other pupils to check their work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) $8243mm=8243÷1000m=8.243m$ → 8.2 m"
+          },
+          {
+            "kind": "do",
+            "text": "(b) $703+956+168=1827cm$ → $1827cm=1827÷100m=18.27m$)"
+          }
+        ],
+        "source": [
+          "b1435",
+          "b1436",
+          "b1437",
+          "b1438",
+          "b1439",
+          "b1440",
+          "b1441",
+          "b1442",
+          "b1443"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask questions to review the topic. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When converting from metres to centimetres, should we multiply or divide? (Answer: multiply)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What number do we divide by to convert metres to kilometres? (Answer: 1000)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b1444",
+          "b1445",
+          "b1446",
+          "b1447"
+        ]
+      }
+    ]
+  }
+}

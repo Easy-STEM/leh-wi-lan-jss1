@@ -1,0 +1,478 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-057",
+  "code": "PHL-07-057",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 57,
+  "title": "Composition Narrative Essay",
+  "theme": "Writing",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-057.png",
+    "alt": "An essay page split into its three parts: a short introduction, a large body and a short conclusion, numbered 1, 2 and 3."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Write a narrative essay on past activities/events.",
+      "2. Use the simple past tense in essays."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What narrative essays are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Narrative essays** tell a story about something that happened to you. They are often written in the simple past tense."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The three parts of an essay",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An essay has three parts: introduction, body, conclusion."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "The **introduction** is the first paragraph of the essay. It introduces what the essay is about.",
+              "The **body** is the main part of the essay. This is where you write what happened.",
+              "The **conclusion** is the last part of the essay. It finishes the story."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: read the essay",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following narrative essay."
+          },
+          {
+            "kind": "text",
+            "text": "The Birthday"
+          },
+          {
+            "kind": "text",
+            "text": "Last month I went to my Aunt Lucy’s birthday party. We had a lot of fun!"
+          },
+          {
+            "kind": "text",
+            "text": "All our relatives were there and the room was very crowded. We ate all sorts of good food and felt completely full. Then, Uncle Gabriel presented Aunt Lucy with a cake and we all laughed. We said we could not eat another thing! But I surprised myself by eating a piece of cake. Where did I find the room for that?"
+          },
+          {
+            "kind": "text",
+            "text": "We went home at 7 o’clock, feeling tired but happy."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether the following statements about the essay above are true or false."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Identify whether the following statements about the essay above are true or false: The first line of the story is called the ‘body’.",
+            "mode": "choice",
+            "answerKey": "false",
+            "choices": [
+              {
+                "text": "true",
+                "correct": false,
+                "feedback": "Good try. The first part of an essay has another name. The body is the main part, in the middle."
+              },
+              {
+                "text": "false",
+                "correct": true,
+                "feedback": "Yes. The first line or paragraph is the introduction, not the body."
+              }
+            ],
+            "hint": "Look at the three parts in the lesson. Which part is the first paragraph of the essay?",
+            "solution": [
+              "An essay has three parts: introduction, body, conclusion.",
+              "The introduction is the first paragraph. The body is the main part, where you write what happened.",
+              "So the first line of the story is the introduction, not the ‘body’.",
+              "So the statement is false."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Identify whether the following statements about the essay above are true or false: The conclusion is the last line of the story.",
+            "mode": "choice",
+            "answerKey": "true",
+            "choices": [
+              {
+                "text": "true",
+                "correct": true,
+                "feedback": "Yes. The conclusion is the last part of the essay. Here it is the last line: ‘We went home at 7 o’clock, feeling tired but happy.’"
+              },
+              {
+                "text": "false",
+                "correct": false,
+                "feedback": "Good try. Look at the lesson again: the conclusion is the last part of the essay. It finishes the story."
+              }
+            ],
+            "hint": "Read the lesson’s line about the conclusion, then look at the last line of ‘The Birthday’.",
+            "solution": [
+              "The conclusion is the last part of the essay. It finishes the story.",
+              "In ‘The Birthday’, the last line is ‘We went home at 7 o’clock, feeling tired but happy.’ It finishes the story.",
+              "So the statement is true."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Identify whether the following statements about the essay above are true or false: The introduction introduces what you will write about.",
+            "mode": "choice",
+            "answerKey": "true",
+            "choices": [
+              {
+                "text": "true",
+                "correct": true,
+                "feedback": "Yes. The introduction is the first paragraph. It introduces what the essay is about."
+              },
+              {
+                "text": "false",
+                "correct": false,
+                "feedback": "Good try. Read the lesson again: the introduction introduces what the essay is about."
+              }
+            ],
+            "hint": "Read the lesson’s line about the introduction and compare it with this statement.",
+            "solution": [
+              "The introduction is the first paragraph of the essay.",
+              "It introduces what the essay is about, so it tells the reader what you will write about.",
+              "So the statement is true."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Identify whether the following statements about the essay above are true or false: Uncle Gabriel gave Aunt Lucy a goat for her birthday.",
+            "mode": "choice",
+            "answerKey": "false",
+            "choices": [
+              {
+                "text": "true",
+                "correct": false,
+                "feedback": "Good try. Read the body again: what did Uncle Gabriel present to Aunt Lucy?"
+              },
+              {
+                "text": "false",
+                "correct": true,
+                "feedback": "Yes. Uncle Gabriel presented Aunt Lucy with a cake, not a goat."
+              }
+            ],
+            "hint": "Find the sentence in the body that has Uncle Gabriel’s name in it.",
+            "solution": [
+              "Find Uncle Gabriel in the essay: ‘Uncle Gabriel presented Aunt Lucy with a cake and we all laughed.’",
+              "He gave her a cake. The essay does not talk about a goat.",
+              "So the statement is false."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Identify whether the following statements about the essay above are true or false: The room was very crowded.",
+            "mode": "choice",
+            "answerKey": "true",
+            "choices": [
+              {
+                "text": "true",
+                "correct": true,
+                "feedback": "Yes. The essay says ‘the room was very crowded’."
+              },
+              {
+                "text": "false",
+                "correct": false,
+                "feedback": "Good try. Read the first sentence of the body again."
+              }
+            ],
+            "hint": "Look at the first sentence of the body, about the relatives.",
+            "solution": [
+              "Find the room in the essay: ‘All our relatives were there and the room was very crowded.’",
+              "The essay says the same thing as the statement.",
+              "So the statement is true."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the outline from the last lesson to help you write your narrative essay. Remember that your essay should have an introduction, main body and conclusion."
+          },
+          {
+            "kind": "text",
+            "text": "After you have finished your essay, check your essay for mistakes. Make sure that your essay is well organised and has a clear introduction, body, conclusion and a title. Always check your spelling and grammar."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Use the outline from the last lesson to help you write your narrative essay. Remember that your essay should have an introduction, main body and conclusion.",
+            "mode": "self-check",
+            "answerKey": "My First Trip to Tokeh\nMy family and I went to the beach for the very first time. We went over the last summer holiday. We visited Tokeh beach.\nWhen we first arrived, my family and I found a place to sit on the busy beach. We laid out blankets. The ocean was so big and blue! My brothers and sisters and I all ran to the ocean to jump in but felt scared. The waves crashed and came rushing to us. After a while, I finally went into the water up to my chest. It was a wonderful feeling. I felt so light. We had a great time in the waves and building houses out of sand.\nAfter playing for some time, we had lunch on the beach. My mother had packed it from home. Then we packed up all of our stuff and went home. We all had so much fun. It was the best day ever!",
+            "hint": "Write one paragraph for each part of your outline. Keep your verbs in the past, then read it through slowly to find mistakes.",
+            "solution": [
+              "A narrative essay tells a story about something that happened to you, in the simple past tense.",
+              "Start with a title. Then write the introduction: what the event was, and where and when it happened.",
+              "Write the body: what happened first, second and third.",
+              "Write the conclusion: how it ended and how you felt.",
+              "Check your spelling and grammar, and that you have a title, introduction, body and conclusion.",
+              "Your essay will be different. Example: ‘My First Trip to Tokeh’, about a family trip to the beach, playing in the waves and having lunch: ‘It was the best day ever!’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-057 Activity 1 (read the essay) has nothing to check: kept as a reading step with no question.",
+      "PHL-07-057 title: the Word file has ‘Composition Narrative Essay’ (no colon), unlike ‘Composition: Narrative Essay’ in PHL-07-056. Kept as in the Word file."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-057",
+    "title": "Composition Narrative Essay",
+    "theme": "Writing",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Write a narrative essay on past activities/events.",
+      "2. Use the simple past tense in essays."
+    ],
+    "teachingAids": "Text at the end of the lesson plan",
+    "preparation": "Write the text at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to open their exercise books to their story ideas for the narrative essay from the last lesson.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share their story ideas with the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to use the simple past tense to write a narrative essay.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b103",
+          "b104",
+          "b105",
+          "b106"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to practise writing a narrative essay.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the text on the board (found at the end of the lesson plan). Read the narrative essay to pupils.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to summarise the text and help them with any vocabulary they do not understand.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these words on the board: introduction, body, conclusion.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: An essay has three parts: introduction, body, conclusion. The introduction is the first paragraph of the essay. It introduces what you will write about. The body is the main part of the essay. This is where you write what happened. The conclusion is the last part of the essay. It finishes the story.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the essay and identify the introduction, body and conclusion.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b107",
+          "b108",
+          "b109",
+          "b110",
+          "b111",
+          "b112",
+          "b113"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Think about the important event you discussed yesterday. You already have the story idea for your narrative essay.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we are going to organise and plan your essay.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write the 3 headings in your exercise book: introduction, body, conclusion. Write your ideas for the introduction, body and conclusion under each heading.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs. Tell them to share and compare their ideas with their partner. Move around the classroom to make sure that pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b114",
+          "b115",
+          "b116",
+          "b117",
+          "b118"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils to start writing their essay, using their notes to help them. Remind them to use simple past tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure that pupils understand and are doing the task.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b119",
+          "b120",
+          "b121"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to take their narrative essays for homework. Tell them to check their essays for mistakes. If they have not finished writing, they can finish it at home.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give you their essays at the beginning of the next lesson.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Last month I went to my Aunt Lucy’s birthday party. We had a lot of fun!"
+          },
+          {
+            "kind": "do",
+            "text": "All our relatives were there and the room was very crowded. We ate all sorts of good food and felt completely full. Then, Uncle Gabriel presented Aunt Lucy with a cake and we all laughed. We said we could not eat another thing! But I surprised myself by eating a piece of cake. Where did I find the room for that?"
+          },
+          {
+            "kind": "do",
+            "text": "We went home at 7 o’clock, feeling tired but happy."
+          }
+        ],
+        "source": [
+          "b122",
+          "b123",
+          "b124",
+          "b125",
+          "b126",
+          "b127",
+          "b128"
+        ]
+      }
+    ]
+  }
+}

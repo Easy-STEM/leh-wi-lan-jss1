@@ -1,0 +1,1108 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-047",
+  "code": "PHM-07-047",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 47,
+  "title": "Ratio of a Whole",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-047.png",
+    "alt": "Five exercise books and six pencils, 11 items in all, with the books-to-all ratio 5 : 11."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that ratio can compare part of something to the whole.",
+      "2. Use ratio language to compare parts to the whole in their surroundings."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Part-to-whole ratios",
+        "source": [
+          "b50"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that ratio is a way of comparing 2 or more quantities."
+          },
+          {
+            "kind": "text",
+            "text": "We can also use ratios to compare a part of something to the whole."
+          },
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you wrote ‘part-to-part’ ratios. This lesson is on ‘part-to-whole’ ratios."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Ali's basket of fruits",
+        "source": [
+          "b51",
+          "b52"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, consider a story: Ali is carrying a basket of fruits. He has 10 mangoes and 8 pineapples."
+          },
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you wrote part-to-part ratios, such as the ratio of mangoes to pineapples (10 : 8) and the ratio of pineapples to mangoes (8 : 10)."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Part-to-whole for Ali's fruit",
+        "source": [
+          "b53",
+          "b54",
+          "b55"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can also write part-to-whole ratios for Ali’s fruit:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "The ratio of mangoes to all fruit is 10 : 18.",
+              "The ratio of pineapples to all fruit is 8 : 18."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Showing it with a diagram",
+        "source": [
+          "b56",
+          "b57"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In part-to-whole ratios, the second number is the total number of items."
+          },
+          {
+            "kind": "text",
+            "text": "This can be shown with a diagram. These are the fruit in Ali’s basket:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image3.png",
+            "alt": "A mango. The basket has 10 mangoes drawn in two rows of 5.",
+            "caption": "10 mangoes: 10 : 18"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image4.png",
+            "alt": "A pineapple. The basket has 8 pineapples drawn in two rows of 4.",
+            "caption": "8 pineapples: 8 : 18"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b59",
+          "b60",
+          "b61",
+          "b62",
+          "b63",
+          "b64",
+          "b65",
+          "b66",
+          "b67"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu has 24 animals on her farm. She has 12 sheep, 5 goats and 7 chickens. Find the following:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The ratio of sheep to all animals on the farm.",
+              "b. The ratio of goats to all animals on the farm.",
+              "c. The ratio of chickens to all animals on the farm."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "The total number of animals on the farm is 24. This will be the second number in each ratio.",
+              "The ratios are:",
+              "a. 12 : 24",
+              "b. 5 : 24",
+              "c. 7 : 24"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b68",
+          "b69",
+          "b70",
+          "b71",
+          "b72",
+          "b73",
+          "b74",
+          "b75",
+          "b76",
+          "b77",
+          "b78"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 45 pupils in a JSS 1 classroom. Twenty pupils are 12 years old, 18 pupils are 13 years old, and 7 pupils are 14 years old. Find the following:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. The ratio of 12-year-old pupils to all pupils.",
+              "b. The ratio of 14-year-old pupils to all pupils.",
+              "c. The ratio of 12-year-old pupils to 13-year-old pupils.",
+              "d. The ratio of 12-year-old pupils to 14-year-old pupils."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "Note that parts a. and b. are part-to-whole ratios. Parts c. and d. are part-to-part ratios.",
+              "The ratios are:",
+              "a. 20 : 45",
+              "b. 7 : 45",
+              "c. 20 : 18",
+              "d. 20 : 7"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b79",
+          "b80",
+          "b81",
+          "b82",
+          "b83",
+          "b84",
+          "b85",
+          "b86",
+          "b87",
+          "b88",
+          "b89",
+          "b90",
+          "b91"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Abu returned from school and emptied his bag. He had these pencils and exercise books in his bag:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image5.png",
+            "alt": "An exercise book."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image5.png",
+            "alt": "An exercise book."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image5.png",
+            "alt": "An exercise book."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image5.png",
+            "alt": "An exercise book."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image5.png",
+            "alt": "An exercise book."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image6.png",
+            "alt": "A pencil."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image6.png",
+            "alt": "A pencil."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image6.png",
+            "alt": "A pencil."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image6.png",
+            "alt": "A pencil."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image6.png",
+            "alt": "A pencil."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image6.png",
+            "alt": "A pencil."
+          },
+          {
+            "kind": "text",
+            "text": "Write the following ratios:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Exercise books to pencils.",
+              "b. Pencils to exercise books.",
+              "c. Exercise books to all items.",
+              "d. Pencils to all items."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "First, identify how many of each item there are. There are 5 exercise books and 6 pencils.",
+              "This means there are 5 + 6 = 11 items in total.",
+              "The ratios are:",
+              "a. 5 : 6",
+              "b. 6 : 5",
+              "c. 5 : 11",
+              "d. 6 : 11"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b93",
+          "b94",
+          "b95",
+          "b96",
+          "b97"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a JSS 1 classroom, there are 18 girls and 19 boys. Write the following ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "In a JSS 1 classroom, there are 18 girls and 19 boys. Write the following ratio: Girls to boys.",
+            "mode": "choice",
+            "answerKey": "18 : 19",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is girls. There are 18 girls.",
+              "The second thing is boys. There are 19 boys.",
+              "So the ratio is 18 : 19. This is part to part, so the total is not used."
+            ],
+            "choices": [
+              {
+                "text": "18 : 19",
+                "correct": true,
+                "feedback": "Yes. Girls come first, so the number of girls is the first number: 18 : 19."
+              },
+              {
+                "text": "19 : 18",
+                "correct": false,
+                "feedback": "Good try. The order matters. Girls are named first, so the 18 girls must be the first number."
+              },
+              {
+                "text": "18 : 37",
+                "correct": false,
+                "feedback": "Good try. That compares girls to all pupils. This question compares girls to boys only."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "In a JSS 1 classroom, there are 18 girls and 19 boys. Write the following ratio: Boys to girls.",
+            "mode": "choice",
+            "answerKey": "19 : 18",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is boys. There are 19 boys.",
+              "The second thing is girls. There are 18 girls.",
+              "So the ratio is 19 : 18. Do not write 18 : 19, because that is girls to boys."
+            ],
+            "choices": [
+              {
+                "text": "18 : 19",
+                "correct": false,
+                "feedback": "Good try. The order matters. Boys are named first, so the 19 boys must be the first number."
+              },
+              {
+                "text": "19 : 18",
+                "correct": true,
+                "feedback": "Yes. Boys come first, so the number of boys is the first number: 19 : 18."
+              },
+              {
+                "text": "19 : 37",
+                "correct": false,
+                "feedback": "Good try. That compares boys to all pupils. This question compares boys to girls only."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "In a JSS 1 classroom, there are 18 girls and 19 boys. Write the following ratio: Girls to all pupils.",
+            "mode": "choice",
+            "answerKey": "18 : 37",
+            "hint": "Add all the parts to get the whole. Write the part first and the whole second, with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "In a part-to-whole ratio, the second number is the whole: the total of all the parts added together.",
+              "The part is the girls. There are 18 girls.",
+              "The whole is all the pupils: $18+19=37$ pupils.",
+              "Write the part first and the whole second. The ratio is 18 : 37. Do not write 18 : 19, because 19 is only the boys."
+            ],
+            "choices": [
+              {
+                "text": "18 : 19",
+                "correct": false,
+                "feedback": "Good try. That compares girls to boys. In a part-to-whole ratio, the second number is the total number of pupils."
+              },
+              {
+                "text": "18 : 37",
+                "correct": true,
+                "feedback": "Yes. There are 18 + 19 = 37 pupils in total. The total is the second number in a part-to-whole ratio."
+              },
+              {
+                "text": "37 : 18",
+                "correct": false,
+                "feedback": "Good try. The order matters. Girls are named first, so 18 is the first number and the total is the second."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "In a JSS 1 classroom, there are 18 girls and 19 boys. Write the following ratio: Boys to all pupils.",
+            "mode": "choice",
+            "answerKey": "19 : 37",
+            "hint": "Add all the parts to get the whole. Write the part first and the whole second, with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "In a part-to-whole ratio, the second number is the whole: the total of all the parts added together.",
+              "The part is the boys. There are 19 boys.",
+              "The whole is all the pupils: $18+19=37$ pupils.",
+              "Write the part first and the whole second. The ratio is 19 : 37."
+            ],
+            "choices": [
+              {
+                "text": "19 : 37",
+                "correct": true,
+                "feedback": "Yes. There are 18 + 19 = 37 pupils in total. The total is the second number in a part-to-whole ratio."
+              },
+              {
+                "text": "19 : 18",
+                "correct": false,
+                "feedback": "Good try. That compares boys to girls. In a part-to-whole ratio, the second number is the total number of pupils."
+              },
+              {
+                "text": "18 : 37",
+                "correct": false,
+                "feedback": "Good try. That is the girls. Use the number of boys as the first number."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b98",
+          "b99",
+          "b100",
+          "b101",
+          "b102"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Foday saw 26 animals in a pond. He saw 15 fish, 8 frogs, and 3 crocodiles. Find the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Foday saw 26 animals in a pond. He saw 15 fish, 8 frogs, and 3 crocodiles. Find the following: The ratio of fish to frogs.",
+            "mode": "choice",
+            "answerKey": "15 : 8",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is fish. There are 15 fish.",
+              "The second thing is frogs. There are 8 frogs.",
+              "So the ratio is 15 : 8. This is part to part, so the total 26 is not used."
+            ],
+            "choices": [
+              {
+                "text": "15 : 8",
+                "correct": true,
+                "feedback": "Yes. Fish come first, so the 15 fish are the first number and the 8 frogs are the second."
+              },
+              {
+                "text": "8 : 15",
+                "correct": false,
+                "feedback": "Good try. The order matters. Fish are named first, so 15 must be the first number."
+              },
+              {
+                "text": "15 : 26",
+                "correct": false,
+                "feedback": "Good try. That compares fish to all animals. This question compares fish to frogs only."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Foday saw 26 animals in a pond. He saw 15 fish, 8 frogs, and 3 crocodiles. Find the following: The ratio of fish to all animals.",
+            "mode": "choice",
+            "answerKey": "15 : 26",
+            "hint": "Add all the parts to get the whole. Write the part first and the whole second, with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "In a part-to-whole ratio, the second number is the whole: the total of all the parts added together.",
+              "The part is the fish. There are 15 fish.",
+              "The whole is all the animals: $15+8+3=26$ animals. This matches the 26 in the question.",
+              "Write the part first and the whole second. The ratio is 15 : 26."
+            ],
+            "choices": [
+              {
+                "text": "15 : 8",
+                "correct": false,
+                "feedback": "Good try. That compares fish to frogs. In a part-to-whole ratio, the second number is the total number of animals."
+              },
+              {
+                "text": "15 : 26",
+                "correct": true,
+                "feedback": "Yes. There are 26 animals in total. The total is the second number in a part-to-whole ratio."
+              },
+              {
+                "text": "26 : 15",
+                "correct": false,
+                "feedback": "Good try. The order matters. Fish are named first, so 15 is the first number and the total is the second."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Foday saw 26 animals in a pond. He saw 15 fish, 8 frogs, and 3 crocodiles. Find the following: The ratio of crocodiles to frogs.",
+            "mode": "choice",
+            "answerKey": "3 : 8",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is crocodiles. There are 3 crocodiles.",
+              "The second thing is frogs. There are 8 frogs.",
+              "So the ratio is 3 : 8. Do not write 8 : 3, because that is frogs to crocodiles."
+            ],
+            "choices": [
+              {
+                "text": "8 : 3",
+                "correct": false,
+                "feedback": "Good try. The order matters. Crocodiles are named first, so 3 must be the first number."
+              },
+              {
+                "text": "3 : 26",
+                "correct": false,
+                "feedback": "Good try. That compares crocodiles to all animals. This question compares crocodiles to frogs only."
+              },
+              {
+                "text": "3 : 8",
+                "correct": true,
+                "feedback": "Yes. Crocodiles come first, so the 3 crocodiles are the first number and the 8 frogs are the second."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Foday saw 26 animals in a pond. He saw 15 fish, 8 frogs, and 3 crocodiles. Find the following: The ratio of frogs to all animals.",
+            "mode": "choice",
+            "answerKey": "8 : 26",
+            "hint": "Add all the parts to get the whole. Write the part first and the whole second, with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "In a part-to-whole ratio, the second number is the whole: the total of all the parts added together.",
+              "The part is the frogs. There are 8 frogs.",
+              "The whole is all the animals: $15+8+3=26$ animals.",
+              "Write the part first and the whole second. The ratio is 8 : 26."
+            ],
+            "choices": [
+              {
+                "text": "8 : 26",
+                "correct": true,
+                "feedback": "Yes. There are 26 animals in total. The total is the second number in a part-to-whole ratio."
+              },
+              {
+                "text": "8 : 15",
+                "correct": false,
+                "feedback": "Good try. That compares frogs to fish. In a part-to-whole ratio, the second number is the total number of animals."
+              },
+              {
+                "text": "26 : 8",
+                "correct": false,
+                "feedback": "Good try. The order matters. Frogs are named first, so 8 is the first number and the total is the second."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b103",
+          "b104",
+          "b105",
+          "b106",
+          "b107"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu stopped at the market on the way home from school and bought fruit. She bought 14 bananas, 8 oranges, and 9 mangoes. Write the following ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Fatu bought 14 bananas, 8 oranges, and 9 mangoes. Write the following ratio: Bananas to all fruit.",
+            "mode": "choice",
+            "answerKey": "14 : 31",
+            "hint": "Add all the parts to get the whole. Write the part first and the whole second, with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "In a part-to-whole ratio, the second number is the whole: the total of all the parts added together.",
+              "The part is the bananas. There are 14 bananas.",
+              "The whole is all the fruit: $14+8+9=31$ fruits.",
+              "Write the part first and the whole second. The ratio is 14 : 31. Remember to add the mangoes too when you find the whole."
+            ],
+            "choices": [
+              {
+                "text": "14 : 31",
+                "correct": true,
+                "feedback": "Yes. There are 14 + 8 + 9 = 31 fruits in total. The total is the second number in a part-to-whole ratio."
+              },
+              {
+                "text": "14 : 17",
+                "correct": false,
+                "feedback": "Good try. 17 is only the oranges and mangoes. The whole is all the fruit, including the bananas."
+              },
+              {
+                "text": "14 : 8",
+                "correct": false,
+                "feedback": "Good try. That compares bananas to oranges. In a part-to-whole ratio, the second number is the total number of fruits."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Fatu bought 14 bananas, 8 oranges, and 9 mangoes. Write the following ratio: Oranges to all fruit.",
+            "mode": "choice",
+            "answerKey": "8 : 31",
+            "hint": "Add all the parts to get the whole. Write the part first and the whole second, with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "In a part-to-whole ratio, the second number is the whole: the total of all the parts added together.",
+              "The part is the oranges. There are 8 oranges.",
+              "The whole is all the fruit: $14+8+9=31$ fruits.",
+              "Write the part first and the whole second. The ratio is 8 : 31."
+            ],
+            "choices": [
+              {
+                "text": "8 : 23",
+                "correct": false,
+                "feedback": "Good try. 23 is only the bananas and mangoes. The whole is all the fruit, including the oranges."
+              },
+              {
+                "text": "8 : 31",
+                "correct": true,
+                "feedback": "Yes. There are 14 + 8 + 9 = 31 fruits in total. The total is the second number in a part-to-whole ratio."
+              },
+              {
+                "text": "31 : 8",
+                "correct": false,
+                "feedback": "Good try. The order matters. Oranges are named first, so 8 is the first number and the total is the second."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Fatu bought 14 bananas, 8 oranges, and 9 mangoes. Write the following ratio: Bananas to oranges.",
+            "mode": "choice",
+            "answerKey": "14 : 8",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is bananas. There are 14 bananas.",
+              "The second thing is oranges. There are 8 oranges.",
+              "So the ratio is 14 : 8. This is part to part, so the total is not used."
+            ],
+            "choices": [
+              {
+                "text": "8 : 14",
+                "correct": false,
+                "feedback": "Good try. The order matters. Bananas are named first, so 14 must be the first number."
+              },
+              {
+                "text": "14 : 8",
+                "correct": true,
+                "feedback": "Yes. Bananas come first, so the 14 bananas are the first number and the 8 oranges are the second."
+              },
+              {
+                "text": "14 : 31",
+                "correct": false,
+                "feedback": "Good try. That compares bananas to all fruit. This question compares bananas to oranges only."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "Fatu bought 14 bananas, 8 oranges, and 9 mangoes. Write the following ratio: Bananas to mangoes.",
+            "mode": "choice",
+            "answerKey": "14 : 9",
+            "hint": "Find the number for the thing named first, then the number for the thing named second. Write them in that order with a colon between them.",
+            "solution": [
+              "A ratio compares two amounts. We write it as first amount : second amount. The colon means “is to”.",
+              "Order matters. The thing named first in the question gives the first number.",
+              "The first thing is bananas. There are 14 bananas.",
+              "The second thing is mangoes. There are 9 mangoes.",
+              "So the ratio is 14 : 9. The number 8 is for oranges, so it is not used here."
+            ],
+            "choices": [
+              {
+                "text": "14 : 9",
+                "correct": true,
+                "feedback": "Yes. Bananas come first, so the 14 bananas are the first number and the 9 mangoes are the second."
+              },
+              {
+                "text": "9 : 14",
+                "correct": false,
+                "feedback": "Good try. The order matters. Bananas are named first, so 14 must be the first number."
+              },
+              {
+                "text": "14 : 8",
+                "correct": false,
+                "feedback": "Good try. 8 is the number of oranges. Use the number of mangoes as the second number."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-047",
+    "title": "Ratio of a Whole",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify that ratio can compare parts of a whole.",
+      "2. Use ratio language to compare parts to the whole in their surroundings."
+    ],
+    "teachingAids": "Diagrams",
+    "preparation": "Draw the mango and pineapple diagrams, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain ratio in his/her own words. (Example answer: ratio is a way of comparing two or more quantities).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to compare any two quantities in the class in a ratio format. (Example: ratio of benches to tables is 15:20).",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b129",
+          "b130",
+          "b131"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We can also use ratios to compare a part of something to the whole. In the last class we discussed ‘part-to-part’ ratios. Today we will discuss ‘part-to-whole’ ratios.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Ali is carrying a basket of fruits. He has 10 mangoes and 8 pineapples.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write the ratio of pineapples to mangoes. (Answer:  8:10)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The ratio of pineapples to mangoes is a part-to-part ratio. We can also write part-to-whole ratios for Ali’s fruit.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of mangoes to all fruit: 10:18"
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of pineapples to all fruit: 8:18"
+          },
+          {
+            "kind": "do",
+            "text": "Check for understanding. If needed, draw a diagram and discuss the difference between part-to-part and part-to-whole ratios.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "10:18",
+                "[img:plan-t2/image18.png][img:plan-t2/image18.png][img:plan-t2/image18.png][img:plan-t2/image18.png][img:plan-t2/image18.png]\n[img:plan-t2/image18.png][img:plan-t2/image18.png][img:plan-t2/image18.png][img:plan-t2/image18.png][img:plan-t2/image18.png]",
+                "[img:plan-t2/image19.png][img:plan-t2/image19.png][img:plan-t2/image19.png][img:plan-t2/image19.png]    8:18\n[img:plan-t2/image19.png][img:plan-t2/image19.png][img:plan-t2/image19.png][img:plan-t2/image19.png]"
+              ],
+              [
+                "",
+                "10:8"
+              ]
+            ]
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Mr. Sesay has 24 animals on his farm. These include 12 sheep, 9 goats and 3 cows.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to compare these animals in a part-to-part ratio format. They may give an answer with 2 quantities (12:9 or 9:3). Guide them to write the answer with all 3 quantities.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: 12 sheep:9 goats:3 cows, or 12:9:3)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the ratio of sheep to all animals on the farm? (12:24)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the ratio of goats to all animals on the farm? (9:24)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the ratio of cows to all animals on the farm? (3:24)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Kadie bought 15 fish of two types, bonga and snapper from the market. She had 7 bonga, and the rest were snapper.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the ratio of bonga to snapper? What is the ratio of snapper to all of Kadie’s fish?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to discuss their answers. Give two minutes.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write the answer (Answers: the ratio of bongas to snapper is 7:8, the ratio of snapper to all fish is 8:15).",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b132",
+          "b133",
+          "b134",
+          "b135",
+          "b136",
+          "b137",
+          "b138",
+          "b139",
+          "b140",
+          "b141",
+          "b142",
+          "b143",
+          "b144",
+          "b145",
+          "b146",
+          "b147",
+          "b148",
+          "b149",
+          "b150",
+          "b151"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Allow the pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:\nHawa went to her garden and picked 30 fruits. She counted 10 mangoes, 13 pears and the rest were oranges. Write:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of mangoes to pears to oranges",
+            "label": "i.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of mangoes to all fruit",
+            "label": "ii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of pears to all fruit",
+            "label": "iii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of oranges to all fruit",
+            "label": "iv.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move round and observe their work. (Answers: i. 10:13:7 ii. 10:30 iii. 13:30 iv. 7:30)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b152",
+          "b153",
+          "b154",
+          "b155",
+          "b156",
+          "b157",
+          "b158",
+          "b159"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to take out a piece of paper and write their name.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: A farmer has 50 animals on his farm. These include 15 chickens, 17 goats, 10 cows and the rest are sheep. Write:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of sheep to cows to goats to chickens",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of goats to sheep to cows to chickens",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of chickens to all animals",
+            "label": "iii.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The ratio of sheep to all animals",
+            "label": "iv.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to exchange their papers and mark.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read out the answers for each question to the class.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: i. 8:10:17:15 ii. 17:8:10:15 iii. 15:50, iv. 8:50)"
+          }
+        ],
+        "source": [
+          "b160",
+          "b161",
+          "b162",
+          "b163",
+          "b164",
+          "b165",
+          "b166",
+          "b167",
+          "b168",
+          "b169",
+          "b170"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Do a brainstorm as a whole class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I have Le5000 and I gave Le2000 to Musa.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the ratio of what is left with me and what I gave to Musa?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think for 1 minute, and then ask a pupil to stand and give the answer.  (Answer: Le 3000: Le2000)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is a part-to-part ratio.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b171",
+          "b172",
+          "b173",
+          "b174",
+          "b175",
+          "b176"
+        ]
+      }
+    ]
+  }
+}

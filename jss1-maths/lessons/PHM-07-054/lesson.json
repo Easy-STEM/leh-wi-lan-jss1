@@ -1,0 +1,597 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-054",
+  "code": "PHM-07-054",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 54,
+  "title": "Relating Ratios to Measurement",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-054.png",
+    "alt": "Line AB of 9 cm with point P dividing it in the ratio 1 : 2, so AP is 3 cm and PB is 6 cm."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve ratio problems involving measurement."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Ratios with measurement",
+        "source": [
+          "b416"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve ratio problems involving measurement. This helps us to compare lengths or distances, in a ratio format."
+          },
+          {
+            "kind": "text",
+            "text": "Instead of calculating ratios with real objects, you will calculate ratios with units of length or distance, such as metres, centimetres, or kilometres."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b418",
+          "b419",
+          "b420",
+          "b421",
+          "b422",
+          "b423",
+          "b424",
+          "b425",
+          "b426"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Line AB is 9 cm long. If P divides the line AB in the ratio 1:2, calculate the lengths of $AP$ and $BP$."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image10.png",
+            "alt": "Line AB, 9 cm long, with point P marking it into a part labelled 1 (A to P) and a part labelled 2 (P to B)."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Follow the same process you used in previous lessons to find the sizes of the 2 parts. Instead of dividing objects, you are dividing 9 cm.",
+            "lines": [
+              "Step 1. Find the total number of parts: $1+2=3$ parts",
+              "Step 2. Write a fraction for each group you are sharing into: $\\frac{1}{3}$ and $\\frac{2}{3}$",
+              "Step 3. Multiply the total length (9) by each fraction to find the length of each part:",
+              "$AP=\\frac{1}{3}×9=3$ cm",
+              "$BP=\\frac{2}{3}×9=6$ cm"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b427",
+          "b428",
+          "b429",
+          "b430"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The length of a desk is 120 cm and the width of the desk is 50 cm. Find the ratio of the desk’s length to its width. Give your answer in its simplest form."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The ratio of length to width is $120 : 50$.",
+              "Simplify the ratio by dividing both terms by the GCF, 10.",
+              "$120 : 50=\\frac{120}{10}: \\frac{50}{10}=12 : 5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b431",
+          "b432",
+          "b433",
+          "b434",
+          "b435",
+          "b436",
+          "b437",
+          "b438",
+          "b439"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide a distance of 40 km in the ratio 3 : 4 : 1."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Follow the same process as in the previous lesson on dividing a quantity into 3 or more parts.",
+            "lines": [
+              "Step 1. Find the total number of parts: $3+4+1 = 8$ parts",
+              "Step 2. Write a fraction for each group: $\\frac{3}{8}$, $\\frac{4}{8}$, $\\frac{1}{8}$",
+              "Step 3. Multiply the total distance (40 km) by each fraction to find the size of each part:",
+              "Part 1: $\\frac{3}{8}×40=3×5=15$ km",
+              "Part 2: $\\frac{4}{8}×40=4×5=20$ km",
+              "Part 3: $\\frac{1}{8}×40=1×5=5$ km"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b441",
+          "b442",
+          "b443"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A football field is 100 metres long. Divide the length of the field in the following ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "A football field is 100 metres long. Divide the length of the field in the following ratio: 2 : 3",
+            "mode": "self-check",
+            "answerKey": "40 m and 60 m",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 2 : 3 means the 100 m length is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $2+3=5$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $100\\div5=20$ m.",
+              "The first part gets 2 parts: $2\\times20=40$ m.",
+              "The second part gets 3 parts: $3\\times20=60$ m.",
+              "Check by adding the shares: $40+60=100$. This is the whole amount, so the shares are right.",
+              "The field is divided into 40 m and 60 m."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "A football field is 100 metres long. Divide the length of the field in the following ratio: 2 : 3 : 5",
+            "mode": "self-check",
+            "answerKey": "20 m, 30 m, and 50 m",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 2 : 3 : 5 means the 100 m length is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $2+3+5=10$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $100\\div10=10$ m.",
+              "The first part gets 2 parts: $2\\times10=20$ m.",
+              "The second part gets 3 parts: $3\\times10=30$ m.",
+              "The third part gets 5 parts: $5\\times10=50$ m.",
+              "Check by adding the shares: $20+30+50=100$. This is the whole amount, so the shares are right.",
+              "The field is divided into 20 m, 30 m and 50 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b444"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "A rectangle is 50 cm long and 35 cm wide. Write the ratio of its length to its width. Give your answer in its lowest terms.",
+            "mode": "choice",
+            "answerKey": "10 : 7",
+            "choices": [
+              {
+                "text": "10 : 7",
+                "correct": true,
+                "feedback": "Yes. The ratio is 50 : 35. The GCF is 5, and dividing both terms by 5 gives 10 : 7."
+              },
+              {
+                "text": "7 : 10",
+                "correct": false,
+                "feedback": "Good try. Keep the order: length comes first, so the 50 cm part comes first."
+              },
+              {
+                "text": "50 : 35",
+                "correct": false,
+                "feedback": "Good try. This is the ratio, but not in its lowest terms. Divide both terms by their GCF."
+              }
+            ],
+            "hint": "Write the length first and the width second. Both numbers end in 0 or 5, so try dividing both by 5, then check for any other common factor.",
+            "solution": [
+              "A ratio compares two amounts in order. Length to width means the length comes first: 50 : 35.",
+              "A ratio is in its lowest terms when its numbers have no common factor except 1. To get there, divide every number by their highest common factor (HCF).",
+              "Write each number as a product: $50=5\\times10$ and $35=5\\times7$.",
+              "10 and 7 have no common factor except 1. So the HCF of 50 and 35 is 5.",
+              "Divide the length by 5: $50\\div5=10$.",
+              "Divide the width by 5: $35\\div5=7$.",
+              "Keep the order: length first. 7 : 10 is the wrong way round.",
+              "The ratio of length to width in its lowest terms is 10 : 7."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b445"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Divide a distance of 42 km in the ratio 5 : 1.",
+            "mode": "self-check",
+            "answerKey": "35 km and 7 km",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 5 : 1 means the 42 km is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $5+1=6$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $42\\div6=7$ km.",
+              "The first part gets 5 parts: $5\\times7=35$ km.",
+              "The second part gets 1 part: $1\\times7=7$ km.",
+              "Check by adding the shares: $35+7=42$. This is the whole amount, so the shares are right.",
+              "The distance is divided into 35 km and 7 km."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b446"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Three friends are painting a wall. The wall is 24 metres long, and they divide the work in the ratio 2 : 3 : 1. How much of the wall does each friend paint?",
+            "mode": "self-check",
+            "answerKey": "8 m, 12 m, and 4 m",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 2 : 3 : 1 means the 24 m wall is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $2+3+1=6$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $24\\div6=4$ m.",
+              "The first friend gets 2 parts: $2\\times4=8$ m.",
+              "The second friend gets 3 parts: $3\\times4=12$ m.",
+              "The third friend gets 1 part: $1\\times4=4$ m.",
+              "Check by adding the shares: $8+12+4=24$. This is the whole amount, so the shares are right.",
+              "The friends paint 8 m, 12 m and 4 m of the wall."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b447"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Divide a length of 18 metres in the ratio 1 : 2.",
+            "mode": "self-check",
+            "answerKey": "6 m and 12 m",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 1 : 2 means the 18 m is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $1+2=3$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $18\\div3=6$ m.",
+              "The first part gets 1 part: $1\\times6=6$ m.",
+              "The second part gets 2 parts: $2\\times6=12$ m.",
+              "Check by adding the shares: $6+12=18$. This is the whole amount, so the shares are right.",
+              "The length is divided into 6 m and 12 m."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-054",
+    "title": "Relating Ratios to Measurement",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to solve ratio problems involving measurement."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain what the total ratio means in sharing a given quantity in a given ratio.  (Example answer: total ratio tells us into how many parts the quantity to be shared has been divided)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will relate ratios to measurement. This helps us to compare lengths or distances, in a ratio format.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b449",
+          "b450",
+          "b451"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw the line below on the board. (There is no need to measure 9cm, it is not to scale. Draw the line with any length and label it 9cm.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: If P divides the line AB in the ratio 1:2, calculate the lengths of $AP$ and $BP$.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The ratio of $AP:BP$ is $1:2$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the total ratio. (Answer: $1+2=3$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Length $AP$ is 1 out of 3 of the total length 9 cm. $AP=\\frac{1}{3}×9 cm=3 cm$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to calculate the length of $BP$ on the board. Ask all other pupils to do the task in their exercise books. (Answer: $BP=\\frac{2}{3}×9cm=6cm$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the lengths you have calculated on the line on the board:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another question on the board: Divide a string of length 19cm. in the ratio 4:2:3.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the total ratio. (Answer: $4+2+3=9$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 1st portion of string $=\\frac{4}{9}×18cm=8cm.$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come to the board to calculate the lengths of the 2nd and 3rd portions. Ask all other pupils to complete the task in their exercise books. (Answers: 2nd portion $=\\frac{2}{9} ×18cm =4cm$3rd portion $= \\frac{3}{9}×18cm=6cm$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sketch the string on the board showing the lengths of the three portions.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this question on the board: The length of a desk is 60cm. The length of a classroom is 900cm. What is the ratio of the length of the desk to the length of the classroom?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm and share their ideas. Guide them to understand that 60cm is first and 900cm is second in the ratio.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $60cm :900cm$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write this ratio in its simplest form on the board. Ask all other pupils to simplify the ratio in their exercise books. (Answer: $60cm :900cm=1:15$)",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b452",
+          "b453",
+          "b454",
+          "b455",
+          "b456",
+          "b457",
+          "b458",
+          "b459",
+          "b460",
+          "b461",
+          "b462",
+          "b463",
+          "b464",
+          "b465",
+          "b466",
+          "b467",
+          "b468"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: A football field is in the shape of a rectangle with width 60 m and length 100 m. Calculate the ratio of the width to the length in its simplest form.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check for any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to write their answer on the board and explain. (Answer: $60m :100m=3:5$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b469",
+          "b470",
+          "b471",
+          "b472",
+          "b473"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Mr. Leigh’s study table is in the shape of a rectangle of width 80cm and length 100cm. Calculate the ratio of the width to the length in its simplest form.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Divide a line of 20 cm in the ratio 3:2:5",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange books with the next pupil and mark during the corrections on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do corrections together with the pupils on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: (a) $80cm :100cm=4:5$ (b) first portion: $\\frac{3}{10}×20cm=6cm$ second portion: $\\frac{2}{10}×20cm= 4cm$, third portion: $\\frac{5}{20}×20cm=10cm$)"
+          }
+        ],
+        "source": [
+          "b474",
+          "b475",
+          "b476",
+          "b477",
+          "b478",
+          "b479",
+          "b480",
+          "b481"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: The area of a rectangle is 120cm2 and the area of a square is 40$cm^{2}.$ Write the ratio of the area of a square to the area of a rectangle in its simplest form.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to find the answer in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the ratio. (Answer: $40cm^{2}:120cm^{2}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to simplify the ratio. (Answer: $1:3$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b482",
+          "b483",
+          "b484",
+          "b485",
+          "b486"
+        ]
+      }
+    ]
+  }
+}

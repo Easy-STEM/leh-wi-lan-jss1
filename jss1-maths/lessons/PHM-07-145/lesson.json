@@ -1,0 +1,765 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-145",
+  "code": "PHM-07-145",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 145,
+  "title": "The Language of Probability",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-145.png",
+    "alt": "The 7 days of the week split into 5 weekdays and 2 weekend days, showing 5 is more than 2."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use probability vocabulary in everyday statements."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Talking about probability",
+        "source": [
+          "b1479"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You now understand the probability of events happening. In this lesson, you will practise discussing and writing about probability."
+          },
+          {
+            "kind": "text",
+            "text": "We often use probability language to explain things in our everyday lives."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1481",
+          "b1482",
+          "b1483",
+          "b1484",
+          "b1485",
+          "b1486"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There is a family with 5 members. The family has 1 girl, 2 boys, a mother, and a father. A member of the family is selected at random to win a prize. Answer the following questions and give your reasons:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Is it more likely that an adult or child will be selected?",
+              "b. Is it more likely that a male or female will be selected?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. It is more likely that a child will be selected. There are more children (3) than adults (2).",
+              "b. It is more likely that a male will be selected. There are more males (3) than females (2)."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1487",
+          "b1488",
+          "b1489"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mustapha will randomly choose a day of the week to wash his clothes. Is it more likely that he will wash his clothes during the week or during the weekend?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There are 5 days during the week (Monday – Friday) and only 2 days during the weekend (Saturday and Sunday).",
+              "It is more likely that Mustapha will wash his clothes during the week."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1490",
+          "b1491",
+          "b1492"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write your own probability question using the format:"
+          },
+          {
+            "kind": "tip",
+            "text": "If I randomly choose ____________, is it more likely that it will be _____ or _____?"
+          },
+          {
+            "kind": "text",
+            "text": "After you write your question, write its answer."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3 solution",
+        "source": [
+          "b1493",
+          "b1494",
+          "b1495",
+          "b1496",
+          "b1497",
+          "b1498"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "Solution. There are many different possible questions. The answer to the question depends on what you write. These are some examples:",
+            "lines": [
+              "a. If I randomly choose a former president of Sierra Leone, is it more likely that it will be a male or a female?",
+              "Answer: It will certainly be a male, because all of the previous presidents were male.",
+              "b. If I randomly choose a day of the week, is it more likely that it will be Tuesday or Wednesday?",
+              "Answer: It is equally likely to be Tuesday or Wednesday."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1500",
+          "b1501",
+          "b1502"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In one room, there are 5 boys, 6 girls, 4 adult women, and 3 adult men. One person is selected at random. Answer the following questions and give your reasons:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "In one room, there are 5 boys, 6 girls, 4 adult women, and 3 adult men. One person is selected at random. Is it more likely that an adult or child will be selected?",
+            "mode": "choice",
+            "answerKey": "It is more likely that a child will be selected, because there are more children than adults.",
+            "choices": [
+              {
+                "text": "An adult",
+                "correct": false,
+                "feedback": "Good try. Add the adults: 4 + 3 = 7. Add the children: 5 + 6 = 11. Which group is bigger?"
+              },
+              {
+                "text": "A child",
+                "correct": true,
+                "feedback": "Yes. The 5 boys and 6 girls are children, and the 4 women and 3 men are adults. There are more children than adults."
+              }
+            ],
+            "hint": "Add the boys and girls to get the children. Add the women and men to get the adults. Then compare the two totals.",
+            "solution": [
+              "When something is picked at random, each item has the same chance. So the kind with more items is more likely to be picked.",
+              "Children are the boys and girls: $5+6=11$ children.",
+              "Adults are the women and men: $4+3=7$ adults.",
+              "11 is more than 7, so a child is more likely to be picked.",
+              "Answer: It is more likely that a child will be selected, because there are more children than adults."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "In one room, there are 5 boys, 6 girls, 4 adult women, and 3 adult men. One person is selected at random. Is it more likely that a male or female will be selected?",
+            "mode": "choice",
+            "answerKey": "It is more likely that a female will be selected, because there are more females than males.",
+            "choices": [
+              {
+                "text": "A male",
+                "correct": false,
+                "feedback": "Good try. Count the males: 5 + 3 = 8. Count the females: 6 + 4 = 10. Which group is bigger?"
+              },
+              {
+                "text": "A female",
+                "correct": true,
+                "feedback": "Yes. The 6 girls and 4 women are females, and the 5 boys and 3 men are males. There are more females than males."
+              }
+            ],
+            "hint": "Males are boys and men. Females are girls and women. Add each pair, then compare the two totals.",
+            "solution": [
+              "When something is picked at random, each item has the same chance. So the kind with more items is more likely to be picked.",
+              "Males are the boys and the men: $5+3=8$ males.",
+              "Females are the girls and the women: $6+4=10$ females.",
+              "10 is more than 8, so a female is more likely to be picked.",
+              "Answer: It is more likely that a female will be selected, because there are more females than males."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1503",
+          "b1504",
+          "b1505",
+          "b1506",
+          "b1507"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 14 animals in a yard. There are 3 cats, 1 dog, and the rest are ducks. Hawa wants a new pet, and she selects an animal at random. Describe the probability of each of the following events:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "There are 14 animals in a yard: 3 cats, 1 dog, and the rest are ducks. Hawa selects an animal at random. Describe the probability of this event: Hawa selects a cat.",
+            "mode": "choice",
+            "answerKey": "It is unlikely that Hawa will select a cat.",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": false,
+                "feedback": "Good try. There are 3 cats in the yard, so it could happen."
+              },
+              {
+                "text": "Unlikely",
+                "correct": true,
+                "feedback": "Yes. Only 3 of the 14 animals are cats. That is less than half, so it is unlikely."
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Only 3 of the 14 animals are cats. Is that more than half?"
+              }
+            ],
+            "hint": "First find how many ducks there are. Then compare the number of cats with the total. Is it less than half?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "There are 14 animals: 3 cats, 1 dog and the rest ducks. Ducks: $14-3-1=10$.",
+              "There are 3 cats out of 14 animals. Half of 14 is $14\\div2=7$.",
+              "3 is less than 7, so fewer than half the animals are cats. A cat could be picked, but probably will not.",
+              "That is unlikely. It is not impossible, because there are some cats.",
+              "Answer: It is unlikely that Hawa will select a cat."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "There are 14 animals in a yard: 3 cats, 1 dog, and the rest are ducks. Hawa selects an animal at random. Describe the probability of this event: Hawa selects a dog.",
+            "mode": "choice",
+            "answerKey": "It is unlikely that Hawa will select a dog.",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": false,
+                "feedback": "Good try. There is 1 dog in the yard, so it could happen."
+              },
+              {
+                "text": "Unlikely",
+                "correct": true,
+                "feedback": "Yes. Only 1 of the 14 animals is a dog. That is less than half, so it is unlikely."
+              },
+              {
+                "text": "Certain",
+                "correct": false,
+                "feedback": "Good try. Most of the animals are not dogs."
+              }
+            ],
+            "hint": "Count the dogs and compare with the total number of animals. Is there at least one dog? Is it less than half?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "There are 14 animals, and only 1 of them is a dog.",
+              "Half of 14 is $14\\div2=7$. 1 is much less than 7.",
+              "There is a dog, so it can happen, but only 1 animal out of 14 is a dog. It probably will not happen.",
+              "That is unlikely. It is not impossible, because there is 1 dog.",
+              "Answer: It is unlikely that Hawa will select a dog."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "There are 14 animals in a yard: 3 cats, 1 dog, and the rest are ducks. Hawa selects an animal at random. Describe the probability of this event: Hawa selects a duck.",
+            "mode": "choice",
+            "answerKey": "It is likely that Hawa will select a duck.",
+            "choices": [
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Find the number of ducks: 14 − 3 − 1 = 10. Is that more than half of the animals?"
+              },
+              {
+                "text": "Likely",
+                "correct": true,
+                "feedback": "Yes. Most of the 14 animals are ducks. More than half of the possible outcomes make the event true, so it is likely."
+              },
+              {
+                "text": "Certain",
+                "correct": false,
+                "feedback": "Good try. There are also cats and a dog, so a duck is not definite."
+              }
+            ],
+            "hint": "First find how many ducks there are by taking the cats and the dog away from the total. Then compare with half of the animals.",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "There are 14 animals: 3 cats, 1 dog and the rest ducks.",
+              "Ducks: $14-3-1=10$ ducks.",
+              "Half of 14 is $14\\div2=7$. 10 is more than 7, so most of the animals are ducks.",
+              "A duck will probably be picked, but it is not sure, because there are also cats and a dog. That is likely.",
+              "Answer: It is likely that Hawa will select a duck."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "There are 14 animals in a yard: 3 cats, 1 dog, and the rest are ducks. Hawa selects an animal at random. Describe the probability of this event: Hawa selects a chicken.",
+            "mode": "choice",
+            "answerKey": "It is impossible that Hawa will select a chicken.",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": true,
+                "feedback": "Yes. There are no chickens in the yard, so this will not happen."
+              },
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Unlikely means it could happen. Are there any chickens in the yard?"
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Look again at the animals in the yard: cats, a dog and ducks."
+              }
+            ],
+            "hint": "Read the list of animals in the yard again. Is this animal anywhere in the list?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "The yard has only cats, a dog and ducks: $3+1+10=14$ animals.",
+              "There are no chickens in the yard.",
+              "Hawa cannot pick an animal that is not there, so it can never happen.",
+              "Answer: It is impossible that Hawa will select a chicken."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1508",
+          "b1509",
+          "b1510"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write your own probability question using the format:"
+          },
+          {
+            "kind": "tip",
+            "text": "If I randomly choose ____________, is it more likely that it will be _____ or _____?"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Write your own probability question using the format: If I randomly choose ____________, is it more likely that it will be _____ or _____? After you write your question, write its answer.",
+            "mode": "self-check",
+            "answerKey": "The answer depends on the question you write. See Solved Example 3 for example questions and answers.",
+            "hint": "Pick a group of things you know, like pupils in your class. Count each kind, then the kind with more has the bigger chance.",
+            "solution": [
+              "A probability question asks which result has a better chance when something is picked at random.",
+              "Choose a group of things you can count, for example your class: say 20 girls and 15 boys.",
+              "Write the question: If I randomly choose a pupil from my class, is it more likely that it will be a girl or a boy?",
+              "To answer, compare the counts: 20 is more than 15, so a girl is more likely.",
+              "Check your question has two clear results and that you said which kind has more.",
+              "Answer: The answer depends on the question you write. For the example question here, it is more likely that it will be a girl."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-145",
+    "title": "The Language of Probability",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to use probability vocabulary in everyday statements."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Impossible  Unlikely    Likely    Certain"
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils to give one example of each type of probability statement. (Example answers: Impossible: The sun will fall from the sky, Unlikely: it will start raining 10 minutes from now, Likely: I will see my mother when I go home; Certain: The sun will rise tomorrow.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We now understand probability very well. Today we will practise discussing and writing about probability.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2078",
+          "b2079",
+          "b2080",
+          "b2081",
+          "b2082"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We often use probability language to explain things in our everyday lives. Let’s discuss some examples.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the probability that you will see a cat when going home from school?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share their reasons. (Example answers: It is certain that I will see a cat because I always do, It is likely that I will see a cat because I often do, It is unlikely that I will see a cat because I rarely do)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the probability that you will pass the next maths test?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share their reasons. (Example answers: It is likely that I will pass because I study hard; It is unlikely that I will pass because I do not study)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s consider an experiment. We often make small and large decisions in our lives. Sometimes we do this at random, and leave the outcome to chance. We can discuss the probability of different outcomes happening.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: I want to randomly choose a pupil. If I choose a pupil from the front row, what is the probability that I will choose a girl?",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think for a moment and share their answers. (Example answers: certain, likely, unlikely, impossible)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to count the number of pupils in the front row, and write it on the board (Example: 10)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to count the number of girls in the front row. (Example: 6)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Are there more girls or boys in the front row? (Example answer: girls)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that if I choose one pupil at random, I am more likely to choose one from among the bigger group than the smaller group.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Am I more likely to choose a girl or boy?",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answer: girl because there are more girls)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: So, what is the probability that I will choose a girl? (Example answer: it is likely)",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2083",
+          "b2084",
+          "b2085",
+          "b2086",
+          "b2087",
+          "b2088",
+          "b2089",
+          "b2090",
+          "b2091",
+          "b2092",
+          "b2093",
+          "b2094",
+          "b2095",
+          "b2096",
+          "b2097",
+          "b2098"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to discuss an experiment in your pairs. First, list each of the family members in your two families on a piece of paper. Write down the names and ages of all of your parents and siblings.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In this experiment, you will randomly select one person from among your two families to win a prize.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "You will choose a family member at random. Discuss and write down the probability of the following:"
+          },
+          {
+            "kind": "do",
+            "text": "Is it more likely that you will choose an adult or a child?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Is it more likely that you will chose a male or a female?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Is it more likely that you will choose someone over 40 years old or under 40 years old?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Is it more likely that you will choose a member of one pupil’s family than the other?",
+            "label": "d.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for pupils understanding and clear misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read each question out loud, and ask a pair of pupils to share their answer and reason. Example answers (answers change by pair and depend on the pupils’ families):",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "It is more likely to choose a child because there are more children than adults in our families.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "It is more likely that we will choose a female because there are more females than males in our families.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "It is more likely that we will choose someone under 40 years old because most members of our families are under 40.",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "It is more likely that we will choose someone from Bendu’s family, because Bendu’s family is bigger than Juliet’s family.",
+            "label": "d.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2099",
+          "b2100",
+          "b2101",
+          "b2102",
+          "b2103",
+          "b2104",
+          "b2105",
+          "b2106",
+          "b2107",
+          "b2108",
+          "b2109",
+          "b2110",
+          "b2111",
+          "b2112",
+          "b2113",
+          "b2114"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you to continue working in pairs. I want each pupil in the class to independently write 2 probability questions. You will answer the probability questions written by your partner.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: If I randomly choose ____ is it more likely that it will be ____ or _____?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want your questions to look like this. I will start with examples.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say or write examples so pupils understand:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If I randomly choose a pupil from the class, is it more likely that it will be a boy or a girl?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If I randomly choose a day of the week to clean my house, is it more likely that it will be during the week or weekend?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to write the 2 questions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check for understanding and make sure pupils are writing clear questions.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with their partners and answer the questions written by their partner. (Example answers to the questions in step 4: (a) It is more likely to be a girl because there are more girls in the class (it depends on your own class); (b) It is more likely to be during the week because there are more days during the week than weekend)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2115",
+          "b2116",
+          "b2117",
+          "b2118",
+          "b2119",
+          "b2120",
+          "b2121",
+          "b2122",
+          "b2123",
+          "b2124"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a few pairs to stand and give a question and answer that they wrote during the independent practice. Allow the class to discuss each of their answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We now understand probability very well and can discuss the chances of something happening. In the next class, we will use numbers to talk about probability.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2125",
+          "b2126",
+          "b2127"
+        ]
+      }
+    ]
+  }
+}

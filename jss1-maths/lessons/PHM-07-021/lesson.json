@@ -1,0 +1,773 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-021",
+  "code": "PHM-07-021",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 21,
+  "title": "Division of Fractions",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-021.png",
+    "alt": "Two whole bars, each cut into 4 quarters and numbered 1 to 8, showing that 2 divided by one quarter equals 8."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to divide two fractions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "How to divide fractions",
+        "source": [
+          "b817"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To divide two fractions, change the division sign to a multiplication sign."
+          },
+          {
+            "kind": "text",
+            "text": "The fraction after the division sign is changed to its reciprocal."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a reciprocal is",
+        "source": [
+          "b818"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To find the reciprocal of a fraction, interchange the position of the numerator and denominator."
+          },
+          {
+            "kind": "text",
+            "text": "The reciprocal of $\\frac{3}{5}$ is $\\frac{5}{3}$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "An example problem",
+        "source": [
+          "b819",
+          "b820"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, consider the problem $\\frac{2}{5}÷\\frac{3}{5}$. To divide, multiply $\\frac{2}{5}$ by the reciprocal of $\\frac{3}{5}$."
+          },
+          {
+            "kind": "text",
+            "text": "That is, multiply $\\frac{2}{5}×\\frac{5}{3}$. This problem is Solved Example 1."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember to simplify your answers if possible."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b822",
+          "b823",
+          "b824",
+          "b825"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $\\frac{2}{5}÷\\frac{3}{5}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Multiply the first fraction by the reciprocal of the second fraction.",
+            "lines": [
+              "$\\frac{2}{5}÷\\frac{3}{5}$ $=\\frac{2}{5}×\\frac{5}{3}$ (Change to multiplication)",
+              "$=\\frac{2}{1}×\\frac{1}{3}$ (Cancel 5)",
+              "$=\\frac{2×1}{1×3}$ (Multiply)",
+              "$=\\frac{2}{3}$"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that you may also solve the multiplication problem without canceling 5."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b826",
+          "b827",
+          "b828"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $\\frac{5}{8}÷\\frac{15}{16}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$\\frac{5}{8}÷\\frac{15}{16}$ $=\\frac{5}{8}×\\frac{16}{15}$ (Change to multiplication)",
+              "$=\\frac{1}{1}×\\frac{2}{3}$ (Cancel 5 and 8)",
+              "$=\\frac{2}{3}$ (Multiply)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b829",
+          "b830",
+          "b831"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Simplify: $1\\frac{3}{4}÷2\\frac{5}{8}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$1\\frac{3}{4}÷2\\frac{5}{8}$ $=\\frac{7}{4}÷\\frac{21}{8}$ (Change to improper fractions)",
+              "$=\\frac{7}{4}×\\frac{8}{21}$ (Change to multiplication)",
+              "$=\\frac{1}{1}×\\frac{2}{3}$ (Cancel 7 and 4)",
+              "$=\\frac{2}{3}$ (Multiply)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b832",
+          "b833",
+          "b834",
+          "b835"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide: $4÷\\frac{1}{2}$"
+          },
+          {
+            "kind": "tip",
+            "text": "Note that a whole number can be written as a fraction with denominator 1. For example: $4=\\frac{4}{1}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$4÷\\frac{1}{2}$ $=\\frac{4}{1}÷\\frac{1}{2}$ (Write 4 as a fraction)",
+              "$=\\frac{4}{1}×\\frac{2}{1}$ (Change to multiplication)",
+              "$=\\frac{4×2}{1×1}$ (Multiply)",
+              "$=\\frac{8}{1}$",
+              "$=8$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b837",
+          "b838"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide the fractions and simplify if possible:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Divide the fractions and simplify if possible: $\\frac{1}{4}÷\\frac{1}{12}$",
+            "mode": "choice",
+            "answerKey": "3",
+            "choices": [
+              {
+                "text": "3",
+                "correct": true,
+                "feedback": "Yes. Change to multiplication: $\\frac{1}{4}×\\frac{12}{1}$. Cancel 4 to get $\\frac{1}{1}×\\frac{3}{1}$, which is 3."
+              },
+              {
+                "text": "$\\frac{1}{48}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied without changing the second fraction to its reciprocal. Interchange the numerator and denominator of $\\frac{1}{12}$ first."
+              },
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": false,
+                "feedback": "Good try. Only the fraction after the division sign is changed to its reciprocal, not the first one."
+              }
+            ],
+            "hint": "Keep the first fraction. Change $÷$ to $×$ and turn the second fraction upside down. Then multiply the tops and multiply the bottoms, and simplify.",
+            "solution": [
+              "To divide by a fraction, change $÷$ to $×$ and turn the second fraction upside down (use its reciprocal).",
+              "The reciprocal of $\\frac{1}{12}$ is $\\frac{12}{1}$.",
+              "So $\\frac{1}{4}÷\\frac{1}{12}=\\frac{1}{4}×\\frac{12}{1}$.",
+              "Multiply the tops: $1×12=12$. Multiply the bottoms: $4×1=4$. This gives $\\frac{12}{4}$.",
+              "$\\frac{12}{4}$ means $12÷4=3$.",
+              "The answer is 3. ($\\frac{1}{48}$ comes from multiplying without turning the second fraction upside down.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b839"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Divide the fractions and simplify if possible: $\\frac{2}{3}÷\\frac{1}{6}$",
+            "mode": "choice",
+            "answerKey": "4",
+            "choices": [
+              {
+                "text": "4",
+                "correct": true,
+                "feedback": "Yes. Change to multiplication: $\\frac{2}{3}×\\frac{6}{1}$. Cancel 3 to get $\\frac{2}{1}×\\frac{2}{1}$, which is 4."
+              },
+              {
+                "text": "$\\frac{1}{9}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied without changing the second fraction to its reciprocal. Interchange the numerator and denominator of $\\frac{1}{6}$ first."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. Only the fraction after the division sign is changed to its reciprocal, not the first one."
+              }
+            ],
+            "hint": "Change $÷$ to $×$ and turn the second fraction upside down. Then multiply the tops, multiply the bottoms and simplify.",
+            "solution": [
+              "To divide by a fraction, change $÷$ to $×$ and turn the second fraction upside down (use its reciprocal).",
+              "The reciprocal of $\\frac{1}{6}$ is $\\frac{6}{1}$.",
+              "So $\\frac{2}{3}÷\\frac{1}{6}=\\frac{2}{3}×\\frac{6}{1}$.",
+              "Multiply the tops: $2×6=12$. Multiply the bottoms: $3×1=3$. This gives $\\frac{12}{3}$.",
+              "$\\frac{12}{3}$ means $12÷3=4$.",
+              "The answer is 4. ($\\frac{1}{9}$ comes from multiplying without using the reciprocal.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b840"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Divide the fractions and simplify if possible: $\\frac{1}{3}÷\\frac{6}{7}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{7}{18}$",
+            "choices": [
+              {
+                "text": "$\\frac{7}{18}$",
+                "correct": true,
+                "feedback": "Yes. Change to multiplication: $\\frac{1}{3}×\\frac{7}{6}=\\frac{1×7}{3×6}=\\frac{7}{18}$."
+              },
+              {
+                "text": "$\\frac{2}{7}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied without changing the second fraction to its reciprocal. Interchange the numerator and denominator of $\\frac{6}{7}$ first."
+              },
+              {
+                "text": "$\\frac{18}{7}$",
+                "correct": false,
+                "feedback": "Good try. Only the fraction after the division sign is changed to its reciprocal, not the first one."
+              }
+            ],
+            "hint": "Turn the second fraction upside down and multiply. Multiply the top numbers together and the bottom numbers together, then look for a number that divides both.",
+            "solution": [
+              "To divide by a fraction, change $÷$ to $×$ and turn the second fraction upside down (use its reciprocal).",
+              "The reciprocal of $\\frac{6}{7}$ is $\\frac{7}{6}$.",
+              "So $\\frac{1}{3}÷\\frac{6}{7}=\\frac{1}{3}×\\frac{7}{6}$.",
+              "Multiply the tops: $1×7=7$. Multiply the bottoms: $3×6=18$. This gives $\\frac{7}{18}$.",
+              "7 and 18 have no common factor except 1, so the fraction cannot be made simpler.",
+              "The answer is $\\frac{7}{18}$. ($\\frac{18}{7}$ comes from turning the first fraction upside down instead of the second.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b841"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Divide the fractions and simplify if possible: $3\\frac{1}{2}÷2\\frac{1}{4}$",
+            "mode": "choice",
+            "answerKey": "$1\\frac{5}{9}$",
+            "choices": [
+              {
+                "text": "$1\\frac{5}{9}$",
+                "correct": true,
+                "feedback": "Yes. Change to improper fractions: $\\frac{7}{2}÷\\frac{9}{4}$. Change to multiplication: $\\frac{7}{2}×\\frac{4}{9}$. Cancel 2 to get $\\frac{7}{1}×\\frac{2}{9}$, which gives $1\\frac{5}{9}$."
+              },
+              {
+                "text": "$\\frac{9}{14}$",
+                "correct": false,
+                "feedback": "Good try. Only the fraction after the division sign is changed to its reciprocal, not the first one."
+              },
+              {
+                "text": "$7\\frac{7}{8}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied without changing the second fraction to its reciprocal. Change $\\frac{9}{4}$ to $\\frac{4}{9}$ first."
+              }
+            ],
+            "hint": "First change each mixed number to an improper fraction: multiply the whole number by the bottom number and add the top number. Then divide as usual.",
+            "solution": [
+              "A mixed number has a whole number and a fraction. Change it to an improper fraction first.",
+              "$3\\frac{1}{2}$: $3×2=6$, and $6+1=7$, so $3\\frac{1}{2}=\\frac{7}{2}$.",
+              "$2\\frac{1}{4}$: $2×4=8$, and $8+1=9$, so $2\\frac{1}{4}=\\frac{9}{4}$.",
+              "Change $÷$ to $×$ and turn $\\frac{9}{4}$ upside down: $\\frac{7}{2}×\\frac{4}{9}$.",
+              "Multiply the tops: $7×4=28$. Multiply the bottoms: $2×9=18$. This gives $\\frac{28}{18}$.",
+              "Divide top and bottom by 2: $28÷2=14$ and $18÷2=9$, so $\\frac{28}{18}=\\frac{14}{9}$.",
+              "9 goes into 14 one time, because $9×1=9$, and $14-9=5$ is left over. So $\\frac{14}{9}=1\\frac{5}{9}$.",
+              "The answer is $1\\frac{5}{9}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b842"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Divide the fractions and simplify if possible: $8÷\\frac{1}{3}$",
+            "mode": "choice",
+            "answerKey": "$24$",
+            "choices": [
+              {
+                "text": "$24$",
+                "correct": true,
+                "feedback": "Yes. Write 8 as $\\frac{8}{1}$, then change to multiplication: $\\frac{8}{1}×\\frac{3}{1}=\\frac{8×3}{1×1}=24$."
+              },
+              {
+                "text": "$2\\frac{2}{3}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by $\\frac{1}{3}$. Change the fraction after the division sign to its reciprocal, $\\frac{3}{1}$, first."
+              },
+              {
+                "text": "$\\frac{1}{24}$",
+                "correct": false,
+                "feedback": "Good try. Only the fraction after the division sign is changed to its reciprocal. Keep 8 as $\\frac{8}{1}$."
+              }
+            ],
+            "hint": "Write the whole number as a fraction over 1. Then change $÷$ to $×$ and turn the second fraction upside down. A check: how many thirds are in one whole?",
+            "solution": [
+              "A whole number can be written as a fraction with 1 at the bottom: $8=\\frac{8}{1}$.",
+              "To divide by a fraction, change $÷$ to $×$ and turn the second fraction upside down (use its reciprocal).",
+              "The reciprocal of $\\frac{1}{3}$ is $\\frac{3}{1}$.",
+              "So $\\frac{8}{1}÷\\frac{1}{3}=\\frac{8}{1}×\\frac{3}{1}$.",
+              "Multiply the tops: $8×3=24$. Multiply the bottoms: $1×1=1$. This gives $\\frac{24}{1}$, which is 24.",
+              "The answer is $24$. Dividing by a fraction smaller than 1 makes the answer bigger, so $\\frac{1}{24}$ cannot be right."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b843"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Divide the fractions and simplify if possible: $3\\frac{2}{3} ÷4$",
+            "mode": "choice",
+            "answerKey": "$\\frac{11}{12}$",
+            "choices": [
+              {
+                "text": "$\\frac{11}{12}$",
+                "correct": true,
+                "feedback": "Yes. Change to an improper fraction: $\\frac{11}{3}$. Write 4 as $\\frac{4}{1}$ and change to multiplication: $\\frac{11}{3}×\\frac{1}{4}=\\frac{11}{12}$."
+              },
+              {
+                "text": "$14\\frac{2}{3}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 4. Change 4 to its reciprocal, $\\frac{1}{4}$, then multiply."
+              },
+              {
+                "text": "$\\frac{12}{11}$",
+                "correct": false,
+                "feedback": "Good try. Only the number after the division sign is changed to its reciprocal, not the first one."
+              }
+            ],
+            "hint": "Change the mixed number to an improper fraction, and write the whole number over 1. Then turn the second fraction upside down and multiply.",
+            "solution": [
+              "Change $3\\frac{2}{3}$ to an improper fraction: $3×3=9$, and $9+2=11$, so $3\\frac{2}{3}=\\frac{11}{3}$.",
+              "Write the whole number over 1: $4=\\frac{4}{1}$.",
+              "Change $÷$ to $×$ and turn $\\frac{4}{1}$ upside down: $\\frac{11}{3}×\\frac{1}{4}$.",
+              "Multiply the tops: $11×1=11$. Multiply the bottoms: $3×4=12$. This gives $\\frac{11}{12}$.",
+              "11 and 12 have no common factor except 1, so it cannot be made simpler.",
+              "The answer is $\\frac{11}{12}$. ($14\\frac{2}{3}$ comes from multiplying by 4 instead of dividing.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b844"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Divide the fractions and simplify if possible: $\\frac{5}{6} ÷2\\frac{1}{12}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{2}{5}$",
+            "choices": [
+              {
+                "text": "$\\frac{2}{5}$",
+                "correct": true,
+                "feedback": "Yes. Change $2\\frac{1}{12}$ to an improper fraction, then multiply $\\frac{5}{6}$ by its reciprocal. Cancel 5 and 6 to get $\\frac{2}{5}$."
+              },
+              {
+                "text": "$\\frac{5}{2}$",
+                "correct": false,
+                "feedback": "Good try. Only the fraction after the division sign is changed to its reciprocal, not the first one."
+              },
+              {
+                "text": "10",
+                "correct": false,
+                "feedback": "Good try. Do not leave out the whole number 2. Change $2\\frac{1}{12}$ to an improper fraction first."
+              }
+            ],
+            "hint": "Change the mixed number to an improper fraction first. After you turn it upside down and multiply, look for numbers you can cancel before you multiply.",
+            "solution": [
+              "Change $2\\frac{1}{12}$ to an improper fraction: $2×12=24$, and $24+1=25$, so $2\\frac{1}{12}=\\frac{25}{12}$.",
+              "Change $÷$ to $×$ and turn $\\frac{25}{12}$ upside down: $\\frac{5}{6}×\\frac{12}{25}$.",
+              "Multiply the tops: $5×12=60$. Multiply the bottoms: $6×25=150$. This gives $\\frac{60}{150}$.",
+              "Divide top and bottom by 30: $60÷30=2$ and $150÷30=5$, so $\\frac{60}{150}=\\frac{2}{5}$.",
+              "The answer is $\\frac{2}{5}$. ($\\frac{5}{2}$ is the answer turned upside down.)"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-021",
+    "title": "Division of Fractions",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to divide two fractions."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a fraction multiplication problem on the board. (Example: $\\frac{2}{3}$ x $\\frac{1}{5}$)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to go to the board and solve the problem. (Answer: $\\frac{2}{3}$ x $\\frac{1}{5}$ = $\\frac{2}{15}$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to divide fractions.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b969",
+          "b970",
+          "b971",
+          "b972"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $\\frac{2}{5}÷\\frac{3}{5}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the reciprocal of $\\frac{3}{5}$?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their ideas about ‘reciprocal’ with the class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A reciprocal of a fraction is to interchange the position of the numerator and denominator. The reciprocal of $\\frac{3}{5}$ is $\\frac{5}{3}$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will tell you the process for dividing two fractions. When we divide two fractions, we change division sign to a multiplication sign. The fraction after the division sign is changed to its reciprocal.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Rewrite the problem on the board: $\\frac{2}{5}÷\\frac{3}{5}=\\frac{2}{5}×\\frac{5}{3}$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do you think is the next step that we will take? (Answer: we will simply multiply the two fractions.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to go to the board and solve this multiplication problem: $\\frac{2}{5}×\\frac{5}{3}=\\frac{2×5}{5×3}=\\frac{10}{15}$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to go to the board and simplify the answer: $\\frac{10}{15}=\\frac{2}{3}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make sure the full solution is written clearly on the board and that pupils understand. (Answer: $\\frac{2}{5}÷\\frac{3}{5}=\\frac{2}{5}×\\frac{5}{3}=\\frac{2×5}{5×3}=\\frac{10}{15}=\\frac{2}{3}$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $\\frac{1}{4}$ $÷$ $\\frac{3}{5}$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to rewrite this as a multiplication problem: $\\frac{1}{4}×\\frac{5}{3}$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to solve this multiplication problem: $\\frac{1}{4}×\\frac{5}{3}=\\frac{1×5}{4×3}=\\frac{5}{12}$",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b973",
+          "b974",
+          "b975",
+          "b976",
+          "b977",
+          "b978",
+          "b979",
+          "b980",
+          "b981",
+          "b982",
+          "b983",
+          "b984",
+          "b985",
+          "b986"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs or with seatmates.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board: a.  $\\frac{3}{7}÷\\frac{4}{7}$        b.    $\\frac{4}{9}÷\\frac{2}{5}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions. For example, make sure pupils recall how to change an improper fraction to a mixed fraction.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from the middle of the class to go to the board and write the first answer. (Answer: $\\frac{3}{7}÷\\frac{4}{7}=\\frac{3}{7}×\\frac{7}{4}=\\frac{3×7}{7×4}=\\frac{21}{28}=\\frac{3}{4}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil from the front of the class to give the second answer. (Answer: $\\frac{4}{9}÷\\frac{2}{5}= \\frac{4}{9}×\\frac{5}{2}=\\frac{20}{18}=\\frac{10}{9}=1\\frac{1}{9}$)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b987",
+          "b988",
+          "b989",
+          "b990",
+          "b991",
+          "b992",
+          "b993"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work individually.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board:  a.  $\\frac{1}{2}÷\\frac{2}{3}$         b.  $\\frac{6}{7}÷\\frac{5}{6}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work the problems in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two pupils, one from the front and the other from the back to go to the board one at a time to give the answers. (Answers: a. $\\frac{1}{2}÷\\frac{2}{3}=\\frac{1}{2}×\\frac{3}{2}=\\frac{3}{4}$ and b. $\\frac{6}{7}÷\\frac{5}{6}=\\frac{6}{7}×\\frac{6}{5}=\\frac{36}{35}=1\\frac{1}{35}$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b994",
+          "b995",
+          "b996",
+          "b997",
+          "b998",
+          "b999"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils an exit ticket (a problem to complete before leaving class).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write one question on the board: $\\frac{2}{3}÷\\frac{1}{3}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to show you their answers in their exercise books before you leave class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils’ answers to make sure they understood today’s topic. (Answer: $\\frac{2}{3}÷\\frac{1}{3}=\\frac{2}{3}×\\frac{3}{1}=\\frac{6}{3}=2$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The next lesson will be on fraction story problems.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1000",
+          "b1001",
+          "b1002",
+          "b1003",
+          "b1004",
+          "b1005"
+        ]
+      }
+    ]
+  }
+}

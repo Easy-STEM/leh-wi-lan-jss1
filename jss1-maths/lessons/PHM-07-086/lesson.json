@@ -1,0 +1,1071 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-086",
+  "code": "PHM-07-086",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 86,
+  "title": "Volume of Solids",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-086.png",
+    "alt": "A box whose top face is shaded gold as the cross-section A, with its height h marked, and the rule V = A × h."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify the general formula for volume of prisms and cylinders as cross-section multiplied by height.",
+      "2. Identify and interpret measurements for volume (units cubed)."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What volume is",
+        "source": [
+          "b1759"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This is the first lesson on calculating the volume of a 3-dimensional shape. These are often called solids."
+          },
+          {
+            "kind": "tip",
+            "text": "Volume is the measurement of space taken up by a 3-dimensional solid."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Everything takes up space",
+        "source": [
+          "b1760"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Let us consider a box of chalk, a balloon and a tin of milk. In the tin of milk, the milk inside is taking up space. In a balloon, air or gas is taking up space. In the chalk box, the chalks are taking up space."
+          },
+          {
+            "kind": "text",
+            "text": "This shows that solids, liquids and gases all take up space. This space is called volume."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Rectangular prisms",
+        "source": [
+          "b1761",
+          "b1760"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Rectangular prisms are solids with 6 rectangular faces. They are also called cuboids. Boxes are rectangular prisms."
+          },
+          {
+            "kind": "text",
+            "text": "A rectangular prism is shown on the right. It has a length, width and height."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image106.png",
+            "alt": "A rectangular prism with its length l, width w and height h labelled"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The cross-section",
+        "source": [
+          "b1762",
+          "b1763"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Recall that a rectangle has a length and width. We found the area of rectangles with the formula $A=l×w$."
+          },
+          {
+            "kind": "text",
+            "text": "To find the volume of the rectangular prism, we use the area of one of its faces. This is called the cross-section."
+          },
+          {
+            "kind": "text",
+            "text": "The cross-section of the rectangular prism shown is $A=l×w$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The volume formula",
+        "source": [
+          "b1764",
+          "b1765"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To calculate the volume of the rectangular solid, multiply the cross-section by its height:"
+          },
+          {
+            "kind": "tip",
+            "text": "$Volume =length ×width ×height$"
+          },
+          {
+            "kind": "tip",
+            "text": "$V = l×w×h$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Units cubed",
+        "source": [
+          "b1766",
+          "b1767"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Since we multiply 3 lengths together, the units for volume are cubed. We use a power of 3 to show cubic. This is the same as the cubed we use for indices."
+          },
+          {
+            "kind": "text",
+            "text": "For example, if the size of a rectangular prism is measured in centimetres, its volume is given in cm3. This is read as “cubic centimetres” or “centimetres cubed”."
+          },
+          {
+            "kind": "tip",
+            "text": "To find volume, it is important that the measurements of the solid are all given in the same units."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1769",
+          "b1770",
+          "b1771",
+          "b1772",
+          "b1773",
+          "b1774"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sketch a rectangular prism with height 7 cm, length 4 cm and width 3 cm. Your measurements do not need to be precise."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "This problem asks you to “sketch” and states that the measurements do not need to be precise. You do not need to use a ruler to draw exactly 7 cm, 4 cm and 3 cm.",
+              "It is important that sides with longer measures are drawn longer.",
+              "It is also important that the shape is labelled correctly, so that the height is labelled as 7 cm, and so on.",
+              "Sketch:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image107.png",
+            "alt": "A sketch of a rectangular prism labelled height 7 cm, length 4 cm and width 3 cm"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1775",
+          "b1776",
+          "b1777"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A water tank is in the shape of a rectangular prism. It is 2 metres tall, 3 metres long, and 1.5 metres wide. Sketch the water tank."
+          },
+          {
+            "kind": "text",
+            "text": "Solution"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image108.png",
+            "alt": "A sketch of a rectangular prism labelled 2 m tall, 3 m long and 1.5 m wide"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1778",
+          "b1779",
+          "b1780",
+          "b1781",
+          "b1782",
+          "b1783",
+          "b1784",
+          "b1785",
+          "b1786",
+          "b1787",
+          "b1788"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following statements describe rectangular prisms. Write down what units the volume will be measured in."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. A box of chalk is 10 cm tall, 8 cm long and 2 cm wide.",
+              "b. A shipping container is 3 metres tall, 6 metres long and 2 metres wide.",
+              "c. A box of biscuits is 30 cm tall, 10 cm long and 5 cm wide.",
+              "d. A water tank is 6 feet tall, 5 feet long and 3 feet wide."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Give each answer in units cubed.",
+            "lines": [
+              "a. cm3",
+              "b. m3",
+              "c. cm3",
+              "d. ft3"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1790"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Write down the formula for volume of a rectangular prism.",
+            "mode": "choice",
+            "answerKey": "$V = l×w×h$ or $V= A×h$",
+            "choices": [
+              {
+                "text": "$V = l×w×h$",
+                "correct": true,
+                "feedback": "Yes. Multiply the cross-section ($l×w$) by the height. This can also be written as $V= A×h$."
+              },
+              {
+                "text": "$V = l×w$",
+                "correct": false,
+                "feedback": "Good try. $l×w$ is the area of the cross-section. Multiply it by the height to get the volume."
+              },
+              {
+                "text": "$V = l+w+h$",
+                "correct": false,
+                "feedback": "Good try. For volume, we multiply the 3 lengths together, which is why the units are cubed."
+              }
+            ],
+            "hint": "Volume tells how much space is inside a solid. Think of a layer the size of the base ($l×w$), then stack layers up to the height.",
+            "solution": [
+              "A rectangular prism is a box shape. Its volume is the space inside it.",
+              "The base is a rectangle. Its area is length × width: $A=l×w$.",
+              "Volume is the area of the base times the height. So $V=A×h$.",
+              "Put $A=l×w$ into this: $V=l×w×h$.",
+              "The formula is $V = l×w×h$ or $V= A×h$. Adding the lengths ($l+w+h$) is wrong, because volume multiplies them."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1791"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sketch in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Sketch a rectangular prism with a height of 5 cm, length of 7 cm, and width of 3 cm.",
+            "mode": "self-check",
+            "answerKey": "Rectangular solid:",
+            "answerPictures": [
+              "answers-t2/image14.png"
+            ],
+            "hint": "Draw a rectangle for the front, then the same rectangle a little up and to the right for the back. Join the matching corners. Then write each measurement on the right edge.",
+            "solution": [
+              "A rectangular prism is a box shape. All its faces are rectangles.",
+              "Draw a rectangle for the front face. Make it wide for the length and tall for the height.",
+              "Draw a second rectangle of the same size a little up and to the right. This is the back face.",
+              "Join each corner of the front rectangle to the matching corner of the back one with a straight line. Use dashed lines for edges you cannot see.",
+              "Label the edges: length 7 cm along the bottom, height 5 cm up the side, and width 3 cm along the slanting edge.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1792"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sketch in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "A dictionary is lying on a table. It has height of 5 cm, length of 20 cm, and width of 15 cm. Sketch the dictionary.",
+            "mode": "self-check",
+            "answerKey": "Dictionary:",
+            "answerPictures": [
+              "answers-t2/image15.png"
+            ],
+            "hint": "A dictionary lying flat is long and wide but not tall. Draw a rectangle for the front, then the same rectangle a little up and to the right for the back. Join the matching corners. Then write each measurement on the right edge.",
+            "solution": [
+              "A rectangular prism is a box shape. All its faces are rectangles.",
+              "Draw a rectangle for the front face. Make it wide for the length and tall for the height.",
+              "Draw a second rectangle of the same size a little up and to the right. This is the back face.",
+              "Join each corner of the front rectangle to the matching corner of the back one with a straight line. Use dashed lines for edges you cannot see.",
+              "Label the edges: length 20 cm along the bottom, width 15 cm along the slanting edge, and height 5 cm up the side. The height is the smallest, so the box should look flat.",
+              "Compare your drawing with the answer picture."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1793",
+          "b1794",
+          "b1795"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A building is in the shape of rectangular prism. It has height of 2 metres, length of 10 metres, and width of 5 metres."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "Sketch the building.",
+            "mode": "self-check",
+            "answerKey": "[img:answers-t2/image16.png]",
+            "answerPictures": [
+              "answers-t2/image16.png"
+            ],
+            "hint": "The building is 10 m long, 5 m wide and 2 m high, so it is long and low. Draw a rectangle for the front, then the same rectangle a little up and to the right for the back. Join the matching corners. Then write each measurement on the right edge.",
+            "solution": [
+              "A rectangular prism is a box shape. All its faces are rectangles.",
+              "Draw a rectangle for the front face. Make it wide for the length and tall for the height.",
+              "Draw a second rectangle of the same size a little up and to the right. This is the back face.",
+              "Join each corner of the front rectangle to the matching corner of the back one with a straight line. Use dashed lines for edges you cannot see.",
+              "Label the edges: length 10 m along the bottom, width 5 m along the slanting edge, and height 2 m up the side. The height is the smallest, so the building should look long and low.",
+              "Compare your drawing with the answer picture."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "In what units would you measure the building’s volume?",
+            "mode": "choice",
+            "answerKey": "m3",
+            "choices": [
+              {
+                "text": "m3",
+                "correct": true,
+                "feedback": "Yes. The building is measured in metres, and volume is given in units cubed."
+              },
+              {
+                "text": "m2",
+                "correct": false,
+                "feedback": "Good try. Units squared are for area. Volume is given in units cubed."
+              },
+              {
+                "text": "cm3",
+                "correct": false,
+                "feedback": "Good try. The building is measured in metres, not centimetres."
+              }
+            ],
+            "hint": "Check what unit the building's measurements are in. Volume multiplies 3 lengths together, so think about what power the unit gets.",
+            "solution": [
+              "Volume is the amount of space inside a solid. It is measured in units cubed, such as $cm^{3}$ or $m^{3}$.",
+              "Look at the measurements of the building. They are all given in metres (m).",
+              "When we find volume, we multiply 3 lengths: length × width × height. So the unit is multiplied 3 times: m × m × m.",
+              "That gives m cubed, written m3. Units squared (m2) would be for area, not volume.",
+              "The answer is m3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1796",
+          "b1797",
+          "b1798",
+          "b1799",
+          "b1800"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following statements describe rectangular prisms. Write down what units the volume will be measured in."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5a",
+            "prompt": "A box of juice is 25 cm tall, 10 cm long and 6 cm wide. What units will the volume be measured in?",
+            "mode": "choice",
+            "answerKey": "cm3",
+            "choices": [
+              {
+                "text": "cm3",
+                "correct": true,
+                "feedback": "Yes. The box is measured in cm, and volume is given in units cubed."
+              },
+              {
+                "text": "cm2",
+                "correct": false,
+                "feedback": "Good try. Units squared are for area. Volume is given in units cubed."
+              },
+              {
+                "text": "m3",
+                "correct": false,
+                "feedback": "Good try. Look at the units of the measurements: they are in cm."
+              }
+            ],
+            "hint": "Look at the unit used for the length, width and height. Volume multiplies 3 lengths together, so think about what power the unit gets.",
+            "solution": [
+              "Volume is the amount of space inside a solid. It is measured in units cubed, such as $cm^{3}$ or $m^{3}$.",
+              "Look at the measurements of the box of juice. They are all given in centimetres (cm).",
+              "When we find volume, we multiply 3 lengths: length × width × height. So the unit is multiplied 3 times: cm × cm × cm.",
+              "That gives cm cubed, written cm3. Units squared (cm2) would be for area, not volume.",
+              "The answer is cm3."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5b",
+            "prompt": "A water tank is 4 metres tall, 3 metres long and 1.75 metres wide. What units will the volume be measured in?",
+            "mode": "choice",
+            "answerKey": "m3",
+            "choices": [
+              {
+                "text": "m3",
+                "correct": true,
+                "feedback": "Yes. The tank is measured in metres, and volume is given in units cubed."
+              },
+              {
+                "text": "m2",
+                "correct": false,
+                "feedback": "Good try. Units squared are for area. Volume is given in units cubed."
+              },
+              {
+                "text": "cm3",
+                "correct": false,
+                "feedback": "Good try. Look at the units of the measurements: they are in metres."
+              }
+            ],
+            "hint": "Look at the unit used for the length, width and height. Volume multiplies 3 lengths together, so think about what power the unit gets.",
+            "solution": [
+              "Volume is the amount of space inside a solid. It is measured in units cubed, such as $cm^{3}$ or $m^{3}$.",
+              "Look at the measurements of the water tank. They are all given in metres (m).",
+              "When we find volume, we multiply 3 lengths: length × width × height. So the unit is multiplied 3 times: m × m × m.",
+              "That gives m cubed, written m3. Units squared (m2) would be for area, not volume.",
+              "The answer is m3."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5c",
+            "prompt": "A container of petrol is 60 cm tall, 40 cm long and 35 cm wide. What units will the volume be measured in?",
+            "mode": "choice",
+            "answerKey": "cm3",
+            "choices": [
+              {
+                "text": "cm3",
+                "correct": true,
+                "feedback": "Yes. The container is measured in cm, and volume is given in units cubed."
+              },
+              {
+                "text": "cm2",
+                "correct": false,
+                "feedback": "Good try. Units squared are for area. Volume is given in units cubed."
+              },
+              {
+                "text": "m3",
+                "correct": false,
+                "feedback": "Good try. Look at the units of the measurements: they are in cm."
+              }
+            ],
+            "hint": "Look at the unit used for the length, width and height. Volume multiplies 3 lengths together, so think about what power the unit gets.",
+            "solution": [
+              "Volume is the amount of space inside a solid. It is measured in units cubed, such as $cm^{3}$ or $m^{3}$.",
+              "Look at the measurements of the container of petrol. They are all given in centimetres (cm).",
+              "When we find volume, we multiply 3 lengths: length × width × height. So the unit is multiplied 3 times: cm × cm × cm.",
+              "That gives cm cubed, written cm3. Units squared (cm2) would be for area, not volume.",
+              "The answer is cm3."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5d",
+            "prompt": "A building is 14 feet tall, 25 feet long and 10 feet wide. What units will the volume be measured in?",
+            "mode": "choice",
+            "answerKey": "ft3",
+            "choices": [
+              {
+                "text": "ft3",
+                "correct": true,
+                "feedback": "Yes. The building is measured in feet, and volume is given in units cubed."
+              },
+              {
+                "text": "ft2",
+                "correct": false,
+                "feedback": "Good try. Units squared are for area. Volume is given in units cubed."
+              },
+              {
+                "text": "m3",
+                "correct": false,
+                "feedback": "Good try. Look at the units of the measurements: they are in feet."
+              }
+            ],
+            "hint": "Look at the unit used for the length, width and height. Volume multiplies 3 lengths together, so think about what power the unit gets.",
+            "solution": [
+              "Volume is the amount of space inside a solid. It is measured in units cubed, such as $cm^{3}$ or $m^{3}$.",
+              "Look at the measurements of the building. They are all given in feet (ft).",
+              "When we find volume, we multiply 3 lengths: length × width × height. So the unit is multiplied 3 times: ft × ft × ft.",
+              "That gives ft cubed, written ft3. Units squared (ft2) would be for area, not volume.",
+              "The answer is ft3."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1801",
+          "b1802",
+          "b1803",
+          "b1804",
+          "b1805",
+          "b1806"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each of the following is a measurement of area or volume:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6a",
+            "prompt": "Is cm2 a measurement of area or volume?",
+            "mode": "choice",
+            "answerKey": "area",
+            "choices": [
+              {
+                "text": "area",
+                "correct": true,
+                "feedback": "Yes. Units squared (power of 2) are for area."
+              },
+              {
+                "text": "volume",
+                "correct": false,
+                "feedback": "Good try. Volume uses units cubed (power of 3). This unit is squared."
+              }
+            ],
+            "hint": "Look at the small number after the unit. A 2 means the unit is squared, for a flat surface. A 3 means it is cubed, for the space inside a solid.",
+            "solution": [
+              "Area is the amount of flat surface. It is found by multiplying 2 lengths, so its units are squared (power of 2).",
+              "Volume is the space inside a solid. It is found by multiplying 3 lengths, so its units are cubed (power of 3).",
+              "Look at cm2. The small number after cm is 2, so it means cm × cm: the unit is squared.",
+              "A squared unit measures area. The answer is area."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6b",
+            "prompt": "Is m3 a measurement of area or volume?",
+            "mode": "choice",
+            "answerKey": "volume",
+            "choices": [
+              {
+                "text": "area",
+                "correct": false,
+                "feedback": "Good try. Area uses units squared (power of 2). This unit is cubed."
+              },
+              {
+                "text": "volume",
+                "correct": true,
+                "feedback": "Yes. Units cubed (power of 3) are for volume."
+              }
+            ],
+            "hint": "Look at the small number after the unit. A 2 means the unit is squared, for a flat surface. A 3 means it is cubed, for the space inside a solid.",
+            "solution": [
+              "Area is the amount of flat surface. It is found by multiplying 2 lengths, so its units are squared (power of 2).",
+              "Volume is the space inside a solid. It is found by multiplying 3 lengths, so its units are cubed (power of 3).",
+              "Look at m3. The small number after m is 3, so it means m × m × m: the unit is cubed.",
+              "A cubed unit measures volume. The answer is volume."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6c",
+            "prompt": "Is ft3 a measurement of area or volume?",
+            "mode": "choice",
+            "answerKey": "volume",
+            "choices": [
+              {
+                "text": "area",
+                "correct": false,
+                "feedback": "Good try. Area uses units squared (power of 2). This unit is cubed."
+              },
+              {
+                "text": "volume",
+                "correct": true,
+                "feedback": "Yes. Units cubed (power of 3) are for volume."
+              }
+            ],
+            "hint": "Look at the small number after the unit. A 2 means the unit is squared, for a flat surface. A 3 means it is cubed, for the space inside a solid.",
+            "solution": [
+              "Area is the amount of flat surface. It is found by multiplying 2 lengths, so its units are squared (power of 2).",
+              "Volume is the space inside a solid. It is found by multiplying 3 lengths, so its units are cubed (power of 3).",
+              "Look at ft3. The small number after ft is 3, so it means ft × ft × ft: the unit is cubed.",
+              "A cubed unit measures volume. The answer is volume."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6d",
+            "prompt": "Is km2 a measurement of area or volume?",
+            "mode": "choice",
+            "answerKey": "area",
+            "choices": [
+              {
+                "text": "area",
+                "correct": true,
+                "feedback": "Yes. Units squared (power of 2) are for area."
+              },
+              {
+                "text": "volume",
+                "correct": false,
+                "feedback": "Good try. Volume uses units cubed (power of 3). This unit is squared."
+              }
+            ],
+            "hint": "Look at the small number after the unit. A 2 means the unit is squared, for a flat surface. A 3 means it is cubed, for the space inside a solid.",
+            "solution": [
+              "Area is the amount of flat surface. It is found by multiplying 2 lengths, so its units are squared (power of 2).",
+              "Volume is the space inside a solid. It is found by multiplying 3 lengths, so its units are cubed (power of 3).",
+              "Look at km2. The small number after km is 2, so it means km × km: the unit is squared.",
+              "A squared unit measures area. The answer is area."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 6e",
+            "prompt": "Is m2 a measurement of area or volume?",
+            "mode": "choice",
+            "answerKey": "area",
+            "choices": [
+              {
+                "text": "area",
+                "correct": true,
+                "feedback": "Yes. Units squared (power of 2) are for area."
+              },
+              {
+                "text": "volume",
+                "correct": false,
+                "feedback": "Good try. Volume uses units cubed (power of 3). This unit is squared."
+              }
+            ],
+            "hint": "Look at the small number after the unit. A 2 means the unit is squared, for a flat surface. A 3 means it is cubed, for the space inside a solid.",
+            "solution": [
+              "Area is the amount of flat surface. It is found by multiplying 2 lengths, so its units are squared (power of 2).",
+              "Volume is the space inside a solid. It is found by multiplying 3 lengths, so its units are cubed (power of 3).",
+              "Look at m2. The small number after m is 2, so it means m × m: the unit is squared.",
+              "A squared unit measures area. The answer is area."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-086 step 5: the source joins two formulae into one maths string ($Volume =length ×width ×heightV = l×w×h$). It is shown as two lines, $Volume =length ×width ×height$ and $V = l×w×h$; nothing else changed.",
+      "PHM-07-086 Practice 2, 3 and 4a: the answer key gives sketches as pictures (answers-t2/image14.png, image15.png, image16.png). The question block shows only the text (\"Rectangular solid:\", \"Dictionary:\", \"see below\"), so these sketches should be added to the answer view.",
+      "PHM-07-086 Overview: the handbook says \"In a balloon, air or gas is taken up space\"; it should be \"is taking up space\". Corrected in the interactive lesson.",
+      "PHM-07-086 Practice 3: the handbook says \"A dictionary is laying on a table\"; it should be \"lying\". Corrected in the interactive lesson.",
+      "PHM-07-086 Practice 4a: the answer key says \"see below\", which is wrong for the app (it points to the printed page layout). The answer is shown as the key's picture [img:answers-t2/image16.png] instead."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-086",
+    "title": "Volume of Solids",
+    "theme": "Measurement and Estimation",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify the general formula for volume of prisms as cross-section multiplied by height.",
+      "2. Identify and interpret measurements for volume (units cubed)."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these two questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the area of a rectangle with length 7 cm and width 5 cm",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What does a square unit measure?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answers verbally. (Answers: a. $Area=l×w=7 cm×5 cm=35 cm^{2}$ b. A square unit measures area.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will identify the general formula for volume of prism and how to interpret measurements for volume.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2133",
+          "b2134",
+          "b2135",
+          "b2136",
+          "b2137",
+          "b2138",
+          "b2139"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let us consider a box of chalk, a balloon and a tin of milk. In the tin of milk, the milk inside is taking up space. In a balloon, air or gas is taken up space. In the chalk box, the chalks are taking up space.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This shows that solids, liquids and gases all take up space. This space is called volume.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Volume is the measurement of space taken up by a 3-dimensional solid.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Review the formula for area of a rectangle. Draw a rectangle on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the area of the rectangle. ($A=l cm ×w cm=lw cm^{2}$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image27.png][img:plan-t2/image29.png]Draw a rectangular prism on the board. Label the height, length, and width.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This solid is occupying certain amount of space, which is called the volume (V).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find the volume of a rectangular solid, we multiply the area of one side (a cross-section, $A=l×w$) by the height ($h$).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$V = A × h$"
+          },
+          {
+            "kind": "do",
+            "text": "$V = l×w×h$"
+          },
+          {
+            "kind": "do",
+            "text": "$V = lwh$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Since we multiply 3 lengths with the unit cm together, the unit for this volume will be cubic centimetres. We use a power of 3 to show ‘cubic.’ This is the same as the ‘cubed’ we use for indices.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: cm3",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can we write cubic millimetres, meters, kilometres, or feet? (Answers: cubic millimetres: mm3, cubic meters: m3, cubic kilometres: km3, cubic feet: ft3)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find volume, it is important that the sides of a solid are all given in the same units.",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2140",
+          "b2141",
+          "b2142",
+          "b2143",
+          "b2144",
+          "b2145",
+          "b2146",
+          "b2147",
+          "b2148",
+          "b2149",
+          "b2150",
+          "b2151",
+          "b2152",
+          "b2153",
+          "b2154",
+          "b2155",
+          "b2156"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a rectangular prism with height 5m length 3m and width 2m",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What units will the volume be in?",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their answers on the exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go around the room and check pupils while they do the work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to draw the rectangular prism on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "do",
+            "text": "(a)  (b)  m3"
+          }
+        ],
+        "source": [
+          "b2157",
+          "b2158",
+          "b2159",
+          "b2160",
+          "b2161",
+          "b2162",
+          "b2163",
+          "b2164",
+          "b2165",
+          "b2166"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write three questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a rectangular prism with height 10 cm length 5 cm and width 4 cm",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What units will volume be in? (Answer: cm3 )",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What does a cubic unit measure? (Answer: volume)",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their answers on the exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check their answers and clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to draw the rectangular prism on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2167",
+          "b2168",
+          "b2169",
+          "b2170",
+          "b2171",
+          "b2172",
+          "b2173",
+          "b2174",
+          "b2175"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask an open-ended question: How can we find the area of the rectangular prism on the board?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Refer pupils to the rectangular prism from independent practice.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to describe how to find the volume in their own words. (Example answers: multiply the length, width, and height; multiply the area of one side by the length of the other side)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss. Clear any misconceptions.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2176",
+          "b2177",
+          "b2178",
+          "b2179",
+          "b2180"
+        ]
+      }
+    ]
+  }
+}

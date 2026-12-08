@@ -1,0 +1,810 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-037",
+  "code": "PHL-07-037",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 37,
+  "title": "Punctuation Marks (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-037.png",
+    "alt": "Two examples of the apostrophe: \"she is\" becomes \"she's\", and \"the girl's ball\" shows possession, with each apostrophe in red."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Tell what apostrophe, inverted commas and exclamation marks are.",
+      "2. Punctuate a passage using these marks."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Why we use punctuation",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Punctuation marks** are symbols that are used in writing to help make writing clear and easy to understand."
+          },
+          {
+            "kind": "text",
+            "text": "Without punctuation marks it would be difficult to understand written English."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Apostrophes show possession",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An **apostrophe** (’) can show possession."
+          },
+          {
+            "kind": "text",
+            "text": "For example, ‘The girl’s football was flat.’ The football belongs to the girl. So an apostrophe goes after ‘girl’ to show the possession."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Apostrophes with plural nouns",
+        "source": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the noun is plural and ends with an ‘s’, we use the apostrophe after the ‘s’. For example, ‘The girls’ football was flat.’"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "singular nouns use ‘s (the girl’s football = one girl)",
+              "plural nouns use s’ (the girls’ football = more than one girl)"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Apostrophes in contractions",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An apostrophe can also be used to put two words together. We call these new words contractions."
+          },
+          {
+            "kind": "text",
+            "text": "The apostrophe replaces the vowel ‘i’ in ‘is’. For example, ‘She is’ can become ‘She’s’."
+          },
+          {
+            "kind": "text",
+            "text": "This is common when we use verbs like am, is, do, have, can, will. For example:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "he is = he’s",
+              "they are = they’re",
+              "have not = haven’t",
+              "do not = don’t",
+              "will not = won’t"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Inverted commas",
+        "source": [
+          "b14",
+          "b15",
+          "b16"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Inverted commas** (‘ and “) are used to show that someone is speaking. They go around the words that someone says. We also call these quotation marks."
+          },
+          {
+            "kind": "text",
+            "text": "Single quotation marks (‘) are used for direct speech, and double quotation marks (“) are used to enclose quoted material within."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "He said, ‘I will help you clean tonight.’",
+              "Aminata said, ‘The teacher told me “tomorrow is fine” when I asked when I could turn in my homework.’"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Exclamation marks",
+        "source": [
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An **exclamation mark** (!) goes at the end of the sentence. It shows strong emotion, like excitement or surprise."
+          },
+          {
+            "kind": "text",
+            "text": "We also use them if someone is shouting."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Wow! I cannot believe she went all alone!"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the following punctuation marks. Explain their function in a sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the following punctuation marks. Explain their function in a sentence: ‘ and “",
+            "mode": "choice",
+            "answerKey": "Inverted commas or quotation marks: These are used to show someone is speaking.",
+            "choices": [
+              {
+                "text": "Inverted commas or quotation marks: These are used to show someone is speaking.",
+                "correct": true,
+                "feedback": "Yes. Inverted commas (quotation marks) go around the words someone says."
+              },
+              {
+                "text": "Apostrophe: This is used to show possession or to put two words together.",
+                "correct": false,
+                "feedback": "Good try. An apostrophe is one mark inside a word, like ‘girl’s’. Here there are two marks, single and double, that go around spoken words."
+              },
+              {
+                "text": "Exclamation mark: This is used to show strong emotion.",
+                "correct": false,
+                "feedback": "Good try. An exclamation mark looks like (!). These marks go around the words someone says."
+              }
+            ],
+            "hint": "Think of the example: He said, ‘I will help you clean tonight.’ These marks go around something. What do they go around?",
+            "solution": [
+              "Look at the marks: there are two of them, a single mark (‘) and a double mark (“).",
+              "The lesson says these marks go around the words that someone says. They are called inverted commas, or quotation marks.",
+              "So the answer is: Inverted commas or quotation marks: These are used to show someone is speaking."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the following punctuation marks. Explain their function in a sentence: ’",
+            "mode": "choice",
+            "answerKey": "Apostrophe: This is used to show possession or to put two words together.",
+            "choices": [
+              {
+                "text": "Apostrophe: This is used to show possession or to put two words together.",
+                "correct": true,
+                "feedback": "Yes. An apostrophe shows possession (the girl’s football) or joins two words (she’s)."
+              },
+              {
+                "text": "Inverted commas or quotation marks: These are used to show someone is speaking.",
+                "correct": false,
+                "feedback": "Good try. Inverted commas come in pairs around spoken words. One mark inside a word, like ‘girl’s’, is an apostrophe."
+              },
+              {
+                "text": "Exclamation mark: This is used to show strong emotion.",
+                "correct": false,
+                "feedback": "Good try. An exclamation mark looks like (!) and goes at the end of a sentence."
+              }
+            ],
+            "hint": "Think of ‘The girl’s football’ and ‘She’s’. Here the mark is used inside a word. What two jobs does it do there?",
+            "solution": [
+              "Look at the mark: one small raised comma (’) used inside a word.",
+              "The lesson says this mark, the apostrophe, can show possession (the girl’s football) and can put two words together (she is = she’s).",
+              "So the answer is: Apostrophe: This is used to show possession or to put two words together."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the following punctuation marks. Explain their function in a sentence: !",
+            "mode": "choice",
+            "answerKey": "Exclamation mark: This is used to show strong emotion.",
+            "choices": [
+              {
+                "text": "Exclamation mark: This is used to show strong emotion.",
+                "correct": true,
+                "feedback": "Yes. An exclamation mark shows strong emotion, like excitement or surprise."
+              },
+              {
+                "text": "Apostrophe: This is used to show possession or to put two words together.",
+                "correct": false,
+                "feedback": "Good try. An apostrophe is a small raised comma inside a word. This mark is a line with a dot under it."
+              },
+              {
+                "text": "Inverted commas or quotation marks: These are used to show someone is speaking.",
+                "correct": false,
+                "feedback": "Good try. Inverted commas go around spoken words. This mark goes at the end of a sentence."
+              }
+            ],
+            "hint": "Think of the example ‘Wow! I cannot believe she went all alone!’ How does the speaker feel?",
+            "solution": [
+              "Look at the mark: a line with a dot under it (!).",
+              "The lesson says this mark, the exclamation mark, goes at the end of the sentence and shows strong emotion, like excitement or surprise, or shouting.",
+              "So the answer is: Exclamation mark: This is used to show strong emotion."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30",
+          "b31"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the correct punctuation to the sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Add the correct punctuation to the sentences: Help shouted Mari",
+            "mode": "choice",
+            "answerKey": "‘Help!’ shouted Mari.",
+            "choices": [
+              {
+                "text": "‘Help!’ shouted Mari.",
+                "correct": true,
+                "feedback": "Yes. Her words are in inverted commas, and the exclamation mark shows she is shouting."
+              },
+              {
+                "text": "Help! shouted Mari.",
+                "correct": false,
+                "feedback": "Good try. The exclamation mark is right, but Mari’s words need inverted commas around them."
+              },
+              {
+                "text": "‘Help?’ shouted Mari.",
+                "correct": false,
+                "feedback": "Good try. The inverted commas are right, but Mari is shouting, not asking a question. Use an exclamation mark."
+              }
+            ],
+            "hint": "Which word did Mari say? Put inverted commas around it. Someone shouting needs a mark that shows strong emotion.",
+            "solution": [
+              "Inverted commas go around the words that someone says. Mari said ‘Help’, so it goes inside inverted commas.",
+              "Mari shouted. We use an exclamation mark if someone is shouting, so ‘Help’ is followed by (!) inside the inverted commas.",
+              "The sentence ends with a full stop.",
+              "So the answer is: ‘Help!’ shouted Mari."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Add the correct punctuation to the sentences: That is my brothers shirt",
+            "mode": "choice",
+            "answerKey": "That is my brother’s shirt.",
+            "choices": [
+              {
+                "text": "That is my brother’s shirt.",
+                "correct": true,
+                "feedback": "Yes. The shirt belongs to one brother, so we write ’s, and the sentence ends with a full stop."
+              },
+              {
+                "text": "That is my brothers shirt.",
+                "correct": false,
+                "feedback": "Good try. The shirt belongs to the brother, so we need an apostrophe to show possession."
+              },
+              {
+                "text": "That is my brother’s shirt?",
+                "correct": false,
+                "feedback": "Good try. The apostrophe is right, but the sentence tells us something; it does not ask. It needs a full stop."
+              }
+            ],
+            "hint": "The shirt belongs to my brother, one person. Think about where the apostrophe goes when one person owns something, and how a telling sentence ends.",
+            "solution": [
+              "An apostrophe can show possession. The shirt belongs to my brother.",
+              "‘Brother’ is one person (singular), and singular nouns use ’s. So ‘brothers’ becomes ‘brother’s’.",
+              "The sentence tells us something, so it ends with a full stop.",
+              "So the answer is: That is my brother’s shirt."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Add the correct punctuation to the sentences: Shes coming to dinner with my father",
+            "mode": "choice",
+            "answerKey": "She’s coming to dinner with my father.",
+            "choices": [
+              {
+                "text": "She’s coming to dinner with my father.",
+                "correct": true,
+                "feedback": "Yes. ‘She’s’ is ‘She is’ with the apostrophe in place of the ‘i’."
+              },
+              {
+                "text": "Shes’ coming to dinner with my father.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘i’, so it goes between ‘e’ and ‘s’."
+              },
+              {
+                "text": "Shes coming to dinner with my father.",
+                "correct": false,
+                "feedback": "Good try. The full stop is right, but ‘Shes’ is two words put together, so it needs an apostrophe."
+              }
+            ],
+            "hint": "‘Shes’ is two words put together. Which two words? Which letter is missing? The apostrophe goes in its place.",
+            "solution": [
+              "An apostrophe can put two words together. ‘Shes’ means ‘She is’.",
+              "The apostrophe replaces the vowel ‘i’ in ‘is’, so ‘She is’ becomes ‘She’s’.",
+              "The sentence tells us something, so it ends with a full stop.",
+              "So the answer is: She’s coming to dinner with my father."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Add the correct punctuation to the sentences: Oh my exclaimed Hajah when her friend scared her",
+            "mode": "choice",
+            "answerKey": "‘Oh my!’ exclaimed Hajah when her friend scared her.",
+            "choices": [
+              {
+                "text": "‘Oh my!’ exclaimed Hajah when her friend scared her.",
+                "correct": true,
+                "feedback": "Yes. Her words are in inverted commas, and the exclamation mark shows her surprise."
+              },
+              {
+                "text": "Oh my! exclaimed Hajah when her friend scared her.",
+                "correct": false,
+                "feedback": "Good try. The exclamation mark is right, but Hajah’s words need inverted commas around them."
+              },
+              {
+                "text": "‘Oh my?’ exclaimed Hajah when her friend scared her.",
+                "correct": false,
+                "feedback": "Good try. Hajah is not asking a question; she is surprised. Use an exclamation mark."
+              }
+            ],
+            "hint": "Which words did Hajah say? Put inverted commas around them. She was scared: which mark shows surprise?",
+            "solution": [
+              "Inverted commas go around the words that someone says. Hajah said ‘Oh my’, so those words go inside inverted commas.",
+              "She exclaimed because her friend scared her: that is surprise, a strong emotion. So ‘Oh my’ is followed by an exclamation mark inside the inverted commas.",
+              "The sentence ends with a full stop.",
+              "So the answer is: ‘Oh my!’ exclaimed Hajah when her friend scared her."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Add the correct punctuation to the sentences: We wont be joining you tonight, my mother said sadly",
+            "mode": "choice",
+            "answerKey": "‘We won’t be joining you tonight,’ my mother said sadly.",
+            "choices": [
+              {
+                "text": "‘We won’t be joining you tonight,’ my mother said sadly.",
+                "correct": true,
+                "feedback": "Yes. Her words are in inverted commas, and ‘won’t’ has its apostrophe."
+              },
+              {
+                "text": "We won’t be joining you tonight, my mother said sadly.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe in ‘won’t’ is right, but my mother’s words need inverted commas around them."
+              },
+              {
+                "text": "‘We wont be joining you tonight,’ my mother said sadly.",
+                "correct": false,
+                "feedback": "Good try. The inverted commas are right, but ‘wont’ means ‘will not’, so it needs an apostrophe: ‘won’t’."
+              }
+            ],
+            "hint": "Two things are missing: marks around the words my mother said, and an apostrophe in a word made of two words put together.",
+            "solution": [
+              "Inverted commas go around the words that someone says. My mother said ‘We won’t be joining you tonight,’ so those words go inside inverted commas, with the comma inside too.",
+              "‘Wont’ is a contraction: will not = won’t. It needs an apostrophe.",
+              "The sentence ends with a full stop.",
+              "So the answer is: ‘We won’t be joining you tonight,’ my mother said sadly."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b33"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Write 3-5 sentences about a conversation you had recently. Use inverted commas to show what was said.",
+            "mode": "self-check",
+            "answerKey": "Yesterday, I was walking with my brother to school. He said, ‘I want to watch football after class. Will you go with me?’ I smiled at my brother and said, ‘Of course!’",
+            "hint": "Think of something you talked about with a friend or family member. Who spoke first? What exactly did each person say?",
+            "solution": [
+              "The task asks for 3 to 5 sentences about a conversation you had, using inverted commas.",
+              "Inverted commas go around the words that someone says, for example: He said, ‘I will help you clean tonight.’",
+              "First write who you talked to and where. Then write what each person said, inside inverted commas.",
+              "Check each sentence: an uppercase letter at the start, and the right mark at the end (. ? or !).",
+              "Your answer will be different. The handbook’s example: Yesterday, I was walking with my brother to school. He said, ‘I want to watch football after class. Will you go with me?’ I smiled at my brother and said, ‘Of course!’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-037 apostrophe: the handbook shows the apostrophe as ‘, the same mark as the single inverted comma in Activity 1 Q1; it should be ’ (as in girl’s). Corrected in Sensebod in the learn step and in Activity 1 Q2."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-037",
+    "title": "Punctuation Marks (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Tell what apostrophe, inverted commas and exclamation marks are.",
+      "2. Punctuate a passage using these marks."
+    ],
+    "teachingAids": "1. Story in the Independent Practice\n2. Matching activity at the end of the lesson plan",
+    "preparation": "1. Write the story in the Independent Practice on the board.\n2. Write the Matching activity at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Review the punctuation marks from the last lesson - full stop, question mark and comma.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to study 3 more punctuation marks and learn how to use them in a sentence.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1526",
+          "b1527",
+          "b1528"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: apostrophe, inverted commas, exclamation mark.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they know the marks/symbols for these words.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to come to the board if they know. If they don’t know write the marks/symbols on the board: apostrophe (‘), inverted commas (‘’), exclamation mark (!).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: They said, ‘He took the girl’s football. She’s very angry!’",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle the apostrophe in ‘girl’s’. Say: This is an apostrophe. When we write English, apostrophes are very important. They are used to show possession. The ‘football’ belongs to the ‘girl’ so we use an apostrophe to show this.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If the noun is singular, we use ‘s (the girl’s football = one girl) but if the noun is plural and ends with an ‘s’, we just use the apostrophe (the girls’ football = more than one girl).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: The pupil’s English is good. The pupils’ English is good.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many pupils are there in the first sentence and how many in the second sentence? (Answer: In the first sentence there is only one pupil - pupil’s. In the second there is more than one pupil - pupils’.)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the apostrophe in ‘She’s’. Say: In English, we often put two words together using an apostrophe. The apostrophe replaces the vowel ‘i’ in ‘is’. For example, ‘She is’ can become ‘She’s’. This is common when we use verbs like ‘am, is, do, have, can, will’.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the inverted commas and Ask: We use inverted commas to show that someone is speaking. They go around the words that someone says. We can also call these quotation marks.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we use inverted commas in this sentence? (Answer: because someone is speaking) Ask: Who is speaking? (Answer: they are)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the exclamation mark and Say: Exclamation marks go at the end of a sentence. We use exclamation marks to show strong emotion, like excitement. We also use them if someone is shouting.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we use an exclamation mark in this sentence? (Answer: to show emotion; she is very angry!)",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1529",
+          "b1530",
+          "b1531",
+          "b1532",
+          "b1533",
+          "b1534",
+          "b1535",
+          "b1536",
+          "b1537",
+          "b1538",
+          "b1539",
+          "b1540",
+          "b1541",
+          "b1542"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the table and definitions on the board (found at the end of the lesson plan). Ask pupils to copy the table and definitions in their exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to match the definition sentences (a-f) to the correct sentence (1-6) in the table. Do the first sentence and definition as a class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, invite different pupils to come to the front of the class and write the correct letter in the table. After writing the letter they should read the sentences. (Answers: 1. f, 2. a, 3.d, 4.e, 5.c, 6.b)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1543",
+          "b1544",
+          "b1545",
+          "b1546"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the short story below on the board. Ask pupils to put exclamation marks, apostrophes and inverted commas into the text.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tonight Im helping at home. I cant come with you. Mariama said."
+          },
+          {
+            "kind": "do",
+            "text": "Oh no shouted Afra. My sisters friend is here. Shes hoping to meet you."
+          },
+          {
+            "kind": "do",
+            "text": "Im so sorry exclaimed Mariama. I must go now."
+          },
+          {
+            "kind": "do",
+            "text": "After a few minutes, ask pupils to work in pairs to compare and share their answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to come to the board and correct the text by putting in punctuation marks. See answer below.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "‘Tonight I’m helping at home. I can’t come with you.’ Mariama said."
+          },
+          {
+            "kind": "do",
+            "text": "‘Oh no!’ shouted Afra. ‘My sister’s friend is here. She’s hoping to meet you.’"
+          },
+          {
+            "kind": "do",
+            "text": "‘I’m so sorry!’ exclaimed Mariama. ‘I must go now.’"
+          }
+        ],
+        "source": [
+          "b1547",
+          "b1548",
+          "b1549",
+          "b1550",
+          "b1551",
+          "b1552",
+          "b1553",
+          "b1554",
+          "b1555",
+          "b1556"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to tell you the rules for using apostrophes, exclamation marks and inverted commas.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done. Now you know how to use six different punctuation marks - full stops, commas, question marks, apostrophes, exclamation marks and inverted commas.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[MATCHING ACTIVITY]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Sentence",
+                "Letter"
+              ],
+              [
+                "1. He said, ‘I will go tomorrow.’",
+                ""
+              ],
+              [
+                "2. She used the teacher’s pen.",
+                ""
+              ],
+              [
+                "3. Come on. Hurry up!",
+                ""
+              ],
+              [
+                "4. We won’t get to school on time if we don’t walk quickly.",
+                ""
+              ],
+              [
+                "5. I am very angry with you!",
+                ""
+              ],
+              [
+                "6. The pupils’ exams results were very good.",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "We use an apostrophe + s to say something belongs to someone.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We use an apostrophe to say something belongs to more than one person.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We use an exclamation mark to express strong feeling.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We use an exclamation mark to show that someone is using a loud voice.",
+            "label": "d.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We use an apostrophe to join 2 words and replace a vowel.",
+            "label": "e.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We use inverted commas to show us what someone says.",
+            "label": "f.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1557",
+          "b1558",
+          "b1559",
+          "b1560",
+          "b1561",
+          "b1562",
+          "b1563",
+          "b1564",
+          "b1565",
+          "b1566",
+          "b1567"
+        ]
+      }
+    ]
+  }
+}

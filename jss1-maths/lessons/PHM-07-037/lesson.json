@@ -1,0 +1,883 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-037",
+  "code": "PHM-07-037",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 37,
+  "title": "Percentages as Fractions and Decimals",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-037.png",
+    "alt": "A circle with half shaded and marked 50%, beside 50 over 100 equals 1 over 2, and 50% = 0.5."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express percentages as fractions and decimals."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Percentages to fractions",
+        "source": [
+          "b1470"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that percentage is out of 100."
+          },
+          {
+            "kind": "text",
+            "text": "To convert a percentage to a fraction, simply place the numbers over a denominator of 100 and simplify to its lowest term."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example, 50% is the same as $\\frac{50}{100}$.",
+            "lines": [
+              "We also need to simplify it: $50\\%=\\frac{50}{100}=\\frac{1}{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Percentages to decimals",
+        "source": [
+          "b1471",
+          "b1472",
+          "b1473"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To express percentage as a decimal, divide the percentage by 100."
+          },
+          {
+            "kind": "text",
+            "text": "Recall what happens when we divide a decimal or whole number by 100 - the decimal place moves 2 digits to the left. For example, consider $40\\%$. The decimal place moves 2 digits to the left:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image50.png",
+            "alt": "40% divided by 100 equals 0.40, with arrows showing the decimal point moving 2 places to the left."
+          },
+          {
+            "kind": "text",
+            "text": "0.40 can be simplified to 0.4."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1475",
+          "b1476",
+          "b1477",
+          "b1478",
+          "b1479",
+          "b1480",
+          "b1481",
+          "b1482"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the percentages to fractions: a. 60%, b. 48%, c. 10%, d. 15%, e. 97%"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $60\\%=\\frac{60}{100}=\\frac{6}{10}=\\frac{3}{5}$",
+              "b. $48\\%=\\frac{48}{100}=\\frac{12}{25}$",
+              "c. $10\\%=\\frac{10}{100}=\\frac{1}{10}$",
+              "d. $15\\%=\\frac{15}{100}=\\frac{3}{20}$",
+              "e. $97\\%=\\frac{97}{100}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1483",
+          "b1484",
+          "b1485",
+          "b1486",
+          "b1487",
+          "b1488",
+          "b1489",
+          "b1490"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the percentages to decimals: a. 12%, b. 5%, c. 90%, d. 41%, e. 10%"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $12\\%=0.12$",
+              "b. $5\\%=0.05$",
+              "c. $90\\%=0.90=0.9$",
+              "d. $41\\%=0.41$",
+              "e. $10\\%=0.10=0.1$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1491",
+          "b1492",
+          "b1493",
+          "b1494",
+          "b1495"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Ali and Sam shared a bowl of rice. Ali ate 20% of the bowl. Sam ate 0.3 of the bowl. Who ate more?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To compare fractions, decimals and percentages, we should convert them all to the same form. We can then use the skills we know to compare them.",
+              "Let’s convert 20% to a decimal number, then compare it to 0.3.",
+              "Conversion of Ali’s part: $20\\%=0.20=0.2$",
+              "We know that $0.2<0.3$. Sam ate more than Ali."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1496",
+          "b1497",
+          "b1498",
+          "b1499",
+          "b1500",
+          "b1501",
+          "b1502",
+          "b1503"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Juliet and Sia shared a pawpaw. Juliet ate $40\\%$ of the pawpaw, and Sia ate $\\frac{1}{5}$ of the pawpaw."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Write both numbers as fractions.",
+              "b. Find how much they ate in total. Give your answer as a fraction.",
+              "c. How much of the pawpaw is left? Give your answer as a fraction."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Sia’s part is already a fraction, $\\frac{1}{5}$. Convert Juliet’s part to a fraction:",
+              "$40\\%=\\frac{40}{100}=\\frac{4}{10}=\\frac{2}{5}$",
+              "b. Add to find the total they ate: $\\frac{1}{5}+\\frac{2}{5}=\\frac{3}{5}$ of the pawpaw",
+              "c. Subtract the total amount they ate from 1 to find how much is left: $1-\\frac{3}{5}=\\frac{5}{5}-\\frac{3}{5}=\\frac{5-3}{5}=\\frac{2}{5}$ of the pawpaw"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1505"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write as fractions in their simplest form:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Write as a fraction in its simplest form: 9%",
+            "mode": "choice",
+            "answerKey": "$\\frac{9}{100}$",
+            "choices": [
+              {
+                "text": "$\\frac{9}{100}$",
+                "correct": true,
+                "feedback": "Yes. Place the number over a denominator of 100. It cannot be simplified any further."
+              },
+              {
+                "text": "$\\frac{9}{10}$",
+                "correct": false,
+                "feedback": "Good try. Percentage is out of 100, so the denominator is 100, not 10."
+              },
+              {
+                "text": "$\\frac{1}{9}$",
+                "correct": false,
+                "feedback": "Good try. Place the number 9 over a denominator of 100."
+              }
+            ],
+            "hint": "Percent means 'out of 100', so put the number over 100. Then look for a number bigger than 1 that divides both the top and the bottom exactly.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent. So 9% means 9 out of 100.",
+              "Write it as a fraction with 100 at the bottom: $\\frac{9}{100}$.",
+              "A fraction is in its simplest form when no number bigger than 1 divides both the top and the bottom exactly.",
+              "The factors of 9 are 1, 3 and 9. Neither 3 nor 9 divides 100 exactly.",
+              "So the fraction cannot be made simpler. 9% is $\\frac{9}{100}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Write as a fraction in its simplest form: 45%",
+            "mode": "choice",
+            "answerKey": "$\\frac{9}{20}$",
+            "choices": [
+              {
+                "text": "$\\frac{9}{20}$",
+                "correct": true,
+                "feedback": "Yes. Place the number over a denominator of 100, then simplify to its lowest term."
+              },
+              {
+                "text": "$\\frac{45}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is the right value, but it is not in its simplest form. Divide the top and bottom by 5."
+              },
+              {
+                "text": "$\\frac{9}{10}$",
+                "correct": false,
+                "feedback": "Good try. When you simplify, divide the top and the bottom by the same number. $45÷5=9$ and $100÷5=20$."
+              }
+            ],
+            "hint": "Put the number over 100. Both numbers end in 5 or 0, so try dividing the top and the bottom by 5, then check if you can go further.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent. So 45% means 45 out of 100.",
+              "Write it as a fraction with 100 at the bottom: $\\frac{45}{100}$.",
+              "To simplify, divide the top and the bottom by the same number. Both 45 and 100 can be divided by 5.",
+              "Top: $45÷5=9$. Bottom: $100÷5=20$. This gives $\\frac{9}{20}$.",
+              "The factors of 9 are 1, 3 and 9. Neither 3 nor 9 divides 20 exactly, so we cannot simplify more.",
+              "So 45% is $\\frac{9}{20}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Write as a fraction in its simplest form: 61%",
+            "mode": "choice",
+            "answerKey": "$\\frac{61}{100}$",
+            "choices": [
+              {
+                "text": "$\\frac{61}{100}$",
+                "correct": true,
+                "feedback": "Yes. Place the number over a denominator of 100. It cannot be simplified any further."
+              },
+              {
+                "text": "$\\frac{61}{10}$",
+                "correct": false,
+                "feedback": "Good try. Percentage is out of 100, so the denominator is 100, not 10."
+              },
+              {
+                "text": "$\\frac{39}{100}$",
+                "correct": false,
+                "feedback": "Good try. That is the part left over. Place 61 over a denominator of 100."
+              }
+            ],
+            "hint": "Put the number over 100. Then check if any number bigger than 1 divides both the top and the bottom exactly. Is the top number a prime number?",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent. So 61% means 61 out of 100.",
+              "Write it as a fraction with 100 at the bottom: $\\frac{61}{100}$.",
+              "A fraction is in its simplest form when no number bigger than 1 divides both the top and the bottom exactly.",
+              "61 is a prime number: its only factors are 1 and 61. 61 does not divide 100 exactly.",
+              "So the fraction cannot be made simpler. 61% is $\\frac{61}{100}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1506"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the percentages to decimals:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Convert the percentage to a decimal: 7%",
+            "mode": "choice",
+            "answerKey": "0.07",
+            "choices": [
+              {
+                "text": "0.07",
+                "correct": true,
+                "feedback": "Yes. Divide by 100: the decimal place moves 2 digits to the left."
+              },
+              {
+                "text": "0.7",
+                "correct": false,
+                "feedback": "Good try. The decimal place must move 2 digits to the left, not 1. Put a 0 in front of the 7."
+              },
+              {
+                "text": "7.0",
+                "correct": false,
+                "feedback": "Good try. To express a percentage as a decimal, divide the percentage by 100."
+              }
+            ],
+            "hint": "To change a percentage to a decimal, divide by 100. This moves the decimal point 2 places to the left. If you run out of digits, put zeros in front.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent. So to change a percentage to a decimal, divide by 100.",
+              "Write 7 as 7.0. The decimal point is just after the 7.",
+              "Dividing by 100 moves the decimal point 2 places to the left.",
+              "One place to the left gives 0.7. For the second place there are no more digits, so put a 0 in front of the 7.",
+              "$7÷100=0.07$",
+              "So 7% is 0.07 as a decimal."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Convert the percentage to a decimal: 21%",
+            "mode": "choice",
+            "answerKey": "0.21",
+            "choices": [
+              {
+                "text": "0.21",
+                "correct": true,
+                "feedback": "Yes. Divide by 100: the decimal place moves 2 digits to the left."
+              },
+              {
+                "text": "2.1",
+                "correct": false,
+                "feedback": "Good try. The decimal place must move 2 digits to the left, not 1."
+              },
+              {
+                "text": "0.021",
+                "correct": false,
+                "feedback": "Good try. The decimal place moves only 2 digits to the left, not 3."
+              }
+            ],
+            "hint": "Divide the percentage by 100. This moves the decimal point 2 places to the left. Count the 2 places carefully.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent. So to change a percentage to a decimal, divide by 100.",
+              "Write 21 as 21.0. The decimal point is just after the 1.",
+              "Dividing by 100 moves the decimal point 2 places to the left, to just in front of the 2.",
+              "$21÷100=0.21$",
+              "So 21% is 0.21 as a decimal."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Convert the percentage to a decimal: 80%",
+            "mode": "choice",
+            "answerKey": "0.8",
+            "choices": [
+              {
+                "text": "0.8",
+                "correct": true,
+                "feedback": "Yes. Divide by 100: the decimal place moves 2 digits to the left, then simplify."
+              },
+              {
+                "text": "0.08",
+                "correct": false,
+                "feedback": "Good try. Moving the decimal place 2 digits to the left from 80 gives 0.8, not 0.08."
+              },
+              {
+                "text": "8.0",
+                "correct": false,
+                "feedback": "Good try. The decimal place must move 2 digits to the left, not 1."
+              }
+            ],
+            "hint": "Divide the percentage by 100, which moves the decimal point 2 places to the left. A zero at the very end after the decimal point can be left out.",
+            "solution": [
+              "Percent means 'out of 100'. The sign % stands for percent. So to change a percentage to a decimal, divide by 100.",
+              "Write 80 as 80.0. The decimal point is just after the 0.",
+              "Dividing by 100 moves the decimal point 2 places to the left. This gives 0.80.",
+              "A zero at the end, after the decimal point, does not change the value. So 0.80 is the same as 0.8.",
+              "$80÷100=0.8$",
+              "So 80% is 0.8 as a decimal."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1507"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Mohamed and Joseph shared a watermelon. Mohamed ate $\\frac{1}{2}$ of the watermelon, and Joseph ate 20%. Who ate more?",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{2}>\\frac{1}{5}$; Mohamed ate more",
+            "choices": [
+              {
+                "text": "Mohamed",
+                "correct": true,
+                "feedback": "Yes. Convert 20% to a fraction: it is $\\frac{1}{5}$. We know that $\\frac{1}{2}>\\frac{1}{5}$, so Mohamed ate more."
+              },
+              {
+                "text": "Joseph",
+                "correct": false,
+                "feedback": "Good try. 20 is bigger than 2, but you must convert to the same form first. 20% is $\\frac{1}{5}$, which is less than $\\frac{1}{2}$."
+              }
+            ],
+            "hint": "You cannot compare a fraction and a percentage directly. Change the percentage into a fraction and simplify it. When two fractions both have 1 on top, the one with the smaller bottom number is bigger.",
+            "solution": [
+              "To compare two amounts, write them in the same form. Here we change 20% into a fraction.",
+              "Percent means 'out of 100'. The sign % stands for percent. So 20% is $\\frac{20}{100}$.",
+              "Simplify by dividing the top and the bottom by 20: $20÷20=1$ and $100÷20=5$. So 20% is $\\frac{1}{5}$.",
+              "Now compare $\\frac{1}{2}$ and $\\frac{1}{5}$. Both have 1 on top.",
+              "Cutting a watermelon into 2 equal pieces gives bigger pieces than cutting it into 5. So $\\frac{1}{2}>\\frac{1}{5}$.",
+              "Do not compare 20 with 2. Those numbers are in different forms.",
+              "$\\frac{1}{2}>\\frac{1}{5}$, so Mohamed ate more."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1508",
+          "b1509",
+          "b1510",
+          "b1511"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Bendu, Hawa and Fatu share a watermelon. Bendu eats 25% and Hawa eats $\\frac{1}{3}$. Fatu eats the rest."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "Write both numbers as fractions.",
+            "mode": "self-check",
+            "answerKey": "$\\frac{1}{4}$, $\\frac{1}{3}$",
+            "hint": "Put the percentage over 100 and simplify it as far as you can. The other amount is already a fraction.",
+            "solution": [
+              "Bendu eats 25% and Hawa eats $\\frac{1}{3}$.",
+              "Percent means 'out of 100'. The sign % stands for percent. So 25% is $\\frac{25}{100}$.",
+              "Simplify by dividing the top and the bottom by 25: $25÷25=1$ and $100÷25=4$. So 25% is $\\frac{1}{4}$.",
+              "Hawa's part, $\\frac{1}{3}$, is already a fraction.",
+              "So the two fractions are $\\frac{1}{4}$, $\\frac{1}{3}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "Find how much Bendu and Hawa ate in total. Give your answer as a fraction.",
+            "mode": "choice",
+            "answerKey": "$\\frac{7}{12}$",
+            "choices": [
+              {
+                "text": "$\\frac{7}{12}$",
+                "correct": true,
+                "feedback": "Yes. Add Bendu’s part and Hawa’s part as fractions, using a common denominator."
+              },
+              {
+                "text": "$\\frac{2}{7}$",
+                "correct": false,
+                "feedback": "Good try. Do not add the denominators. Write both fractions with the same denominator first, then add."
+              },
+              {
+                "text": "$\\frac{26}{100}$",
+                "correct": false,
+                "feedback": "Good try. Convert 25% to a fraction first, then add it to $\\frac{1}{3}$ using a common denominator."
+              }
+            ],
+            "hint": "To add fractions, the bottom numbers must be the same. Find a number that both 4 and 3 divide into, rewrite each fraction with it, then add only the top numbers.",
+            "solution": [
+              "Bendu ate $\\frac{1}{4}$ and Hawa ate $\\frac{1}{3}$. To find the total, add them.",
+              "We can only add fractions when the bottom numbers (denominators) are the same.",
+              "12 is a common denominator, because $4\\times3=12$.",
+              "Change $\\frac{1}{4}$: multiply the top and the bottom by 3. $1\\times3=3$ and $4\\times3=12$, so it is $\\frac{3}{12}$.",
+              "Change $\\frac{1}{3}$: multiply the top and the bottom by 4. $1\\times4=4$ and $3\\times4=12$, so it is $\\frac{4}{12}$.",
+              "Add the top numbers and keep the bottom: $3+4=7$, so the total is $\\frac{7}{12}$.",
+              "Do not add the bottom numbers too. The pieces are still twelfths.",
+              "So Bendu and Hawa ate $\\frac{7}{12}$ in total."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4c",
+            "prompt": "How much did Fatu eat? Give your answer as a fraction.",
+            "mode": "choice",
+            "answerKey": "$\\frac{5}{12}$",
+            "choices": [
+              {
+                "text": "$\\frac{5}{12}$",
+                "correct": true,
+                "feedback": "Yes. Subtract the total amount Bendu and Hawa ate from 1."
+              },
+              {
+                "text": "$\\frac{7}{12}$",
+                "correct": false,
+                "feedback": "Good try. That is how much Bendu and Hawa ate together. Fatu eats the rest, so subtract it from 1."
+              }
+            ],
+            "hint": "The whole watermelon is 1. Write 1 as a fraction with the same bottom number as the amount Bendu and Hawa ate, then subtract.",
+            "solution": [
+              "Fatu eats the rest. The rest is the whole watermelon take away what Bendu and Hawa ate.",
+              "The whole watermelon is 1. Bendu and Hawa ate $\\frac{7}{12}$ together.",
+              "Write 1 as twelfths: 1 is $\\frac{12}{12}$.",
+              "Subtract the top numbers: $12-7=5$. This gives $\\frac{5}{12}$.",
+              "Check: $7+5=12$, so the three parts make the whole watermelon.",
+              "So Fatu ate $\\frac{5}{12}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-037",
+    "title": "Percentages as Fractions and Decimals",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to express percentages as fractions and decimals."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write these questions on the board:\nExpress the following as percentages\ni. 15 out of 100\nii. 90 out of 100",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Have pupils read the problems on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come to a board one at a time to solve the problems. All other pupils answer the problems in their exercise book. (Answers: i. 15 out of 100 $=\\frac{15}{100}=15\\%$; ii. 90 out of 100 $=\\frac{90}{100}=90\\%$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you are going to learn how to express percentages as fractions and decimals.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1742",
+          "b1743",
+          "b1744",
+          "b1745"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express the following percentages as fractions and decimals:"
+          },
+          {
+            "kind": "do",
+            "text": "40%         ii.   25%",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to read the questions on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to come write 40% as a fraction. (Answer: $\\frac{40}{100}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come on the board to simplify $\\frac{40}{100}$  (Answer: $\\frac{2}{5})$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To convert a percentage to a fraction, simply place the numbers over a denominator of 100 and simplify to its lowest term.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we want to convert 40% to a decimal. To express percentage as decimal, divide the percentage by 100.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Recall what happens when we divide a decimal or whole number by 100 - the decimal place moves 2 digits to the left.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 40 divided by 100 as a decimal? (Answer: 0.4)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board and explain to pupils:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  $40\\%=\\frac{40}{100}=\\frac{4}{10}=\\frac{2}{5}=0.40=0.4$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: All of our answers are equal. They are different ways to show the same value. Any percentage can be converted to a fraction and a decimal.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we will follow the same process with 25%.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write 25% as a fraction with denominator 100. (Answer: $\\frac{25}{100}$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to simplify the fraction. (Answer: $\\frac{25}{100}=\\frac{1}{4}$)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to convert 25% to a decimal. (Answer: $25\\%=0.25$)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $25\\%=\\frac{25}{100}=\\frac{1}{4}=0.25$",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1746",
+          "b1747",
+          "b1748",
+          "b1749",
+          "b1750",
+          "b1751",
+          "b1752",
+          "b1753",
+          "b1754",
+          "b1755",
+          "b1756",
+          "b1757",
+          "b1758",
+          "b1759",
+          "b1760",
+          "b1761",
+          "b1762",
+          "b1763",
+          "b1764"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Express as a fraction and as a decimal:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "80%",
+            "label": "i.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "20 %",
+            "label": "ii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around them to check for understanding and misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss and assist where necessary.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call 2 pupils from different pairs to come to the board one after the other to work out the problem. (Answers: i. $80\\%=\\frac{80}{100}=\\frac{4}{5}=0.80=0.8$; ii. $20\\%=\\frac{20}{100}=\\frac{1}{5}=0.20=0.2$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1765",
+          "b1766",
+          "b1767",
+          "b1768",
+          "b1769",
+          "b1770",
+          "b1771",
+          "b1772"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Three friends divided a pawpaw. Michael ate 30%, Zainab ate 25%, and Juliette ate 45%."
+          },
+          {
+            "kind": "write",
+            "text": "Write each percentage as a fraction and simplify the fraction. Write the fraction as a decimal.",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Add all three fractions together, and add all three decimals together.",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to do the work in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding. Some pupils may work quickly and finish both parts. Other pupils may only finish part i. Encourage all of them.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to check their work with their seatmates.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If you did part 1 correctly, your fractions and decimals will add up to 1 whole pawpaw in part 2.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: i. $30\\%=\\frac{30}{100}=\\frac{3}{10}=0.30=0.3$ $25\\% =\\frac{25}{100}=\\frac{1}{4}=0.25$ $45\\% =\\frac{45}{100}=\\frac{9}{20}=0.45$  ; ii. $\\frac{3}{10}+\\frac{1}{4}+\\frac{9}{20}=\\frac{6+5+9}{20}=\\frac{20}{20}=1$ $0.3+0.25+0.45=1.0$)"
+          }
+        ],
+        "source": [
+          "b1773",
+          "b1774",
+          "b1775",
+          "b1776",
+          "b1777",
+          "b1778",
+          "b1779",
+          "b1780",
+          "b1781",
+          "b1782"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a question on the board: Express 45% in as many different ways as possible.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to brainstorm for 1 minute before calling pupils to come write their ideas on the board. (Answer: $45\\%=\\frac{45}{100}=\\frac{9}{20}=0.45$)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1783",
+          "b1784",
+          "b1785"
+        ]
+      }
+    ]
+  }
+}

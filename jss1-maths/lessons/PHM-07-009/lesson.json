@@ -1,0 +1,784 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-009",
+  "code": "PHM-07-009",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 9,
+  "title": "Cubes of Whole Numbers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-009.png",
+    "alt": "A large cube built from 27 small cubes, 3 along each edge, showing 3 × 3 × 3 = 27."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to find cubes of whole numbers to up 10."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What cubing means",
+        "source": [
+          "b373"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To cube a number means to multiply the number by itself 3 times."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$2^{3}=2×2×2=8$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Reading a cube",
+        "source": [
+          "b374",
+          "b375"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "$2^{3}$ can be read as “2 cubed or 2 to the power of 3”."
+          },
+          {
+            "kind": "text",
+            "text": "The number 2 is called the base, while 3 is the power. This is the same as with squares."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two steps to a cube",
+        "source": [
+          "b376"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You will use 2 steps to find the value of cubed numbers. You will multiply twice."
+          },
+          {
+            "kind": "tip",
+            "text": "You should be able to solve all of the problems in this lesson without a calculator. In some cases, you will need to use vertical multiplication for 2-digit numbers."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b378",
+          "b379",
+          "b380",
+          "b381",
+          "b382",
+          "b383"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $3^{3}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Multiply 3 by itself 3 times: $3×3×3$. The multiplication is done in 2 steps:",
+            "lines": [
+              "Step 1. $3×3=9$",
+              "Step 2. $9×3=27$",
+              "Answer: $3^{3}=27$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b384",
+          "b385",
+          "b386",
+          "b387",
+          "b388",
+          "b389",
+          "b390"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate: $6^{3}$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Multiply 6 by itself 3 times: $6×6×6$. The multiplication is done in 2 steps. Use vertical multiplication to solve step 2."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "3",
+                ""
+              ],
+              [
+                "",
+                "3",
+                "6"
+              ],
+              [
+                "×",
+                "",
+                "6"
+              ],
+              [
+                "2",
+                "1",
+                "6"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Step 1. $6×6=36$",
+              "Step 2. $36×6=216$",
+              "Answer: $6^{3}=216$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b391",
+          "b392",
+          "b393",
+          "b394",
+          "b395",
+          "b396",
+          "b397"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $8^{3}$."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Multiply 8 by itself 3 times: $8×8×8$. The multiplication is done in 2 steps. Use vertical multiplication to solve step 2."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "3",
+                ""
+              ],
+              [
+                "",
+                "6",
+                "4"
+              ],
+              [
+                "×",
+                "",
+                "8"
+              ],
+              [
+                "5",
+                "1",
+                "2"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Step 1. $8×8=64$",
+              "Step 2. $64×8=512$",
+              "Answer: $8^{3}=512$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b399",
+          "b400",
+          "b401",
+          "b402"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Evaluate the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Evaluate $10^{3}$.",
+            "mode": "choice",
+            "answerKey": "1000",
+            "choices": [
+              {
+                "text": "1000",
+                "correct": true,
+                "feedback": "Yes. Multiply 10 by itself 3 times: $10×10×10=1000$."
+              },
+              {
+                "text": "30",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 10 times 3. Cubing means multiplying 10 by itself 3 times."
+              },
+              {
+                "text": "100",
+                "correct": false,
+                "feedback": "Good try. 100 is 10 squared. You need to multiply twice: step 1 and step 2."
+              }
+            ],
+            "hint": "Multiply the first two, then multiply that answer by the last one. When you multiply by 10, put a zero on the end.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "Write 10 three times: $10×10×10$.",
+              "Step 1: $10×10=100$.",
+              "Step 2: $100×10=1000$.",
+              "So $10^{3}=1000$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Evaluate $4$ cubed.",
+            "mode": "choice",
+            "answerKey": "64",
+            "choices": [
+              {
+                "text": "64",
+                "correct": true,
+                "feedback": "Yes. Multiply 4 by itself 3 times: $4×4×4=64$."
+              },
+              {
+                "text": "12",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 4 times 3. Cubing means multiplying 4 by itself 3 times."
+              },
+              {
+                "text": "16",
+                "correct": false,
+                "feedback": "Good try. 16 is 4 squared. You need to multiply twice: step 1 and step 2."
+              }
+            ],
+            "hint": "Work in two steps: first square the number, then multiply that answer by the number again.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "4 cubed is written $4^{3}$. Write 4 three times: $4×4×4$.",
+              "Step 1: $4×4=16$.",
+              "Step 2: $16×4=64$.",
+              "It is not $4×3=12$. The power is not a number to multiply by.",
+              "So 4 cubed is 64."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Evaluate $1^{3}$.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. Multiply 1 by itself 3 times: $1×1×1=1$."
+              },
+              {
+                "text": "3",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 1 times 3. Cubing means multiplying 1 by itself 3 times."
+              },
+              {
+                "text": "111",
+                "correct": false,
+                "feedback": "Good try. Do not write the 1s side by side as one number. Write $1×1×1$ and multiply."
+              }
+            ],
+            "hint": "Think about what happens when you multiply any number by one. The answer stays the same.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "Write 1 three times: $1×1×1$.",
+              "Step 1: $1×1=1$.",
+              "Step 2: $1×1=1$.",
+              "So $1^{3}=1$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b403",
+          "b404",
+          "b405",
+          "b406",
+          "b407"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the values of the following:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Find the value of $7^{3}$.",
+            "mode": "choice",
+            "answerKey": "343",
+            "choices": [
+              {
+                "text": "343",
+                "correct": true,
+                "feedback": "Yes. Multiply 7 by itself 3 times: $7×7×7=343$."
+              },
+              {
+                "text": "21",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 7 times 3. Cubing means multiplying 7 by itself 3 times."
+              },
+              {
+                "text": "49",
+                "correct": false,
+                "feedback": "Good try. 49 is 7 squared. You need to multiply twice: step 1 and step 2."
+              }
+            ],
+            "hint": "Square the number first using your times table. Then multiply that answer by the number once more.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "Write 7 three times: $7×7×7$.",
+              "Step 1: $7×7=49$.",
+              "Step 2: $49×7$. Split 49 into 40 and 9: $40×7=280$ and $9×7=63$.",
+              "Add: $280+63=343$.",
+              "So $7^{3}=343$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Find the value of $5$ cubed.",
+            "mode": "choice",
+            "answerKey": "125",
+            "choices": [
+              {
+                "text": "125",
+                "correct": true,
+                "feedback": "Yes. Multiply 5 by itself 3 times: $5×5×5=125$."
+              },
+              {
+                "text": "15",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 5 times 3. Cubing means multiplying 5 by itself 3 times."
+              },
+              {
+                "text": "25",
+                "correct": false,
+                "feedback": "Good try. 25 is 5 squared. You need to multiply twice: step 1 and step 2."
+              }
+            ],
+            "hint": "Square the number first. Then multiply that answer by the number once more.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "5 cubed is written $5^{3}$. Write 5 three times: $5×5×5$.",
+              "Step 1: $5×5=25$.",
+              "Step 2: $25×5=125$.",
+              "It is not $5×3=15$. The power is not a number to multiply by.",
+              "So 5 cubed is 125."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Find the value of $0^{3}$.",
+            "mode": "choice",
+            "answerKey": "0",
+            "choices": [
+              {
+                "text": "0",
+                "correct": true,
+                "feedback": "Yes. Multiply 0 by itself 3 times: $0×0×0=0$."
+              },
+              {
+                "text": "3",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 0 plus 3. Any number multiplied by 0 is 0."
+              },
+              {
+                "text": "1",
+                "correct": false,
+                "feedback": "Good try. Multiply 0 by itself 3 times. Any number multiplied by 0 is 0."
+              }
+            ],
+            "hint": "Remember the rule for zero: any number multiplied by zero gives zero.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "Write 0 three times: $0×0×0$.",
+              "Step 1: $0×0=0$.",
+              "Step 2: $0×0=0$.",
+              "So $0^{3}=0$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Find the value of $9$ to the power 3.",
+            "mode": "choice",
+            "answerKey": "729",
+            "choices": [
+              {
+                "text": "729",
+                "correct": true,
+                "feedback": "Yes. Multiply 9 by itself 3 times: $9×9×9=729$."
+              },
+              {
+                "text": "27",
+                "correct": false,
+                "feedback": "Good try. You may have worked out 9 times 3. The power 3 means multiplying 9 by itself 3 times."
+              },
+              {
+                "text": "81",
+                "correct": false,
+                "feedback": "Good try. 81 is 9 squared. You need to multiply twice: step 1 and step 2."
+              }
+            ],
+            "hint": "Square the number first. Then multiply that answer by the number again. To multiply by 9, you can multiply by 10 and take away one lot.",
+            "solution": [
+              "To cube a number means to multiply the number by itself 3 times. The small 3 (the power) tells you to write the number 3 times and multiply.",
+              "9 to the power 3 is written $9^{3}$. Write 9 three times: $9×9×9$.",
+              "Step 1: $9×9=81$.",
+              "Step 2: $81×9$. First $81×10=810$.",
+              "Take away one lot of 81: $810-81=729$.",
+              "So $9^{3}=729$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-009 Examples 2 and 3: the vertical multiplication tables use a Symbol-font times sign (U+F0B4) in the source; shown here as ×. A person may want to redraw these as proper vertical multiplication layouts (36 × 6 = 216 and 64 × 8 = 512, with carried digits 3 on top).",
+      "PHM-07-009 Learn: the handbook says \"To cube a number means to multiply the number by itself 3 times\"; read strictly it should be \"use the number 3 times in a multiplication\" (2 × 2 × 2). Left as written: it is the usual school wording and the examples make the meaning clear."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-009",
+    "title": "Cubed Whole numbers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to find the cube of whole numbers up to 10."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:  $2×2×2$   and $3×3×3$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to find the answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out each answer, and write them on the board. (Answers: 8, 27)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today’s lesson topic is how to find the cube of whole numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b412",
+          "b413",
+          "b414",
+          "b415",
+          "b416"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: $2^{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the base? (Answer: 2)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the power? (Answer: 3)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils two ways to read $2^{3}$ and ask them to repeat both of them after you: ‘two cubed’ or ‘two to the power of 3’.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to think about $3^{2}$ and give their ideas about what it means. (For example, they might know the correct answer, or they might think the 2 and 3 are multiplied together. Encourage their participation.)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson we had a power of 2, and we multiplied the base by itself. When we have a power of 3, we simply multiply the base once more. A cube is a number raised to the power of 3, and it means a number is multiplied by itself three times. ‘Two cubed’ means that we multiply three 2’s.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:$2^{3}=2×2×2$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answer to this multiplication problem, and write it on the board:$2^{3}=2×2×2=8$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $4^{3}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to read $4^{3}$ out loud. (Example answers: ‘four cubed’ and ‘four to the power of 3’).",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to come to the board and write the multiplication:$4^{3}=4×4×4$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to write the answer:  $4^{3}=4×4×4=64$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Review multiplication of 2-digit by 1-digit numbers (from primary school) if needed. Pupils should be able to solve these problems without a calculator:",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $0^{3}$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the answer in their exercise books.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to share ideas, and ask one pupil to write the answer on the board. (Answer: $0^{3}=0×0×0=0$).",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:$1^{3}=1×1×1=1$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Zero and one can be cubed, but they will give the same zero and one.",
+            "label": "17.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b417",
+          "b418",
+          "b419",
+          "b420",
+          "b421",
+          "b422",
+          "b423",
+          "b424",
+          "b425",
+          "b426",
+          "b427",
+          "b428",
+          "b429",
+          "b430",
+          "b431",
+          "b432",
+          "b433",
+          "b434",
+          "b435"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the values of: (i) 7 cubed   (ii) 8 cubed.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to guide pupils and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to solve (i) on the board. (Answer: $7^{3}=7×7×7=343$).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to solve (ii) on the board. (Answer: $8^{3}=8×8×8=512$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b436",
+          "b437",
+          "b438",
+          "b439",
+          "b440",
+          "b441"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the values of: $a. 9^{3}$  $b. 3^{3}$  $c. 5^{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check answers and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(A common misconception is to multiply the base by the power. For example, $9^{3}$ should be $9 × 9 × 9$ and not $9 × 3$.)"
+          },
+          {
+            "kind": "do",
+            "text": "Call three pupils to come to the board to write the answers. (Answers: a. 93$=9×9×9=729$, b. $3^{3}=3×3×3=27$, c. $5^{3}=5×5×5=125$).",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b442",
+          "b443",
+          "b444",
+          "b445",
+          "b446",
+          "b447"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the value of $6^{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to complete this work before the end of class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils’ answers briefly before leaving class. Make sure they understand today’s topic. (Answer: $6^{3}=6×6×6=216$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b448",
+          "b449",
+          "b450",
+          "b451"
+        ]
+      }
+    ]
+  }
+}

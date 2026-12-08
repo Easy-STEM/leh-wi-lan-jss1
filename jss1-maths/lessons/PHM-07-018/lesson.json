@@ -1,0 +1,886 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-018",
+  "code": "PHM-07-018",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 18,
+  "title": "Subtracting Fractions with the Same Denominators",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-018.png",
+    "alt": "A bar cut into sixths with 5 parts shaded and 3 of them crossed out shows 5/6 - 3/6 = 2/6."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to subtract fractions with the same denominators."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Subtracting like fractions",
+        "source": [
+          "b692"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Like fractions can be subtracted by subtracting the numerators. Use the same denominator in the answer."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$\\frac{5}{6}-\\frac{3}{6}=\\frac{5-3}{6}=\\frac{2}{6}$",
+              "This answer can be simplified: $\\frac{2}{6}=\\frac{2÷2}{6÷2}=\\frac{1}{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Drawing a picture",
+        "source": [
+          "b693",
+          "b694",
+          "b695",
+          "b696",
+          "b697"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can show that this is true by drawing a picture. Show the first number, $\\frac{5}{6}$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image38.png",
+            "alt": "A shape divided into 6 equal parts with 5 parts shaded"
+          },
+          {
+            "kind": "text",
+            "text": "To subtract, cross out part of $\\frac{5}{6}$. Draw lines in the other direction to subtract $\\frac{3}{6}$:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image39.png",
+            "alt": "The same shape with 3 of the 5 shaded parts crossed out"
+          },
+          {
+            "kind": "text",
+            "text": "The fraction of $\\frac{5}{6}$ that remains is $\\frac{2}{6}$. We have shown that $\\frac{5}{6}-\\frac{3}{6}=\\frac{2}{6}$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Simplify your answers",
+        "source": [
+          "b698"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember to simplify your answers if possible."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b700",
+          "b701",
+          "b702",
+          "b703",
+          "b704",
+          "b705"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a subtraction problem for the picture, and find the answer:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image40.png",
+            "alt": "A shape divided into 7 equal parts with 4 parts shaded and 2 of them crossed out"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The subtraction problem is: $\\frac{4}{7}-\\frac{2}{7}$",
+              "Subtract the numerators to find the answer, or look at the picture to find the answer.",
+              "Answer: $\\frac{4}{7}-\\frac{2}{7}=\\frac{4-2}{7}=\\frac{2}{7}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b706",
+          "b707",
+          "b708",
+          "b709"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $\\frac{6}{9}-\\frac{2}{9}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the numerators:",
+            "lines": [
+              "$\\frac{6}{9}-\\frac{2}{9}= \\frac{6-2}{9}=\\frac{4}{9}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b710",
+          "b711",
+          "b712",
+          "b713"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $1\\frac{1}{3}-\\frac{2}{3}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Change $1\\frac{1}{3}$ to an improper fraction: $1\\frac{1}{3}=\\frac{1×3+1}{3}=\\frac{4}{3}$",
+              "Subtract: $1\\frac{1}{3}-\\frac{2}{3}=\\frac{4}{3}-\\frac{2}{3}=\\frac{4-2}{3}=\\frac{2}{3}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b714",
+          "b715",
+          "b716",
+          "b717"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $\\frac{3}{4}-\\frac{1}{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the fractions, and remember to simplify the answer:",
+            "lines": [
+              "$\\frac{3}{4}-\\frac{1}{4}=\\frac{3-1}{4}=\\frac{2}{4}$",
+              "$\\frac{2}{4}=\\frac{2÷2}{4÷2}=\\frac{1}{2}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b718",
+          "b719",
+          "b720",
+          "b721"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions: $\\frac{7}{9}-\\frac{7}{9}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract the fractions:",
+            "lines": [
+              "$\\frac{7}{9}-\\frac{7}{9}=\\frac{7-7}{9}=\\frac{0}{9}=0$"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Note that if a fraction has 0 in the numerator, it is equal to 0."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b722",
+          "b723",
+          "b724",
+          "b725"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa has $\\frac{3}{5}$ of a pawpaw. Foday has $\\frac{2}{5}$ of a pawpaw. How much more does Hawa have than Foday?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "In this story problem, the words how much more tell us to subtract.",
+              "We want to find the difference between their amounts of pawpaw. Subtract the fractions in the story:",
+              "$\\frac{3}{5}-\\frac{2}{5}= \\frac{3-2}{5}=\\frac{1}{5}$ of a pawpaw"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b727",
+          "b728"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image41.png",
+            "alt": "A shape divided into 9 equal parts with some parts shaded and some of them crossed out"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Write a subtraction problem for the picture, and find the answer:",
+            "mode": "self-check",
+            "answerKey": "$\\frac{5}{9}-\\frac{2}{9}=\\frac{3}{9}=\\frac{1}{3}$",
+            "hint": "Count how many equal parts the shape has. Count the shaded parts: that is the first fraction. The crossed-out parts are the fraction taken away.",
+            "solution": [
+              "Count the equal parts in the shape. There are 9, so each part is one ninth.",
+              "Count the shaded parts. There are 5, so the first fraction is $\\frac{5}{9}$.",
+              "Count the shaded parts that are crossed out. There are 2. They are taken away, so we subtract $\\frac{2}{9}$.",
+              "The subtraction problem is $\\frac{5}{9}-\\frac{2}{9}$. Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $5-2=3$. This gives $\\frac{3}{9}$.",
+              "Simplify: 3 and 9 both divide by 3. $3\\div3=1$ and $9\\div3=3$.",
+              "The answer is $\\frac{5}{9}-\\frac{2}{9}=\\frac{3}{9}=\\frac{1}{3}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b729"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Subtract the fractions: $\\frac{5}{6}-\\frac{4}{6}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{6}$",
+            "hint": "The denominators match, so the parts are the same size. Take away only the top numbers, and keep the bottom number as it is.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 6, so they are sixths.",
+              "Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $5-4=1$.",
+              "Do not subtract the denominators. The parts are still sixths.",
+              "Keep the denominator 6. The answer is $\\frac{1}{6}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{6}$",
+                "correct": true,
+                "feedback": "Yes. Subtract the numerators and keep the same denominator: $\\frac{5-4}{6}=\\frac{1}{6}$."
+              },
+              {
+                "text": "$\\frac{1}{0}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{9}{6}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, so take the numerators away instead of adding them."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Subtract the fractions: $\\frac{12}{15}-\\frac{5}{15}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{7}{15}$",
+            "hint": "The denominators match, so the parts are the same size. Take away only the top numbers, and keep the bottom number as it is. Then check if the answer can be simplified.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 15, so they are fifteenths.",
+              "Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $12-5=7$.",
+              "Keep the denominator 15. This gives $\\frac{7}{15}$.",
+              "7 and 15 have no common factor except 1, so it cannot be simplified. The answer is $\\frac{7}{15}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{7}{15}$",
+                "correct": true,
+                "feedback": "Yes. Subtract the numerators and keep the same denominator: $\\frac{12-5}{15}=\\frac{7}{15}$."
+              },
+              {
+                "text": "$\\frac{7}{0}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{17}{15}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, so take the numerators away instead of adding them."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Subtract the fractions: $\\frac{4}{8}-\\frac{1}{8}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{8}$",
+            "hint": "The denominators match, so the parts are the same size. Take away only the top numbers, and keep the bottom number as it is.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 8, so they are eighths.",
+              "Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $4-1=3$.",
+              "Do not subtract the denominators. The parts are still eighths.",
+              "Keep the denominator 8. The answer is $\\frac{3}{8}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{3}{8}$",
+                "correct": true,
+                "feedback": "Yes. Subtract the numerators and keep the same denominator: $\\frac{4-1}{8}=\\frac{3}{8}$."
+              },
+              {
+                "text": "$\\frac{3}{0}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{5}{8}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, so take the numerators away instead of adding them."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b730"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract the fractions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Subtract the fractions: $1\\frac{3}{7}-\\frac{4}{7}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{6}{7}$",
+            "hint": "The fraction part of the mixed number is too small to take the other fraction from. Change the mixed fraction to an improper fraction first: whole number times denominator, plus the numerator.",
+            "solution": [
+              "$1\\frac{3}{7}$ is a mixed fraction: 1 whole and 3 sevenths. We cannot take 4 sevenths from 3 sevenths, so change it to an improper fraction.",
+              "One whole is $\\frac{7}{7}$. Multiply the whole number by the denominator: $1\\times7=7$.",
+              "Add the numerator: $7+3=10$. So $1\\frac{3}{7}=\\frac{10}{7}$.",
+              "Now subtract: $\\frac{10}{7}-\\frac{4}{7}$. Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $10-4=6$.",
+              "Keep the denominator 7. The answer is $\\frac{6}{7}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{6}{7}$",
+                "correct": true,
+                "feedback": "Yes. Change $1\\frac{3}{7}$ to an improper fraction first: $\\frac{10}{7}$. Then $\\frac{10-4}{7}=\\frac{6}{7}$."
+              },
+              {
+                "text": "$1\\frac{1}{7}$",
+                "correct": false,
+                "feedback": "Good try. You cannot take 4 sevenths from 3 sevenths. Change $1\\frac{3}{7}$ to an improper fraction first."
+              },
+              {
+                "text": "$\\frac{1}{7}$",
+                "correct": false,
+                "feedback": "Good try. Do not leave out the whole number 1. Change $1\\frac{3}{7}$ to an improper fraction first."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Subtract the fractions: $\\frac{4}{5}-\\frac{4}{5}$",
+            "mode": "choice",
+            "answerKey": "$0$",
+            "hint": "Take away the top numbers and keep the bottom number. Think about what is left when you take a number away from itself.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 5, so they are fifths.",
+              "Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $4-4=0$. This gives $\\frac{0}{5}$.",
+              "$\\frac{0}{5}$ means 0 parts out of 5. Nothing is left, so it is equal to 0.",
+              "The answer is $0$."
+            ],
+            "choices": [
+              {
+                "text": "$0$",
+                "correct": true,
+                "feedback": "Yes. $\\frac{4-4}{5}=\\frac{0}{5}$, and a fraction with 0 in the numerator is equal to 0."
+              },
+              {
+                "text": "$1$",
+                "correct": false,
+                "feedback": "Good try. When you take a number away from itself, nothing remains. A fraction with 0 in the numerator is equal to 0."
+              },
+              {
+                "text": "$\\frac{8}{5}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, so take the numerators away instead of adding them."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Subtract the fractions: $\\frac{5}{8}-\\frac{3}{8}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{4}$",
+            "hint": "The denominators match, so the parts are the same size. Take away only the top numbers, and keep the bottom number as it is. Then check if top and bottom can both be divided by the same number.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 8, so they are eighths.",
+              "Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $5-3=2$. This gives $\\frac{2}{8}$.",
+              "Simplify: 2 and 8 both divide by 2. $2\\div2=1$ and $8\\div2=4$.",
+              "The answer is $\\frac{1}{4}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": true,
+                "feedback": "Yes. $\\frac{5-3}{8}=\\frac{2}{8}$, and this simplifies to $\\frac{1}{4}$."
+              },
+              {
+                "text": "$\\frac{8}{8}$",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, not an addition. Take the numerators away: $5-3$, and keep the denominator 8."
+              },
+              {
+                "text": "$\\frac{2}{0}$",
+                "correct": false,
+                "feedback": "Good try. Do not subtract the denominators. Use the same denominator in the answer."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b731"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Hawa is reading a book. She read $\\frac{1}{6}$ of the book yesterday, and $\\frac{3}{6}$ of the book today. How much more did she read today?",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{3}$ of the book",
+            "hint": "The words how much more tell you to subtract the smaller part from the bigger part. Then simplify if you can.",
+            "solution": [
+              "The words how much more mean we find the difference, so we subtract.",
+              "Today's part is bigger, so write $\\frac{3}{6}-\\frac{1}{6}$.",
+              "Both fractions have denominator 6. Rule: to subtract fractions with the same denominator, subtract the numerators and keep the same denominator.",
+              "Subtract the numerators: $3-1=2$. This gives $\\frac{2}{6}$.",
+              "Simplify: 2 and 6 both divide by 2. $2\\div2=1$ and $6\\div2=3$.",
+              "She read $\\frac{1}{3}$ of the book more today."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{1}{3}$ of the book",
+                "correct": true,
+                "feedback": "Yes. How much more tells us to subtract: $\\frac{3}{6}-\\frac{1}{6}=\\frac{2}{6}$, which simplifies to $\\frac{1}{3}$."
+              },
+              {
+                "text": "$\\frac{2}{3}$ of the book",
+                "correct": false,
+                "feedback": "Good try. The words how much more tell us to subtract, not add."
+              },
+              {
+                "text": "$\\frac{1}{2}$ of the book",
+                "correct": false,
+                "feedback": "Good try. $\\frac{3}{6}=\\frac{1}{2}$ is how much she read today. The question asks how much more, so take away what she read yesterday."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-018",
+    "title": "Subtracting Fractions with the Same Denominators",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to subtract fractions with the same denominator."
+    ],
+    "teachingAids": "None",
+    "preparation": "Draw the diagrams on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is a fraction?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow a few pupils to give their answers. (Example answers: a fraction names part of a region or part of a group; it is an amount that is not a whole number)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to name the types of fractions. (Answer: proper, improper and mixed fractions)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can a pupil call out examples of the types of fractions? (Example answers: $\\frac{1}{2}, \\frac{3}{2} and 1\\frac{1}{2}$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the fractions they call out on the board. Make sure pupils understand which ones are proper, improper, and mixed.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are subtracting fractions with the same denominators.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b825",
+          "b826",
+          "b827",
+          "b828",
+          "b829",
+          "b830",
+          "b831"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write some examples of fractions on the board? Example: ( $\\frac{5}{6}, \\frac{3}{4}, \\frac{2}{3}$, $\\frac{2}{5}, \\frac{3}{6}, \\frac{4}{7}$)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to circle the fractions with the same denominator. (Answer: $\\frac{5}{6} and \\frac{3}{6}$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a diagram of the fraction $\\frac{5}{6}$ Draw lines in one direction to show shading.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We will subtract $\\frac{3}{6}$ from $\\frac{5}{6}$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  $\\frac{5}{6}-\\frac{3}{6}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We show this in the diagram by crossing out part of $\\frac{5}{6}$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Cross out 3 of the 5 shaded parts ($\\frac{3}{6}$). →",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: what fraction of the $\\frac{5}{6}$remains?  (Answer $\\frac{2}{6}$).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they noticed. Guide them to see that the numerators were subtracted (5 – 3).",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the subtraction problem on the board:  $\\frac{5}{6}-\\frac{3}{6}=\\frac{5-3}{6}=\\frac{2}{6}=\\frac{1}{3}$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do a second subtraction problem using a diagram:",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{7}{9}-\\frac{4}{9}=\\frac{7-4}{9}=\\frac{3}{9}=\\frac{1}{3}$"
+          },
+          {
+            "kind": "write",
+            "text": "Write a subtraction problem on the board: $\\frac{5}{8}-\\frac{2}{8}=$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe how to do the subtraction in their own words. (Example: subtract the numerators, 5 – 2, and write the 8 as a denominator)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board:$\\frac{5}{8}-\\frac{2}{8}=\\frac{5-2}{8}=\\frac{3}{8}$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When the denominators are the same, we simply subtract the numerators.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In everyday life, fractions are used when people tell the time, cook, shop, pay bills and more.",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b832",
+          "b833",
+          "b834",
+          "b835",
+          "b836",
+          "b837",
+          "b838",
+          "b839",
+          "b840",
+          "b841",
+          "b842",
+          "b843",
+          "b844",
+          "b845",
+          "b846",
+          "b847",
+          "b848",
+          "b849"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw 2 diagrams on the blackboard as shown:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For the first diagram, cross out $\\frac{3}{5}$ and write the remaining fraction. For the second diagram, cross out $\\frac{5}{8}$ and write the remaining fraction. Write the subtraction problem for each shape.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from any group to come the blackboard and present their answer for the first problem.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $\\frac{4}{5}-\\frac{3}{5}=\\frac{1}{5}$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil from another group to present their answer for the next problem.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer: $\\frac{6}{8}-\\frac{5}{8}=\\frac{1}{8}$"
+          },
+          {
+            "kind": "do",
+            "text": "Do corrections where necessary.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b850",
+          "b851",
+          "b852",
+          "b853",
+          "b854",
+          "b855",
+          "b856",
+          "b857",
+          "b858",
+          "b859"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following problems on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(b) $\\frac{6}{7}-\\frac{4}{7}$   (c) $\\frac{10}{11}-\\frac{6}{11}$",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the classroom to make sure pupils understand the task and are working.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Exchange your exercise books with a partner and check each other’s work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pupils to come to the blackboard to present their answers to the 3 problems. (Answers: (a) $\\frac{3}{5}-\\frac{1}{5}=\\frac{2}{5}$  (b) $\\frac{6}{7}-\\frac{4}{7}=\\frac{2}{7}$   (c) $\\frac{10}{11}-\\frac{6}{11}=\\frac{4}{11}$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b860",
+          "b861",
+          "b862",
+          "b863",
+          "b864",
+          "b865",
+          "b866"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How are fractions applicable in everyday life? (Example answers: we use them to tell time, share among people, pay bills, etc.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: our next lesson will be multiplication of fractions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Suggested homework: Solve the subtraction problem: $\\frac{7}{13}-\\frac{5}{13}$ (Answer: $\\frac{2}{13}$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b867",
+          "b868",
+          "b869",
+          "b870"
+        ]
+      }
+    ]
+  }
+}

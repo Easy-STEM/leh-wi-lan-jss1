@@ -1,0 +1,712 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-003",
+  "code": "PHM-07-003",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 3,
+  "title": "Prime Factors of Whole Numbers Greater than 20",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-003.png",
+    "alt": "A factor tree splitting 42 into 2 and 21, then 21 into 3 and 7, with the prime factors 2, 3 and 7 circled in gold."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to find prime factors of whole numbers between 20 and 50."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What prime factors are",
+        "source": [
+          "b108"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Recall that factors are numbers that divide other numbers exactly."
+          },
+          {
+            "kind": "text",
+            "text": "The factors of a number that are also prime numbers are referred to as prime factors."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a prime number is",
+        "source": [
+          "b109"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Recall that a prime number is a number with only 2 factors: 1 and itself."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that 1 is not a prime number."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b111",
+          "b112",
+          "b113",
+          "b114",
+          "b115",
+          "b116",
+          "b117",
+          "b118",
+          "b119",
+          "b120",
+          "b121",
+          "b122",
+          "b123",
+          "b124",
+          "b125"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the prime factors of the following numbers: a. 6, b. 15, c. 21, d. 32"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. List the factors of each number, and identify the prime numbers among them. You may circle the prime factors as you identify them.",
+            "lines": [
+              "a. Factors of 6: 1, ②, ③, 6",
+              "Prime factors of 6: 2 and 3",
+              "b. Factors of 15: 1, ③, ⑤, 15",
+              "Prime factors of 15: 3 and 5",
+              "c. Factors of 21: 1, ③, ⑦, 21",
+              "Prime factors of 21: 3 and 7",
+              "d. Factors of 32: 1, ②, 4, 8, 16, 32",
+              "Prime factors of 32: 2"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b126",
+          "b127",
+          "b128",
+          "b129"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the table below. Complete the second column by writing down all of the factors of each number. Complete the third column by writing down the prime factors."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Numbers",
+                "Factors",
+                "Prime factors"
+              ],
+              [
+                "24",
+                "",
+                ""
+              ],
+              [
+                "29",
+                "",
+                ""
+              ],
+              [
+                "30",
+                "",
+                ""
+              ],
+              [
+                "42",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "24: Factors 1, 2, 3, 4, 6, 8, 12, 24; Prime factors 2, 3",
+              "29: Factors 1, 29; Prime factors 29",
+              "30: Factors 1, 2, 3, 5, 6, 10, 15, 30; Prime factors 2, 3, 5",
+              "42: Factors 1, 2, 3, 6, 7, 14, 21, 42; Prime factors 2, 3, 7"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Numbers",
+                "Factors",
+                "Prime factors"
+              ],
+              [
+                "24",
+                "1, 2, 3, 4, 6, 8, 12, 24",
+                "2, 3"
+              ],
+              [
+                "29",
+                "1, 29",
+                "29"
+              ],
+              [
+                "30",
+                "1, 2, 3, 5, 6, 10, 15, 30",
+                "2, 3, 5"
+              ],
+              [
+                "42",
+                "1, 2, 3, 6, 7, 14, 21, 42",
+                "2, 3, 7"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b131",
+          "b132",
+          "b133",
+          "b134",
+          "b135"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the prime factors of the following numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Identify the prime factors of 17.",
+            "mode": "choice",
+            "answerKey": "17",
+            "choices": [
+              {
+                "text": "17",
+                "correct": true,
+                "feedback": "Yes. The factors of 17 are 1 and 17. 1 is not a prime number, so the only prime factor is 17."
+              },
+              {
+                "text": "1 and 17",
+                "correct": false,
+                "feedback": "Good try. 1 and 17 are the factors of 17, but remember that 1 is not a prime number."
+              },
+              {
+                "text": "17 has no prime factors",
+                "correct": false,
+                "feedback": "Good try. 17 is itself a prime number, and every number is a factor of itself."
+              }
+            ],
+            "hint": "First list the factors of the number. Then keep only the ones that are prime. Remember that 1 is not a prime number.",
+            "solution": [
+              "A prime factor is a factor that is also a prime number. A prime number has exactly two factors: 1 and itself. 1 is not a prime number, because it has only one factor.",
+              "Find the factors of 17. 17 is odd, so 2 does not divide it. $3\\times5=15$ and $3\\times6=18$, so 3 does not. $4\\times4=16$, so 4 does not.",
+              "$5\\times5=25$ is already bigger than 17, so stop. The factors of 17 are only 1 and 17.",
+              "1 is not prime. 17 has exactly two factors, so 17 is prime.",
+              "So the prime factor of 17 is 17. The choice \"1 and 17\" is wrong because 1 is not prime."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Identify the prime factors of 22.",
+            "mode": "choice",
+            "answerKey": "2, 11",
+            "choices": [
+              {
+                "text": "2, 11",
+                "correct": true,
+                "feedback": "Yes. The factors of 22 are 1, 2, 11, 22. Among them, 2 and 11 are prime numbers."
+              },
+              {
+                "text": "1, 2, 11, 22",
+                "correct": false,
+                "feedback": "Good try. These are all the factors of 22. Now identify only the ones that are prime numbers."
+              },
+              {
+                "text": "2",
+                "correct": false,
+                "feedback": "Good try. 2 is a prime factor, but 22 has another factor that is also prime. List all the factors and look again."
+              }
+            ],
+            "hint": "List the factors in pairs. Then test each one: a prime number can only be divided by 1 and itself.",
+            "solution": [
+              "A prime factor is a factor that is also a prime number. A prime number has exactly two factors: 1 and itself. 1 is not a prime number, because it has only one factor.",
+              "Factors of 22: $1\\times22=22$ and $2\\times11=22$. 3, 4 and 5 do not divide 22. So the factors are 1, 2, 11, 22.",
+              "1 is not prime. 2 is prime: only 1 and 2 divide it.",
+              "11 is prime: only 1 and 11 divide it.",
+              "22 is not prime, because $2\\times11=22$.",
+              "So the prime factors of 22 are 2, 11."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Identify the prime factors of 31.",
+            "mode": "choice",
+            "answerKey": "31",
+            "choices": [
+              {
+                "text": "31",
+                "correct": true,
+                "feedback": "Yes. The factors of 31 are 1 and 31. 1 is not a prime number, so the only prime factor is 31."
+              },
+              {
+                "text": "1 and 31",
+                "correct": false,
+                "feedback": "Good try. 1 and 31 are the factors of 31, but remember that 1 is not a prime number."
+              },
+              {
+                "text": "3 and 1",
+                "correct": false,
+                "feedback": "Good try. Look at the whole number 31, not its digits. List the factors of 31 and identify the prime ones."
+              }
+            ],
+            "hint": "Look at the whole number, not its digits. Try dividing it by 2, 3, 4 and 5. If none divides it exactly, think about what kind of number it is.",
+            "solution": [
+              "A prime factor is a factor that is also a prime number. A prime number has exactly two factors: 1 and itself. 1 is not a prime number, because it has only one factor.",
+              "31 is odd, so 2 does not divide it. $3\\times10=30$, so 3 does not. $4\\times7=28$ and $4\\times8=32$, so 4 does not.",
+              "31 does not end in 0 or 5, so 5 does not divide it. $6\\times6=36$ is bigger than 31, so stop.",
+              "The factors of 31 are only 1 and 31, so 31 is prime. 1 is not prime.",
+              "So the prime factor of 31 is 31. The digits 3 and 1 are not factors of 31."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Identify the prime factors of 46.",
+            "mode": "self-check",
+            "answerKey": "2, 3, 23",
+            "hint": "Start by dividing by 2, because the number is even. Then check if what is left is prime. A quick check for 3: add the digits and see if 3 divides the total.",
+            "solution": [
+              "A prime factor is a factor that is also a prime number. A prime number has exactly two factors: 1 and itself. 1 is not a prime number, because it has only one factor.",
+              "46 is even, so $2\\times23=46$. The factors so far are 1, 2, 23, 46.",
+              "3 is not a factor: $3\\times15=45$ and $3\\times16=48$. Also $4+6=10$, and 3 does not divide 10.",
+              "4, 5 and 6 do not divide 46 either, and $7\\times7=49$ is bigger than 46. So the factors are 1, 2, 23, 46.",
+              "2 is prime. 23 is prime: 2, 3 and 4 do not divide it, and $5\\times5=25$ is bigger than 23. 46 is not prime.",
+              "So the prime factors of 46 are 2, 23."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b136",
+          "b137"
+        ],
+        "blocks": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Numbers",
+                "Factors",
+                "Prime factors"
+              ],
+              [
+                "23",
+                "",
+                ""
+              ],
+              [
+                "34",
+                "",
+                ""
+              ],
+              [
+                "40",
+                "",
+                ""
+              ],
+              [
+                "50",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Complete the table below.",
+            "mode": "self-check",
+            "answerKey": "Numbers | Factors | Prime factors\n23 | 1, 23 | 23\n34 | 1, 2, 17, 34 | 2, 17\n40 | 1, 2, 4, 5, 8, 10, 20, 40 | 2, 5\n50 | 1, 2, 5, 10, 25, 50 | 2, 5",
+            "hint": "For each number, find all the factors in pairs first. Then copy into the last column only the factors that are prime numbers (not 1).",
+            "solution": [
+              "A prime factor is a factor that is also a prime number. A prime number has exactly two factors: 1 and itself. 1 is not a prime number, because it has only one factor.",
+              "23: 2, 3 and 4 do not divide 23, so the factors are 1, 23. 23 is prime, so its prime factor is 23.",
+              "34: $1\\times34$ and $2\\times17$. 3, 4 and 5 do not divide 34. Factors: 1, 2, 17, 34. Prime factors: 2, 17.",
+              "40: $1\\times40$, $2\\times20$, $4\\times10$, $5\\times8$. 3 and 6 do not divide 40. Factors: 1, 2, 4, 5, 8, 10, 20, 40.",
+              "The primes among them are 2 and 5. 4, 8, 10, 20 and 40 can be split, for example $4=2\\times2$.",
+              "50: $1\\times50$, $2\\times25$, $5\\times10$. 3, 4, 6 and 7 do not divide 50. Factors: 1, 2, 5, 10, 25, 50. Prime factors: 2, 5.",
+              "So the rows are: 23 | 1, 23 | 23. 34 | 1, 2, 17, 34 | 2, 17. 40 | 1, 2, 4, 5, 8, 10, 20, 40 | 2, 5. 50 | 1, 2, 5, 10, 25, 50 | 2, 5."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b138"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "List all the prime numbers between 30 and 50.",
+            "mode": "self-check",
+            "answerKey": "31, 37, 41, 43, 47",
+            "hint": "Skip the even numbers, because 2 divides them. For each odd number, try dividing by 3, 5 and 7. If none of them divides it exactly, it is prime.",
+            "solution": [
+              "A prime number has exactly two factors: 1 and itself. 1 is not a prime number, because it has only one factor.",
+              "Even numbers bigger than 2 can be divided by 2, so they are not prime. Check only the odd numbers from 31 to 49.",
+              "For numbers below 50 it is enough to try 3, 5 and 7, because $7\\times7=49$.",
+              "31, 37, 41, 43 and 47: none of 3, 5 or 7 divides them, so they are prime.",
+              "Not prime: $33=3\\times11$, $35=5\\times7$, $39=3\\times13$, $45=5\\times9$, $49=7\\times7$.",
+              "So the prime numbers between 30 and 50 are 31, 37, 41, 43, 47."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-003 Practice 1d: the answer key says the prime factors of 46 are 2, 3, 23. 3 is not a factor of 46 ($46=2×23$); it should be 2, 23. Copied as given in self-check mode; needs a teacher to confirm.",
+      "PHM-07-003 Practice 2: the answer key is a table; the app shows it as text rows joined with \" | \". A person may want to render it as a table."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-003",
+    "title": "Prime Factors of Whole Numbers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to find prime factors of whole numbers between 20 and 50."
+    ],
+    "teachingAids": "Factor table",
+    "preparation": "Write the Factor table in the Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to describe prime numbers in his/her own words. (Answer: They are numbers that have only two factors, 1 and the number itself.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils randomly to give the prime numbers between 0 and 25. Write their answers on the board. (Answers: 2, 3, 5, 7, 11, 13, 17, 19, 23)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to find prime factors of numbers.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b154",
+          "b155",
+          "b156",
+          "b157"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are factors? (Answer: Factors are numbers that divide other numbers exactly.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 27 on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and list down all the factors of 27. Ask all other pupils to complete the same task in their exercise books. (Answer: 1, 3, 9 and 27)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The factors of a number that are also prime numbers are referred to as prime factors.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 30 on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and write the factors of 30. Ask all other pupils to complete the same task in their exercise books. (Answer: 1, 2, 3, 5, 6, 10, 15, 30)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the prime numbers among the factors of 30. [Answer: 2, 3, 5]",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 2, 3 and 5 are the prime factors of 30.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the factors of 27 on the board.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify any prime factors of 27 [Answer: 3]",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Learning to find prime factors of numbers will help you to find the highest common factors of numbers (HCF). It will also help you to find the least common multiple (LCM) of numbers. These are used in other math topics.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b158",
+          "b159",
+          "b160",
+          "b161",
+          "b162",
+          "b163",
+          "b164",
+          "b165",
+          "b166",
+          "b167",
+          "b168",
+          "b169"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  36 and 45.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write down all the factors of 36 and 45 in your exercise book. Choose the prime factors from the factors of each number. Make a list of prime factors.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class and observe the pupils as they work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make corrections where necessary.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for two volunteers to write their work on the board.  (Answer: Factors of 36: 1, 2, 3, 4, 6, 9, 12, 18, 36. Prime factors of 36: 2, 3. Factors of 45: 1, 3, 5, 9, 15, 45. Prime factors of 45: 3, 5)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b170",
+          "b171",
+          "b172",
+          "b173",
+          "b174",
+          "b175",
+          "b176"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the table on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Numbers",
+                "Factors",
+                "Prime factors"
+              ],
+              [
+                "32",
+                "",
+                ""
+              ],
+              [
+                "35",
+                "",
+                ""
+              ],
+              [
+                "48",
+                "",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Tell the pupils to work individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Complete the 2nd column by writing down all the factors of each number.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Complete the last column by writing the prime factors among the factors you have listed.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Numbers",
+                "Factors",
+                "Prime factors"
+              ],
+              [
+                "32",
+                "1, 2, 4, 8, 16, 32",
+                "2"
+              ],
+              [
+                "35",
+                "1, 5, 7, 35",
+                "5, 7"
+              ],
+              [
+                "48",
+                "1, 2, 3, 4, 6, 8, 12, 16, 24, 48",
+                "2, 3"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b177",
+          "b178",
+          "b179",
+          "b180",
+          "b181",
+          "b182",
+          "b183",
+          "b184"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Check for proper understanding of the concept of prime factors.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to come in front of the class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell each to give a number and list its prime factors on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss their numbers and the prime factors with the class.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b185",
+          "b186",
+          "b187",
+          "b188",
+          "b189"
+        ]
+      }
+    ]
+  }
+}

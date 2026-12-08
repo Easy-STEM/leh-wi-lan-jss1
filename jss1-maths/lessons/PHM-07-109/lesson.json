@@ -1,0 +1,867 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-109",
+  "code": "PHM-07-109",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 109,
+  "title": "Variables",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-109.png",
+    "alt": "A box x plus 3 blue counters equals 8 green counters, so x = 5."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify variables as unknown values.",
+      "2. Identify the variable in a given equation and find its value."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a variable is",
+        "source": [
+          "b125",
+          "b126"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on how to identify the values of variables in simple algebraic expressions."
+          },
+          {
+            "kind": "text",
+            "text": "A variable is a letter that is used in an algebraic expression to represent a number. A variable is an unknown value. It is a letter in place of a missing number."
+          },
+          {
+            "kind": "text",
+            "text": "In algebra, we are often asked to solve for variables. This means to find the number value for a variable."
+          },
+          {
+            "kind": "tip",
+            "text": "While $x$ is the most common variable used in algebra, any letter can be used."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "A variable example",
+        "source": [
+          "b127"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, consider the expression $2+x=5$."
+          },
+          {
+            "kind": "text",
+            "text": "The variable $x$ represents a specific number that will sum to 5 when 2 is added to it."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What a constant is",
+        "source": [
+          "b128"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A number by itself in an equation is called a constant. Unlike a variable, a constant does not change."
+          },
+          {
+            "kind": "text",
+            "text": "In the equation $2+x=5$, the numbers 2 and 5 are constants."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Algebraic expressions",
+        "source": [
+          "b129"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An algebraic expression is a collection of letters and symbols combined with at least one or more of the mathematical operations, +, −, $×$ or $÷$."
+          },
+          {
+            "kind": "text",
+            "text": "For example, these are some algebraic expressions: $3m+n-5$, $5pq^{3}$, and $3pst÷9p^{2}t^{2}s$"
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b131",
+          "b132",
+          "b133",
+          "b134",
+          "b135",
+          "b136"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the variables in the algebraic expressions:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. $5r-h+6$",
+              "b. $x+y-5$",
+              "c. $v=u+9.8t$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $r$ and $h$ are variables",
+              "b. $x$ and $y$ are variables",
+              "c. $u, v$ and $t$ are variables"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b137",
+          "b138",
+          "b139",
+          "b140",
+          "b141",
+          "b142",
+          "b143"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following statements as algebraic expressions:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. 8 less than a certain number",
+              "b. 7 more than a certain number"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Let $x$ be the “certain number” in each example. Then we have:",
+            "lines": [
+              "a. $x-8$",
+              "b. $x+7$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b144",
+          "b145",
+          "b146",
+          "b147",
+          "b148"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $x$ in the equation $x+3=8$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$x$ is an unknown number. When 3 is added to it, the result is 8.",
+              "You can solve this problem using your mental maths problem-solving skills.",
+              "Notice that $5+3=8$. The unknown number must be 5.",
+              "You can also solve this by drawing a picture:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image2.png",
+            "alt": "A picture showing an unknown number x and 3 joined together to make 8"
+          },
+          {
+            "kind": "text",
+            "text": "We can see from the picture that $x$ must be 5 because $5+3=8$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b149",
+          "b150",
+          "b151",
+          "b152",
+          "b153",
+          "b154"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $y$ in the equation $3=10-y$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "In this problem, $y$ is the unknown number. When we subtract $y$ from 10, the result is 3.",
+              "It might help to write the problem another way: $10-y=3$",
+              "Notice that $10-7=3$, so the unknown value is $7$.",
+              "You can also solve by drawing a picture:"
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t3/image3.png",
+            "alt": "A picture showing y taken away from 10 to leave 3"
+          },
+          {
+            "kind": "text",
+            "text": "We can see from the picture that 7 is subtracted from 10 to make 3. We have $y=7$."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b156",
+          "b157",
+          "b158",
+          "b159"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the variables in the algebraic expressions. Work in your exercise book, then check your answer."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Identify the variables in the algebraic expression: $4r^{2}-4h$",
+            "mode": "self-check",
+            "answerKey": "$r, h$",
+            "hint": "Look for the letters. A small number written up high is a power, not a variable, and each letter is counted only once.",
+            "solution": [
+              "A variable is a letter that stands for a number we do not know. Numbers on their own are not variables.",
+              "Look at each part of $4r^{2}-4h$.",
+              "In $4r^{2}$, the 4 is a number, $r$ is a letter, and the small 2 is a power. So $r$ is a variable.",
+              "In $4h$, the 4 is a number and $h$ is a letter. So $h$ is a variable.",
+              "Answer: $r, h$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Identify the variables in the algebraic expression: $m+n-4$",
+            "mode": "self-check",
+            "answerKey": "$m, n$",
+            "hint": "Go through the expression and pick out only the letters. Leave out the numbers and the signs.",
+            "solution": [
+              "A variable is a letter that stands for a number we do not know. Numbers on their own are not variables.",
+              "Look at each part of $m+n-4$.",
+              "$m$ is a letter, so it is a variable. $n$ is a letter, so it is a variable.",
+              "4 is a number, so it is not a variable. The $+$ and $-$ signs are not variables.",
+              "Answer: $m, n$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Identify the variables in the algebraic expression: $x=ut+\\frac{1}{2}at^{2}$",
+            "mode": "self-check",
+            "answerKey": "$x, u, t, a$",
+            "hint": "List every different letter on both sides of the equals sign. A fraction and a small power are numbers, not variables. Write a repeated letter only once.",
+            "solution": [
+              "A variable is a letter that stands for a number we do not know. Numbers on their own are not variables.",
+              "Look at the left side: $x$ is a letter, so it is a variable.",
+              "Look at $ut$: $u$ and $t$ are letters, so both are variables.",
+              "Look at $\\frac{1}{2}at^{2}$: $\\frac{1}{2}$ is a number, $a$ is a letter, $t$ appears again, and the small 2 is a power.",
+              "Write each letter once: $x$, $u$, $t$, $a$.",
+              "Answer: $x, u, t, a$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b160",
+          "b161",
+          "b162"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following statements as algebraic expressions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Write the following statement as an algebraic expression: 12 less than a certain number",
+            "mode": "choice",
+            "answerKey": "$x-12$",
+            "choices": [
+              {
+                "text": "$x-12$",
+                "correct": true,
+                "feedback": "Yes. Let $x$ be the certain number. 12 less than it is $x-12$."
+              },
+              {
+                "text": "$12-x$",
+                "correct": false,
+                "feedback": "Good try. 12 less than a number means you take 12 away from the number, so the number $x$ comes first."
+              },
+              {
+                "text": "$x+12$",
+                "correct": false,
+                "feedback": "Good try. \"Less than\" means subtract, not add."
+              }
+            ],
+            "hint": "Use a letter for the unknown number. \"Less than\" means take away, and you take the 12 away from the number, not the number away from 12.",
+            "solution": [
+              "We do not know the number, so let a letter stand for it. Call it $x$.",
+              "\"12 less than\" a number means the number made smaller by 12. So we take 12 away from it.",
+              "The number comes first, then we subtract 12: $x-12$.",
+              "$12-x$ is wrong. It means taking the number away from 12, which is different. For example, if $x$ is 20, then $20-12=8$ but $12-20=-8$.",
+              "Answer: $x-12$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Write the following statement as an algebraic expression: 5 more than a certain number",
+            "mode": "choice",
+            "answerKey": "$x+5$",
+            "choices": [
+              {
+                "text": "$x+5$",
+                "correct": true,
+                "feedback": "Yes. Let $x$ be the certain number. 5 more than it is $x+5$."
+              },
+              {
+                "text": "$x-5$",
+                "correct": false,
+                "feedback": "Good try. \"More than\" means add, not subtract."
+              },
+              {
+                "text": "$5x$",
+                "correct": false,
+                "feedback": "Good try. $5x$ means 5 times the number. 5 more than the number means add 5."
+              }
+            ],
+            "hint": "Choose a letter for the unknown number. Think about which operation \"more than\" means.",
+            "solution": [
+              "We do not know the number, so let a letter stand for it. Call it $x$.",
+              "\"5 more than\" a number means the number made bigger by 5. So we add 5 to it.",
+              "Write the number, then add 5: $x+5$.",
+              "$5x$ is wrong. It means 5 times the number, not 5 more.",
+              "Answer: $x+5$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b163",
+          "b164",
+          "b165",
+          "b166",
+          "b167",
+          "b168"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $x$ in each equation:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Find the value of $x$ in the equation $x+2=6$.",
+            "mode": "choice",
+            "answerKey": "$x=4$",
+            "choices": [
+              {
+                "text": "$x=4$",
+                "correct": true,
+                "feedback": "Yes. Notice that $4+2=6$, so $x$ must be 4."
+              },
+              {
+                "text": "$x=8$",
+                "correct": false,
+                "feedback": "Good try. You added 2 and 6. Ask: what number plus 2 gives 6?"
+              },
+              {
+                "text": "$x=3$",
+                "correct": false,
+                "feedback": "Good try. $3+2=5$, not 6. Try again."
+              }
+            ],
+            "hint": "Ask yourself: what number, added to 2, gives 6? Then put your number in place of $x$ to check.",
+            "solution": [
+              "Solving means finding the number that $x$ stands for, so that both sides are equal.",
+              "Ask: what number plus 2 gives 6?",
+              "Count up from 2 to 6: that is 4 steps. So $x$ is 4.",
+              "Check: $4+2=6$. This is true.",
+              "Answer: $x=4$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Find the value of $x$ in the equation $5-x=1$.",
+            "mode": "choice",
+            "answerKey": "$x=4$",
+            "choices": [
+              {
+                "text": "$x=4$",
+                "correct": true,
+                "feedback": "Yes. Notice that $5-4=1$, so $x$ must be 4."
+              },
+              {
+                "text": "$x=6$",
+                "correct": false,
+                "feedback": "Good try. You added 5 and 1. Ask: what number taken from 5 leaves 1?"
+              },
+              {
+                "text": "$x=1$",
+                "correct": false,
+                "feedback": "Good try. 1 is the result, not the number taken away. $5-1=4$, not 1."
+              }
+            ],
+            "hint": "Ask: what number taken away from 5 leaves 1? Try a number and check it in the equation.",
+            "solution": [
+              "Solving means finding the number that $x$ stands for, so that both sides are equal.",
+              "$5-x=1$ means: start with 5, take away some number, and 1 is left.",
+              "The amount taken away is the gap between 5 and 1: $5-1=4$.",
+              "Check: $5-4=1$. This is true.",
+              "Answer: $x=4$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Find the value of $x$ in the equation $x+8=10$.",
+            "mode": "choice",
+            "answerKey": "$x=2$",
+            "choices": [
+              {
+                "text": "$x=2$",
+                "correct": true,
+                "feedback": "Yes. Notice that $2+8=10$, so $x$ must be 2."
+              },
+              {
+                "text": "$x=18$",
+                "correct": false,
+                "feedback": "Good try. You added 8 and 10. Ask: what number plus 8 gives 10?"
+              },
+              {
+                "text": "$x=3$",
+                "correct": false,
+                "feedback": "Good try. $3+8=11$, not 10. Try again."
+              }
+            ],
+            "hint": "Ask: what number, added to 8, makes 10? Count up from 8 to 10.",
+            "solution": [
+              "Solving means finding the number that $x$ stands for, so that both sides are equal.",
+              "Ask: what number plus 8 gives 10?",
+              "Count up from 8 to 10: that is 2 steps. So $x$ is 2.",
+              "Check: $2+8=10$. This is true.",
+              "Answer: $x=2$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "Find the value of $x$ in the equation $9-x=6$.",
+            "mode": "choice",
+            "answerKey": "$x=3$",
+            "choices": [
+              {
+                "text": "$x=3$",
+                "correct": true,
+                "feedback": "Yes. Notice that $9-3=6$, so $x$ must be 3."
+              },
+              {
+                "text": "$x=15$",
+                "correct": false,
+                "feedback": "Good try. You added 9 and 6. Ask: what number taken from 9 leaves 6?"
+              },
+              {
+                "text": "$x=6$",
+                "correct": false,
+                "feedback": "Good try. 6 is the result. $9-6=3$, not 6."
+              }
+            ],
+            "hint": "Ask: what number taken away from 9 leaves 6? The gap between 9 and 6 will tell you.",
+            "solution": [
+              "Solving means finding the number that $x$ stands for, so that both sides are equal.",
+              "$9-x=6$ means: start with 9, take away some number, and 6 is left.",
+              "The amount taken away is the gap between 9 and 6: $9-6=3$.",
+              "Check: $9-3=6$. This is true.",
+              "Answer: $x=3$"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3e",
+            "prompt": "Find the value of $x$ in the equation $x-2=7$.",
+            "mode": "choice",
+            "answerKey": "$x=9$",
+            "choices": [
+              {
+                "text": "$x=9$",
+                "correct": true,
+                "feedback": "Yes. Notice that $9-2=7$, so $x$ must be 9."
+              },
+              {
+                "text": "$x=5$",
+                "correct": false,
+                "feedback": "Good try. You took 2 from 7. Ask: what number, when 2 is taken away, leaves 7?"
+              },
+              {
+                "text": "$x=8$",
+                "correct": false,
+                "feedback": "Good try. $8-2=6$, not 7. Try again."
+              }
+            ],
+            "hint": "Ask: what number, when 2 is taken away, leaves 7? The number must be bigger than 7. Check your guess in the equation.",
+            "solution": [
+              "Solving means finding the number that $x$ stands for, so that both sides are equal.",
+              "$x-2=7$ means: some number, with 2 taken away, leaves 7.",
+              "So the number is 2 more than 7: $7+2=9$.",
+              "Check: $9-2=7$. This is true.",
+              "Answer: $x=9$"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-109 step 4: in the handbook text the operation signs before × and ÷ are Symbol-font characters (U+F02B and U+F02D) that would not display; they were written as + and −. Please confirm."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-109",
+    "title": "Variables",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify variables as unknown values.",
+      "2. Identify the variable in a simple equation and find its value."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:$y +1 =4$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the letter in the equation on the board. (Answer: $y$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to give the numbers in the same equation on the board. (Answer:$1, 4$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn about variables.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b215",
+          "b216",
+          "b217",
+          "b218",
+          "b219"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Remind pupils of the problem written on the board ($y +1 =4$).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Any letter in an algebraic expression or equation is a variable. In this equation, $y$ is the variable.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A variable is an unknown value. It is a letter in place of a missing number. In algebra we are often asked to solve for variables. This means to find the number value for a variable.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A number by itself in an equation is called a constant. Unlike a variable, a constant does not change. In the given equation, 1 and 4 are constants.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of $y$ in the equation on the board?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think for a moment. Allow them to share their ideas.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The value is 3, because we know that $3 +1 =4$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Pupils do not need to know how to balance or transpose equations yet. They use their own problem solving skills. They should think about the equation and realize that $y$ must be equal to 3 because of the addition:$3 +1 =4$",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $y=3$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the board: $a-6=7$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to identify the variable in the equation (Answer: $a$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the value of$a$?",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think for a moment. Allow them to share their ideas.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The value is 13, because we know that $13-6=7$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give more examples, one-by-one: $3+x=8$    $3=12-z$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to say the value of each variable and give their reason. (Answers: $x=5$, $z=9$)",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b220",
+          "b221",
+          "b222",
+          "b223",
+          "b224",
+          "b225",
+          "b226",
+          "b227",
+          "b228",
+          "b229",
+          "b230",
+          "b231",
+          "b232",
+          "b233",
+          "b234",
+          "b235",
+          "b236"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: (i) $x+2=3$   (ii) $6=y-4$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and correct misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils from the back to go on the board and give the answers. (Answers: $x=1$ and $x=10$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b237",
+          "b238",
+          "b239",
+          "b240",
+          "b241",
+          "b242"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Please write an equation of your own in your exercise book. Your equation should have a variable and 2 constants. It should use addition or subtraction.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils examples if they need help thinking of equations of their own. (Examples:$4+a=6$, $6=y-3$)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now exchange exercise books with a partner. Find the answer to the equation written by your partner.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to solve the problem written by their partner. Walk around to clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their work in pairs, to make sure their neighbour solved their problem correctly.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to give their problems and answers on the board if there is enough time.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b243",
+          "b244",
+          "b245",
+          "b246",
+          "b247",
+          "b248",
+          "b249"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board as an exit ticket: $1+b=2$.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the answers in their exercise books. (Answer:$b=1$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check pupils’ work quickly before leaving class. Make sure they understand the day’s topic.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b250",
+          "b251",
+          "b252",
+          "b253"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-041",
+  "code": "PHM-07-041",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 41,
+  "title": "Percentage Increase",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-041.png",
+    "alt": "Two bars: 12 kg as 4 blue blocks, and 21 kg as the same 4 blocks plus 3 gold blocks, labelled a 75% increase."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate the percentage increase, given two numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What percentage change is",
+        "source": [
+          "b1635"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Percentage change is all about comparing old to new values. A change can be either an increase or a decrease."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "When the new value is greater than the old value, it is a percentage increase.",
+              "When the new value is less than the old value, it is a decrease."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Finding percentage increase",
+        "source": [
+          "b1636",
+          "b1637",
+          "b1638"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "This lesson is on percentage increase. To find percentage increase, express the change in quantity as a fraction of the original quantity and then multiply by 100."
+          },
+          {
+            "kind": "text",
+            "text": "The formula for calculating percentage change is:"
+          },
+          {
+            "kind": "tip",
+            "text": "$Percentage change=\\frac{change in quantity}{original quantity}×100$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Using the formula",
+        "source": [
+          "b1639"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To find the percentage increase, we need the change in quantity and the original quantity. Then, we substitute the numbers into this formula. We divide them and multiply by 100%."
+          },
+          {
+            "kind": "tip",
+            "text": "To calculate change in quantity for an increase, subtract the original quantity from the new quantity (New quantity – Original quantity)."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1641",
+          "b1642",
+          "b1643",
+          "b1644",
+          "b1645"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The cost of petrol increased from $Le 4,500.00$ to $Le 6,300.00$ per litre. Calculate the percentage increase."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Calculate the change in quantity: $6,300-4,500=Le 1,800.00$",
+              "Step 2. Calculate percentage increase using the formula:",
+              "Percentage increase = $\\frac{1,800}{4,500}×100=\\frac{1,800}{45}=40\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1646",
+          "b1647",
+          "b1648",
+          "b1649",
+          "b1650"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Martin is a farmer. One week, he harvested 12 kg of cassava. The next week, he harvested 21 kg of cassava. What was the percentage increase?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Calculate the change in quantity: $21-12=9$ kg",
+              "Step 2. Calculate percentage increase using the formula:",
+              "Percentage increase = $\\frac{9}{12}×100=\\frac{3}{4}×100=\\frac{300}{4}=75\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1651",
+          "b1652",
+          "b1653",
+          "b1654",
+          "b1655"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There were 44 pupils in a class. If 11 more pupils enroll in the class, what is the percentage increase?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. The change in quantity is given in the problem. It is 11.",
+              "Step 2. Calculate the percentage increase using the formula:",
+              "Percentage increase = $\\frac{11}{44}×100=25\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1657"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "A factory increases its annual production of shoes from 4,000 to 4,600. Calculate the percentage increase in the number of shoes.",
+            "mode": "choice",
+            "answerKey": "15%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, 4,000, and multiply by 100."
+              },
+              {
+                "text": "600%",
+                "correct": false,
+                "feedback": "Good try. 600 is the change in quantity. Now express it as a fraction of the original quantity and multiply by 100."
+              },
+              {
+                "text": "13%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new quantity. Always express the change as a fraction of the original quantity, 4,000."
+              }
+            ],
+            "hint": "Subtract to find how many more shoes are made. Then divide by the old number of shoes, not the new one, and multiply by 100.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original is 4,000 shoes. The new number is 4,600 shoes.",
+              "Change: $4600-4000=600$ shoes.",
+              "Fraction of the original: $\\frac{600}{4000}$. Divide top and bottom by 200: $\\frac{600}{4000}=\\frac{3}{20}$.",
+              "Multiply by 100: $\\frac{3}{20}\\times100=\\frac{300}{20}=15$.",
+              "Choosing 600% is wrong: 600 is only the change, not the percentage.",
+              "The percentage increase is 15%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1658"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "A litre of petrol cost Le 8,000.00, and the price increased to Le 8,500.00. What was the percentage increase?",
+            "mode": "choice",
+            "answerKey": "6.25%",
+            "choices": [
+              {
+                "text": "6.25%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, Le 8,000.00, and multiply by 100."
+              },
+              {
+                "text": "5.88%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new price. Express the change as a fraction of the original price, Le 8,000.00."
+              },
+              {
+                "text": "500%",
+                "correct": false,
+                "feedback": "Good try. Le 500.00 is the change in quantity. Now express it as a fraction of the original quantity and multiply by 100."
+              }
+            ],
+            "hint": "First find how much the price went up. Write that as a fraction of the old price, Le 8,000.00, then multiply by 100.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original price is Le 8,000.00. The new price is Le 8,500.00.",
+              "Change: $8500-8000=500$, so the price went up by Le 500.00.",
+              "Fraction of the original: $\\frac{500}{8000}=\\frac{5}{80}=\\frac{1}{16}$.",
+              "Multiply by 100: $\\frac{1}{16}\\times100=\\frac{100}{16}=6.25$.",
+              "Do not divide by the new price, Le 8,500.00. That gives the wrong answer.",
+              "The percentage increase is 6.25%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1659"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "The population of a village increased from 500 to 525. Calculate the percentage increase.",
+            "mode": "choice",
+            "answerKey": "5%",
+            "choices": [
+              {
+                "text": "5%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, 500, and multiply by 100."
+              },
+              {
+                "text": "25%",
+                "correct": false,
+                "feedback": "Good try. 25 is the change in quantity. Now express it as a fraction of the original quantity, 500, and multiply by 100."
+              },
+              {
+                "text": "4.76%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new quantity. Express the change as a fraction of the original quantity, 500."
+              }
+            ],
+            "hint": "Find how many more people there are. Then ask: what part of the old population, 500, is that? Multiply the fraction by 100.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original population is 500. The new population is 525.",
+              "Change: $525-500=25$ people.",
+              "Fraction of the original: $\\frac{25}{500}=\\frac{1}{20}$.",
+              "Multiply by 100: $\\frac{1}{20}\\times100=5$.",
+              "Choosing 25% is wrong: 25 is the number of extra people, not the percentage.",
+              "The percentage increase is 5%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1660"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Last year, there were 50 babies born at a certain hospital. This year, there were 65 babies born at the same hospital. What is the percentage increase?",
+            "mode": "choice",
+            "answerKey": "30%",
+            "choices": [
+              {
+                "text": "30%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, 50, and multiply by 100."
+              },
+              {
+                "text": "15%",
+                "correct": false,
+                "feedback": "Good try. 15 is the change in quantity. Now express it as a fraction of the original quantity, 50, and multiply by 100."
+              },
+              {
+                "text": "23.08%",
+                "correct": false,
+                "feedback": "Good try. You divided by this year’s number. Express the change as a fraction of the original quantity, 50."
+              }
+            ],
+            "hint": "Last year is the original number. Subtract to find how many more babies were born, divide by last year's number, then multiply by 100.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original is last year: 50 babies. The new number is this year: 65 babies.",
+              "Change: $65-50=15$ babies.",
+              "Fraction of the original: $\\frac{15}{50}=\\frac{3}{10}$.",
+              "Multiply by 100: $\\frac{3}{10}\\times100=30$.",
+              "Choosing 15% is wrong: 15 is the number of extra babies, not the percentage.",
+              "The percentage increase is 30%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1661"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Fatu scored 60 marks on her maths exam. She was not happy with her score, and decided to study a lot. On her next maths exam, she scored 90 marks. What was the percentage increase of her score?",
+            "mode": "choice",
+            "answerKey": "50%",
+            "choices": [
+              {
+                "text": "50%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, 60, and multiply by 100."
+              },
+              {
+                "text": "30%",
+                "correct": false,
+                "feedback": "Good try. 30 is the change in marks. Now express it as a fraction of the original quantity, 60, and multiply by 100."
+              },
+              {
+                "text": "150%",
+                "correct": false,
+                "feedback": "Good try. You divided the new score by the old score. Use the change in quantity, not the new quantity, on top of the fraction."
+              }
+            ],
+            "hint": "Her first score is the original. Find how many more marks she got, write that over the first score, and multiply by 100.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original score is 60 marks. The new score is 90 marks.",
+              "Change: $90-60=30$ marks.",
+              "Fraction of the original: $\\frac{30}{60}=\\frac{1}{2}$.",
+              "Multiply by 100: $\\frac{1}{2}\\times100=50$.",
+              "Do not put the new score on top: $\\frac{90}{60}$ gives 150%, which is the new score as a part of the old one.",
+              "The percentage increase is 50%."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1662"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Mr. Kargbo was paying Le 500,000.00 rent per year. His landlord decided to increase the rent to Le 550,000.00. Calculate the percentage increase.",
+            "mode": "choice",
+            "answerKey": "10%",
+            "choices": [
+              {
+                "text": "10%",
+                "correct": true,
+                "feedback": "Yes. Find the change in quantity, express it as a fraction of the original quantity, Le 500,000.00, and multiply by 100."
+              },
+              {
+                "text": "9.09%",
+                "correct": false,
+                "feedback": "Good try. You divided by the new rent. Express the change as a fraction of the original rent, Le 500,000.00."
+              },
+              {
+                "text": "5%",
+                "correct": false,
+                "feedback": "Good try. The change in quantity is Le 50,000.00. Check your division when you express it as a fraction of Le 500,000.00."
+              }
+            ],
+            "hint": "Find how much more rent he pays. Then divide by the old rent, Le 500,000.00, and multiply by 100. Check: 1% of the old rent is Le 5,000.00.",
+            "solution": [
+              "Percentage increase means how much bigger a number got, written as a part of 100 of the original number.",
+              "Rule: percentage change $=\\frac{\\text{change}}{\\text{original}}\\times100\\%$. The original is the number you started with.",
+              "The original rent is Le 500,000.00. The new rent is Le 550,000.00.",
+              "Change: $550000-500000=50000$, so the rent went up by Le 50,000.00.",
+              "Fraction of the original: $\\frac{50000}{500000}=\\frac{1}{10}$.",
+              "Multiply by 100: $\\frac{1}{10}\\times100=10$.",
+              "The percentage increase is 10%."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-041",
+    "title": "Percentage Increase",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate the percentage increase given two numbers."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: What percentage of 75g is 45g?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to find the answer in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board to solve the problem. (Answer: $\\frac{45}{75}×\\frac{100\\%}{1}=60\\%$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to learn how to calculate percentage increase given 2 numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1931",
+          "b1932",
+          "b1933",
+          "b1934",
+          "b1935"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The population of a village increased from 2500 to 3000. Calculate the percentage increase.",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In 2014 a primary school has 500 students registered. In 2015 there were 550 pupils who registered. Calculate the percentage increase.",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we mean by increase?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their own ideas. (Example answer: Increase means addition to a quantity)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $Percentage increase=\\frac{change in quantity}{original quantity}×100\\%$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To find the percentage increase, we need the change in quantity and the original quantity. Then we substitute the numbers into this formula. We divide them and multiply by 100%.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To calculate change in quantity for an increase, subtract the original quantity from the new quantity (New quantity – Original quantity).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In question 1, ask a pupil to call out the new quantity (Answer: $=3000$ people). Ask another pupil to call out the original quantity (Answer: $=2500$ people).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can someone calculate the population increase in question 1? (Answer: $3000-2500=500$ people).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the percentage increase in population on the board: $\\frac{500}{2500}×\\frac{100\\%}{1}=20\\%$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The population of the village increased by 20%.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at question 2 and tell them we will use the same steps above.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In question 2, ask a pupil to call out the new quantity (Answer: $=550$ pupils). Ask another pupil to call out the original quantity (Answer: $=500$ pupils)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to calculate the increase in quantity in the second question. (Answer: $550-500=50$ pupils).",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to calculate percentage increase. Other class members may assist them as needed. (Answer: $\\frac{50}{500}×\\frac{100\\%}{1}=10\\%$)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The number of primary school students is increased by 10%.",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1936",
+          "b1937",
+          "b1938",
+          "b1939",
+          "b1940",
+          "b1941",
+          "b1942",
+          "b1943",
+          "b1944",
+          "b1945",
+          "b1946",
+          "b1947",
+          "b1948",
+          "b1949",
+          "b1950",
+          "b1951",
+          "b1952",
+          "b1953"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The transport cost was increased from le 30,000 to le 45,000. Calculate the percentage increase."
+          },
+          {
+            "kind": "do",
+            "text": "Put the pupils in groups of 3.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the groups to read the question and brainstorm themselves for one minute.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to work out the problem at group level.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class, check for understanding, discuss and assist for any misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on one group to come to the board and write their answer. They should explain.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to compare and discuss with the answer on the board. (Answer: $\\frac{15,000}{30,000}×\\frac{100\\%}{1}=50\\%$)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1954",
+          "b1955",
+          "b1956",
+          "b1957",
+          "b1958",
+          "b1959",
+          "b1960",
+          "b1961",
+          "b1962"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A bag of rice cost le 150,000, and was increased to le 210,000. Calculate the percentage increase.",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A man sells cassava in the market. One week he sold 200 bags and the next week he sold 240 bags. Calculate the percentage increase.",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for 2 volunteers to come to the board and work out the problems.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to compare and discuss the answer on the board. (Answers: (i) $\\frac{60,000}{150,000}×\\frac{100\\%}{1}=40\\%$; (ii) $\\frac{40}{200}×\\frac{100\\%}{1}=20\\%$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1963",
+          "b1964",
+          "b1965",
+          "b1966",
+          "b1967",
+          "b1968",
+          "b1969",
+          "b1970"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a question on the board: A man’s salary was increased from le 200,000 to le 250,000. Calculate the percentage increase.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can someone volunteer to come to the board to solve the problem? (Answer: $\\frac{50}{200}×\\frac{100}{1}=25\\%$)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1971",
+          "b1972",
+          "b1973"
+        ]
+      }
+    ]
+  }
+}

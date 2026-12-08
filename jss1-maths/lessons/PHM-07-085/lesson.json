@@ -1,0 +1,853 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-085",
+  "code": "PHM-07-085",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 85,
+  "title": "Circle Story Problems",
+  "theme": "Measurement and Estimation",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-085.png",
+    "alt": "A goat tied to a peg by a 4 m rope, with the circle of grass it can reach marked as 50.24 m²."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve story problems involving the circumference and area of circles."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Circles in everyday life",
+        "source": [
+          "b1720"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Area and circumference have many applications to everyday life. In this lesson, you will use the information from previous lessons to solve story problems."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that it is often helpful to draw a diagram before solving a story problem."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1722",
+          "b1723",
+          "b1724",
+          "b1725",
+          "b1726",
+          "b1727",
+          "b1728",
+          "b1729",
+          "b1730"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A sports ground is circular in shape. If the diameter is 130 m, what is the distance around the field? (Take $π=\\frac{22}{7}$)"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image103.jpg",
+            "alt": "A circular sports ground with a diameter of 130 m"
+          },
+          {
+            "kind": "text",
+            "text": "The distance around the field is its circumference. We need to first find the radius, then use it in the circumference formula."
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Radius:$r=\\frac{130 m}{2}=65 m$",
+              "Circumference:",
+              "C $=$ $2×\\frac{22}{7}×65 m$",
+              "$=$ $\\frac{2,860}{7}m$",
+              "$=$ $408.57 m$",
+              "The distance around the field is 408.57 m."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1731",
+          "b1732",
+          "b1733",
+          "b1734",
+          "b1735",
+          "b1736",
+          "b1737"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A goat is tied to a peg in the ground. The rope is 4 m long. What area of grass can the goat eat? (use $π=3.14$)"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image104.png",
+            "alt": "A goat tied to a peg with a 4 m rope; the rope is the radius of a circle"
+          },
+          {
+            "kind": "text",
+            "text": "We want to find the area of the grass the goat can eat. The area in which it can walk is in the shape of a circle."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Apply the area formula:",
+            "lines": [
+              "$A$ $=$ $πr^{2}$",
+              "$=$ $3.14 ×4^{2}$ Substitute values",
+              "$=$ $3.14 ×16$ Square 4",
+              "$A$ $=$ $50.24$ m2",
+              "The goat can eat grass in an area of $50.24$ m2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1738",
+          "b1739",
+          "b1740",
+          "b1741",
+          "b1742"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are five lanes in a circular running track. The radius of the edge of the track is 80 m; the radius of the first lane is 75 m."
+          },
+          {
+            "kind": "text",
+            "text": "What is the difference in the distances run by two athletes if one runs around the edge of the track and the other runs around the first lane? (Take $π=\\frac{22}{7}$)"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Draw a diagram"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image105.jpg",
+            "alt": "A circular running track: the edge has radius 80 m and the first lane has radius 75 m"
+          },
+          {
+            "kind": "text",
+            "text": "The distance that each runner travels is the circumference of a circle. Find the circumference of each circle, and subtract to find the difference."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3: the distances",
+        "source": [
+          "b1743",
+          "b1744",
+          "b1745",
+          "b1746",
+          "b1747",
+          "b1748",
+          "b1749"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "The distance around the edge of the track is:",
+            "lines": [
+              "C $=$ $2×\\frac{22}{7}×80 m$",
+              "$=$ $\\frac{3,520}{7}$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$=$ $502.86 m$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "The distance around the first lane is:",
+            "lines": [
+              "C $=$ $2×\\frac{22}{7}×75 m$",
+              "$=$ $\\frac{3,300}{7}$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$=$ $471.43 m$"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "The difference in the distances is:",
+            "lines": [
+              "D $=$ Distance of the edge of track  - Distance of the first lane",
+              "$=$ $502.86 m-471.43 m$",
+              "$=$ $31.43 m$",
+              "The difference in the distances run by the 2 athletes is 31.43 metres."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1751"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Mary’s garden is circular in shape; its diameter is 7 m. If she plants rose trees 50 cm apart round the edge of the garden, how many rose trees does she need? (Use $π=\\frac{22}{7}$)",
+            "mode": "choice",
+            "answerKey": "44 rose trees",
+            "choices": [
+              {
+                "text": "44 rose trees",
+                "correct": true,
+                "feedback": "Yes. Find the circumference of the garden, then divide it by the distance between the trees, using the same units."
+              },
+              {
+                "text": "88 rose trees",
+                "correct": false,
+                "feedback": "Good try. You used 7 m as the radius. It is the diameter, so the radius is $\\frac{7}{2}=3.5$ m."
+              },
+              {
+                "text": "22 rose trees",
+                "correct": false,
+                "feedback": "Good try. 22 m is the distance around the garden. The trees are 50 cm (0.5 m) apart, so divide 22 by 0.5."
+              }
+            ],
+            "hint": "Find the distance round the garden first. Then work out how many 50 cm gaps fit into it, with both lengths in the same unit. On a circle, each tree has one gap after it.",
+            "solution": [
+              "The trees go round the edge, so we need the distance round the garden. This is the circumference: $C=2πr$.",
+              "The diameter is 7 m, so the radius is $r=\\frac{7}{2}=3.5$ m.",
+              "Circumference: $C=2\\times\\frac{22}{7}\\times3.5=22$ m, because $\\frac{3.5}{7}=0.5$ and $2\\times22\\times0.5=22$.",
+              "Change the gap to metres: 100 cm = 1 m, so 50 cm = 0.5 m.",
+              "Number of gaps: $22\\div0.5=44$.",
+              "On a circle the last gap ends at the first tree, so the number of trees is the same as the number of gaps.",
+              "Mary needs 44 rose trees."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1752"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "A circular mat has a radius of 2.5 m. Calculate the area of the mat. Give your answer to 1 decimal place. (Use $π=3.14$)",
+            "mode": "choice",
+            "answerKey": "19.6 m2",
+            "choices": [
+              {
+                "text": "19.6 m2",
+                "correct": true,
+                "feedback": "Yes. Use $A=πr^{2}$ with $r=2.5$, then round to 1 decimal place."
+              },
+              {
+                "text": "15.7 m",
+                "correct": false,
+                "feedback": "Good try. You found the circumference with $C=2πr$. For area, use $A=πr^{2}$."
+              },
+              {
+                "text": "7.9 m2",
+                "correct": false,
+                "feedback": "Good try. You multiplied 3.14 by 2.5 without squaring. Square the radius first."
+              }
+            ],
+            "hint": "Square the radius first: multiply it by itself. Then multiply by 3.14 and round to 1 decimal place.",
+            "solution": [
+              "The area of a circle is the space inside it: $A=πr^{2}$.",
+              "Square the radius: $2.5^{2}=2.5\\times2.5=6.25$.",
+              "Multiply by $π$: $3.14\\times6.25=19.625$.",
+              "To round to 1 decimal place, look at the second decimal digit. It is 2, which is less than 5, so keep the 6.",
+              "The area of the mat is 19.6 m2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1753",
+          "b1754",
+          "b1755"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A farmer has a circular piece of land with radius 50 metres. He wants to build a fence around the land."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "How long will the fence be? (Use $π=3.14$)",
+            "mode": "choice",
+            "answerKey": "314 m",
+            "choices": [
+              {
+                "text": "314 m",
+                "correct": true,
+                "feedback": "Yes. The fence goes around the land, so find the circumference with $C=2πr$."
+              },
+              {
+                "text": "7,850 m",
+                "correct": false,
+                "feedback": "Good try. You found the area with $πr^{2}$. The fence goes around the land, so use $C=2πr$."
+              },
+              {
+                "text": "157 m",
+                "correct": false,
+                "feedback": "Good try. You found $πr$, which is only half the way around. Remember the 2 in $C=2πr$."
+              }
+            ],
+            "hint": "A fence goes around the edge, so you need the distance around the land, not the space inside. Use the formula with the 2 in it.",
+            "solution": [
+              "The fence goes all the way around the land, so its length is the circumference: $C=2πr$.",
+              "The radius of the land is 50 m.",
+              "Substitute: $C=2\\times3.14\\times50$.",
+              "First: $2\\times50=100$.",
+              "Then: $3.14\\times100=314$.",
+              "The fence will be 314 m long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "If the fence costs Le 3,000.00 per metre, what will the total cost be?",
+            "mode": "choice",
+            "answerKey": "Le 942,000.00",
+            "choices": [
+              {
+                "text": "Le 942,000.00",
+                "correct": true,
+                "feedback": "Yes. Multiply the length of the fence by the cost of 1 metre."
+              },
+              {
+                "text": "Le 94,200.00",
+                "correct": false,
+                "feedback": "Good try. Check the place value. Multiply 314 by 3,000 carefully."
+              },
+              {
+                "text": "Le 23,550,000.00",
+                "correct": false,
+                "feedback": "Good try. You used the area of the land. The cost is per metre of fence, so use the length of the fence."
+              }
+            ],
+            "hint": "Multiply the length of the fence by the cost of 1 metre. Multiply by 3 first, then by 1,000 by adding 3 zeros.",
+            "solution": [
+              "Each metre of fence costs Le 3,000.00. From part a, the fence is 314 m long.",
+              "Total cost = length of fence × cost of 1 metre.",
+              "Split 3,000 as $3\\times1000$. First: $314\\times3=942$.",
+              "Then: $942\\times1000=942000$.",
+              "Do not use the area of the land: the cost is for each metre of fence.",
+              "The total cost is Le 942,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1756"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Sam has a pet dog. He wants to tie his dog to a peg, and he has a rope that is 14 feet long. How much area will his dog have to walk about? (Use $π=\\frac{22}{7}$)",
+            "mode": "choice",
+            "answerKey": "616 ft2",
+            "choices": [
+              {
+                "text": "616 ft2",
+                "correct": true,
+                "feedback": "Yes. The rope is the radius of the circle the dog can walk in. Use $A=πr^{2}$."
+              },
+              {
+                "text": "88 ft",
+                "correct": false,
+                "feedback": "Good try. You found the circumference. The question asks for area, so use $A=πr^{2}$."
+              },
+              {
+                "text": "2,464 ft2",
+                "correct": false,
+                "feedback": "Good try. You doubled the rope length. The rope is the radius, so use $r=14$."
+              }
+            ],
+            "hint": "The dog can walk anywhere within one rope length of the peg. That makes a circle, and the rope is its radius. Cancel the 7 before you multiply.",
+            "solution": [
+              "The dog can reach every point up to 14 feet from the peg. This makes a circle with the peg at the centre.",
+              "The rope goes from the centre to the edge, so it is the radius: $r=14$ ft.",
+              "The area is the space inside: $A=πr^{2}$.",
+              "Square the radius: $14^{2}=14\\times14=196$.",
+              "Multiply by $\\frac{22}{7}$: $196\\div7=28$, so $\\frac{22}{7}\\times196=22\\times28=616$.",
+              "The dog has 616 ft2 to walk about."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-085",
+    "title": "Circle Story Problems",
+    "theme": "Measurement and Estimation.",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to solve story problems involving the circumference and area of circles."
+    ],
+    "teachingAids": "Word problem",
+    "preparation": "Write the word problem, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the circumference and area of a circle in their own words. (E.g. Circumference is the same as the perimeter of a circle, or the total distance around the edges of a circle, and area of a circle is the total space within the circumference).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to state the formulae for calculating the circumference and area of a circle. (Answers: $C=2πr$; $A=π r^{2}$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will practise solving story problems involving the circumference and area of circles.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2068",
+          "b2069",
+          "b2070",
+          "b2071"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The floor of a round hut is 10 m. in diameter. A weaver charges Le2000 per square metre to make a mat to fit the floor. Find the following (use $π=3.14$):"
+          },
+          {
+            "kind": "do",
+            "text": "The area of the floor.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The cost of the mat for the floor.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to read the question aloud to the whole class.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the meaning of the question with pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In solving this problem, we first sketch the floor of the round hut, find the area of the floor, and then relate it to the cost of the mat to cover it.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sketch the floor and label its diameter on the board. →",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the radius of this hut? (Answer: $r=\\frac{20 m.}{2}=10 m$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to calculate the area of the floor in their exercise books.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the solution on the board while all other pupils check their own. (Answer: $A=πr^{2}=3.14×(10 m)^{2}=3.14×100 m^{2}=314 m^{2}$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How will we calculate the cost of making the mat?",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We know the area inside the hut is 314 square metres, and the cost is 2000 per square metre. We can multiply these two numbers together to find the total cost.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Cost of mats $= 314 m.^{2} ×2,000\\frac{Leones}{m^{2}}=628,000 Leones$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It will cost 628,000 Leones to ask the weaver to make mats for the floor.",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2072",
+          "b2073",
+          "b2074",
+          "b2075",
+          "b2076",
+          "b2077",
+          "b2078",
+          "b2079",
+          "b2080",
+          "b2081",
+          "b2082",
+          "b2083",
+          "b2084",
+          "b2085",
+          "b2086",
+          "b2087",
+          "b2088"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with a partner to solve the following problems.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these story problems on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A goat is tied to a peg in the ground. The rope is 3 m. long. What area of grass can the goat eat? (use $π=3.14$)",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A circular mat has a radius of 2 m. Calculate the area of the mat. (use $π=3.14$)",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember to draw a shape for each problem before solving.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img:plan-t2/image26.png][img:plan-t2/image27.png]Allow pupils to discuss among themselves.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to check pupils at work, make sure they are drawing the correct shape, using the correct formula and writing their answers in the correct unit.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If they have difficulty identifying the radius in problem (a), explain and help them imagine. The goat can only walk 3 metres away from the peg in any direction. That means he can walk inside a circle with radius 3 metres. Draw the picture if needed. →",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two groups of seatmates to write their solutions on the board. (Answers: (a) $A=πr^{2}=3.14×(3 m)^{2}=3.14×9 m^{2}=28.26 m^{2}$ (b) $A=πr^{2}=3.14×(2 m)^{2}=3.14×4 m^{2}=12.56 m^{2}$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Diagrams:"
+          }
+        ],
+        "source": [
+          "b2089",
+          "b2090",
+          "b2091",
+          "b2092",
+          "b2093",
+          "b2094",
+          "b2095",
+          "b2096",
+          "b2097",
+          "b2098",
+          "b2099"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Choose 1-2 story problems from the question bank on the next page, based on your pupils’ level of understanding. Write the problem(s) on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently and solve the problem(s).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and also clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2100",
+          "b2101",
+          "b2102",
+          "b2103"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Why is it useful to know how to calculate circumference and area?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example: it can help us calculate how much of something to buy, such as floor mats or fence)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are many ways to use geometry calculations in your everyday life.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTION BANK]"
+          },
+          {
+            "kind": "do",
+            "text": "A farmer wants to build a round fence to keep his goats inside. He has a piece of land with radius 40 metres to use."
+          },
+          {
+            "kind": "do",
+            "text": "How long will his fence be?  (use $π=3.14$)",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If the fence costs 2,500 leones per metre, what will be the cost of the fence?",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solution:              Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "His fence will be as long as the circumference.",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$C=2 ×3.14 m. ×40 m.=251.2 m.$"
+          },
+          {
+            "kind": "do",
+            "text": "(b) The cost will be the circumference multiplied by the cost of fence per metre."
+          },
+          {
+            "kind": "do",
+            "text": "Cost $=251.2 m. ×1,000leones/m.=251,100 leones$"
+          },
+          {
+            "kind": "do",
+            "text": "Sam wants to cut the grass in a field near his house. The field is circular, with a radius of 20 metres."
+          },
+          {
+            "kind": "do",
+            "text": "What is the area of the field? (use $π=3.14$)",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If he can cut 100 square metres in an hour, how long will it take him to finish cutting the grass?",
+            "label": "(c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solution:              Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "(a) $A=3.14 m. ×(20 m.)^{2}.=3.14 × 400 m.^{2}=1256$"
+          },
+          {
+            "kind": "do",
+            "text": "(b) Divide the area it by 100 square metres to find how many hours it will take him to finish."
+          },
+          {
+            "kind": "do",
+            "text": "time $=1256÷100=12.56$ hours"
+          },
+          {
+            "kind": "do",
+            "text": "A bicycle wheel has a diameter of 60 cm. During a journey, the wheel makes 1000 complete revolutions. How many cm. does the bicycle travel? (use $π=3.14$)"
+          },
+          {
+            "kind": "do",
+            "text": "Solution:              Diagram:"
+          },
+          {
+            "kind": "do",
+            "text": "The solution is found by multiplying the circumference by 1000, since the wheel turns 1000 times."
+          },
+          {
+            "kind": "do",
+            "text": "To find circumference:"
+          },
+          {
+            "kind": "do",
+            "text": "$r= \\frac{60cm}{2}=30cm$"
+          },
+          {
+            "kind": "do",
+            "text": "$C=2 ×3.14 cm. ×30cm.=188.4 cm$."
+          },
+          {
+            "kind": "do",
+            "text": "To find distance traveled:"
+          },
+          {
+            "kind": "do",
+            "text": "$d=C ×1000=188.4×1000= 188,400 cm$."
+          }
+        ],
+        "source": [
+          "b2104",
+          "b2105",
+          "b2106",
+          "b2107",
+          "b2108",
+          "b2109",
+          "b2110",
+          "b2111",
+          "b2112",
+          "b2113",
+          "b2114",
+          "b2115",
+          "b2116",
+          "b2117",
+          "b2118",
+          "b2119",
+          "b2120",
+          "b2121",
+          "b2122",
+          "b2123",
+          "b2124",
+          "b2125",
+          "b2126",
+          "b2127",
+          "b2128",
+          "b2129",
+          "b2130",
+          "b2131"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,718 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-073",
+  "code": "PHL-07-073",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 73,
+  "title": "Possessive Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-073.png",
+    "alt": "The word sister plus ’s makes sister’s, used in the phrase my sister’s friend."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify possessive forms of singular and plural nouns.",
+      "2. Make possessive forms of singular and plural nouns."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a possessive noun is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **possessive noun** shows ownership or relationship."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Singular nouns: add ’s",
+        "source": [
+          "b3",
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To show possession with singular nouns, add an apostrophe and an ‘s’."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "He is Juma’s father.",
+              "She is Juma’s mother.",
+              "She is Juma’s sister.",
+              "He is Juma’s brother."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Plural nouns: add ’ after s",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To show possession with plural nouns that end in ‘s’, the position of the apostrophe goes after the ‘s’. Plural nouns that do not end in ‘s’ add ’s, as in ‘the children’s father’."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "He is the boys’ father.",
+              "She is the boys’ mother.",
+              "She is the boys’ sister.",
+              "He is the boys’ brother."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 3)",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add apostrophes to the following sentences to show possessive nouns."
+          },
+          {
+            "kind": "text",
+            "text": "Example: My sisters best friend is Aminata. My sister**’s** best friend is Aminata."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Add apostrophes to the following sentences to show possessive nouns: This is George, my dads father.",
+            "mode": "choice",
+            "answerKey": "This is George, my **dad’s** father.",
+            "choices": [
+              {
+                "text": "dad’s",
+                "correct": true,
+                "feedback": "Yes. I have one dad, so ‘dad’ is singular: add an apostrophe and an ‘s’."
+              },
+              {
+                "text": "dads’",
+                "correct": false,
+                "feedback": "Good try. The apostrophe goes after the ‘s’ only for plural nouns. You have only one dad."
+              },
+              {
+                "text": "dads",
+                "correct": false,
+                "feedback": "Good try. Without an apostrophe, ‘dads’ just means more than one dad. A possessive noun needs an apostrophe."
+              }
+            ],
+            "hint": "Is ‘dad’ one person or more than one? The rule is different for singular and plural nouns.",
+            "solution": [
+              "A possessive noun shows ownership or relationship. Here George is the father of my dad.",
+              "‘Dad’ is singular: I have one dad.",
+              "For a singular noun, add an apostrophe and an ‘s’: dad + ’s.",
+              "So the answer is: This is George, my dad’s father."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Add apostrophes to the following sentences to show possessive nouns: My mums mother is coming for dinner.",
+            "mode": "choice",
+            "answerKey": "My **mum’s** mother is coming for dinner.",
+            "choices": [
+              {
+                "text": "mum’s",
+                "correct": true,
+                "feedback": "Yes. I have one mum, so ‘mum’ is singular: add an apostrophe and an ‘s’."
+              },
+              {
+                "text": "mums’",
+                "correct": false,
+                "feedback": "Good try. The apostrophe goes after the ‘s’ only for plural nouns. You have only one mum."
+              },
+              {
+                "text": "mother’s",
+                "correct": false,
+                "feedback": "Good try. The mother belongs to my mum, so the apostrophe goes on the owner, ‘mum’, not on ‘mother’."
+              }
+            ],
+            "hint": "Find the owner: whose mother is coming? Then ask if the owner is one person or more than one.",
+            "solution": [
+              "A possessive noun shows ownership or relationship. Here the mother is my mum’s relative.",
+              "The owner is ‘mum’. ‘Mum’ is singular: I have one mum.",
+              "For a singular noun, add an apostrophe and an ‘s’: mum + ’s.",
+              "So the answer is: My mum’s mother is coming for dinner."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Add apostrophes to the following sentences to show possessive nouns: My mothers aunt is called Marie.",
+            "mode": "choice",
+            "answerKey": "My **mother’s** aunt is called Marie.",
+            "choices": [
+              {
+                "text": "mother’s",
+                "correct": true,
+                "feedback": "Yes. I have one mother, so ‘mother’ is singular: add an apostrophe and an ‘s’."
+              },
+              {
+                "text": "mothers’",
+                "correct": false,
+                "feedback": "Good try. The apostrophe goes after the ‘s’ only for plural nouns. You have only one mother."
+              },
+              {
+                "text": "aunt’s",
+                "correct": false,
+                "feedback": "Good try. The aunt belongs to my mother, so the apostrophe goes on the owner, ‘mother’, not on ‘aunt’."
+              }
+            ],
+            "hint": "Whose aunt is Marie? That word is the owner. Is it one person or more than one?",
+            "solution": [
+              "A possessive noun shows ownership or relationship. Marie is the aunt of my mother.",
+              "The owner is ‘mother’. ‘Mother’ is singular: I have one mother.",
+              "For a singular noun, add an apostrophe and an ‘s’: mother + ’s.",
+              "So the answer is: My mother’s aunt is called Marie."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (4 and 5)",
+        "source": [
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Add apostrophes to the following sentences to show possessive nouns: I have three uncles. Samuel is my uncles father.",
+            "mode": "choice",
+            "answerKey": "I have three uncles. Samuel is my **uncles’** father.",
+            "choices": [
+              {
+                "text": "uncles’",
+                "correct": true,
+                "feedback": "Yes. I have three uncles, so ‘uncles’ is plural: the apostrophe goes after the ‘s’."
+              },
+              {
+                "text": "uncle’s",
+                "correct": false,
+                "feedback": "Good try. ‘Uncle’s’ would mean one uncle. Read the first sentence again: how many uncles are there?"
+              },
+              {
+                "text": "uncles",
+                "correct": false,
+                "feedback": "Good try. A possessive noun needs an apostrophe. Is ‘uncles’ singular or plural?"
+              }
+            ],
+            "hint": "Read the first sentence carefully. How many uncles are there? Use the rule for that kind of noun.",
+            "solution": [
+              "A possessive noun shows ownership or relationship. Samuel is the father of my uncles.",
+              "The first sentence says ‘I have three uncles.’ So ‘uncles’ is plural (more than one).",
+              "For a plural noun, the apostrophe goes after the ‘s’: uncles + ’.",
+              "So the answer is: I have three uncles. Samuel is my uncles’ father."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Add apostrophes to the following sentences to show possessive nouns: Joy is my grandmothers sister.",
+            "mode": "choice",
+            "answerKey": "Joy is my **grandmother’s** sister.",
+            "choices": [
+              {
+                "text": "grandmother’s",
+                "correct": true,
+                "feedback": "Yes. ‘Grandmother’ is one person, so it is singular: add an apostrophe and an ‘s’."
+              },
+              {
+                "text": "grandmothers’",
+                "correct": false,
+                "feedback": "Good try. The apostrophe goes after the ‘s’ only for plural nouns. Joy is the sister of one grandmother."
+              },
+              {
+                "text": "sister’s",
+                "correct": false,
+                "feedback": "Good try. The sister belongs to my grandmother, so the apostrophe goes on the owner, not on ‘sister’."
+              }
+            ],
+            "hint": "Whose sister is Joy? Look at the word just before ‘sister’, and ask if it is singular or plural.",
+            "solution": [
+              "A possessive noun shows ownership or relationship. Joy is the sister of my grandmother.",
+              "The owner is ‘grandmother’. It is singular: one grandmother.",
+              "For a singular noun, add an apostrophe and an ‘s’: grandmother + ’s.",
+              "So the answer is: Joy is my grandmother’s sister."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write four sentences about people in your family. Use either singular or plural possessive nouns in each sentence.",
+            "mode": "self-check",
+            "answerKey": "1. My cousins’ father is coming to the house this evening.\n2. I will visit my father’s mother next weekend.\n3. I am never happy when my aunt’s children come to play.\n4. My grandmother’s mother is almost 100 years old!",
+            "hint": "Think of four relatives. For each one, say whose relative they are, like ‘my mother’s brother’. One owner: add ’s. More than one owner ending in s: add ’ after the s.",
+            "solution": [
+              "A possessive noun shows ownership or relationship, like ‘Juma’s father’.",
+              "Choose four people in your family and write who they are related to.",
+              "If the owner is one person (singular), add an apostrophe and an ‘s’: my aunt’s children.",
+              "If the owner is more than one (plural), put the apostrophe after the ‘s’: my cousins’ father.",
+              "Your sentences will be different. The handbook’s examples: My cousins’ father is coming to the house this evening. I will visit my father’s mother next weekend.",
+              "I am never happy when my aunt’s children come to play. My grandmother’s mother is almost 100 years old!"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-073 Activity 2: the key’s four example sentences are shown together as one self-check answer.",
+      "PHL-07-073 overview: the handbook says ‘To show possession with plural nouns, the position of the apostrophe goes after the ‘s’’; it should say plural nouns that end in ‘s’, since plurals like children and men add ’s (‘the children’s father’). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-073",
+    "title": "Possessive Nouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify possessive forms of singular and plural nouns.",
+      "2. Make possessive forms of singular and plural nouns."
+    ],
+    "teachingAids": "1. Family tree at the end of the lesson plan\n2. True/False statements at the end of the lesson plan",
+    "preparation": "1. Draw the family tree at the end of the lesson plan on the board.\n2. Write the True/False statements at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to talk about family members in this lesson.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 3 minutes to write a list of as many of their family members as the can.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b811",
+          "b812",
+          "b813"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to Favour’s family tree on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that ‘Grandad’ and ‘Grandma’ are informal names for Grandfather and Grandmother.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you know the informal name for ‘Mother’? (Answer: Mum) Ask: What is the informal name for father? (Answer: Dad)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Find these members of Favour’s family on her family tree: mother, father, brother, grandma, granddad, aunts. Raise your hand once you have found them.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: mother – Lucy, father – Francis, brother – Barrie, grandma – Georgieta, granddad – Edward, aunts – Marie and Doris)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘Possessive Nouns’ on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these examples on the board",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He is Dad’s father.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She is Dad’s mother",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She is Dad’s sister.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He is Dad’s brother.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘Dad’s father’. Say: We use the apostrophe ‘s’ to show possession. If we want to show that he is the father of my Dad we can say, ‘My Dad’s father.’",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle the other examples and explain possession in the same way.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this example on the board: She is my aunts’ mother.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘aunts’ mother’ and explain to pupils that the apostrophe ‘s’ has now changed.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many aunts do I have? (Answer: 2)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To show possession with plural nouns the position of the apostrophe moves to after the ‘s’. For example, to show that she is the mother of my aunts we can say, ‘My aunts’ mother.’",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the examples in their exercise books.",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b814",
+          "b815",
+          "b816",
+          "b817",
+          "b818",
+          "b819",
+          "b820",
+          "b821",
+          "b822",
+          "b823",
+          "b824",
+          "b825",
+          "b826",
+          "b827",
+          "b828",
+          "b829",
+          "b830",
+          "b831",
+          "b832"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the family tree again.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am Favour. Who is Marie? (Answer: She is your aunt.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs, Pupil A and Pupil B. Tell pupils to take turns pretending to be Favour and asking questions about her family. For example, Pupils A is Favour and Pupil B is asking questions. Pupils should begin each question with ‘Who is…..?’",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b833",
+          "b834",
+          "b835",
+          "b836",
+          "b837"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the true/false statements on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the statements and decide if they are true or false.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers with the whole class. (Answers: 1. True, 2. False - he’s their father, 3. True; 4. True, 5. False - she’s Favour’s aunt)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to practise talking about their own family.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to look at their list of family members from the beginning of the lesson and ask different questions like:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What’s the name of your father’s sister?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What’s the name of your mother’s brother?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What’s the name of your father’s father?",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What’s the name of your mother’s mother?",
+            "label": "d)",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b838",
+          "b839",
+          "b840",
+          "b841",
+          "b842",
+          "b843",
+          "b844",
+          "b845",
+          "b846",
+          "b847"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make the possessive form of singular nouns? (Answer: add apostrophe ‘s’)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we make the possessive form of plural nouns? (Answer: add apostrophe, no ‘s’)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[FAMILY TREE]"
+          },
+          {
+            "kind": "do",
+            "text": "My Family Tree"
+          },
+          {
+            "kind": "do",
+            "text": "Edward   ------------------   Georgieta"
+          },
+          {
+            "kind": "do",
+            "text": "¦         ¦"
+          },
+          {
+            "kind": "do",
+            "text": "--------------------------------------------------------------------------------------------"
+          },
+          {
+            "kind": "do",
+            "text": "¦                           ¦            ¦"
+          },
+          {
+            "kind": "do",
+            "text": "Marie                   Francis ------- Lucy      Doris"
+          },
+          {
+            "kind": "do",
+            "text": "¦"
+          },
+          {
+            "kind": "do",
+            "text": "--------------------------------------------------------------"
+          },
+          {
+            "kind": "do",
+            "text": "¦                    ¦"
+          },
+          {
+            "kind": "do",
+            "text": "Barrie        This is me!  Favour"
+          },
+          {
+            "kind": "do",
+            "text": "[TRUE/FALSE]"
+          },
+          {
+            "kind": "do",
+            "text": "Doris is my Dad’s sister.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Edward is my aunts’ grandad.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Francis is my grandad’s son.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Francis is my aunts’ brother.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Marie is my mother’s aunt.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b848",
+          "b849",
+          "b850",
+          "b851",
+          "b852",
+          "b853",
+          "b854",
+          "b855",
+          "b856",
+          "b857",
+          "b858",
+          "b859",
+          "b860",
+          "b861",
+          "b862",
+          "b863",
+          "b864",
+          "b865",
+          "b866",
+          "b867"
+        ]
+      }
+    ]
+  }
+}

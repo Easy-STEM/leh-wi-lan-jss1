@@ -1,0 +1,728 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-113",
+  "code": "PHL-07-113",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 113,
+  "title": "A Comprehension Passage",
+  "theme": "Reading and Listening",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-113.png",
+    "alt": "Two panels: factual questions who, what, where and when found in the text, and inferential questions how and why that need thinking."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of this lesson, you will be able to:",
+      "1. Read aloud with fluency.",
+      "2. Highlight important points or facts from the reading.",
+      "3. Identify new words.",
+      "4. Answer factual and inferential questions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Reading comprehension",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Reading comprehension** is the ability to read a text and understand its meaning."
+          },
+          {
+            "kind": "text",
+            "text": "The more you read, the more you will be able to read fluently, be able to understand what you have read and be able to answer questions."
+          },
+          {
+            "kind": "text",
+            "text": "Reading many different texts also helps build your vocabulary."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two types of questions",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answering comprehension questions is a good way to check that you have understood a text."
+          },
+          {
+            "kind": "text",
+            "text": "Two types of comprehension questions are factual questions and inferential questions."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Factual questions",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Factual questions** have a clear, specific answer. The answers to factual questions can be found directly in the text."
+          },
+          {
+            "kind": "text",
+            "text": "These questions usually ask: who, what, where and when."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Inferential questions",
+        "source": [
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Inferential questions** need you to use context clues and inference to answer them. There is no one correct answer to inferential questions."
+          },
+          {
+            "kind": "text",
+            "text": "The answer is not found directly in the text so you have to use evidence from the text to support your answer."
+          },
+          {
+            "kind": "text",
+            "text": "These questions usually ask how or why."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: the text",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the text and answer the comprehension questions."
+          },
+          {
+            "kind": "text",
+            "text": "Spiders"
+          },
+          {
+            "kind": "text",
+            "text": "Spiders, like insects, are found everywhere. We often see their webs and watch them being **constructed** without really thinking of the **techniques** involved. We might think that the spider builds its web without any care to fit whatever corners it finds. But, someone who watches closely as the spider builds its web can see that this is not the case. In fact, each web is built according to a detailed plan. Spiders are very clever **engineers**!"
+          },
+          {
+            "kind": "text",
+            "text": "Firstly, the spider builds a triangular framework. Secondly, a system is made connecting the web to the framework. Finally, a sticky material is provided which will catch a prey."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 4)",
+        "source": [
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Comprehension questions"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "What is built by spiders?",
+            "mode": "choice",
+            "answerKey": "Spiders build webs.",
+            "choices": [
+              {
+                "text": "Spiders build webs.",
+                "correct": true,
+                "feedback": "Yes. The text says: ‘We often see their webs and watch them being constructed’."
+              },
+              {
+                "text": "Spiders build corners.",
+                "correct": false,
+                "feedback": "Good try. The text says the web fits ‘whatever corners it finds’: the corners are already there. Look at what the spider makes."
+              },
+              {
+                "text": "Spiders build insects.",
+                "correct": false,
+                "feedback": "Good try. The text says spiders are ‘like insects’; they do not build them. Look at what we watch being constructed."
+              }
+            ],
+            "hint": "This is a factual question: the answer is in the text. Look at the second sentence of the first paragraph.",
+            "solution": [
+              "A factual question has a clear answer found directly in the text.",
+              "The text says: ‘We often see their webs and watch them being constructed’. ‘Constructed’ means built.",
+              "So: Spiders build webs."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "What are the three things a spider does when building a web?",
+            "mode": "self-check",
+            "answerKey": "It builds a framework. Then it connects the web to the framework. Finally it puts the sticky material to catch prey.",
+            "hint": "Read the second paragraph. Look for the words ‘Firstly’, ‘Secondly’ and ‘Finally’.",
+            "solution": [
+              "The second paragraph lists the steps with ‘Firstly’, ‘Secondly’ and ‘Finally’.",
+              "Firstly: ‘the spider builds a triangular framework’.",
+              "Secondly: ‘a system is made connecting the web to the framework’.",
+              "Finally: ‘a sticky material is provided which will catch a prey’.",
+              "So: It builds a framework. Then it connects the web to the framework. Finally it puts the sticky material to catch prey."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "What do people think when a spider is building its web?",
+            "mode": "self-check",
+            "answerKey": "People think that spiders do not build webs with any care.",
+            "hint": "Find the sentence that begins ‘We might think…’ in the first paragraph.",
+            "solution": [
+              "The first paragraph says: ‘We might think that the spider build its web without any care to fit whatever corners it finds.’",
+              "So people think the spider just builds anywhere, without care.",
+              "So: People think that spiders do not build webs with any care."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "How does the writer feel about the spider?",
+            "mode": "self-check",
+            "answerKey": "The writer thinks spiders are very clever engineers.",
+            "hint": "This is an inferential question. Look at the last sentence of the first paragraph: what does the writer call spiders?",
+            "solution": [
+              "This asks ‘how’, so it is an inferential question: use evidence from the text.",
+              "The writer says each web is built ‘according to a detailed plan’.",
+              "The writer ends: ‘Spiders are very clever engineers!’ The ‘!’ shows the writer admires them.",
+              "So: The writer thinks spiders are very clever engineers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 Q5",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Give the meaning of the following words and use each in a sentence:"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5a",
+            "prompt": "Give the meaning of the following words and use each in a sentence: Constructed",
+            "mode": "self-check",
+            "answerKey": "Constructed: built/made\nWe constructed a chicken coop.",
+            "hint": "Find ‘constructed’ in the first paragraph. What are we watching happen to the webs?",
+            "solution": [
+              "The task asks for two things: what ‘constructed’ means, and a sentence of your own that uses it.",
+              "Find the word in the text: ‘We often see their webs and watch them being **constructed**’.",
+              "We watch the webs being made, so ‘constructed’ means built or made.",
+              "Your sentence will be different. The key’s answer: Constructed: built/made We constructed a chicken coop."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5b",
+            "prompt": "Give the meaning of the following words and use each in a sentence: Techniques",
+            "mode": "self-check",
+            "answerKey": "Techniques: special ways, strategies or tactics to do something\nThere are many different techniques for catching fish.",
+            "hint": "Find ‘techniques’ in the first paragraph. The text then shows how the spider builds, step by step. What word means ‘ways of doing’?",
+            "solution": [
+              "The task asks for two things: what ‘techniques’ means, and a sentence of your own that uses it.",
+              "Find the word in the text: ‘without really thinking of the **techniques** involved’.",
+              "The text goes on to show the spider’s plan and steps, so ‘techniques’ means the special ways of doing something.",
+              "Your sentence will be different. The key’s answer: Techniques: special ways, strategies or tactics to do something There are many different techniques for catching fish."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5c",
+            "prompt": "Give the meaning of the following words and use each in a sentence: Engineers",
+            "mode": "self-check",
+            "answerKey": "Engineers: people who design and build machines or structures\nThe engineers built the bridge last year.",
+            "hint": "Find ‘engineers’ at the end of the first paragraph. Spiders plan and build webs: what do you call people who plan and build things?",
+            "solution": [
+              "The task asks for two things: what ‘engineers’ means, and a sentence of your own that uses it.",
+              "Find the word in the text: ‘Spiders are very clever **engineers**!’",
+              "Spiders plan and build their webs, so engineers are people who design and build machines or structures.",
+              "Your sentence will be different. The key’s answer: Engineers: people who design and build machines or structures The engineers built the bridge last year."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2: the text",
+        "source": [
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the text and answer the comprehension questions."
+          },
+          {
+            "kind": "text",
+            "text": "Lost in the Forest"
+          },
+          {
+            "kind": "text",
+            "text": "One day, my friend Adama and I went to the forest to search for mangoes. I was excited to get lots of mangoes and sell them, so I went ahead without taking notice of the route I was using. I was so **engrossed** in collecting mangoes that for a while I did not notice I was lost. After I had gathered huge heaps of mangoes, I **realised** that I did not know where I was or how to get back to where I came from. I was frightened and started shouting. I almost lost my voice. I became more **terrified** when I realised it was getting dark. I walked through the forest trying to find my way home. Finally, I saw a light in the far distance shining through the trees. I dropped my load and ran towards the light forgetting what I had come for in the forest."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 4)",
+        "source": [
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Comprehension questions"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Who were the two people that went into the forest?",
+            "mode": "choice",
+            "answerKey": "The writer and Adama went into the forest.",
+            "choices": [
+              {
+                "text": "The writer and Adama went into the forest.",
+                "correct": true,
+                "feedback": "Yes. The text begins: ‘One day, my friend Adama and I went to the forest’. ‘I’ is the writer."
+              },
+              {
+                "text": "Adama and his friend went into the forest.",
+                "correct": false,
+                "feedback": "Good try. ‘My friend Adama and I’: the friend is the writer’s friend, and ‘I’ is the writer."
+              },
+              {
+                "text": "The writer and his mother went into the forest.",
+                "correct": false,
+                "feedback": "Good try. The text names only one other person. Read the first sentence again."
+              }
+            ],
+            "hint": "Read the first sentence. Who is ‘I’ in the story?",
+            "solution": [
+              "‘Who’ asks about people. This is a factual question.",
+              "The first sentence says: ‘my friend Adama and I went to the forest’.",
+              "‘I’ is the writer.",
+              "So: The writer and Adama went into the forest."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Why did the writer go into the forest?",
+            "mode": "self-check",
+            "answerKey": "The writer went into the forest to search for mangoes.",
+            "hint": "Read the first sentence again: what did they go to the forest to do?",
+            "solution": [
+              "The first sentence says they ‘went to the forest to search for mangoes’.",
+              "The writer also wanted ‘to get lots of mangoes and sell them’.",
+              "So: The writer went into the forest to search for mangoes."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "What made the writer lose his voice?",
+            "mode": "self-check",
+            "answerKey": "The writer lost his voice because he was shouting after he realised that he had lost his way.",
+            "hint": "Find the sentence ‘I almost lost my voice.’ What was the writer doing just before it?",
+            "solution": [
+              "The writer realised ‘I did not know where I was’.",
+              "Then: ‘I was frightened and started shouting. I almost lost my voice.’",
+              "So the shouting almost made him lose his voice.",
+              "So: The writer almost lost his voice because he was shouting after he realised that he had lost his way."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "How did the writer feel when he lost his way?",
+            "mode": "choice",
+            "answerKey": "He was frightened.",
+            "choices": [
+              {
+                "text": "He was frightened.",
+                "correct": true,
+                "feedback": "Yes. When he realised he was lost, the writer says: ‘I was frightened and started shouting.’"
+              },
+              {
+                "text": "He was excited.",
+                "correct": false,
+                "feedback": "Good try. He was excited at the start, about getting mangoes. Look at how he felt after he realised he was lost."
+              },
+              {
+                "text": "He was happy.",
+                "correct": false,
+                "feedback": "Good try. Being lost in a forest as it gets dark is not a happy time. Find the feeling word after ‘I realised that I did not know where I was’."
+              }
+            ],
+            "hint": "Find the sentence where the writer realises he is lost. The next sentence tells you how he felt.",
+            "solution": [
+              "The writer ‘realised that I did not know where I was or how to get back’.",
+              "The next sentence says: ‘I was frightened and started shouting.’",
+              "So: He was frightened."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 Q5",
+        "source": [
+          "b31",
+          "b32",
+          "b33",
+          "b34"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Give the meaning of the following words and use each in a sentence:"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5a",
+            "prompt": "Give the meaning of the following words and use each in a sentence: Engrossed",
+            "mode": "self-check",
+            "answerKey": "Engrossed: occupied or engaged in something\nThe musician was engrossed in the music.",
+            "hint": "Find ‘engrossed’ in the text. The writer was so busy collecting mangoes that he did not notice something. What does that tell you?",
+            "solution": [
+              "The task asks for two things: what ‘engrossed’ means, and a sentence of your own that uses it.",
+              "Find the word in the text: ‘I was so **engrossed** in collecting mangoes that for a while I did not notice I was lost.’",
+              "He was so busy collecting mangoes that he did not notice anything else, so ‘engrossed’ means occupied or engaged in something.",
+              "Your sentence will be different. The key’s answer: Engrossed: occupied or engaged in something The musician was engrossed in the music."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5b",
+            "prompt": "Give the meaning of the following words and use each in a sentence: Terrified",
+            "mode": "self-check",
+            "answerKey": "Terrified: very afraid\nWe were terrified of drowning in the ocean.",
+            "hint": "Find ‘terrified’ in the text. Just before, the writer says he was frightened. ‘More terrified’ means even more of that feeling.",
+            "solution": [
+              "The task asks for two things: what ‘terrified’ means, and a sentence of your own that uses it.",
+              "Find the word in the text: ‘I became more **terrified** when I realised it was getting dark.’",
+              "He was already frightened, then ‘more terrified’, so ‘terrified’ means very afraid.",
+              "Your sentence will be different. The key’s answer: Terrified: very afraid We were terrified of drowning in the ocean."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5c",
+            "prompt": "Give the meaning of the following words and use each in a sentence: Realised",
+            "mode": "self-check",
+            "answerKey": "Realized: discovered or found out\nWe realized that we had not studied well when we saw the exam.",
+            "hint": "Find ‘realised’ in the text. Before it, the writer did not notice he was lost; after it, he knew. What word means ‘came to know’?",
+            "solution": [
+              "The task asks for two things: what ‘realised’ means, and a sentence of your own that uses it.",
+              "Find the word in the text: ‘I **realised** that I did not know where I was’.",
+              "He suddenly knew something he had not noticed before, so ‘realised’ means discovered or found out.",
+              "Your sentence will be different. The key’s answer: Realised: discovered or found out We realised that we had not studied well when we saw the exam."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-113 Activity 1 answer key: answers 3 and 4 are swapped. Key 3 (‘The writer thinks spiders are very clever engineers.’) answers Q4, and key 4 (‘People think that spiders do not build webs with any care.’) answers Q3. Each question here shows the answer that matches it.",
+      "PHL-07-113 Activity 1 text: ‘the spider build its web’ should be ‘the spider builds its web’. Corrected in Sensebod.",
+      "PHL-07-113 Activity 2 Q5c answer key spells ‘Realized’/‘realized’ (American); it should be ‘realised’, as in the text. Corrected in Sensebod.",
+      "PHL-07-113 Activity 2 Q3: the answer key says ‘The writer lost his voice’, but the text says ‘I almost lost my voice’; it should say ‘almost lost’. Corrected in Sensebod.",
+      "PHL-07-113 Activity 2: the questions and key call the writer ‘he’, though the text does not say whether the writer is a boy or a girl. Kept as printed: the handbook’s own questions use ‘he’.",
+      "PHL-07-113 Activity 1 Q5 answer key: ‘Engineers’ meaning and sentence are split over two paragraphs; shown together here.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-113",
+    "title": "A Comprehension Passage",
+    "theme": "Reading and Listening",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read aloud with fluency.",
+      "2. Highlight important points or facts from the reading.",
+      "3. Identify new words.",
+      "4. Answer factual and   inferential questions."
+    ],
+    "teachingAids": "Text at the end of the lesson plan",
+    "preparation": "Write the text at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Is it easy to have your own business? What do you need to start a business? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read and listen to a story about a woman who started her own business.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b320",
+          "b321",
+          "b322"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I am going to read the story on the board to you. As I read it I want you to read along and also listen to how I read it. Later you will have to read it aloud too, so pay attention.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the story aloud. Make sure that you read slowly, clearly with use expression to make the story interesting to pupils.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I am going to ask you two types of questions. Factual questions are questions where you can find the answer in the text.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let me ask you a couple of factual questions. Look for the answer in the text.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does Esther sell? (Answer: palm oil) Where does Esther live? (Answer: Makeni)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let me ask you an inferential question. This is a question where you cannot find the answer directly in the text. You need to think about what you heard and answer it well.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why do people think Esther is a good person? (Answer: Because she lends them money for their businesses with no interest)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This story has some new words that we have not studied before. Write these words on the board: profit, constantly, grateful, generosity.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the words (profit, constantly, grateful, generosity) in the text.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these definitions on the board:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "all the time",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "kindness and giving",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "extra money you make from a business",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "giving or feeling thanks",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s match the new words to these definitions. Look at the way the new words are used in the story for clues about their meaning. (Answers: c. profit, a. constantly, d. grateful, b. generosity)",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b323",
+          "b324",
+          "b325",
+          "b326",
+          "b327",
+          "b328",
+          "b329",
+          "b330",
+          "b331",
+          "b332",
+          "b333",
+          "b334",
+          "b335",
+          "b336",
+          "b337",
+          "b338"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say we are going to practise our reading fluency. The more we read the more we improve our reading fluency.",
+            "label": "1.",
+            "level": 3
+          },
+          {
+            "kind": "say",
+            "text": "Say: Pupil A is going to read the story to Pupil B. Pupil B will take notes on the most important parts as they listen. After Pupil B is going to read the story to Pupil A. Pupil A will take notes on the most important parts as they listen.",
+            "label": "2.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "When they finish reading the text to each other, ask pupils to share and compare their notes.",
+            "label": "4.",
+            "level": 3
+          }
+        ],
+        "source": [
+          "b339",
+          "b340",
+          "b341",
+          "b342",
+          "b343"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Everyone has notes about the most important parts of the text. Now with your partner you are going to write sentences about the most important parts of the text. Remember, this is called a summary. You only choose the most important information.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to write what Esther’s business is, how she started it and why people like her. You have 6 minutes to write your summary together. (Example answer: Esther used to be poor but now she is a businesswoman in Makeni. One day a friend lent her some money to start her business. She sells palm oil in the market for a profit. Esther is very grateful for her friend’s generosity. Now she tries to help other people too by lending money to other women who have a good business plan.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write in pairs. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 1-2 pairs to read their summary.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b344",
+          "b345",
+          "b346",
+          "b347",
+          "b348"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What did you learn from this story? Do you think Esther has a good business? Do you think Esther is generous? Do you think you are generous too? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Esther is a businesswoman in Makeni. She buys big cans of palm oil and then pours them into smaller bottles she collects from a big hotel and sells them for a profit. She is in the market every morning except Sunday selling her oil. She makes about twenty percent profit on every bottle. She keeps some of this to buy the next can, and of course she spends some of it buying food and clothes for her family. She did not use to have a business. She used to be much poorer and constantly worried about where her money would come from. Then one day a friend in her neighbourhood had some extra money and lent it to her. Esther is very grateful for this and always tries to help other people. If a woman she knows comes to her with a good business plan, she lends her the money with no interest. She sees this as a way of paying back the help she was given. She is very popular in the market because people respect her generosity."
+          }
+        ],
+        "source": [
+          "b349",
+          "b350",
+          "b351",
+          "b352"
+        ]
+      }
+    ]
+  }
+}

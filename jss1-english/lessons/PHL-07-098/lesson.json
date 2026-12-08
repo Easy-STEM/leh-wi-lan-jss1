@@ -1,0 +1,578 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-098",
+  "code": "PHL-07-098",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 98,
+  "title": "Narrative Composition",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-098.png",
+    "alt": "A page where 'go' is crossed out and corrected to 'went' in 'I went to the beach yesterday', with a gold star and the words good, then improve."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to give and receive feedback on your narrative compositions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Mistakes help us learn",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Making mistakes is part of learning a language. It is important that we are able to give and receive feedback."
+          },
+          {
+            "kind": "text",
+            "text": "**Feedback** is when you share your opinion about someone’s work. You identify what is good and also mistakes or things that could be done better."
+          },
+          {
+            "kind": "text",
+            "text": "It is important to help us check our work and check others’ work as well."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What feedback talks about",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you give feedback about a narrative composition, you can talk about different things."
+          },
+          {
+            "kind": "text",
+            "text": "For example: grammar, spelling, punctuation and vocabulary."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Good first, then improve",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we give feedback, we try to first say something good about the work and then make a suggestion for improvement."
+          },
+          {
+            "kind": "text",
+            "text": "For example, ‘I really like the characters in your story, Emivia! However, I noticed that there is a spelling mistake here.’"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 3)",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find and correct the mistakes in the following sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Find and correct the mistakes in the following sentences. I go to the beach yesterday.",
+            "mode": "choice",
+            "answerKey": "I went to the beach yesterday.",
+            "choices": [
+              {
+                "text": "I went to the beach yesterday.",
+                "correct": true,
+                "feedback": "Yes. ‘Yesterday’ tells us it happened in the past, and the past tense of ‘go’ is ‘went’."
+              },
+              {
+                "text": "I goes to the beach yesterday.",
+                "correct": false,
+                "feedback": "Good try. ‘Yesterday’ tells us it happened in the past, so the verb must be in the past tense."
+              },
+              {
+                "text": "I gone to the beach yesterday.",
+                "correct": false,
+                "feedback": "Good try. ‘Gone’ is not used on its own after ‘I’. The past tense of ‘go’ is a different word."
+              }
+            ],
+            "hint": "Look at the word ‘yesterday’. Does it tell you the action is happening now, or that it already happened?",
+            "solution": [
+              "Check the grammar: the verb must match the time of the action.",
+              "‘Yesterday’ tells us the action happened in the past.",
+              "‘Go’ is the present tense. The past tense of ‘go’ is ‘went’.",
+              "So the correct sentence is: I went to the beach yesterday."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Find and correct the mistakes in the following sentences. I do not want to go back to bo river. it scared me.",
+            "mode": "choice",
+            "answerKey": "I do not want to go back to Bo River. It scared me.",
+            "choices": [
+              {
+                "text": "I do not want to go back to Bo River. It scared me.",
+                "correct": true,
+                "feedback": "Yes. ‘Bo River’ is a name and ‘It’ begins a new sentence, so both need capital letters."
+              },
+              {
+                "text": "I do not want to go back to bo river. It scared me.",
+                "correct": false,
+                "feedback": "Good try. You fixed ‘It’, but ‘Bo River’ is the name of a place and needs capital letters too."
+              },
+              {
+                "text": "I do not want to go back to Bo River. it scared me.",
+                "correct": false,
+                "feedback": "Good try. You fixed the place name, but a new sentence must begin with a capital letter."
+              }
+            ],
+            "hint": "Check the capital letters. Names of places begin with a capital letter, and so does every new sentence.",
+            "solution": [
+              "Check the punctuation and capital letters.",
+              "‘Bo River’ is the name of a place, so both words begin with a capital letter.",
+              "‘It’ starts a new sentence after the full stop, so it begins with a capital letter.",
+              "So the correct sentences are: I do not want to go back to Bo River. It scared me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Find and correct the mistakes in the following sentences. My little sister tried to cooked dinner yesterday.",
+            "mode": "choice",
+            "answerKey": "My little sister tried to cook dinner yesterday.",
+            "choices": [
+              {
+                "text": "My little sister tried to cook dinner yesterday.",
+                "correct": true,
+                "feedback": "Yes. ‘Tried’ shows the past, and after ‘to’ we use the plain verb ‘cook’."
+              },
+              {
+                "text": "My little sister tried to cooking dinner yesterday.",
+                "correct": false,
+                "feedback": "Good try. After ‘to’ we use the plain form of the verb, with no ‘-ing’."
+              },
+              {
+                "text": "My little sister try to cooked dinner yesterday.",
+                "correct": false,
+                "feedback": "Good try. ‘Yesterday’ needs the past tense in ‘tried’. The mistake is in the second verb."
+              }
+            ],
+            "hint": "There are two verbs. The first one already shows the past. What form does a verb take after ‘to’?",
+            "solution": [
+              "Check the grammar: there are two verbs, ‘tried’ and ‘cooked’.",
+              "‘Tried’ already shows that it happened in the past.",
+              "After ‘to’, we use the plain form of the verb, with no ‘-ed’: ‘to cook’.",
+              "So the correct sentence is: My little sister tried to cook dinner yesterday."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (4 to 6)",
+        "source": [
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Find and correct the mistakes in the following sentences. Can someone please help me",
+            "mode": "choice",
+            "answerKey": "Can someone please help me?",
+            "choices": [
+              {
+                "text": "Can someone please help me?",
+                "correct": true,
+                "feedback": "Yes. The sentence asks something, so it ends with a question mark."
+              },
+              {
+                "text": "Can someone please help me.",
+                "correct": false,
+                "feedback": "Good try. The sentence asks something, so a full stop is not the right mark."
+              },
+              {
+                "text": "Can someone please help me,",
+                "correct": false,
+                "feedback": "Good try. A comma does not end a sentence. This sentence asks something."
+              }
+            ],
+            "hint": "Look at the end of the sentence. Is the person telling us something or asking something?",
+            "solution": [
+              "Check the punctuation: every sentence needs a mark at the end.",
+              "‘Can someone please help me’ asks something, so it is a question.",
+              "A question ends with a question mark.",
+              "So the correct sentence is: Can someone please help me?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Find and correct the mistakes in the following sentences. June play netball every Saturday.",
+            "mode": "choice",
+            "answerKey": "June plays netball every Saturday.",
+            "choices": [
+              {
+                "text": "June plays netball every Saturday.",
+                "correct": true,
+                "feedback": "Yes. June is ‘she’, so the simple present verb takes ‘-s’: plays."
+              },
+              {
+                "text": "June playing netball every Saturday.",
+                "correct": false,
+                "feedback": "Good try. ‘Playing’ needs a helping verb (‘is’). For a habit, use the simple present."
+              },
+              {
+                "text": "June play’s netball every Saturday.",
+                "correct": false,
+                "feedback": "Good try. An apostrophe is not used here. We just add the letter ‘s’ to the verb."
+              }
+            ],
+            "hint": "‘Every Saturday’ is a habit, so use the simple present. June is one person (she): what do you add to the verb?",
+            "solution": [
+              "Check the grammar: ‘every Saturday’ tells us it is a habit, so we use the simple present.",
+              "June is one person, so we could say ‘she’.",
+              "In the simple present, when the subject is he, she or it, we add ‘-s’ to the verb: play becomes plays.",
+              "So the correct sentence is: June plays netball every Saturday."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Find and correct the mistakes in the following sentences. That is Fatus dress.",
+            "mode": "choice",
+            "answerKey": "That is Fatu’s dress.",
+            "choices": [
+              {
+                "text": "That is Fatu’s dress.",
+                "correct": true,
+                "feedback": "Yes. The dress belongs to Fatu, so we add an apostrophe and ‘s’: Fatu’s."
+              },
+              {
+                "text": "That is Fatus’ dress.",
+                "correct": false,
+                "feedback": "Good try. The name is ‘Fatu’, not ‘Fatus’, so the apostrophe goes straight after ‘Fatu’."
+              },
+              {
+                "text": "That is Fatu dress.",
+                "correct": false,
+                "feedback": "Good try. We need a mark to show the dress belongs to Fatu."
+              }
+            ],
+            "hint": "The dress belongs to Fatu. Which punctuation mark shows that something belongs to someone?",
+            "solution": [
+              "Check the punctuation: the dress belongs to Fatu.",
+              "To show that something belongs to a person, we add an apostrophe and ‘s’ to the name.",
+              "Fatu + ’s = Fatu’s.",
+              "So the correct sentence is: That is Fatu’s dress."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following paragraph and give feedback."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that feedback should identify what is good about the paragraph and then make suggestions for improvement."
+          },
+          {
+            "kind": "text",
+            "text": "my favourite place to be is up in a tree. I love to feel the gentle breezes on my face. The leaves are brush together and make me feel calm. I look at everything arond me, but no one can see me. I hide and pretend that I am king of a castle The birds are my loyal subjects."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Read the following paragraph and give feedback. Remember that feedback should identify what is good about the paragraph and then make suggestions for improvement.",
+            "mode": "self-check",
+            "answerKey": "This is a great story! I can really get an idea of how it feels to be up in a tree. However, I can see a few spelling and grammar mistakes that need to be corrected. (corrections below)\n**M**y favourite place to be is up in a tree. I love to feel the gentle **breeze** on my face. The **leaves brush** together and make me feel calm. I look at everything **around** me, but no one can see me. I hide and pretend that I am king of a castle. The birds are my loyal subjects.",
+            "hint": "First write one thing you like. Then read slowly, one sentence at a time, and check capital letters, full stops, spelling and verbs.",
+            "solution": [
+              "Feedback says what is good about the work, then makes suggestions for improvement.",
+              "Start with something good: for example, how well the writer shows what it feels like up in the tree.",
+              "Check each sentence for capital letters and full stops: the first word and the end of the sentence about the castle.",
+              "Check spelling: look carefully at ‘arond’.",
+              "Check grammar: ‘The leaves are brush together’ mixes two verbs.",
+              "Your feedback will be different. The example says it is a great story, then corrects ‘My’, ‘leaves brush’, ‘around’ and the full stop after ‘castle’. ‘The gentle breezes’ is already correct, so it does not need changing."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-098 Activity 2: the answer key changes ‘the gentle breezes’ to ‘the gentle **breeze**’, but ‘breezes’ is not a mistake; the key should keep ‘the gentle breezes’. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-098",
+    "title": "Narrative Composition",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to give and receive feedback on their narrative compositions."
+    ],
+    "teachingAids": "1. Stories from a previous lesson\n2. Sentences at the end of the lesson plan",
+    "preparation": "1. Tell pupils to bring their short stories from Lesson L-07-091 to class. This is the story they wrote about a special object.\n2. Write the sentences at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: The bank is opposite to the market.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they can find the mistake in this sentence. (Answer: opposite the market)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Making mistakes is part of learning a language. We need to practise how to check our work  and other pupils’ work.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1934",
+          "b1935",
+          "b1936",
+          "b1937"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We can give feedback on our writing about different things: grammar, spelling, punctuation and vocabulary.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can also give feedback about the things that are good. This is very important!",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we give feedback we try to first say something good about the work and then make a suggestion for improvement.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at these sentences on the board. Each of these sentences has a mistake. Can you find the mistakes? Is it a grammar mistake, a spelling mistake, a punctuation mistake or a vocabulary mistake?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to identify the mistakes.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to check their answers.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check the answers with the whole class. (Answers: a. grammar mistake - Yesterday I went to the market.; b. spelling mistake - Kiumi killed a terrible giant.; c. punctuation mistake - I played football yesterday.; d. vocabulary mistake - I don’t like doing homework .)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1938",
+          "b1939",
+          "b1940",
+          "b1941",
+          "b1942",
+          "b1943",
+          "b1944",
+          "b1945"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now we are going to practise reviewing another person’s work and giving feedback.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Open your exercise books and find your short story about a special object.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell pupils to exchange their story with another pupil.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each pupil needs a sheet of paper. I want you to read your partner’s story and write down any mistakes you find on your sheet of paper. I also want you to write down examples of good language on your paper.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the class to make sure pupils understand and are doing the task. While you are checking pupils’ work, make note of some common mistakes pupils made.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1946",
+          "b1947",
+          "b1948",
+          "b1949",
+          "b1950",
+          "b1951"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Choose some of the common mistakes and write them on the board. Write example sentences that show the mistakes.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the sentences and find the mistakes.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to correct the sentences on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work with their partner to correct their own work.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1952",
+          "b1953",
+          "b1954",
+          "b1955",
+          "b1956",
+          "b1957"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write some examples of good sentences on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Praise groups for their excellent work and say, ‘Well done!’",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "Yesterday I go to the market.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Kiumi killed a terible giant.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "i played football on Tuesday.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I don’t like making homework.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1958",
+          "b1959",
+          "b1960",
+          "b1961",
+          "b1962",
+          "b1963",
+          "b1964",
+          "b1965"
+        ]
+      }
+    ]
+  }
+}

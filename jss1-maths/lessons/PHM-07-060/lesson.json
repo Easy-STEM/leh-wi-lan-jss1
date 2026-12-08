@@ -1,0 +1,1070 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-060",
+  "code": "PHM-07-060",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 60,
+  "title": "Addition of Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-060.png",
+    "alt": "Three positive counters cancel three of eight negative counters, leaving five negatives, showing 3 + (−8) = −5."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to apply rules for adding integers to 2 positive or negative integers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Adding without a number line",
+        "source": [
+          "b659"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you solved addition problems with a number line."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will apply rules for adding integers to 2 positive or negative integers. You will be able to do this without using a number line."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Integers with the same sign",
+        "source": [
+          "b660",
+          "b661",
+          "b662"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The first 2 rules are simple. Adding 2 positive numbers gives a positive answer. Adding 2 negative integers gives a negative answer."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "positive + positive = positive,  $(+)+(+)=+$",
+              "negative + negative = negative,  $(-)+(-)=-$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "How to add same signs",
+        "source": [
+          "b663",
+          "b664"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "To add integers with the same signs, add the numbers without regard to the signs and use the same sign for the answer."
+          },
+          {
+            "kind": "text",
+            "text": "You are familiar with adding positive numbers. To add 2 negative numbers, add them as you would positive numbers, but make sure a minus symbol is on the answer."
+          },
+          {
+            "kind": "text",
+            "text": "Here are some examples: $3+5=8$ and $-3+(-5)=-8$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Integers with different signs",
+        "source": [
+          "b665",
+          "b666",
+          "b667"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Now let’s look at adding positive and negative numbers together. For example, $3+(-8)$."
+          },
+          {
+            "kind": "text",
+            "text": "When we add integers with different signs, the answer can be positive or negative. The answer will take the sign of the bigger number (the number that is bigger when you ignore its sign, so it is further from 0)."
+          },
+          {
+            "kind": "tip",
+            "text": "To add integers with different signs, subtract the smaller number from the bigger number and put the correct sign on the answer."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "positive + negative = sign of the bigger number (bigger without its sign), $(+)+(-)=-$ or $+$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Solving the example",
+        "source": [
+          "b668",
+          "b669"
+        ],
+        "blocks": [
+          {
+            "kind": "reveal",
+            "intro": "Let’s solve the example above.",
+            "lines": [
+              "For $3+(-8)$, subtract $8-3=5$.",
+              "The bigger number in this problem is 8, which has a negative sign.",
+              "The answer is $3+(-8)=-5$."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Note that addition of a negative number can also be written as a subtraction problem. For example, $3+(-8)=3-8=-5$. Subtraction is covered in the next lesson."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b671",
+          "b672",
+          "b673",
+          "b674",
+          "b675",
+          "b676",
+          "b677",
+          "b678",
+          "b679",
+          "b680"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve the addition problems: a. $12+7$, b. $-5+(-8)$, c. $3+19$, d. $-14+(-6)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Add the positive numbers: $12+7=19$",
+              "b. Add the negative numbers: $-5+(-8)=-13$",
+              "c. Add the positive numbers: $3+19=22$",
+              "d. Add the negative numbers: $-14+(-6)=-20$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b681",
+          "b682",
+          "b683",
+          "b684",
+          "b685",
+          "b686",
+          "b687",
+          "b688",
+          "b689",
+          "b690",
+          "b691"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Solve the addition problems: a. $-9+3$, b. $-5+16$, c. $9+(-4)$, d. $7+(-18)$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. All of these problems are addition of a positive and negative number. Subtract the numbers and write the sign of the larger number (larger without its sign) on the answer.",
+            "lines": [
+              "a. $-9+3$ → $9-3=6$ → $-9+3=-6$",
+              "b. $-5+16$ → $16-5=11$ → $-5+16=11$",
+              "c. $9+(-4)$ → $9-4=5$ → $9+(-4)=5$",
+              "d. $7+(-18)$ → $18-7=11$ → $7+(-18)=-11$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b693",
+          "b694"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Add the numbers: $-5+(-3)$",
+            "mode": "choice",
+            "answerKey": "$-8$",
+            "choices": [
+              {
+                "text": "$-8$",
+                "correct": true,
+                "feedback": "Yes. Both numbers are negative, so add 5 and 3 and put a minus sign on the answer."
+              },
+              {
+                "text": "$-2$",
+                "correct": false,
+                "feedback": "Good try. The signs are the same, so add the numbers instead of subtracting them."
+              },
+              {
+                "text": "$8$",
+                "correct": false,
+                "feedback": "Good try. Adding 2 negative integers gives a negative answer. Put a minus sign on the answer."
+              }
+            ],
+            "hint": "Both numbers have a minus sign. When the signs are the same, add the numbers and keep the sign.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have the same sign, add the numbers without their signs, then keep that sign.",
+              "Here both numbers are negative.",
+              "Add the numbers without signs: $5+3=8$.",
+              "Keep the minus sign. So $-5+(-3)=-8$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b695"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Add the numbers: $-1+8$",
+            "mode": "choice",
+            "answerKey": "$7$",
+            "choices": [
+              {
+                "text": "$-7$",
+                "correct": false,
+                "feedback": "Good try. Without its sign, 8 is bigger than 1, and 8 is positive, so the answer is positive."
+              },
+              {
+                "text": "$7$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so subtract 1 from 8 and use the sign of 8, the number that is bigger without its sign. It is positive."
+              },
+              {
+                "text": "$9$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the smaller number from the bigger number."
+              }
+            ],
+            "hint": "The signs are different. Subtract the smaller number from the bigger one, then use the sign of the number that is bigger without its sign.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have different signs, ignore the signs and subtract the smaller number from the bigger one. The answer takes the sign of the number that is bigger without its sign.",
+              "Here the signs are different. Without signs, the numbers are 1 and 8.",
+              "Subtract the smaller from the bigger: $8-1=7$.",
+              "Without its sign, 8 is bigger than 1, and 8 is positive, so the answer is positive.",
+              "So $-1+8=7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b696"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Add the numbers: $9+15$",
+            "mode": "choice",
+            "answerKey": "$24$",
+            "choices": [
+              {
+                "text": "$6$",
+                "correct": false,
+                "feedback": "Good try. Both numbers are positive, so add them. Do not subtract."
+              },
+              {
+                "text": "$-24$",
+                "correct": false,
+                "feedback": "Good try. Adding 2 positive numbers gives a positive answer."
+              },
+              {
+                "text": "$24$",
+                "correct": true,
+                "feedback": "Yes. Both numbers are positive, so add them. The answer is positive."
+              }
+            ],
+            "hint": "Both numbers are positive, so this is ordinary adding. Try adding 10 first, then take 1 away.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have the same sign, add the numbers without their signs, then keep that sign.",
+              "Here both numbers are positive.",
+              "Add them: $9+15=24$. A quick way: $10+15=25$, then $25-1=24$.",
+              "Keep the plus sign. So $9+15=24$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b697"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Add the numbers: $-2+(-21)$",
+            "mode": "choice",
+            "answerKey": "$-23$",
+            "choices": [
+              {
+                "text": "$-23$",
+                "correct": true,
+                "feedback": "Yes. Both numbers are negative, so add 2 and 21 and put a minus sign on the answer."
+              },
+              {
+                "text": "$19$",
+                "correct": false,
+                "feedback": "Good try. The signs are the same, so add the numbers instead of subtracting them."
+              },
+              {
+                "text": "$23$",
+                "correct": false,
+                "feedback": "Good try. Adding 2 negative integers gives a negative answer. Put a minus sign on the answer."
+              }
+            ],
+            "hint": "Both numbers are negative. Add the numbers without their signs, then put the minus sign back.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have the same sign, add the numbers without their signs, then keep that sign.",
+              "Here both numbers are negative.",
+              "Add the numbers without signs: $2+21=23$.",
+              "Keep the minus sign. So $-2+(-21)=-23$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b698"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Add the numbers: $2+(-12)$",
+            "mode": "choice",
+            "answerKey": "$-10$",
+            "choices": [
+              {
+                "text": "$10$",
+                "correct": false,
+                "feedback": "Good try. Without its sign, 12 is bigger than 2. It has a minus sign ($-12$), so the answer is negative."
+              },
+              {
+                "text": "$-10$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so subtract 2 from 12 and use the sign of $-12$, the number that is bigger without its sign. It is negative."
+              },
+              {
+                "text": "$-14$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the smaller number from the bigger number."
+              }
+            ],
+            "hint": "The signs are different. Which number is bigger without its sign? The answer takes its sign.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have different signs, ignore the signs and subtract the smaller number from the bigger one. The answer takes the sign of the number that is bigger without its sign.",
+              "Here the signs are different. Without signs, the numbers are 2 and 12.",
+              "Subtract the smaller from the bigger: $12-2=10$.",
+              "Without its sign, 12 is bigger than 2. It has a minus sign ($-12$), so the answer is negative.",
+              "So $2+(-12)=-10$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b699"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Add the numbers: $15+(-4)$",
+            "mode": "choice",
+            "answerKey": "$11$",
+            "choices": [
+              {
+                "text": "$11$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so subtract 4 from 15 and use the sign of 15, the number that is bigger without its sign. It is positive."
+              },
+              {
+                "text": "$-11$",
+                "correct": false,
+                "feedback": "Good try. Without its sign, 15 is bigger than 4, and 15 is positive, so the answer is positive."
+              },
+              {
+                "text": "$19$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the smaller number from the bigger number."
+              }
+            ],
+            "hint": "The signs are different, so subtract. Then look at which number is bigger without its sign to choose the sign.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have different signs, ignore the signs and subtract the smaller number from the bigger one. The answer takes the sign of the number that is bigger without its sign.",
+              "Here the signs are different. Without signs, the numbers are 4 and 15.",
+              "Subtract the smaller from the bigger: $15-4=11$.",
+              "Without its sign, 15 is bigger than 4, and 15 is positive, so the answer is positive.",
+              "So $15+(-4)=11$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b700"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Add the numbers: $-5+(-5)$",
+            "mode": "choice",
+            "answerKey": "$-10$",
+            "choices": [
+              {
+                "text": "$0$",
+                "correct": false,
+                "feedback": "Good try. The signs are the same, so add the numbers instead of subtracting them."
+              },
+              {
+                "text": "$10$",
+                "correct": false,
+                "feedback": "Good try. Adding 2 negative integers gives a negative answer. Put a minus sign on the answer."
+              },
+              {
+                "text": "$-10$",
+                "correct": true,
+                "feedback": "Yes. Both numbers are negative, so add 5 and 5 and put a minus sign on the answer."
+              }
+            ],
+            "hint": "Both numbers are negative. Adding two negatives always gives a negative answer.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have the same sign, add the numbers without their signs, then keep that sign.",
+              "Here both numbers are negative.",
+              "Add the numbers without signs: $5+5=10$.",
+              "Keep the minus sign. So $-5+(-5)=-10$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b701"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Add the numbers: $-10+10$",
+            "mode": "choice",
+            "answerKey": "$0$",
+            "choices": [
+              {
+                "text": "$0$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so subtract the numbers. They are the same size, so the answer is 0."
+              },
+              {
+                "text": "$-20$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the smaller number from the bigger number."
+              },
+              {
+                "text": "$20$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the numbers instead of adding them."
+              }
+            ],
+            "hint": "The signs are different, so subtract. What happens when the two numbers are the same size?",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have different signs, ignore the signs and subtract the smaller number from the bigger one. The answer takes the sign of the number that is bigger without its sign.",
+              "Here the signs are different. Without signs, the numbers are 10 and 10.",
+              "Subtract the smaller from the bigger: $10-10=0$.",
+              "The two numbers are the same size, so the answer is $0$. Zero has no sign. A number added to its opposite always gives $0$.",
+              "So $-10+10=0$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b702"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Add the numbers: $-4+14$",
+            "mode": "choice",
+            "answerKey": "$10$",
+            "choices": [
+              {
+                "text": "$-10$",
+                "correct": false,
+                "feedback": "Good try. Without its sign, 14 is bigger than 4, and 14 is positive, so the answer is positive."
+              },
+              {
+                "text": "$18$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the smaller number from the bigger number."
+              },
+              {
+                "text": "$10$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so subtract 4 from 14 and use the sign of 14, the number that is bigger without its sign. It is positive."
+              }
+            ],
+            "hint": "The signs are different. Subtract 4 from 14, then think about which number is bigger without its sign to get the sign.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have different signs, ignore the signs and subtract the smaller number from the bigger one. The answer takes the sign of the number that is bigger without its sign.",
+              "Here the signs are different. Without signs, the numbers are 4 and 14.",
+              "Subtract the smaller from the bigger: $14-4=10$.",
+              "Without its sign, 14 is bigger than 4, and 14 is positive, so the answer is positive.",
+              "So $-4+14=10$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 10",
+        "source": [
+          "b703"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 10",
+            "prompt": "Add the numbers: $3+(-18)$",
+            "mode": "choice",
+            "answerKey": "$-15$",
+            "choices": [
+              {
+                "text": "$-15$",
+                "correct": true,
+                "feedback": "Yes. The signs are different, so subtract 3 from 18 and use the sign of $-18$, the number that is bigger without its sign. It is negative."
+              },
+              {
+                "text": "$15$",
+                "correct": false,
+                "feedback": "Good try. Without its sign, 18 is bigger than 3. It has a minus sign ($-18$), so the answer is negative."
+              },
+              {
+                "text": "$-21$",
+                "correct": false,
+                "feedback": "Good try. The signs are different, so subtract the smaller number from the bigger number."
+              }
+            ],
+            "hint": "The signs are different. Ignore the signs and subtract the smaller number from the bigger one. Here the one that is bigger without its sign has a minus sign.",
+            "solution": [
+              "An integer is a whole number. It can be positive, negative or zero.",
+              "When two numbers have different signs, ignore the signs and subtract the smaller number from the bigger one. The answer takes the sign of the number that is bigger without its sign.",
+              "Here the signs are different. Without signs, the numbers are 3 and 18.",
+              "Subtract the smaller from the bigger: $18-3=15$.",
+              "Without its sign, 18 is bigger than 3. It has a minus sign ($-18$), so the answer is negative.",
+              "So $3+(-18)=-15$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-060 Example 2: the handbook shows each solution as three parts joined by arrows (e.g. '-9+3 → 9-3=6 → -9+3=-6'). The arrows were Symbol-font characters that the source text dropped; they are put back as '→'.",
+      "PHM-07-060 Integers with different signs: the handbook says 'The answer will take the sign of the bigger number' (also 'positive + negative = sign of the bigger number' and, in the Example solutions, 'write the sign of the larger number'). That is wrong as written: in $3+(-8)$ the bigger number is 3, but the answer is negative. It should say the number that is bigger without its sign (further from 0). Corrected in the interactive version by adding that clarification to each of the three lines.",
+      "PHM-07-060 Solving the example: the handbook's 'The bigger number in this problem is 8, which has a negative sign' is left as printed; it refers to 8 without its sign, which matches the corrected rule above, so it is not wrong."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-060",
+    "title": "Addition of Integers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to apply rules for adding integers to 2 positive or negative integers."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following on the board: $(a)-9 and 2 (b) -8 and-20$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which number is greater in each set?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils each to compare the integers in each set and say which integer is greater than the          other. (Answer: (a) 2 is greater than -9  (b) -8 is greater than -20)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $-2-3$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw number lines in their exercise books and solve the problem.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $-2-3=-5$)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, our lesson is to apply the rules in adding integers for any 2 positive or negative integers",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b732",
+          "b733",
+          "b734",
+          "b735",
+          "b736",
+          "b737",
+          "b738",
+          "b739"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw this on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The information on the board tells us the sign of the answer when we add two integers. Let’s start by looking at the first two.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To add integers with the same signs, add the numbers without regard to the signs and use the same sign for the answer.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$3+6$ (b) $-7+(-4)$",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the sign in the problems. (Answer: (a) Has positive integers and (b) has negative integers)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Problem (a) is a regular addition problem with positive numbers.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the answer to (a)? (Answer: $3+6=9$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now look at b. Can anyone think of a way to rewrite this problem? (Answer: $-7+(-4)=-7-4$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s solve this problem. Remember that when two numbers have the same sign, we first add them.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 7 plus 4? (Answer: 11)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Because this 7 and 4 are negative, the answer will also be negative.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $-7-4=-11$",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another example on the board: $(-13)+(-8)$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answer in their exercise books. After a moment, ask a pupil to give their answer and explain. (Answer: $-13-8=-21$; this is because $13+8=21$, and we change the sign to negative because the numbers being added are negative)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s look at adding positive and negative numbers together. When we add integers with different signs, the answer can be positive or negative. Recall from the last lesson that the answer will take the sign of the bigger number.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To add integers with different signs, we subtract the numbers. Subtract the smaller number from the bigger number and put the correct sign on the answer.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board: (a) $-3+4$    (b)  $-15+8$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at problem (a).",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Will the answer be positive or negative? Why? (Answer: The answer will be positive because the number 4 is bigger than the number 23.)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can simply subtract these two numbers and give the answer as a positive number.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $-3+4→4-3$",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answer for $4-3$. (Answer: 1)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $-3+4=1$",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at problem (b).",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $-15+8→15-8$",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answer for $15-8$. (Answer: 7)",
+            "label": "26.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Will the answer be positive or negative? Why?",
+            "label": "27.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: The answer will be negative because the number 15 is bigger than the number 8.)"
+          },
+          {
+            "kind": "write",
+            "text": "Write the answer on the board: $-15+8=-7$",
+            "label": "28.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember to write the negative sign before the 7 in the answer.",
+            "label": "29.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b740",
+          "b741",
+          "b742",
+          "b743",
+          "b744",
+          "b745",
+          "b746",
+          "b747",
+          "b748",
+          "b749",
+          "b750",
+          "b751",
+          "b752",
+          "b753",
+          "b754",
+          "b755",
+          "b756",
+          "b757",
+          "b758",
+          "b759",
+          "b760",
+          "b761",
+          "b762",
+          "b763",
+          "b764",
+          "b765",
+          "b766",
+          "b767",
+          "b768",
+          "b769",
+          "b770",
+          "b771"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these 2 problems on the board: (a)  $25+(-6)$     (b)    $-15+13$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Follow the rules of adding integers with same signs and with different signs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss and solve each of the problems with their seatmates.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and clear any misconceptions. For example, remind pupils that adding a negative number is the same as subtraction (from the previous lesson).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each solve 1 problem on the board",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: (a) $25+(-6)=25-6=19$ (b) $-15+13→15-13=2→-15+13=-2$)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare the answers you got to the answer on the board.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b772",
+          "b773",
+          "b774",
+          "b775",
+          "b776",
+          "b777",
+          "b778",
+          "b779"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these 3 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(a) $(-5)+(-12)$        (b)  $(+17)+(-24)$         (c) $(-31)+(+15)$"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You can share ideas with your neighbours.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round the class and check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to each solve one of the problems on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: (a) $(-5)+(-12)=-17$  (b) $17+(-24)=17-24=-7$  (c)$-31+15=-16$)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with the answers on the board.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b780",
+          "b781",
+          "b782",
+          "b783",
+          "b784",
+          "b785",
+          "b786",
+          "b787",
+          "b788"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to fill in the blanks with the correct sign.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers with their seatmates. (Answers: (a) −  (b) +  (c) +  or −)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b789",
+          "b790",
+          "b791",
+          "b792"
+        ]
+      }
+    ]
+  }
+}

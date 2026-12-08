@@ -1,0 +1,711 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-058",
+  "code": "PHL-07-058",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 58,
+  "title": "Punctuation and Intonation",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-058.png",
+    "alt": "Three sentences with voice arrows: Are you ready? rises at the end, while Where is it? and Wow! fall."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Recognise punctuation marks.",
+      "2. Use intonation (raised voices, quiet voices) while reading."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What intonation is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Intonation** is how you show your feelings and emotions when you speak. It is the way your voice rises and falls or gets softer or louder."
+          },
+          {
+            "kind": "text",
+            "text": "If you are angry, the words you speak will sound very different than when you are happy."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Punctuation and your voice",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Punctuation marks** show you how to use your voice when you read aloud."
+          },
+          {
+            "kind": "text",
+            "text": "Question marks (?) can make your voice rise or fall when reading."
+          },
+          {
+            "kind": "list",
+            "items": [
+              "If it is a yes/no question, your voice will go up.",
+              "If it is a ‘who, what, when, where, why, how’ question, your voice will go down."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Exclamation marks",
+        "source": [
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Exclamation marks (!) show surprise or other strong feelings. Your voice goes down for exclamations."
+          },
+          {
+            "kind": "text",
+            "text": "Example: That’s interesting! Wow!"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following true or false questions about the lesson."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Answer the following true or false questions about the lesson: A yes/no question should make your voice go down.",
+            "mode": "choice",
+            "answerKey": "false",
+            "choices": [
+              {
+                "text": "true",
+                "correct": false,
+                "feedback": "Good try. Read the lesson again: a yes/no question makes your voice go up, not down."
+              },
+              {
+                "text": "false",
+                "correct": true,
+                "feedback": "Yes. If it is a yes/no question, your voice will go up, so this statement is wrong."
+              }
+            ],
+            "hint": "Find the line about yes/no questions in the lesson and compare it with this statement.",
+            "solution": [
+              "The lesson says: if it is a yes/no question, your voice will go up.",
+              "The statement says the voice should go down. That is the opposite.",
+              "So the statement is false."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Answer the following true or false questions about the lesson: An exclamation mark should make your voice go down.",
+            "mode": "choice",
+            "answerKey": "true",
+            "choices": [
+              {
+                "text": "true",
+                "correct": true,
+                "feedback": "Yes. The lesson says your voice goes down for exclamations."
+              },
+              {
+                "text": "false",
+                "correct": false,
+                "feedback": "Good try. Read the line about exclamation marks again: your voice goes down for exclamations."
+              }
+            ],
+            "hint": "Find the line about exclamation marks (!) in the lesson.",
+            "solution": [
+              "Exclamation marks (!) show surprise or other strong feelings.",
+              "The lesson says: your voice goes down for exclamations.",
+              "So the statement is true."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Answer the following true or false questions about the lesson: Intonation is the way your voice rises and falls when you speak.",
+            "mode": "choice",
+            "answerKey": "true",
+            "choices": [
+              {
+                "text": "true",
+                "correct": true,
+                "feedback": "Yes. Intonation is the way your voice rises and falls or gets softer or louder."
+              },
+              {
+                "text": "false",
+                "correct": false,
+                "feedback": "Good try. Read the first line of the lesson again: intonation is the way your voice rises and falls."
+              }
+            ],
+            "hint": "Read what the lesson says intonation is, at the very start.",
+            "solution": [
+              "The lesson says intonation is how you show your feelings when you speak.",
+              "It is the way your voice rises and falls or gets softer or louder.",
+              "The statement says the same, so the statement is true."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Answer the following true or false questions about the lesson: When you read, words sound the same whether you are sad or happy.",
+            "mode": "choice",
+            "answerKey": "false",
+            "choices": [
+              {
+                "text": "true",
+                "correct": false,
+                "feedback": "Good try. The lesson says words sound very different when you are angry and when you are happy."
+              },
+              {
+                "text": "false",
+                "correct": true,
+                "feedback": "Yes. Your feelings change how the words sound, so they do not sound the same."
+              }
+            ],
+            "hint": "Think about the lesson’s example of being angry and being happy.",
+            "solution": [
+              "Intonation is how you show your feelings and emotions when you speak.",
+              "The lesson says that if you are angry, the words will sound very different than when you are happy.",
+              "So words do not sound the same whether you are sad or happy. The statement is false."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Answer the following true or false questions about the lesson: If asking a ‘who’ or ‘what’ question, your voice will go up.",
+            "mode": "choice",
+            "answerKey": "false",
+            "choices": [
+              {
+                "text": "true",
+                "correct": false,
+                "feedback": "Good try. ‘Who’ and ‘what’ questions make your voice go down. It is yes/no questions that go up."
+              },
+              {
+                "text": "false",
+                "correct": true,
+                "feedback": "Yes. For a ‘who, what, when, where, why, how’ question, your voice will go down."
+              }
+            ],
+            "hint": "Is a ‘who’ or ‘what’ question a yes/no question? Find what the lesson says about each kind.",
+            "solution": [
+              "There are two kinds of question in the lesson: yes/no questions, and ‘who, what, when, where, why, how’ questions.",
+              "Yes/no questions make your voice go up. ‘Who, what, when, where, why, how’ questions make it go down.",
+              "So with a ‘who’ or ‘what’ question your voice goes down, not up. The statement is false."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end: What a beautiful day!",
+            "mode": "choice",
+            "answerKey": "down",
+            "choices": [
+              {
+                "text": "up",
+                "correct": false,
+                "feedback": "Good try. This sentence ends with an exclamation mark, and your voice goes down for exclamations."
+              },
+              {
+                "text": "down",
+                "correct": true,
+                "feedback": "Yes. It ends with an exclamation mark (!), so your voice goes down."
+              }
+            ],
+            "hint": "Look at the mark at the end. Is it a yes/no question, a ‘who, what, when, where, why, how’ question, or an exclamation? The lesson tells you what each one does to your voice.",
+            "solution": [
+              "The sentence ends with an exclamation mark (!). It shows a strong feeling.",
+              "Your voice goes down for exclamations.",
+              "So your voice should go down."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end: You were out of class yesterday. How are you feeling today?",
+            "mode": "choice",
+            "answerKey": "down",
+            "choices": [
+              {
+                "text": "up",
+                "correct": false,
+                "feedback": "Good try. ‘How are you feeling today?’ starts with ‘how’. It is not a yes/no question."
+              },
+              {
+                "text": "down",
+                "correct": true,
+                "feedback": "Yes. The question starts with ‘how’, so your voice goes down."
+              }
+            ],
+            "hint": "Look at the mark at the end. Is it a yes/no question, a ‘who, what, when, where, why, how’ question, or an exclamation? The lesson tells you what each one does to your voice.",
+            "solution": [
+              "The end of this item is a question: ‘How are you feeling today?’",
+              "It starts with ‘how’, so it is a ‘who, what, when, where, why, how’ question. You cannot answer it with yes or no.",
+              "For these questions your voice will go down. So the answer is down."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end: Do you want extra rice with your beans?",
+            "mode": "choice",
+            "answerKey": "up",
+            "choices": [
+              {
+                "text": "up",
+                "correct": true,
+                "feedback": "Yes. You can answer ‘yes’ or ‘no’, so it is a yes/no question and your voice goes up."
+              },
+              {
+                "text": "down",
+                "correct": false,
+                "feedback": "Good try. Can you answer this question with yes or no? Then it is a yes/no question."
+              }
+            ],
+            "hint": "Look at the mark at the end. Is it a yes/no question, a ‘who, what, when, where, why, how’ question, or an exclamation? The lesson tells you what each one does to your voice.",
+            "solution": [
+              "The sentence ends with a question mark (?), so it is a question.",
+              "It starts with ‘Do you…’ and you can answer it with yes or no. It is a yes/no question.",
+              "If it is a yes/no question, your voice will go up. So the answer is up."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end: Are you happy at your new job?",
+            "mode": "choice",
+            "answerKey": "up",
+            "choices": [
+              {
+                "text": "up",
+                "correct": true,
+                "feedback": "Yes. ‘Are you happy…?’ can be answered with yes or no, so your voice goes up."
+              },
+              {
+                "text": "down",
+                "correct": false,
+                "feedback": "Good try. This question starts with ‘Are you’ and has a yes or no answer."
+              }
+            ],
+            "hint": "Look at the mark at the end. Is it a yes/no question, a ‘who, what, when, where, why, how’ question, or an exclamation? The lesson tells you what each one does to your voice.",
+            "solution": [
+              "The sentence ends with a question mark (?), so it is a question.",
+              "It starts with ‘Are you…’ and you can answer it with yes or no. It is a yes/no question.",
+              "If it is a yes/no question, your voice will go up. So the answer is up."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end: I can’t believe you don’t like the dessert!",
+            "mode": "choice",
+            "answerKey": "down",
+            "choices": [
+              {
+                "text": "up",
+                "correct": false,
+                "feedback": "Good try. The sentence ends with an exclamation mark, and your voice goes down for exclamations."
+              },
+              {
+                "text": "down",
+                "correct": true,
+                "feedback": "Yes. It ends with an exclamation mark (!), so your voice goes down."
+              }
+            ],
+            "hint": "Look at the mark at the end. Is it a yes/no question, a ‘who, what, when, where, why, how’ question, or an exclamation? The lesson tells you what each one does to your voice.",
+            "solution": [
+              "The sentence ends with an exclamation mark (!). It shows surprise.",
+              "Your voice goes down for exclamations.",
+              "So your voice should go down."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Read the following sentences. Identify whether your voice should rise (go up) or fall (go down) at the end: When do you take your final exams?",
+            "mode": "choice",
+            "answerKey": "down",
+            "choices": [
+              {
+                "text": "up",
+                "correct": false,
+                "feedback": "Good try. This question starts with ‘when’, so it is not a yes/no question."
+              },
+              {
+                "text": "down",
+                "correct": true,
+                "feedback": "Yes. It is a ‘when’ question, so your voice goes down."
+              }
+            ],
+            "hint": "Look at the mark at the end. Is it a yes/no question, a ‘who, what, when, where, why, how’ question, or an exclamation? The lesson tells you what each one does to your voice.",
+            "solution": [
+              "The sentence ends with a question mark (?), so it is a question.",
+              "It starts with ‘When’. You cannot answer it with yes or no.",
+              "For a ‘who, what, when, where, why, how’ question, your voice will go down. So the answer is down."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-058 Activity 2 asks whether the voice should ‘rise or fall’, but the answer key says ‘up’ and ‘down’; the choices use the key’s words."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-058",
+    "title": "Punctuation and Intonation",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Recognise punctuation marks.",
+      "2. Use intonation (raised voices, quiet voices) while reading."
+    ],
+    "teachingAids": "Conversation at the end of the lesson plan",
+    "preparation": "Write the conversation at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: How many of you have been to a wedding recently? Invite 2-3 pupils to share their experiences and describe what happened.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that today we are going to read a conversation about a wedding and practise using correct intonation when we read aloud.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b130",
+          "b131",
+          "b132"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: When we speak, we use intonation to show our feelings and emotions. When we write we use punctuation marks to show our feelings and emotions.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that the punctuation marks show us how to use our voices to show our feelings when we read aloud.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these examples on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Did you go to school yesterday?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "That’s interesting!",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How are you?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which punctuation marks can you see here? (Answers: question marks, exclamation mark)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Model the sentences and draw arrows going up at the end of the first example and arrows going down at the end of the second example and the last example.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that their voices go up for questions with a ‘yes’ or ‘no’ answer and their voices go down for Wh – questions. Their voices also go down for exclamations.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Practise the sentences with the whole class 3 times. Make sure pupils copy the correct intonation.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b133",
+          "b134",
+          "b135",
+          "b136",
+          "b137",
+          "b138",
+          "b139",
+          "b140",
+          "b141",
+          "b142",
+          "b143"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the conversation on the board (found at the end of the lesson plan).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the conversation aloud slowly and clearly. Use rising and falling intonation.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Who got married?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Was it a big wedding?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Does Fatmata like lamb and rice?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to read. Check answers with the class. (Answers: Musa’s uncle, yes, yes)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the arrows above the lines of conversation. Tell pupils that the arrows show us where their voices should go up or go down.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Divide the class in half. Tell one group that they are Fatmata. Tell the other group they are Musa.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Have both groups repeat the lines after you so that you can model correct intonation. Give each group the chance to read both Fatmata and Musa.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pupils have repeated the conversation aloud after you, practise the conversation again. This time stay silent and listen to pupils do the task.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b144",
+          "b145",
+          "b146",
+          "b147",
+          "b148",
+          "b149",
+          "b150",
+          "b151",
+          "b152",
+          "b153",
+          "b154",
+          "b155"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Practise the conversation with your partner. Take turns being Musa and Fatmata.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pairs have practised for a few minutes, rub out these words: uncle, big, 300, vegetables.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to practise the conversation again and add their own details in the gaps.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 1 pair to come to the front to act their conversation in front of the class. Ask the rest of the class to identify the details they changed in the conversation.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b156",
+          "b157",
+          "b158",
+          "b159",
+          "b160",
+          "b161"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils which two punctuation marks they practised today. (Answer: exclamation mark, question mark)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils why we use punctuation marks and intonation. (Answer: to show feelings and emotions)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[CONVERSATION] When the arrow points up your voice rises. When the arrow points down your voice falls]"
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata: Hey Musa! How was your uncle’s wedding last week?"
+          },
+          {
+            "kind": "do",
+            "text": "Musa: It was fun. We had a big party on Ashobi night with a lot of guests."
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata: Wow! How many people came?"
+          },
+          {
+            "kind": "do",
+            "text": "Musa: Probably about 300."
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata: Did you eat anything special?"
+          },
+          {
+            "kind": "do",
+            "text": "Musa: Some really delicious things. Roast lamb, vegetables and mountains of rice."
+          },
+          {
+            "kind": "do",
+            "text": "Fatmata: My favourite food. It sounds like you had a great time!"
+          }
+        ],
+        "source": [
+          "b162",
+          "b163",
+          "b164",
+          "b165",
+          "b166",
+          "b167",
+          "b168",
+          "b169",
+          "b170",
+          "b171",
+          "b172"
+        ]
+      }
+    ]
+  }
+}

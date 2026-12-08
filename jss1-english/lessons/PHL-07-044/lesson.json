@@ -1,0 +1,681 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-044",
+  "code": "PHL-07-044",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 44,
+  "title": "Creative Writing",
+  "theme": "Writing",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-044.png",
+    "alt": "A pencil beside three verbs changing to the simple past tense: help to helped, see to saw, make to made."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Write short stories.",
+      "2. Make use of the simple past tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What creative writing is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Creative writing** is any type of writing that uses your imagination."
+          },
+          {
+            "kind": "text",
+            "text": "When you write a piece of creative writing, you invent the characters and the story."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Five steps for a story",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Remember, it is important to think about and plan a story before writing it. Here are five steps to follow when you are doing creative writing:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Describe the situation at the beginning.",
+              "Explain how or why a change came about.",
+              "Describe the new situation.",
+              "Explain what the character discovered.",
+              "Include the moral of the story."
+            ],
+            "ordered": true
+          },
+          {
+            "kind": "text",
+            "text": "When you write your short story, you should write one paragraph for each of the above steps."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The simple past tense",
+        "source": [
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The simple past tense is used often in creative writing. You will use the simple past tense for your short story."
+          },
+          {
+            "kind": "text",
+            "text": "Some examples of simple past verbs are:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Verbs that end in ‘ed’: looked, lifted, tried, waited, helped",
+              "Irregular verbs: became, were, could, made, began, saw, knew, thought"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following verbs to the simple past tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Change the following verbs to the simple past tense: want",
+            "mode": "choice",
+            "answerKey": "wanted",
+            "choices": [
+              {
+                "text": "wanted",
+                "correct": true,
+                "feedback": "Yes. ‘want’ is a regular verb, so the simple past is ‘wanted’."
+              },
+              {
+                "text": "wants",
+                "correct": false,
+                "feedback": "Good try. ‘Wants’ is the present tense (‘She wants’). The past adds ‘ed’."
+              },
+              {
+                "text": "wanting",
+                "correct": false,
+                "feedback": "Good try. ‘Wanting’ ends in ‘ing’; it is not the simple past. The past adds ‘ed’."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Most verbs add ‘ed’ in the simple past; if the verb already ends in ‘e’, you add only ‘d’.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Many verbs make the simple past with ‘ed’, like looked, lifted, waited, helped.",
+              "‘want’ is a regular verb: add ‘ed’. want → wanted.",
+              "So the answer is wanted."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Change the following verbs to the simple past tense: go",
+            "mode": "choice",
+            "answerKey": "went",
+            "choices": [
+              {
+                "text": "went",
+                "correct": true,
+                "feedback": "Yes. ‘go’ is an irregular verb: its simple past is ‘went’."
+              },
+              {
+                "text": "goed",
+                "correct": false,
+                "feedback": "Good try. ‘Go’ is an irregular verb, so we do not add ‘ed’."
+              },
+              {
+                "text": "gone",
+                "correct": false,
+                "feedback": "Good try. We say ‘I have gone’, but the simple past is one word on its own: ‘Yesterday I …’."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Careful: this is an irregular verb, so it does not end in ‘ed’ in the past.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Some verbs are irregular: they do not end in ‘ed’ in the past, like became, saw, knew, thought. You have to remember them.",
+              "‘go’ is an irregular verb. Yesterday I went.",
+              "So the answer is went."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Change the following verbs to the simple past tense: like",
+            "mode": "choice",
+            "answerKey": "liked",
+            "choices": [
+              {
+                "text": "liked",
+                "correct": true,
+                "feedback": "Yes. ‘like’ is a regular verb, so the simple past is ‘liked’."
+              },
+              {
+                "text": "likeed",
+                "correct": false,
+                "feedback": "Good try. ‘Like’ already ends in ‘e’, so we add only ‘d’."
+              },
+              {
+                "text": "liking",
+                "correct": false,
+                "feedback": "Good try. ‘Liking’ ends in ‘ing’; it is not the simple past."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Most verbs add ‘ed’ in the simple past; if the verb already ends in ‘e’, you add only ‘d’.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Many verbs make the simple past with ‘ed’, like looked, lifted, waited, helped.",
+              "‘like’ is a regular verb: it ends in ‘e’, so add only ‘d’. like → liked.",
+              "So the answer is liked."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Change the following verbs to the simple past tense: fall",
+            "mode": "choice",
+            "answerKey": "fell",
+            "choices": [
+              {
+                "text": "fell",
+                "correct": true,
+                "feedback": "Yes. ‘fall’ is an irregular verb: its simple past is ‘fell’."
+              },
+              {
+                "text": "falled",
+                "correct": false,
+                "feedback": "Good try. ‘Fall’ is an irregular verb, so we do not add ‘ed’."
+              },
+              {
+                "text": "fallen",
+                "correct": false,
+                "feedback": "Good try. We say ‘it has fallen’, but the simple past is one word on its own: ‘Yesterday I …’."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Careful: this is an irregular verb, so it does not end in ‘ed’ in the past.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Some verbs are irregular: they do not end in ‘ed’ in the past, like became, saw, knew, thought. You have to remember them.",
+              "‘fall’ is an irregular verb. Yesterday I fell.",
+              "So the answer is fell."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Change the following verbs to the simple past tense: play",
+            "mode": "choice",
+            "answerKey": "played",
+            "choices": [
+              {
+                "text": "played",
+                "correct": true,
+                "feedback": "Yes. ‘play’ is a regular verb, so the simple past is ‘played’."
+              },
+              {
+                "text": "plaied",
+                "correct": false,
+                "feedback": "Good try. ‘Play’ ends in a vowel then ‘y’, so the ‘y’ stays: just add ‘ed’."
+              },
+              {
+                "text": "plays",
+                "correct": false,
+                "feedback": "Good try. ‘Plays’ is the present tense (‘He plays’). The past adds ‘ed’."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Most verbs add ‘ed’ in the simple past; if the verb already ends in ‘e’, you add only ‘d’.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Many verbs make the simple past with ‘ed’, like looked, lifted, waited, helped.",
+              "‘play’ is a regular verb: add ‘ed’. play → played.",
+              "So the answer is played."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Change the following verbs to the simple past tense: think",
+            "mode": "choice",
+            "answerKey": "thought",
+            "choices": [
+              {
+                "text": "thought",
+                "correct": true,
+                "feedback": "Yes. ‘think’ is an irregular verb: its simple past is ‘thought’."
+              },
+              {
+                "text": "thinked",
+                "correct": false,
+                "feedback": "Good try. ‘Think’ is an irregular verb, so we do not add ‘ed’."
+              },
+              {
+                "text": "taught",
+                "correct": false,
+                "feedback": "Good try. ‘Taught’ sounds close, but it is the past of ‘teach’."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Careful: this is an irregular verb, so it does not end in ‘ed’ in the past.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Some verbs are irregular: they do not end in ‘ed’ in the past, like became, saw, knew, thought. You have to remember them.",
+              "‘think’ is an irregular verb. Yesterday I thought.",
+              "So the answer is thought."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Change the following verbs to the simple past tense: walk",
+            "mode": "choice",
+            "answerKey": "walked",
+            "choices": [
+              {
+                "text": "walked",
+                "correct": true,
+                "feedback": "Yes. ‘walk’ is a regular verb, so the simple past is ‘walked’."
+              },
+              {
+                "text": "walks",
+                "correct": false,
+                "feedback": "Good try. ‘Walks’ is the present tense (‘She walks’). The past adds ‘ed’."
+              },
+              {
+                "text": "walking",
+                "correct": false,
+                "feedback": "Good try. ‘Walking’ ends in ‘ing’; it is not the simple past."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Most verbs add ‘ed’ in the simple past; if the verb already ends in ‘e’, you add only ‘d’.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Many verbs make the simple past with ‘ed’, like looked, lifted, waited, helped.",
+              "‘walk’ is a regular verb: add ‘ed’. walk → walked.",
+              "So the answer is walked."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Change the following verbs to the simple past tense: move",
+            "mode": "choice",
+            "answerKey": "moved",
+            "choices": [
+              {
+                "text": "moved",
+                "correct": true,
+                "feedback": "Yes. ‘move’ is a regular verb, so the simple past is ‘moved’."
+              },
+              {
+                "text": "moveed",
+                "correct": false,
+                "feedback": "Good try. ‘Move’ already ends in ‘e’, so we add only ‘d’."
+              },
+              {
+                "text": "moving",
+                "correct": false,
+                "feedback": "Good try. ‘Moving’ ends in ‘ing’; it is not the simple past."
+              }
+            ],
+            "hint": "Try the sentence ‘Yesterday I …’. Most verbs add ‘ed’ in the simple past; if the verb already ends in ‘e’, you add only ‘d’.",
+            "solution": [
+              "The simple past tense tells about something that already happened, e.g. ‘Yesterday I …’.",
+              "Many verbs make the simple past with ‘ed’, like looked, lifted, waited, helped.",
+              "‘move’ is a regular verb: it ends in ‘e’, so add only ‘d’. move → moved.",
+              "So the answer is moved."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b26"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Use the five steps from the overview to plan your story. Think about the story you are writing. What will happen? Create a few ideas for each step.",
+            "mode": "self-check",
+            "answerKey": "Example outline:\n1. There was a very small mouse who did not want to complete his chores.\n2. When it was his best friend’s birthday, he could not find the gift for his friend because his room was such a mess. His friend was disappointed.\n3. The little mouse spent all day cleaning and finally found his friend’s gift.\n4. The mouse discovered that there is a reason why you should do chores and that they are not just something his parents made him do for no reason.\n5. When a life is organised and clean, it makes room for more fun and happiness.",
+            "hint": "Start with your main character and one problem they have. Then ask: what changes, and what do they learn?",
+            "solution": [
+              "The task asks you to plan a story, with a few ideas for each of the five steps.",
+              "Step 1: the situation at the beginning. Step 2: how or why a change came about. Step 3: the new situation.",
+              "Step 4: what the character discovered. Step 5: the moral of the story.",
+              "Write each step number and your ideas for it in your exercise book, in the simple past tense.",
+              "Your plan will be different. In the handbook’s example, a small mouse would not do his chores, lost his friend’s gift in his messy room, cleaned all day and found it.",
+              "(The example ends:) The mouse discovered why chores matter, and the moral is: when a life is organised and clean, it makes room for more fun and happiness."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "L-07-044",
+    "title": "Creative Writing",
+    "theme": "Writing",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Write short stories.",
+      "2. Make use of the simple past tense."
+    ],
+    "teachingAids": "1. Five steps for writing a story at the end of the lesson plan\n2. Text at the end of the lesson plan",
+    "preparation": "1. Write the Five Steps for Writing a Story, at the end of the lesson plan, on the board.\n2. Write the text at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we read the story of the peacock. Ask: Did you enjoy the story? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today you are going to write our own short story. It can be a traditional story or it can be a modern story.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1850",
+          "b1851",
+          "b1852"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: It is good to think about and plan a story before we write it.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the 5 steps on the board. Say: Here are five steps to follow when writing a story.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the five steps:"
+          },
+          {
+            "kind": "do",
+            "text": "Step 1: Describe the situation at the beginning."
+          },
+          {
+            "kind": "do",
+            "text": "Step 2: Say how or why a change came about."
+          },
+          {
+            "kind": "do",
+            "text": "Step 3: Describe the new situation."
+          },
+          {
+            "kind": "do",
+            "text": "Step 4: Say what the character discovered."
+          },
+          {
+            "kind": "do",
+            "text": "Step 5: Include the moral of the story."
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write one paragraph for each step. That will make your story easy to read. Remember to start a new paragraph on a new line. You can write what the moral of the story is or you can let the readers to try to understand the moral from the story.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember to think about your verbs. When you tell your story I want you to use the simple past tense.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the ending of the story about the peacock (found at the end of the lesson plan).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the text on the board. Ask: Which are the simple past verbs? (Answer: became, lifted, tried, were, could, made, looked)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which verbs end in -ed? (Answer: looked, lifted, tried) Say: Many simple past verbs end in -ed. Ask: Which verbs do not end in -ed? (Answer: became, were, could, made) Say: There are many verbs which don’t end in -ed. These are irregular verbs. They do not follow the general rule.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these verbs from the story in the last lesson on the board: become, think, see, know, shine, begin.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they can tell you the simple past tense for each verb. (Answer: became, thought, saw, knew, shone, began)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1853",
+          "b1854",
+          "b1855",
+          "b1856",
+          "b1857",
+          "b1858",
+          "b1859",
+          "b1860",
+          "b1861",
+          "b1862",
+          "b1863",
+          "b1864",
+          "b1865",
+          "b1866",
+          "b1867",
+          "b1868"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the heading ‘A Short Story’ on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask them to discuss what the moral of the story will be? What lesson do they want the reader to learn?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, invite one or two pairs to share their ideas with the class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in the same pairs. Point to steps 1-5 on how to write a short story on the board. Ask pupils to discuss ideas for each step. Tell them to take some notes for each step.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1869",
+          "b1870",
+          "b1871",
+          "b1872",
+          "b1873"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite one or two pairs to give other pupils in the class a summary of the story they are going to write.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now, write the first paragraph of your short story. Describe the situation as it was. Try to write three or four sentences. Remember to use simple past verbs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to check pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1874",
+          "b1875",
+          "b1876",
+          "b1877"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite one or two pupils to read their paragraph to the class. Check pupils have used the simple past. Correct any mistakes you hear.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the correct simple past verbs the pupils use on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done. Now you know how to use simple past verbs to write a short story. Next lesson we will practise using simple past verbs again and we will finish our short stories.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[STEPS]"
+          },
+          {
+            "kind": "do",
+            "text": "Five Steps for Writing a Story"
+          },
+          {
+            "kind": "do",
+            "text": "Step 1: Describe the situation at the beginning."
+          },
+          {
+            "kind": "do",
+            "text": "Step 2: Say how or why a change came about."
+          },
+          {
+            "kind": "do",
+            "text": "Step 3: Describe the new situation."
+          },
+          {
+            "kind": "do",
+            "text": "Step 4: Say what the character discovered."
+          },
+          {
+            "kind": "do",
+            "text": "Step 5: Include the moral of the story."
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Immediately the peacock became jealous, ‘I am more beautiful than the eagle. I will fly even higher. Everyone in the whole world will see my beauty. They will know I am the most beautiful bird in the world.’ He lifted his wings and tried to fly. But his wings were so heavy. He could not leave the ground. The goddess made him pay for his beauty. Yes, he looked beautiful, but he could not fly."
+          }
+        ],
+        "source": [
+          "b1878",
+          "b1879",
+          "b1880",
+          "b1881",
+          "b1882",
+          "b1883",
+          "b1884",
+          "b1885",
+          "b1886",
+          "b1887",
+          "b1888",
+          "b1889",
+          "b1890"
+        ]
+      }
+    ]
+  }
+}

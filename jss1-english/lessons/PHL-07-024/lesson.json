@@ -1,0 +1,683 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-024",
+  "code": "PHL-07-024",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 24,
+  "title": "Pronouns (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-024.png",
+    "alt": "Pictures with their pronouns: a boy labelled he, a girl labelled she, two people labelled they and a ball labelled it."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Use pronouns in sentences.",
+      "2. Replace nouns with pronouns in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a pronoun does",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **pronoun** replaces a noun. It helps us avoid repetition when speaking or writing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "He and she",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are some rules to follow when using pronouns:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "‘He’ is used to talk about a man or boy.",
+              "‘She’ is used to talk about a woman or girl."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "They",
+        "source": [
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "‘They’ is used to talk about two or more people. It could be two or more men/boys, two or more women/girls, or it could be a mix of man/boy and woman/girl.",
+              "‘They’ is also used to talk about two or more things."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "It and we",
+        "source": [
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "‘It’ is used to talk about a place or thing.",
+              "‘We’ is used for the speaker and one or more other people."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Replace the words in **bold** with a pronoun."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Replace the words in **bold** with a pronoun: My cousin, Brima, goes to school in Bo. **My cousin** is in JSS 2.",
+            "mode": "choice",
+            "answerKey": "He",
+            "choices": [
+              {
+                "text": "He",
+                "correct": true,
+                "feedback": "Yes. ‘My cousin’ is Brima, one boy. ‘He’ is used to talk about a man or boy."
+              },
+              {
+                "text": "She",
+                "correct": false,
+                "feedback": "Good try. Brima is a boy. Look at the rule for a man or boy."
+              },
+              {
+                "text": "It",
+                "correct": false,
+                "feedback": "Good try. ‘It’ is for a place or thing. Brima is a person."
+              }
+            ],
+            "hint": "Who is ‘my cousin’? Look at the rule for talking about a man or boy.",
+            "solution": [
+              "A pronoun replaces a noun. It helps us avoid repetition.",
+              "‘My cousin’ is Brima, one boy. ‘He’ is used to talk about a man or boy.",
+              "So the answer is He: ‘My cousin, Brima, goes to school in Bo. He is in JSS 2.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Replace the words in **bold** with a pronoun: The teachers were busy in the office. **The teachers** were grading papers.",
+            "mode": "choice",
+            "answerKey": "They",
+            "choices": [
+              {
+                "text": "They",
+                "correct": true,
+                "feedback": "Yes. ‘The teachers’ are two or more people. ‘They’ is used to talk about two or more people."
+              },
+              {
+                "text": "He",
+                "correct": false,
+                "feedback": "Good try. There is more than one teacher."
+              },
+              {
+                "text": "We",
+                "correct": false,
+                "feedback": "Good try. The speaker is not one of the teachers."
+              }
+            ],
+            "hint": "How many teachers are there? Is the speaker one of them?",
+            "solution": [
+              "A pronoun replaces a noun. It helps us avoid repetition.",
+              "‘The teachers’ are two or more people. ‘They’ is used to talk about two or more people.",
+              "So the answer is They: ‘The teachers were busy in the office. They were grading papers.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Replace the words in **bold** with a pronoun: I could not stop the dirt from coming in the house. **The dirt** was everywhere.",
+            "mode": "choice",
+            "answerKey": "It",
+            "choices": [
+              {
+                "text": "It",
+                "correct": true,
+                "feedback": "Yes. ‘The dirt’ is a thing. ‘It’ is used to talk about a place or thing."
+              },
+              {
+                "text": "They",
+                "correct": false,
+                "feedback": "Good try. Dirt is one thing here, not two or more."
+              },
+              {
+                "text": "He",
+                "correct": false,
+                "feedback": "Good try. Dirt is a thing, not a man or boy."
+              }
+            ],
+            "hint": "Dirt is a thing, not a person. Look at the rule for a place or thing.",
+            "solution": [
+              "A pronoun replaces a noun. It helps us avoid repetition.",
+              "‘The dirt’ is a thing. ‘It’ is used to talk about a place or thing.",
+              "So the answer is It: ‘I could not stop the dirt from coming in the house. It was everywhere.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Replace the words in **bold** with a pronoun: Iye did well in maths. **Iye** studied with her brother every evening.",
+            "mode": "choice",
+            "answerKey": "She",
+            "choices": [
+              {
+                "text": "She",
+                "correct": true,
+                "feedback": "Yes. Iye studied with ‘her’ brother, so Iye is a girl. ‘She’ is used to talk about a woman or girl."
+              },
+              {
+                "text": "He",
+                "correct": false,
+                "feedback": "Good try. The sentence says ‘her brother’, so Iye is a girl."
+              },
+              {
+                "text": "It",
+                "correct": false,
+                "feedback": "Good try. Iye is a person, not a thing."
+              }
+            ],
+            "hint": "Look at the word ‘her’ in the sentence. It tells you whether Iye is a boy or a girl.",
+            "solution": [
+              "A pronoun replaces a noun. It helps us avoid repetition.",
+              "Iye studied with ‘her’ brother, so Iye is a girl. ‘She’ is used to talk about a woman or girl.",
+              "So the answer is She: ‘Iye did well in maths. She studied with her brother every evening.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Replace the words in **bold** with a pronoun: My sister and I do chores on the weekend. Then, **my sister and I** go play with friends.",
+            "mode": "choice",
+            "answerKey": "we",
+            "choices": [
+              {
+                "text": "we",
+                "correct": true,
+                "feedback": "Yes. ‘My sister and I’ means the speaker and one other person. ‘We’ is used for the speaker and one or more other people."
+              },
+              {
+                "text": "They",
+                "correct": false,
+                "feedback": "Good try. The speaker is one of the people, so do not use the word for other people."
+              },
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "Good try. There are two people: the speaker and the sister."
+              }
+            ],
+            "hint": "The speaker is one of the people in bold. Look at the rule for the speaker and one or more other people.",
+            "solution": [
+              "A pronoun replaces a noun. It helps us avoid repetition.",
+              "‘My sister and I’ means the speaker and one other person. ‘We’ is used for the speaker and one or more other people.",
+              "So the answer is we: ‘My sister and I do chores on the weekend. Then, we go play with friends.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write one sentence for each of the following pronouns."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Write one sentence for each of the following pronouns: I",
+            "mode": "self-check",
+            "answerKey": "**I** go to sleep early on weekdays.",
+            "hint": "Write about yourself: something you do every day.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘I’ is the word the speaker uses for themself.",
+              "Write a sentence that uses ‘I’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘I go to sleep early on weekdays.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Write one sentence for each of the following pronouns: you",
+            "mode": "self-check",
+            "answerKey": "Do **you** want to play football?",
+            "hint": "Talk to someone: ask a friend a question.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘You’ is the word for the person you are speaking to.",
+              "Write a sentence that uses ‘you’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘Do you want to play football?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Write one sentence for each of the following pronouns: he",
+            "mode": "self-check",
+            "answerKey": "James does not know what **he** wants.",
+            "hint": "Think of a boy or man you know. Name him first, then use the pronoun instead of his name.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘He’ is used to talk about a man or boy.",
+              "Write a sentence that uses ‘he’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘James does not know what he wants.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Write one sentence for each of the following pronouns: she",
+            "mode": "self-check",
+            "answerKey": "**She** was so hungry **she** ate six bananas.",
+            "hint": "Think of a girl or woman you know and something she did.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘She’ is used to talk about a woman or girl.",
+              "Write a sentence that uses ‘she’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘She was so hungry she ate six bananas.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Write one sentence for each of the following pronouns: it",
+            "mode": "self-check",
+            "answerKey": "Mother can’t find the necklace; **it** is lost.",
+            "hint": "Think of one thing, such as a ball or a book. Name the thing first, then use the pronoun instead.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘It’ is used to talk about a place or thing.",
+              "Write a sentence that uses ‘it’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘Mother can’t find the necklace; it is lost.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Write one sentence for each of the following pronouns: we",
+            "mode": "self-check",
+            "answerKey": "**We** are going to dinner.",
+            "hint": "Think of something you and your friends or family do together.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘We’ is used for the speaker and one or more other people.",
+              "Write a sentence that uses ‘we’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘We are going to dinner.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Write one sentence for each of the following pronouns: they",
+            "mode": "self-check",
+            "answerKey": "**They** went ahead to fetch the taxi.",
+            "hint": "Think of two or more people, such as your friends, and something they did.",
+            "solution": [
+              "A pronoun replaces a noun.",
+              "‘They’ is used to talk about two or more people or things.",
+              "Write a sentence that uses ‘they’. Start with a capital letter and end with a full stop or question mark.",
+              "Your sentence will be different. The answer key’s example: ‘They went ahead to fetch the taxi.’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-024 Activity 2: the overview gives rules for he, she, they, it and we, but not for ‘I’ and ‘you’; their solutions say what they stand for in plain words."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-024",
+    "title": "Pronouns (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Use pronouns in sentences.",
+      "2. Replace nouns with pronouns in sentences."
+    ],
+    "teachingAids": "Sentences",
+    "preparation": "Write the sentences from the end of the lesson on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What was the topic of our last lesson? (Answer: pronouns)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does a pronoun do? (Answers: A pronoun replaces a noun. It helps us avoid repetition.) Ask: Which pronouns did we practise using? (I, you (singular), he, she, it, we, you (plural), they)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Wait for pupils to answer if they can. If they cannot remember tell them the answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn more about pronouns. We will practise writing pronouns in sentences.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b974",
+          "b975",
+          "b976",
+          "b977",
+          "b978"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: He charged the mobile phone. She called the number. The phone rang. They spoke for five minutes.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 4 pupils (2 male, 2 female) to each read one of the sentences on the board and underline the pronouns in the sentences. (Answer; He, She, the 3rd sentence has no pronoun, They)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the other pupils if the underlined words are correct.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the pronoun ‘he’. Ask: Who charged the phone? Was it a man or a woman? (Answer: a man) Say: Yes, it was a man. In English we use the pronoun ‘he’ is to talk about a man or a boy.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the pronoun ‘she’. Ask: Who called the number? Was it a man or a woman? (Answer: a woman) Say: Yes, it was a woman. In English we use the pronoun ‘she’ is to talk about a woman or a girl.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the pronoun ‘they’. Ask: Who spoke on the phone? (Answer: the man and the woman) Say: Yes. The man and the woman both spoke on the phone. In English we use the pronoun ‘they’ to talk about more than one person or thing. It could be two or more men/boys, two or more women/girls or it could be a man/boy and a woman/girl. It could also be 2 or more things.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: The phone rang once and then the phone rang again.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can replace ‘the phone’ with ‘it’. ‘It’ is the pronoun we use to talk about a place or a thing.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Change the sentence on the board to: The phone rang once and then it rang again.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b979",
+          "b980",
+          "b981",
+          "b982",
+          "b983",
+          "b984",
+          "b985",
+          "b986",
+          "b987",
+          "b988"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are many beaches on the coast of Sierra Leone. The beaches are beautiful.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My mother bought some mangoes at the market. The mangoes were delicious.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My family and I went to church on Sunday. Afterwards my family and I went home.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Makeni is the fifth largest city in Sierra Leone. Makeni is in the northern province.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The wildlife of Sierra Leone is very diverse. The wildlife has a variety of different habitats.",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My aunt lives in Yana. My aunt is a teacher.",
+            "label": "f)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the sentences in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: Replace the underlined words with a pronoun.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, ask different pupils to come to the board and replace the underlined words with the correct pronoun. (Answers: a. They, b. They, c. We, d. It, e. It, f. She)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b989",
+          "b990",
+          "b991",
+          "b992",
+          "b993",
+          "b994",
+          "b995",
+          "b996",
+          "b997",
+          "b998",
+          "b999"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their own sentences. They must write one sentence using each of the pronouns: I, he, she, it, we, they.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs and share and compare their sentences. Move around the classroom and check pupils’ work.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1000",
+          "b1001",
+          "b1002"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Can you tell me all the pronouns? (Answer: I, you (singular), he, she, it, you (plural), we, they)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do pronouns replace and why do we use them? (Answer: They replace nouns. We use them to avoid repeating the same words.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "There are many beaches on the coast of Sierra Leone. The beaches are beautiful.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My mother bought some mangoes at the market. The mangoes were delicious.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My family and I went to church on Sunday. Afterwards my family and I went home.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Makeni is the fifth largest city in Sierra Leone. Makeni is in the northern province.",
+            "label": "d.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The wildlife of Sierra Leone is very diverse. The wildlife has a variety of different habitats.",
+            "label": "e.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My aunt lives in Yana. My aunt is a teacher.",
+            "label": "f.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1003",
+          "b1004",
+          "b1005",
+          "b1006",
+          "b1007",
+          "b1008",
+          "b1009",
+          "b1010",
+          "b1011",
+          "b1012"
+        ]
+      }
+    ]
+  }
+}

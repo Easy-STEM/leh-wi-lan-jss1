@@ -1,0 +1,1081 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-049",
+  "code": "PHM-07-049",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 49,
+  "title": "Ratios and Percentages",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-049.png",
+    "alt": "A 10 by 10 grid with 30 of the 100 squares shaded, showing 3 : 10 = 30%."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that a percent is a ratio that compares a number to 100.",
+      "2. Express ratios as percentages."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Ratios as percent",
+        "source": [
+          "b155"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will express ratios as percent. This will help us, for instance, to compare our test marks to 100."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that percentage is parts out of 100."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "30 out of 100",
+        "source": [
+          "b156",
+          "b157"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Recall that the square below represents $30\\%$ or $\\frac{30}{100}$. In ratio form, it is 30 : 100."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image7.png",
+            "alt": "A square split into 100 small squares, with 30 of them shaded."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Ratio to percentage",
+        "source": [
+          "b158",
+          "b159",
+          "b160",
+          "b161"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To write a ratio as a percentage, there are 2 steps:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Convert the ratio to a fraction.",
+              "Convert the fraction to percentage."
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that to express fractions as percentages, we multiply the fraction by 100, and simplify the result."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example, consider $\\frac{3}{10}$. Multiply:",
+            "lines": [
+              "$\\frac{3}{10}×\\frac{100}{1}=\\frac{300}{10}=30\\%$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Percentage to ratio",
+        "source": [
+          "b162",
+          "b163",
+          "b164"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You may also be asked to convert percentage to ratio. Follow the above 2 steps in reverse:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Convert the percentage to a fraction.",
+              "Convert the fraction to a ratio."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Percentage to fraction",
+        "source": [
+          "b165"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To convert a percentage to a fraction, simply place the numbers over a denominator of 100 and simplify to its lowest term."
+          },
+          {
+            "kind": "text",
+            "text": "For example, 50% is the same as $\\frac{50}{100}$. We also need to simplify it:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$50\\%=\\frac{50}{100}=\\frac{1}{2}=1 :2$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b167",
+          "b168",
+          "b169",
+          "b170",
+          "b171",
+          "b172",
+          "b173",
+          "b174",
+          "b175",
+          "b176",
+          "b177"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following percentages as ratios: a. 25%, b. 40%, c. 85%, d. 90%"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Each percentage can be written as a part-to-whole ratio, where 100 is the whole.",
+            "lines": [
+              "a. 25 : 100",
+              "b. 40 : 100",
+              "c. 85 : 100",
+              "d. 90 : 100"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b178",
+          "b179",
+          "b180",
+          "b181",
+          "b182",
+          "b183",
+          "b184",
+          "b185",
+          "b186",
+          "b187",
+          "b188",
+          "b189",
+          "b190",
+          "b191",
+          "b192"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following ratios as percentages: a. 42 : 100, b. 3 : 10, c. 1 : 20, d. 3 : 4"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Convert each ratio to a fraction before converting it to a percentage:",
+            "lines": [
+              "a. Convert to a fraction: $42 :100=\\frac{42}{100}$",
+              "Convert to a percentage: $\\frac{42}{100}=\\frac{42}{100}×\\frac{100}{1}=\\frac{42}{1}=42\\%$",
+              "b. Convert to a fraction: $3 :10=\\frac{3}{10}$",
+              "Convert to a percentage: $\\frac{3}{10}=\\frac{3}{10}×\\frac{100}{1}=\\frac{300}{10}=30\\%$",
+              "c. Convert to a fraction: $1 :20=\\frac{1}{20}$",
+              "Convert to a percentage: $\\frac{1}{20}=\\frac{1}{20}×\\frac{100}{1}=\\frac{100}{20}=5\\%$",
+              "d. Convert to a fraction: $3 :4=\\frac{3}{4}$",
+              "Convert to a percentage: $\\frac{3}{4}=\\frac{3}{4}×\\frac{100}{1}=\\frac{300}{4}=75\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b193",
+          "b194",
+          "b195",
+          "b196",
+          "b197",
+          "b198",
+          "b199",
+          "b200"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa received 14 out of 20 marks on an exam. Express her score as:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. A ratio",
+              "b. A fraction in its lowest term",
+              "c. A percentage"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. “14 out of 20” is a part-to-whole ratio, $14 : 20$.",
+              "b. Convert the ratio to a fraction: $14 : 20=\\frac{14}{20}=\\frac{7}{10}$",
+              "c. Convert the fraction to a percentage: $\\frac{7}{10}=\\frac{7}{10}×\\frac{100}{1}=\\frac{700}{10}=70\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b201",
+          "b202",
+          "b203",
+          "b204"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mohamed received 71% mark on his biology exam. Express Mohamed’s mark as a ratio."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To solve this, we must remember that when we talk about percent, we compare a number to 100.",
+              "71% is the same as $\\frac{71}{100}$.",
+              "We also know that $\\frac{71}{100}=71 :100$.",
+              "Mohamed’s mark as a ratio is $71 :100$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b205",
+          "b206",
+          "b207",
+          "b208"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fatu received an 85% mark on an exam. What ratio of correct answers did Fatu get? Write your answer as a fraction in its simplified form."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "85% is the same as $\\frac{85}{100}$.",
+              "We also know that $\\frac{85}{100}=85 :100$.",
+              "This is the ratio that we want to simplify: $\\frac{85}{100}=\\frac{17}{20}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b210",
+          "b211"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the following percentages as ratios:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Write the following percentage as a ratio: 55%",
+            "mode": "choice",
+            "answerKey": "55 : 100",
+            "hint": "Percent means “out of 100”. The percentage number is the part and 100 is the whole. Keep the part first.",
+            "solution": [
+              "Percent means “out of 100”. So a percentage is a part-to-whole ratio where the whole is 100.",
+              "55% means 55 out of 100.",
+              "In a ratio, the part comes first and the whole comes second.",
+              "The answer is 55 : 100."
+            ],
+            "choices": [
+              {
+                "text": "55 : 100",
+                "correct": true,
+                "feedback": "Yes. A percentage is a part-to-whole ratio, where 100 is the whole."
+              },
+              {
+                "text": "100 : 55",
+                "correct": false,
+                "feedback": "Good try. The part comes first and the whole, 100, comes second."
+              },
+              {
+                "text": "55 : 10",
+                "correct": false,
+                "feedback": "Good try. Percent means parts out of 100, so the second number is 100."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Write the following percentage as a ratio: 60%",
+            "mode": "choice",
+            "answerKey": "60 : 100",
+            "hint": "Percent means “out of 100”. The percentage number is the part and 100 is the whole. Keep the part first.",
+            "solution": [
+              "Percent means “out of 100”. So a percentage is a part-to-whole ratio where the whole is 100.",
+              "60% means 60 out of 100.",
+              "In a ratio, the part comes first and the whole comes second.",
+              "The answer is 60 : 100."
+            ],
+            "choices": [
+              {
+                "text": "100 : 60",
+                "correct": false,
+                "feedback": "Good try. The part comes first and the whole, 100, comes second."
+              },
+              {
+                "text": "60 : 100",
+                "correct": true,
+                "feedback": "Yes. A percentage is a part-to-whole ratio, where 100 is the whole."
+              },
+              {
+                "text": "60 : 40",
+                "correct": false,
+                "feedback": "Good try. That compares the part to what is left. A percentage compares the part to the whole, 100."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Write the following percentage as a ratio: 81%",
+            "mode": "choice",
+            "answerKey": "81 : 100",
+            "hint": "Percent means “out of 100”. The percentage number is the part and 100 is the whole. Keep the part first.",
+            "solution": [
+              "Percent means “out of 100”. So a percentage is a part-to-whole ratio where the whole is 100.",
+              "81% means 81 out of 100.",
+              "In a ratio, the part comes first and the whole comes second.",
+              "The answer is 81 : 100."
+            ],
+            "choices": [
+              {
+                "text": "81 : 10",
+                "correct": false,
+                "feedback": "Good try. Percent means parts out of 100, so the second number is 100."
+              },
+              {
+                "text": "100 : 81",
+                "correct": false,
+                "feedback": "Good try. The part comes first and the whole, 100, comes second."
+              },
+              {
+                "text": "81 : 100",
+                "correct": true,
+                "feedback": "Yes. A percentage is a part-to-whole ratio, where 100 is the whole."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Write the following percentage as a ratio: 8%",
+            "mode": "choice",
+            "answerKey": "8 : 100",
+            "hint": "Percent means “out of 100”. The percentage number is the part and 100 is the whole, even when the part is small.",
+            "solution": [
+              "Percent means “out of 100”. So a percentage is a part-to-whole ratio where the whole is 100.",
+              "8% means 8 out of 100.",
+              "In a ratio, the part comes first and the whole comes second.",
+              "The answer is 8 : 100. It is not 8 : 10, because the whole for a percentage is always 100."
+            ],
+            "choices": [
+              {
+                "text": "8 : 100",
+                "correct": true,
+                "feedback": "Yes. A percentage is a part-to-whole ratio, where 100 is the whole."
+              },
+              {
+                "text": "8 : 10",
+                "correct": false,
+                "feedback": "Good try. Percent means parts out of 100, so the second number is 100."
+              },
+              {
+                "text": "80 : 100",
+                "correct": false,
+                "feedback": "Good try. 8% is 8 parts out of 100, not 80."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b212",
+          "b213"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express the following ratios as percentages:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Express the following ratio as a percentage: 31 : 100",
+            "mode": "choice",
+            "answerKey": "31%",
+            "hint": "Write the ratio as a fraction, with the second number on the bottom. Then multiply the fraction by 100.",
+            "solution": [
+              "To change a ratio to a percentage, first change it to a fraction, then change the fraction to a percentage.",
+              "The ratio 31 : 100 is the fraction $\\frac{31}{100}$.",
+              "To change a fraction to a percentage, multiply it by $\\frac{100}{1}$.",
+              "$\\frac{31}{100}×\\frac{100}{1}=\\frac{3100}{100}=31$.",
+              "The answer is 31%."
+            ],
+            "choices": [
+              {
+                "text": "31%",
+                "correct": true,
+                "feedback": "Yes. $\\frac{31}{100}×\\frac{100}{1}=31\\%$."
+              },
+              {
+                "text": "69%",
+                "correct": false,
+                "feedback": "Good try. That is the part left over. Convert $\\frac{31}{100}$ to a percentage."
+              },
+              {
+                "text": "3.1%",
+                "correct": false,
+                "feedback": "Good try. Multiply the fraction $\\frac{31}{100}$ by 100 and simplify."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Express the following ratio as a percentage: 3 : 5",
+            "mode": "choice",
+            "answerKey": "60%",
+            "hint": "Make the bottom number 100. Ask: what do you multiply 5 by to get 100? Multiply the top by the same number.",
+            "solution": [
+              "To change a ratio to a percentage, first change it to a fraction, then change the fraction to a percentage.",
+              "The ratio 3 : 5 is the fraction $\\frac{3}{5}$.",
+              "To change a fraction to a percentage, multiply it by $\\frac{100}{1}$.",
+              "$\\frac{3}{5}×\\frac{100}{1}=\\frac{300}{5}$.",
+              "Divide: $300÷5=60$.",
+              "Check: $5×20=100$ and $3×20=60$, so $\\frac{3}{5}=\\frac{60}{100}$.",
+              "The answer is 60%."
+            ],
+            "choices": [
+              {
+                "text": "35%",
+                "correct": false,
+                "feedback": "Good try. Do not just join the numbers. Write $\\frac{3}{5}$, then multiply by 100."
+              },
+              {
+                "text": "60%",
+                "correct": true,
+                "feedback": "Yes. $\\frac{3}{5}×\\frac{100}{1}=\\frac{300}{5}=60\\%$."
+              },
+              {
+                "text": "3%",
+                "correct": false,
+                "feedback": "Good try. Write the ratio as a fraction, $\\frac{3}{5}$, then multiply by 100."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Express the following ratio as a percentage: 1 : 2",
+            "mode": "choice",
+            "answerKey": "50%",
+            "hint": "Think of half of 100. Or multiply the fraction by 100 and divide.",
+            "solution": [
+              "To change a ratio to a percentage, first change it to a fraction, then change the fraction to a percentage.",
+              "The ratio 1 : 2 is the fraction $\\frac{1}{2}$.",
+              "To change a fraction to a percentage, multiply it by $\\frac{100}{1}$.",
+              "$\\frac{1}{2}×\\frac{100}{1}=\\frac{100}{2}$.",
+              "Divide: $100÷2=50$.",
+              "The answer is 50%. A half is the same as 50 out of 100."
+            ],
+            "choices": [
+              {
+                "text": "12%",
+                "correct": false,
+                "feedback": "Good try. Do not just join the numbers. Write $\\frac{1}{2}$, then multiply by 100."
+              },
+              {
+                "text": "2%",
+                "correct": false,
+                "feedback": "Good try. Write the ratio as a fraction, $\\frac{1}{2}$, then multiply by 100."
+              },
+              {
+                "text": "50%",
+                "correct": true,
+                "feedback": "Yes. $\\frac{1}{2}×\\frac{100}{1}=\\frac{100}{2}=50\\%$."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Express the following ratio as a percentage: 7 : 10",
+            "mode": "choice",
+            "answerKey": "70%",
+            "hint": "Make the bottom number 100. What do you multiply 10 by to get 100? Multiply the top by the same number.",
+            "solution": [
+              "To change a ratio to a percentage, first change it to a fraction, then change the fraction to a percentage.",
+              "The ratio 7 : 10 is the fraction $\\frac{7}{10}$.",
+              "To change a fraction to a percentage, multiply it by $\\frac{100}{1}$.",
+              "$\\frac{7}{10}×\\frac{100}{1}=\\frac{700}{10}$.",
+              "Divide: $700÷10=70$.",
+              "The answer is 70%."
+            ],
+            "choices": [
+              {
+                "text": "70%",
+                "correct": true,
+                "feedback": "Yes. $\\frac{7}{10}×\\frac{100}{1}=\\frac{700}{10}=70\\%$."
+              },
+              {
+                "text": "7%",
+                "correct": false,
+                "feedback": "Good try. Write the ratio as a fraction, $\\frac{7}{10}$, then multiply by 100."
+              },
+              {
+                "text": "30%",
+                "correct": false,
+                "feedback": "Good try. That is the part left over. Convert $\\frac{7}{10}$ to a percentage."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b214",
+          "b215",
+          "b216",
+          "b217"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "David received 32 out of 40 marks on an exam. Express his score as:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "David received 32 out of 40 marks on an exam. Express his score as: A ratio",
+            "mode": "choice",
+            "answerKey": "32 : 40",
+            "hint": "“Out of” gives a part-to-whole ratio. The marks David got are the part, and the total marks are the whole.",
+            "solution": [
+              "A ratio compares two amounts, written first : second.",
+              "“32 out of 40” means David got 32 marks, and 40 marks was the most he could get.",
+              "The part (his marks) comes first. The whole (all the marks) comes second.",
+              "The answer is 32 : 40."
+            ],
+            "choices": [
+              {
+                "text": "32 : 40",
+                "correct": true,
+                "feedback": "Yes. “32 out of 40” is a part-to-whole ratio, 32 : 40."
+              },
+              {
+                "text": "40 : 32",
+                "correct": false,
+                "feedback": "Good try. The part, 32, comes first and the whole, 40, comes second."
+              },
+              {
+                "text": "32 : 8",
+                "correct": false,
+                "feedback": "Good try. That compares marks received to marks missed. “Out of 40” means 40 is the whole."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "David received 32 out of 40 marks on an exam. Express his score as: A fraction in its lowest term",
+            "mode": "choice",
+            "answerKey": "$\\frac{4}{5}$",
+            "hint": "Put his marks on top and the total marks at the bottom. Both numbers are in the 8 times table.",
+            "solution": [
+              "The ratio is 32 : 40. As a fraction it is $\\frac{32}{40}$, with the first number on top.",
+              "Lowest terms means no whole number bigger than 1 divides both the top and the bottom. To get there, divide the top and the bottom by the same number.",
+              "32 and 40 can both be divided by 8: $32÷8=4$ and $40÷8=5$.",
+              "The answer is $\\frac{4}{5}$. $\\frac{16}{20}$ is equal to it, but it can still be divided by 4, so it is not in lowest terms."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{5}{4}$",
+                "correct": false,
+                "feedback": "Good try. The first number of the ratio, 32, goes in the numerator."
+              },
+              {
+                "text": "$\\frac{4}{5}$",
+                "correct": true,
+                "feedback": "Yes. $32 : 40=\\frac{32}{40}=\\frac{4}{5}$."
+              },
+              {
+                "text": "$\\frac{16}{20}$",
+                "correct": false,
+                "feedback": "Good try. This is not the lowest term yet. Keep dividing the top and bottom."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "David received 32 out of 40 marks on an exam. Express his score as: A percentage",
+            "mode": "choice",
+            "answerKey": "80%",
+            "hint": "Use your fraction in lowest terms. Make its bottom number 100, or multiply it by 100.",
+            "solution": [
+              "The score as a fraction is $\\frac{32}{40}$, which is $\\frac{4}{5}$ in lowest terms.",
+              "To change a fraction to a percentage, multiply it by $\\frac{100}{1}$.",
+              "$\\frac{4}{5}×\\frac{100}{1}=\\frac{400}{5}$.",
+              "Divide: $400÷5=80$.",
+              "The answer is 80%. It is not 32%, because 32 marks out of 40 is not the same as 32 out of 100."
+            ],
+            "choices": [
+              {
+                "text": "32%",
+                "correct": false,
+                "feedback": "Good try. The marks are out of 40, not 100. Convert $\\frac{4}{5}$ to a percentage."
+              },
+              {
+                "text": "45%",
+                "correct": false,
+                "feedback": "Good try. Do not just join the numbers. Multiply $\\frac{4}{5}$ by 100."
+              },
+              {
+                "text": "80%",
+                "correct": true,
+                "feedback": "Yes. $\\frac{4}{5}×\\frac{100}{1}=80\\%$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b218"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Sia scored 87% on a maths exam. Write her score as a ratio.",
+            "mode": "choice",
+            "answerKey": "87 : 100",
+            "hint": "Percent means “out of 100”. The percentage number is the part and 100 is the whole. Keep the part first.",
+            "solution": [
+              "Percent means “out of 100”. So a percentage is a part-to-whole ratio where the whole is 100.",
+              "87% means 87 out of 100.",
+              "In a ratio, the part comes first and the whole comes second.",
+              "The answer is 87 : 100."
+            ],
+            "choices": [
+              {
+                "text": "87 : 100",
+                "correct": true,
+                "feedback": "Yes. Percent compares a number to 100, so 87% is $\\frac{87}{100}$, or 87 : 100."
+              },
+              {
+                "text": "100 : 87",
+                "correct": false,
+                "feedback": "Good try. The part, 87, comes first and the whole, 100, comes second."
+              },
+              {
+                "text": "87 : 13",
+                "correct": false,
+                "feedback": "Good try. That compares marks received to marks missed. A percentage compares the part to 100."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b219"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Foday received a 95% mark on an exam. What ratio of correct answers did Foday get? Write your answer as a fraction in its simplified form.",
+            "mode": "choice",
+            "answerKey": "$\\frac{19}{20}$",
+            "hint": "Write the percentage over 100. Both numbers end in 0 or 5, so try dividing both by 5.",
+            "solution": [
+              "Percent means “out of 100”. So a percentage is a part-to-whole ratio where the whole is 100.",
+              "95% means 95 out of 100, which is $\\frac{95}{100}$.",
+              "Lowest terms means no whole number bigger than 1 divides both the top and the bottom. To get there, divide the top and the bottom by the same number.",
+              "Both numbers can be divided by 5: $95÷5=19$ and $100÷5=20$.",
+              "No number bigger than 1 divides both 19 and 20.",
+              "The answer is $\\frac{19}{20}$. $\\frac{95}{100}$ is equal to it, but it is not simplified."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{95}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is the right fraction, but it is not simplified yet. Divide the top and bottom by 5."
+              },
+              {
+                "text": "$\\frac{19}{20}$",
+                "correct": true,
+                "feedback": "Yes. 95% is $\\frac{95}{100}$, and $\\frac{95}{100}=\\frac{19}{20}$."
+              },
+              {
+                "text": "$\\frac{1}{20}$",
+                "correct": false,
+                "feedback": "Good try. That is the part Foday got wrong. The question asks for the correct answers."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-049",
+    "title": "Ratio and Percent",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify that a percent is a ratio that compares a number to 100.",
+      "2. Express ratios as percent."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the questions, in the Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain percent in his/her own words. (Example answer: percent means out of a total of 100)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Narrate a short story problem: I gave 30% of my lunch to M’balu, what percentage of my lunch is left with me?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to answer the question posed in the story. They should explain their answer. (Answer: $100\\%-30\\%=70\\%$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to express ratios as percent. This will help us, for instance, to compare our test marks to 100.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b213",
+          "b214",
+          "b215",
+          "b216",
+          "b217"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: 15%",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to express it as a fraction.                  $(Answer: \\frac{15}{100})$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we talk about percent, we compare a number to 100.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 15 compared to 100 is called 15%.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to compare 15 to 100 in a ratio format            (Answer: 15:100)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the question on the board: Kadie got 85% in the last mathematics test.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to say Kadie’s mark in a ratio format. (Answer: $85:100)$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson, we learnt how to write ratios as fractions in their simplest form.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to express Kadie’s mark as a fraction in its lowest term. (Answer: $\\frac{85}{100}=\\frac{17}{20}$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: we can also express ratios as percent.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a ratio on the board: $2:5$.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To express a ratio as a percent, first express the ratio as a fraction and then you multiply the fraction by 100.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to express 2:5 as a fraction. (Answer: $\\frac{2}{5}$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $2:5=\\frac{2}{5}→\\frac{2}{5}×100=40\\%$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another ratio on the board. $13:20$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and express the ratio as percent. (Answer: $13:20→\\frac{13}{20}×100=65\\%)$",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b218",
+          "b219",
+          "b220",
+          "b221",
+          "b222",
+          "b223",
+          "b224",
+          "b225",
+          "b226",
+          "b227",
+          "b228",
+          "b229",
+          "b230",
+          "b231",
+          "b232",
+          "b233",
+          "b234"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Let the pupils work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these questions on the board. Sahr got these marks in the following subject in the last examination: Mathematics 75%, Science 54% and Language Arts 60%.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express Sahr’s mark for each subject as a ratio.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Change the ratios for Sahr’s marks to fractions in their lowest terms.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room and check for any misconception.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answers. (Answers: (i) Mathematics 75:100, Science 54:100, Language Arts 60:100, (ii) Mathematics $\\frac{75}{100}=\\frac{3}{4}$ Science $\\frac{27}{50}$ Language Arts $\\frac{60}{100}=\\frac{3}{5}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b235",
+          "b236",
+          "b237",
+          "b238",
+          "b239",
+          "b240",
+          "b241"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express these percent as ratios: i. 35%    ii. 90%    iii. 50%",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express these ratios as percent: i. 3:25    ii. 9:20",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow the pupils to discuss their answers with the next pupil.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to stand, and read the answers for (a). (Answers: i. 35:100, ii. 90:100, iii. 50:100)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to read out the answers for (b). (Answers: i. $\\frac{3}{25}×100=12\\%$ $\\frac{9}{20}×100=45\\%$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b242",
+          "b243",
+          "b244",
+          "b245",
+          "b246",
+          "b247",
+          "b248"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Discuss and review ratio and percent.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Can anybody explain how we can express ratios as percent? (Example answer: We first express the ratio as a fraction, then multiply the fraction by 100 and simplify.)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b249",
+          "b250",
+          "b251"
+        ]
+      }
+    ]
+  }
+}

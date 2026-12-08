@@ -1,0 +1,865 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-008",
+  "code": "PHL-07-008",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 8,
+  "title": "Reading Comprehension (from a Selected Passage)",
+  "theme": "Reading and Listening",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-008.png",
+    "alt": "Two panels: factual questions, whose answer is a highlighted line in the text, and inferential questions, answered by using clues with a magnifying glass."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Read silently and answer factual and inferential questions.",
+      "2. Use new words in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What reading comprehension is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Reading comprehension** is being able to understand what you read. Reading comprehension skills include understanding factual and inferential questions."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Factual questions",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The answers to **factual questions** can be found in the text. The writer has put the answer in the text. These are questions that have one correct answer."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Who is the hero in the story?",
+              "Where did the story take place?",
+              "When did Romeo and Juliet meet?",
+              "What was the man selling?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Inferential questions",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The answers to **inferential questions** cannot be found in the text. To answer these questions you have to understand the text. You can find clues in the text that help you figure out the answer."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Why is the man worried about the lock on the door?",
+              "What is the problem between the characters?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: Part 1",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the text aloud and practice correct voice modulation."
+          },
+          {
+            "kind": "text",
+            "text": "The Island of Dr Moreau"
+          },
+          {
+            "kind": "text",
+            "text": "Part 1"
+          },
+          {
+            "kind": "text",
+            "text": "That was not the end of his problems. The captain always drank too much and there were some wild animals on the ship. It took them to a deserted island. A mad scientist, Dr Moreau lived there with his assistant. To escape the ship, the story-teller jumped off the ship and swam to shore."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: Part 2",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Part 2"
+          },
+          {
+            "kind": "text",
+            "text": "I waited under the mango tree with Dr Montgomery. A white-haired man was watching workmen unload the boat. At last he turned and walked towards us."
+          },
+          {
+            "kind": "text",
+            "text": "‘So, we have a guest. Where can he stay?’"
+          },
+          {
+            "kind": "text",
+            "text": "‘I’ve been thinking,’ said Montgomery. ‘There is my room. It has two doors.’"
+          },
+          {
+            "kind": "text",
+            "text": "‘That’s it.’ said the older man. All three of us walked towards the compound. The main entrance was a wooden gate. Next to it was a small door. The white-haired man produced a bundle of keys from the pocket of his jacket. He opened this door and we entered. I found myself in a small apartment. It was almost empty. A small window looked towards the sea. In the opposite wall a second door was open. Montgomery at once closed this door."
+          },
+          {
+            "kind": "text",
+            "text": "The white-haired man told me this was now my apartment. He would lock the door from the other side, ‘for fear of accidents’. I must not go out of this room."
+          },
+          {
+            "kind": "text",
+            "text": "They left the room by the main door. After a little while, I heard a key turn in the second door and the noise of dogs. I heard the dogs running, backwards and forwards, across the yard."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the comprehension questions about the text."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the comprehension questions about the text: Who jumped off the ship and swam to shore?",
+            "mode": "choice",
+            "answerKey": "The storyteller jumped off the ship.",
+            "choices": [
+              {
+                "text": "The storyteller jumped off the ship.",
+                "correct": true,
+                "feedback": "Yes. ‘To escape the ship, the story-teller jumped off the ship and swam to shore.’"
+              },
+              {
+                "text": "The captain jumped off the ship.",
+                "correct": false,
+                "feedback": "Good try. The captain drank too much, but the text does not say he jumped. Read the last sentence of Part 1."
+              },
+              {
+                "text": "Dr Moreau jumped off the ship.",
+                "correct": false,
+                "feedback": "Good try. Dr Moreau lived on the island already. Read the last sentence of Part 1."
+              }
+            ],
+            "hint": "Look at the last sentence of Part 1. It says who jumped and swam.",
+            "solution": [
+              "This is a factual question: the answer is written in Part 1 of the text.",
+              "The last sentence says: ‘To escape the ship, the story-teller jumped off the ship and swam to shore.’",
+              "So: The storyteller jumped off the ship."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the comprehension questions about the text: Is the previous question a factual question or an inferential question?",
+            "mode": "choice",
+            "answerKey": "factual question",
+            "choices": [
+              {
+                "text": "factual question",
+                "correct": true,
+                "feedback": "Yes. The answer is written in the text, and there is one correct answer."
+              },
+              {
+                "text": "inferential question",
+                "correct": false,
+                "feedback": "Good try. For an inferential question the answer is not in the text. Here the text tells you who jumped."
+              }
+            ],
+            "hint": "Think back to the lesson: could you find the answer to question 1 written in the text, or did you have to work it out from clues?",
+            "solution": [
+              "The answers to factual questions can be found in the text. The answers to inferential questions cannot: you use clues to work them out.",
+              "The answer to question 1 is written in the text: ‘the story-teller jumped off the ship and swam to shore’.",
+              "It has one correct answer, written by the writer.",
+              "So it is a factual question."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the comprehension questions about the text: What was on the ship with the captain?",
+            "mode": "choice",
+            "answerKey": "Wild animals were on the ship with the captain.",
+            "choices": [
+              {
+                "text": "Wild animals were on the ship with the captain.",
+                "correct": true,
+                "feedback": "Yes. ‘There were some wild animals on the ship.’"
+              },
+              {
+                "text": "Dogs were on the ship with the captain.",
+                "correct": false,
+                "feedback": "Good try. The storyteller heard dogs later, on the island. Read the sentence about the captain again."
+              },
+              {
+                "text": "Dr Moreau was on the ship with the captain.",
+                "correct": false,
+                "feedback": "Good try. Dr Moreau lived on the island. Read the sentence about the captain again."
+              }
+            ],
+            "hint": "Read the second sentence of Part 1, about the captain. Look at the end of that sentence.",
+            "solution": [
+              "This is a factual question: the answer is in Part 1.",
+              "The text says: ‘The captain always drank too much and there were some wild animals on the ship.’",
+              "So: Wild animals were on the ship with the captain."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the comprehension questions about the text: Why did the white-haired man say he was locking the door?",
+            "mode": "choice",
+            "answerKey": "He locked the door ‘for fear of accidents’.",
+            "choices": [
+              {
+                "text": "He locked the door ‘for fear of accidents’.",
+                "correct": true,
+                "feedback": "Yes. That is the reason he gave, in his own words."
+              },
+              {
+                "text": "He locked the door because the room was empty.",
+                "correct": false,
+                "feedback": "Good try. The room was almost empty, but that is not the reason he gave. Look for the words in quotation marks."
+              },
+              {
+                "text": "He locked the door to keep the sea out.",
+                "correct": false,
+                "feedback": "Good try. The window looked towards the sea, but that is not the reason he gave. Look for the words in quotation marks."
+              }
+            ],
+            "hint": "Find the paragraph that begins ‘The white-haired man told me this was now my apartment.’ The reason is in quotation marks.",
+            "solution": [
+              "This is a factual question: the reason the man gave is written in the text.",
+              "The text says: ‘He would lock the door from the other side, ‘for fear of accidents’.’",
+              "So: He locked the door ‘for fear of accidents’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the comprehension questions about the text: What is the mad scientist’s name?",
+            "mode": "choice",
+            "answerKey": "The mad scientist’s name is Dr Moreau.",
+            "choices": [
+              {
+                "text": "The mad scientist’s name is Dr Moreau.",
+                "correct": true,
+                "feedback": "Yes. ‘A mad scientist, Dr Moreau lived there.’ His name is also in the title."
+              },
+              {
+                "text": "The mad scientist’s name is Dr Montgomery.",
+                "correct": false,
+                "feedback": "Good try. Montgomery is the man the storyteller waited with. Read the sentence with ‘A mad scientist’ again."
+              },
+              {
+                "text": "The mad scientist’s name is Helmar.",
+                "correct": false,
+                "feedback": "Good try. Helmar is in an earlier part of the story. Read the sentence with ‘A mad scientist’ again."
+              }
+            ],
+            "hint": "Read the sentence in Part 1 that has the words ‘A mad scientist’. The name comes straight after them.",
+            "solution": [
+              "This is a factual question: the answer is in Part 1.",
+              "The text says: ‘A mad scientist, Dr Moreau lived there with his assistant.’",
+              "So: The mad scientist’s name is Dr Moreau."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b35",
+          "b36",
+          "b37",
+          "b38",
+          "b39",
+          "b40",
+          "b41"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the vocabulary words below to fill in the blanks in the sentences."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "yard",
+                "guest",
+                "lock"
+              ],
+              [
+                "deserted",
+                "bundle",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Use the vocabulary words below to fill in the blanks in the sentences (yard, guest, lock, deserted, bundle): We brought the __________ of wood inside.",
+            "mode": "choice",
+            "answerKey": "1. bundle",
+            "choices": [
+              {
+                "text": "bundle",
+                "correct": true,
+                "feedback": "Yes. ‘We brought the bundle of wood inside.’"
+              },
+              {
+                "text": "deserted",
+                "correct": false,
+                "feedback": "Good try. ‘Deserted’ describes a place with no one in it. Here we need a thing we can bring inside."
+              },
+              {
+                "text": "yard",
+                "correct": false,
+                "feedback": "Good try. A yard is a place outside a house. You cannot bring a yard of wood inside."
+              }
+            ],
+            "hint": "What do you call many sticks of wood tied together? The white-haired man had one of these made of keys.",
+            "solution": [
+              "A bundle is a lot of things tied or held together. The white-haired man had ‘a bundle of keys’.",
+              "Pieces of wood are often carried tied together.",
+              "‘We brought the bundle of wood inside.’",
+              "So the word is bundle."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Use the vocabulary words below to fill in the blanks in the sentences (yard, guest, lock, deserted, bundle): There was no one on the island. It was ____________.",
+            "mode": "choice",
+            "answerKey": "2. deserted",
+            "choices": [
+              {
+                "text": "deserted",
+                "correct": true,
+                "feedback": "Yes. ‘There was no one on the island. It was deserted.’"
+              },
+              {
+                "text": "guest",
+                "correct": false,
+                "feedback": "Good try. A guest is a person who visits. The sentence needs a word that describes a place with no one there."
+              },
+              {
+                "text": "bundle",
+                "correct": false,
+                "feedback": "Good try. A bundle is many things held together. The sentence needs a word that describes an empty place."
+              }
+            ],
+            "hint": "The first sentence says there was no one on the island. In the story, what kind of island did the ship go to?",
+            "solution": [
+              "A place with no people on it is deserted. In the story, the ship ‘took them to a deserted island’.",
+              "The first sentence says: ‘There was no one on the island.’",
+              "‘It was deserted.’",
+              "So the word is deserted."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Use the vocabulary words below to fill in the blanks in the sentences (yard, guest, lock, deserted, bundle): I forgot to _________ the door again.",
+            "mode": "choice",
+            "answerKey": "3. lock",
+            "choices": [
+              {
+                "text": "lock",
+                "correct": true,
+                "feedback": "Yes. ‘I forgot to lock the door again.’"
+              },
+              {
+                "text": "yard",
+                "correct": false,
+                "feedback": "Good try. A yard is a place, not something you do to a door."
+              },
+              {
+                "text": "guest",
+                "correct": false,
+                "feedback": "Good try. A guest is a person. The sentence needs something you do to a door."
+              }
+            ],
+            "hint": "What do you do to a door with a key so no one can open it? The white-haired man did it ‘for fear of accidents’.",
+            "solution": [
+              "To lock a door is to close it with a key so it cannot be opened. The white-haired man would ‘lock the door’.",
+              "‘I forgot to lock the door again.’",
+              "So the word is lock."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Use the vocabulary words below to fill in the blanks in the sentences (yard, guest, lock, deserted, bundle): Be nice because she is our ____________.",
+            "mode": "choice",
+            "answerKey": "4. guest",
+            "choices": [
+              {
+                "text": "guest",
+                "correct": true,
+                "feedback": "Yes. ‘Be nice because she is our guest.’"
+              },
+              {
+                "text": "bundle",
+                "correct": false,
+                "feedback": "Good try. A bundle is many things held together, not a person."
+              },
+              {
+                "text": "yard",
+                "correct": false,
+                "feedback": "Good try. A yard is a place. ‘She’ is a person."
+              }
+            ],
+            "hint": "Think of a person who comes to visit your home. In the story the white-haired man said, ‘So, we have a …’.",
+            "solution": [
+              "A guest is a person who visits or stays at someone’s home. The white-haired man said, ‘So, we have a guest.’",
+              "We are nice to a visitor in our home.",
+              "‘Be nice because she is our guest.’",
+              "So the word is guest."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Use the vocabulary words below to fill in the blanks in the sentences (yard, guest, lock, deserted, bundle): We played in the _________ at my friend’s house.",
+            "mode": "choice",
+            "answerKey": "5. yard",
+            "choices": [
+              {
+                "text": "yard",
+                "correct": true,
+                "feedback": "Yes. ‘We played in the yard at my friend’s house.’"
+              },
+              {
+                "text": "lock",
+                "correct": false,
+                "feedback": "Good try. A lock keeps a door closed. You cannot play in a lock."
+              },
+              {
+                "text": "deserted",
+                "correct": false,
+                "feedback": "Good try. ‘Deserted’ describes a place; it is not a place. Look for a place where children can play."
+              }
+            ],
+            "hint": "Where outside a house can children play? In the story, the dogs ran across it.",
+            "solution": [
+              "A yard is the open space around or beside a house. In the story, the dogs ran ‘across the yard’.",
+              "Children can play in that space.",
+              "‘We played in the yard at my friend’s house.’",
+              "So the word is yard."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-008 Activity 1 (reading aloud) has nothing to check in the answer key: kept as practice steps with the text, and no question block.",
+      "PHL-07-008 Activity 1: ‘practice correct voice modulation’ uses the noun spelling; the British verb is ‘practise’. Kept as in the Word file.",
+      "PHL-07-008 Activity 2 Q1: the text has ‘story-teller’, the answer key ‘storyteller’. Kept as each has it."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-008",
+    "title": "Reading Comprehension (from a Selected Passage)",
+    "theme": "Reading and Listening",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Read silently and answer factual and inferential questions.",
+      "2. Use new words in sentences."
+    ],
+    "teachingAids": "1. Texts at the end of the lesson plan\n2. Sentences",
+    "preparation": "1. Write Text: Part 2 at the end of the lesson plan on the board.\n2. Write sentences a-e from the Guided Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Do you remember the story about the men in the boat? Guide pupils to tell you what has happened in the story.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read the next part of the story and answer questions about it. We will also practise using some new vocabulary words.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b322",
+          "b323",
+          "b324"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Listen to the next part of the story.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read Part 1 of the story.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask comprehension questions to check for understanding. Ask: Where did the boat take them? (Answer: To a deserted island) Who lived on the island? (Answer: Dr Moreau and his assistant)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you are going to read silently and answer some questions. Let’s look at the next part of the story.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to Text: Part 2 on the board. Ask pupils to copy the text in their exercise books.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b325",
+          "b326",
+          "b327",
+          "b328",
+          "b329",
+          "b330"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Read the story silently. Try to guess the meaning of any words you do not know.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "While pupils are reading silently, write some of the words from the text and their definitions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "1. a guest       a. close with a key"
+          },
+          {
+            "kind": "do",
+            "text": "2. to lock      b. collection of something"
+          },
+          {
+            "kind": "do",
+            "text": "3. main       c. outside area which is part of a home or other building"
+          },
+          {
+            "kind": "do",
+            "text": "4. a yard       d. first in importance or size"
+          },
+          {
+            "kind": "do",
+            "text": "5. a bundle       e. person who is visiting a place for a short or limited period of time"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and match the words (1-5) on the left to the meaning on the right (a-e).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: 1-e, 2-a, 3-d, 4-c, 5-b)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to sentences (a-e) below on the board. Ask pupils to work in pairs and complete the 5 sentences with one of the new words from step 2.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Don’t forget to ________ the door.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Every morning we play in the school ________ before lessons start.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He closed the back door but forgot to close the ________ door.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He put the __________ of keys on the table.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We have a _________ for dinner this evening. I have never met her.",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, answers as a class. (Answers: a-lock, b-yard, c-main, d-bundle, e-guest)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b331",
+          "b332",
+          "b333",
+          "b334",
+          "b335",
+          "b336",
+          "b337",
+          "b338",
+          "b339",
+          "b340",
+          "b341",
+          "b342",
+          "b343",
+          "b344",
+          "b345",
+          "b346",
+          "b347"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the text again. While they are reading, write questions (a-e) on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Who was the guest?",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How many doors did the apartment have?",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What did the white-haired man have in his pocket?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What noises did the storyteller hear after the two men left?",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which is the best title?",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The wooden gate   The locked door   The small window"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and answer the questions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, check answers as a class. (Answers: a-the storyteller, b-2, c-keys, d-a key in the lock, dogs, e-The locked door)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils about factual and interpretation questions. The answers to factual question are found in the text. Pupils’ answers are either ‘right’ or ‘wrong’. The answers to interpretation questions show if the pupil understands the story as a whole. Ask: Which questions are factual? (Answer: a-d) Ask: Which question is interpretational? (Answer: e - all the answers could be correct, but ‘The locked door’ is the best answer.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b348",
+          "b349",
+          "b350",
+          "b351",
+          "b352",
+          "b353",
+          "b354",
+          "b355",
+          "b356",
+          "b357",
+          "b358"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We will read more of this story later. Try to find stories to read to yourself. Reading is a very good way to help your English.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell us the name of a book they like reading? Why do you like it? Listen to pupils’ answers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT: PART 1] [Read this aloud to pupils]"
+          },
+          {
+            "kind": "do",
+            "text": "That was not the end of his problems. The captain always drank too much and there were some wild animals on the ship. It took them to a deserted island. A mad scientist, Dr Moreau lived there with his assistant. To escape the ship, the story-teller jumped off the ship and swam to shore."
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT: PART 2]"
+          },
+          {
+            "kind": "do",
+            "text": "I waited under the mango tree with Dr Montgomery. A white-haired man was watching workmen unload the boat. At last he turned and walked towards us."
+          },
+          {
+            "kind": "do",
+            "text": "‘So, we have a guest. Where can he stay?’"
+          },
+          {
+            "kind": "do",
+            "text": "‘I’ve been thinking,’ said Montgomery. ‘There is my room. It has two doors.’"
+          },
+          {
+            "kind": "do",
+            "text": "‘That’s it.’ said the older man. All three of us walked towards the compound. The main entrance was a wooden gate. Next to it was a small door. The white-haired man produced a bundle of keys from the pocket of his jacket. He opened this door and we entered. I found myself in a small apartment. It was almost empty. A small window looked towards the sea. In the opposite wall a second door was open. Montgomery at once closed this door."
+          },
+          {
+            "kind": "do",
+            "text": "The white-haired man told me this was now my apartment. He would lock the door from the other side, ‘for fear of accidents.’ I must not go out of this room."
+          },
+          {
+            "kind": "do",
+            "text": "They left the room by the main door. After a little while, I heard a key turn in the second door and the noise of dogs. I heard the dogs running, backwards and forwards, across the yard."
+          }
+        ],
+        "source": [
+          "b359",
+          "b360",
+          "b361",
+          "b362",
+          "b363",
+          "b364",
+          "b365",
+          "b366",
+          "b367",
+          "b368",
+          "b369",
+          "b370"
+        ]
+      }
+    ]
+  }
+}

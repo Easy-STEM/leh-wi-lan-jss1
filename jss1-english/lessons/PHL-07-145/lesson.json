@@ -1,0 +1,1201 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-145",
+  "code": "PHL-07-145",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 145,
+  "title": "Past Continuous Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-145.png",
+    "alt": "was not becomes wasn't and were not becomes weren't, above the sentence He wasn't playing."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to construct sentences in the past continuous tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the tense is for",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use the **past continuous tense** to talk about actions that were happening in the past. The past continuous tense is formed by: was/were + verb + ing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What contractions are",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You can use **contractions** with the past continuous tense. Contractions are shortened versions of words – you put two words together and shorten them into one word."
+          },
+          {
+            "kind": "text",
+            "text": "Remember, you use contractions when you are speaking or writing informally. You should not use contractions in formal writing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negative contractions",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the past continuous tense you can only use contractions with negative sentences. You cannot use contractions with positive sentences or positive questions. Look at the examples below:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "I was not – I wasn’t",
+              "you were not – you weren’t",
+              "he was not – he wasn’t",
+              "she was not – she wasn’t",
+              "it was not – it wasn’t",
+              "we were not – we weren’t",
+              "they were not – they weren’t"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two ways to write negatives",
+        "source": [
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below shows examples. Notice that there are two different ways you can write negative sentences:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive Sentence",
+                "Negative Sentence",
+                "Question"
+              ],
+              [
+                "He was playing football yesterday.",
+                "He was not playing football yesterday.\nHe wasn’t playing football yesterday.",
+                "Was he playing football yesterday?"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the following dialogue with the negative form of the past continuous tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Complete the following dialogue with the negative form of the past continuous tense: Brima: Were you talking to Koroma during dinner? Joe: I __________ to anybody, I was alone.",
+            "mode": "choice",
+            "answerKey": "Joe: I **was not talking** to anybody, I was alone.",
+            "choices": [
+              {
+                "text": "I **was not talking** to anybody, I was alone.",
+                "correct": true,
+                "feedback": "Yes. ‘I’ takes ‘was’, then ‘not’, then talk + ing."
+              },
+              {
+                "text": "I **were not talking** to anybody, I was alone.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘was’, not ‘were’."
+              },
+              {
+                "text": "I **not was talking** to anybody, I was alone.",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes after ‘was’, between ‘was’ and the verb + ing."
+              }
+            ],
+            "hint": "Use Brima’s question: ‘talking’. Joe talks about himself (I). Which of was/were goes with ‘I’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Brima asks about ‘talking’, so Joe’s answer uses ‘talking’ too.",
+              "Joe is talking about himself: with ‘I’ we use ‘was’.",
+              "So the answer is: I **was not talking** to anybody, I was alone."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Complete the following dialogue with the negative form of the past continuous tense: Brima: Were you watching a football match when I phoned you? Joe: I __________ football. I was listening to music.",
+            "mode": "choice",
+            "answerKey": "Joe: I **was not watching** football. I was listening to music.",
+            "choices": [
+              {
+                "text": "I **was not watching** football. I was listening to music.",
+                "correct": true,
+                "feedback": "Yes. ‘I’ takes ‘was’, then ‘not’, then watch + ing."
+              },
+              {
+                "text": "I **were not watching** football. I was listening to music.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘was’, not ‘were’."
+              },
+              {
+                "text": "I **was not watch** football. I was listening to music.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: watch + ing."
+              }
+            ],
+            "hint": "Use Brima’s question: ‘watching’. Which of was/were goes with ‘I’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Brima asks about ‘watching’, so Joe’s answer uses ‘watching’ too.",
+              "Joe is talking about himself: with ‘I’ we use ‘was’.",
+              "So the answer is: I **was not watching** football. I was listening to music."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Complete the following dialogue with the negative form of the past continuous tense: Brima: Was I wearing the blue tie at the party? Joe: You __________ any tie, as far as I can remember.",
+            "mode": "choice",
+            "answerKey": "Joe: You **were not wearing** any tie, as far as I can remember.",
+            "choices": [
+              {
+                "text": "You **were not wearing** any tie, as far as I can remember.",
+                "correct": true,
+                "feedback": "Yes. ‘You’ takes ‘were’, then ‘not’, then wear + ing."
+              },
+              {
+                "text": "You **was not wearing** any tie, as far as I can remember.",
+                "correct": false,
+                "feedback": "Good try. With ‘you’ we use ‘were’, not ‘was’."
+              },
+              {
+                "text": "You **not were wearing** any tie, as far as I can remember.",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes after ‘were’, between ‘were’ and the verb + ing."
+              }
+            ],
+            "hint": "Brima says ‘I’, but Joe answers with ‘You’. Which of was/were goes with ‘you’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Brima asks about ‘wearing’, so Joe’s answer uses ‘wearing’ too.",
+              "Joe answers about Brima, so he says ‘you’: with ‘you’ we use ‘were’.",
+              "So the answer is: You **were not wearing** any tie, as far as I can remember."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Complete the following dialogue with the negative form of the past continuous tense: Brima: Guess what I was doing between 5 and 6 o’clock. Joe: You __________ anything, your sister told me.",
+            "mode": "choice",
+            "answerKey": "Joe: You **were not doing** anything, your sister told me.",
+            "choices": [
+              {
+                "text": "You **were not doing** anything, your sister told me.",
+                "correct": true,
+                "feedback": "Yes. ‘You’ takes ‘were’, then ‘not’, then do + ing."
+              },
+              {
+                "text": "You **was not doing** anything, your sister told me.",
+                "correct": false,
+                "feedback": "Good try. With ‘you’ we use ‘were’, not ‘was’."
+              },
+              {
+                "text": "You **were not do** anything, your sister told me.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: do + ing."
+              }
+            ],
+            "hint": "Brima says ‘I was doing’, but Joe answers with ‘You’. Which of was/were goes with ‘you’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Brima talks about ‘doing’, so Joe’s answer uses ‘doing’ too.",
+              "Joe answers about Brima, so he says ‘you’: with ‘you’ we use ‘were’.",
+              "So the answer is: You **were not doing** anything, your sister told me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Complete the following dialogue with the negative form of the past continuous tense: Brima: When I met them, Sam was buying some meat and Mariatu was buying drinks. Joe: I don’t understand why they __________ things together.",
+            "mode": "choice",
+            "answerKey": "Joe: I don’t understand why they **were not buying** things together.",
+            "choices": [
+              {
+                "text": "I don’t understand why they **were not buying** things together.",
+                "correct": true,
+                "feedback": "Yes. ‘They’ takes ‘were’, then ‘not’, then buy + ing."
+              },
+              {
+                "text": "I don’t understand why they **was not buying** things together.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ we use ‘were’, not ‘was’."
+              },
+              {
+                "text": "I don’t understand why they **were not buy** things together.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: buy + ing."
+              }
+            ],
+            "hint": "Look at the word just before the blank. Which of was/were goes with it?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Brima talks about ‘buying’, so Joe’s answer uses ‘buying’ too.",
+              "The word before the blank is ‘they’ (Sam and Mariatu): with ‘they’ we use ‘were’.",
+              "So the answer is: I don’t understand why they **were not buying** things together."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Complete the following dialogue with the negative form of the past continuous tense: Brima: Kadiatu was looking at me when we got out of the car. Joe: It’s not true! She __________ at you.",
+            "mode": "choice",
+            "answerKey": "Joe: It’s not true! She **was not looking** at you.",
+            "choices": [
+              {
+                "text": "It’s not true! She **was not looking** at you.",
+                "correct": true,
+                "feedback": "Yes. ‘She’ takes ‘was’, then ‘not’, then look + ing."
+              },
+              {
+                "text": "It’s not true! She **were not looking** at you.",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ we use ‘was’, not ‘were’."
+              },
+              {
+                "text": "It’s not true! She **is not looking** at you.",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ is the present tense. Brima talks about the past (‘was looking’), so use ‘was’."
+              }
+            ],
+            "hint": "Use Brima’s words ‘was looking’ and make them negative.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Brima says ‘Kadiatu was looking’, so Joe’s answer uses ‘looking’ too.",
+              "With ‘she’ we use ‘was’.",
+              "So the answer is: It’s not true! She **was not looking** at you."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 5)",
+        "source": [
+          "b31",
+          "b32",
+          "b33",
+          "b34",
+          "b35",
+          "b36",
+          "b37"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences."
+          },
+          {
+            "kind": "text",
+            "text": "Example: We _____ (dance) at the party last night. Answer: We **weren’t dancing** at the party last night."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: Jalloh __________ (work) hard for his exams.",
+            "mode": "choice",
+            "answerKey": "Jalloh **wasn’t working** hard for his exams.",
+            "choices": [
+              {
+                "text": "Jalloh **wasn’t working** hard for his exams.",
+                "correct": true,
+                "feedback": "Yes. Jalloh takes ‘was’, and ‘was not’ shortens to ‘wasn’t’."
+              },
+              {
+                "text": "Jalloh **weren’t working** hard for his exams.",
+                "correct": false,
+                "feedback": "Good try. Jalloh is one person (he), so use ‘was not’: wasn’t."
+              },
+              {
+                "text": "Jalloh **was’nt working** hard for his exams.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: wasn’t."
+              }
+            ],
+            "hint": "Jalloh is one person. Which of was/were goes with ‘he’? Then shorten it with ‘not’.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "Jalloh is one person, like ‘he’, so it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Work’ + ing = ‘working’.",
+              "So the answer is: Jalloh **wasn’t working** hard for his exams."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: I __________ (sleep) when you came.",
+            "mode": "choice",
+            "answerKey": "I **wasn’t sleeping** when you came.",
+            "choices": [
+              {
+                "text": "I **wasn’t sleeping** when you came.",
+                "correct": true,
+                "feedback": "Yes. ‘I was not’ shortens to ‘I wasn’t’, and sleep + ing = sleeping."
+              },
+              {
+                "text": "I **weren’t sleeping** when you came.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘wasn’t’, not ‘weren’t’."
+              },
+              {
+                "text": "I **wasn’t sleep** when you came.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: sleep + ing."
+              }
+            ],
+            "hint": "Find ‘I was not’ in the list of contractions.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘I’ it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Sleep’ + ing = ‘sleeping’.",
+              "So the answer is: I **wasn’t sleeping** when you came."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: I __________ (listen) to you when you turned to me.",
+            "mode": "choice",
+            "answerKey": "I **wasn’t listening** to you when you turned to me.",
+            "choices": [
+              {
+                "text": "I **wasn’t listening** to you when you turned to me.",
+                "correct": true,
+                "feedback": "Yes. ‘I was not’ shortens to ‘I wasn’t’, and listen + ing = listening."
+              },
+              {
+                "text": "I **weren’t listening** to you when you turned to me.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘wasn’t’, not ‘weren’t’."
+              },
+              {
+                "text": "I **was’nt listening** to you when you turned to me.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: wasn’t."
+              }
+            ],
+            "hint": "Find ‘I was not’ in the list of contractions. Where does the apostrophe go?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘I’ it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Listen’ + ing = ‘listening’.",
+              "So the answer is: I **wasn’t listening** to you when you turned to me."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: He __________ (come) with us to the party until you decided to join us.",
+            "mode": "choice",
+            "answerKey": "He **wasn’t coming** with us to the party until you decided to join us.",
+            "choices": [
+              {
+                "text": "He **wasn’t coming** with us to the party until you decided to join us.",
+                "correct": true,
+                "feedback": "Yes. ‘He was not’ shortens to ‘he wasn’t’, and ‘come’ drops its ‘e’: coming."
+              },
+              {
+                "text": "He **weren’t coming** with us to the party until you decided to join us.",
+                "correct": false,
+                "feedback": "Good try. With ‘he’ we use ‘wasn’t’, not ‘weren’t’."
+              },
+              {
+                "text": "He **wasn’t comeing** with us to the party until you decided to join us.",
+                "correct": false,
+                "feedback": "Good try. ‘Come’ ends in ‘e’, so drop the ‘e’ before -ing: coming."
+              }
+            ],
+            "hint": "Find ‘he was not’ in the list. ‘Come’ ends in ‘e’: what happens to it before -ing?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘he’ it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Come’ ends in ‘e’: drop the ‘e’ and add ‘ing’ = ‘coming’.",
+              "So the answer is: He **wasn’t coming** with us to the party until you decided to join us."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: He __________ (listen) to his teacher when he asked a question.",
+            "mode": "choice",
+            "answerKey": "He **wasn’t listening** to his teacher when he asked a question.",
+            "choices": [
+              {
+                "text": "He **wasn’t listening** to his teacher when he asked a question.",
+                "correct": true,
+                "feedback": "Yes. ‘He was not’ shortens to ‘he wasn’t’, and listen + ing = listening."
+              },
+              {
+                "text": "He **weren’t listening** to his teacher when he asked a question.",
+                "correct": false,
+                "feedback": "Good try. With ‘he’ we use ‘wasn’t’, not ‘weren’t’."
+              },
+              {
+                "text": "He **isn’t listening** to his teacher when he asked a question.",
+                "correct": false,
+                "feedback": "Good try. ‘Isn’t’ is the present tense. ‘Asked’ tells you this was in the past, so use ‘wasn’t’."
+              }
+            ],
+            "hint": "‘Asked’ tells you this was in the past. Find ‘he was not’ in the list of contractions.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘he’ it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Listen’ + ing = ‘listening’.",
+              "So the answer is: He **wasn’t listening** to his teacher when he asked a question."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (6 to 10)",
+        "source": [
+          "b38",
+          "b39",
+          "b40",
+          "b41",
+          "b42"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: They __________ (sing) when I saw them.",
+            "mode": "choice",
+            "answerKey": "They **weren’t singing** when I saw them.",
+            "choices": [
+              {
+                "text": "They **weren’t singing** when I saw them.",
+                "correct": true,
+                "feedback": "Yes. ‘They were not’ shortens to ‘they weren’t’, and sing + ing = singing."
+              },
+              {
+                "text": "They **wasn’t singing** when I saw them.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ we use ‘weren’t’, not ‘wasn’t’."
+              },
+              {
+                "text": "They **were’nt singing** when I saw them.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: weren’t."
+              }
+            ],
+            "hint": "Find ‘they were not’ in the list of contractions.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘they’ it is ‘were not’, shortened to ‘weren’t’.",
+              "‘Sing’ + ing = ‘singing’.",
+              "So the answer is: They **weren’t singing** when I saw them."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: John __________ (work) in the company at that time.",
+            "mode": "choice",
+            "answerKey": "John **wasn’t working** in the company at that time.",
+            "choices": [
+              {
+                "text": "John **wasn’t working** in the company at that time.",
+                "correct": true,
+                "feedback": "Yes. John takes ‘was’, and ‘was not’ shortens to ‘wasn’t’."
+              },
+              {
+                "text": "John **weren’t working** in the company at that time.",
+                "correct": false,
+                "feedback": "Good try. John is one person (he), so use ‘was not’: wasn’t."
+              },
+              {
+                "text": "John **wasn’t work** in the company at that time.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: work + ing."
+              }
+            ],
+            "hint": "John is one person. Which of was/were goes with ‘he’? Remember the -ing.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "John is one person, like ‘he’, so it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Work’ + ing = ‘working’.",
+              "So the answer is: John **wasn’t working** in the company at that time."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q8",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: Nancy __________ (cry) yesterday.",
+            "mode": "choice",
+            "answerKey": "Nancy **wasn’t crying** yesterday.",
+            "choices": [
+              {
+                "text": "Nancy **wasn’t crying** yesterday.",
+                "correct": true,
+                "feedback": "Yes. Nancy takes ‘was’, and ‘was not’ shortens to ‘wasn’t’."
+              },
+              {
+                "text": "Nancy **weren’t crying** yesterday.",
+                "correct": false,
+                "feedback": "Good try. Nancy is one person (she), so use ‘was not’: wasn’t."
+              },
+              {
+                "text": "Nancy **isn’t crying** yesterday.",
+                "correct": false,
+                "feedback": "Good try. ‘Isn’t’ is the present tense. ‘Yesterday’ is in the past, so use ‘wasn’t’."
+              }
+            ],
+            "hint": "‘Yesterday’ tells you this was in the past. Nancy is one person: which contraction goes with ‘she’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "Nancy is one person, like ‘she’, so it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Cry’ + ing = ‘crying’.",
+              "So the answer is: Nancy **wasn’t crying** yesterday."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q9",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: We __________ (laugh) at the joker.",
+            "mode": "choice",
+            "answerKey": "We **weren’t laughing** at the joker.",
+            "choices": [
+              {
+                "text": "We **weren’t laughing** at the joker.",
+                "correct": true,
+                "feedback": "Yes. ‘We were not’ shortens to ‘we weren’t’, and laugh + ing = laughing."
+              },
+              {
+                "text": "We **wasn’t laughing** at the joker.",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ we use ‘weren’t’, not ‘wasn’t’."
+              },
+              {
+                "text": "We **weren’t laugh** at the joker.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: laugh + ing."
+              }
+            ],
+            "hint": "Find ‘we were not’ in the list of contractions.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘we’ it is ‘were not’, shortened to ‘weren’t’.",
+              "‘Laugh’ + ing = ‘laughing’.",
+              "So the answer is: We **weren’t laughing** at the joker."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q10",
+            "prompt": "Write the verbs in brackets in the contracted form of the negative past continuous tense to complete the sentences: She __________ (wait) for him yesterday.",
+            "mode": "choice",
+            "answerKey": "She **wasn’t waiting** for him yesterday.",
+            "choices": [
+              {
+                "text": "She **wasn’t waiting** for him yesterday.",
+                "correct": true,
+                "feedback": "Yes. ‘She was not’ shortens to ‘she wasn’t’, and wait + ing = waiting."
+              },
+              {
+                "text": "She **weren’t waiting** for him yesterday.",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ we use ‘wasn’t’, not ‘weren’t’."
+              },
+              {
+                "text": "She **was’nt waiting** for him yesterday.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: wasn’t."
+              }
+            ],
+            "hint": "Find ‘she was not’ in the list of contractions. Where does the apostrophe go?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "For a negative, add ‘not’ after was/were: was/were + not + verb + ing.",
+              "Contractions: was not – wasn’t, were not – weren’t. The apostrophe takes the place of the missing ‘o’.",
+              "With ‘she’ it is ‘was not’, shortened to ‘wasn’t’.",
+              "‘Wait’ + ing = ‘waiting’.",
+              "So the answer is: She **wasn’t waiting** for him yesterday."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b44",
+          "b45",
+          "b46",
+          "b47",
+          "b48",
+          "b49",
+          "b50"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Use the verbs in brackets to write questions in the past continuous tense."
+          },
+          {
+            "kind": "text",
+            "text": "Example: _____ she _____ (take) exams last month? Answer: **Was** she **taking** exams last month?"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Use the verbs in brackets to write questions in the past continuous tense: _____ he _________ (laugh) at me?",
+            "mode": "choice",
+            "answerKey": "**Was** he **laughing** at me?",
+            "choices": [
+              {
+                "text": "**Was** he **laughing** at me?",
+                "correct": true,
+                "feedback": "Yes. ‘He’ takes ‘was’ at the start, and laugh + ing = laughing."
+              },
+              {
+                "text": "**Were** he **laughing** at me?",
+                "correct": false,
+                "feedback": "Good try. With ‘he’ we use ‘was’, not ‘were’."
+              },
+              {
+                "text": "**Was** he **laugh** at me?",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: laugh + ing."
+              }
+            ],
+            "hint": "Which of was/were goes with ‘he’? It goes in the first blank.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "To ask a question, start with was/were: was/were + subject + verb + ing.",
+              "With ‘he’ we use ‘was’.",
+              "‘Laugh’ + ing = ‘laughing’.",
+              "So the answer is: **Was** he **laughing** at me?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Use the verbs in brackets to write questions in the past continuous tense: _____ Kamara _________ (work) in a factory?",
+            "mode": "choice",
+            "answerKey": "**Was** Kamara **working** in a factory?",
+            "choices": [
+              {
+                "text": "**Was** Kamara **working** in a factory?",
+                "correct": true,
+                "feedback": "Yes. Kamara takes ‘was’ at the start, and work + ing = working."
+              },
+              {
+                "text": "**Were** Kamara **working** in a factory?",
+                "correct": false,
+                "feedback": "Good try. Kamara is one person (he), so use ‘was’."
+              },
+              {
+                "text": "**Is** Kamara **working** in a factory?",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ is the present tense. The past continuous uses ‘was’."
+              }
+            ],
+            "hint": "Kamara is one person. Which of was/were goes with ‘he’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "To ask a question, start with was/were: was/were + subject + verb + ing.",
+              "Kamara is one person, like ‘he’, so we use ‘was’.",
+              "‘Work’ + ing = ‘working’.",
+              "So the answer is: **Was** Kamara **working** in a factory?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Use the verbs in brackets to write questions in the past continuous tense: _____ they _________ (speak) to me?",
+            "mode": "choice",
+            "answerKey": "**Were** they **speaking** to me?",
+            "choices": [
+              {
+                "text": "**Were** they **speaking** to me?",
+                "correct": true,
+                "feedback": "Yes. ‘They’ takes ‘were’ at the start, and speak + ing = speaking."
+              },
+              {
+                "text": "**Was** they **speaking** to me?",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ we use ‘were’, not ‘was’."
+              },
+              {
+                "text": "**Were** they **speak** to me?",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: speak + ing."
+              }
+            ],
+            "hint": "Which of was/were goes with ‘they’? It goes in the first blank.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "To ask a question, start with was/were: was/were + subject + verb + ing.",
+              "With ‘they’ we use ‘were’.",
+              "‘Speak’ + ing = ‘speaking’.",
+              "So the answer is: **Were** they **speaking** to me?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Use the verbs in brackets to write questions in the past continuous tense: _____ we _________ (study) for the exam that day?",
+            "mode": "choice",
+            "answerKey": "**Were** we **studying** for the exam that day?",
+            "choices": [
+              {
+                "text": "**Were** we **studying** for the exam that day?",
+                "correct": true,
+                "feedback": "Yes. ‘We’ takes ‘were’ at the start, and study + ing = studying."
+              },
+              {
+                "text": "**Was** we **studying** for the exam that day?",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ we use ‘were’, not ‘was’."
+              },
+              {
+                "text": "**Are** we **studying** for the exam that day?",
+                "correct": false,
+                "feedback": "Good try. ‘Are’ is the present tense. ‘That day’ is in the past, so use ‘were’."
+              }
+            ],
+            "hint": "‘That day’ is in the past. Which of was/were goes with ‘we’?",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "To ask a question, start with was/were: was/were + subject + verb + ing.",
+              "With ‘we’ we use ‘were’.",
+              "‘Study’ + ing = ‘studying’.",
+              "So the answer is: **Were** we **studying** for the exam that day?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Use the verbs in brackets to write questions in the past continuous tense: _____ she_________ (wash) her clothes?",
+            "mode": "choice",
+            "answerKey": "**Was** she **washing** her clothes?",
+            "choices": [
+              {
+                "text": "**Was** she **washing** her clothes?",
+                "correct": true,
+                "feedback": "Yes. ‘She’ takes ‘was’ at the start, and wash + ing = washing."
+              },
+              {
+                "text": "**Were** she **washing** her clothes?",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ we use ‘was’, not ‘were’."
+              },
+              {
+                "text": "**Was** she **wash** her clothes?",
+                "correct": false,
+                "feedback": "Good try. The main verb needs -ing: wash + ing."
+              }
+            ],
+            "hint": "Which of was/were goes with ‘she’? It goes in the first blank.",
+            "solution": [
+              "The past continuous tense talks about actions that were happening in the past. It is formed by: was/were + verb + ing.",
+              "To ask a question, start with was/were: was/were + subject + verb + ing.",
+              "With ‘she’ we use ‘was’.",
+              "‘Wash’ + ing = ‘washing’.",
+              "So the answer is: **Was** she **washing** her clothes?"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-145 Activity 1: the answer key gives the full negative form (was not / were not). The contracted forms (wasn’t / weren’t), taught in this lesson, are also right in this informal dialogue.",
+      "PHL-07-145 overview: ‘You cannot use contractions with positive sentences or questions’ is wrong for negative questions (‘Wasn’t he playing?’ is normal English); it should be ‘positive sentences or positive questions’. Corrected in Sensebod.",
+      "PHL-07-145 Activity 3 example: the question has ‘(take) exam last month’ but the answer has ‘exams’; it should be ‘exams’ in both. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-145",
+    "title": "Past Continuous Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to construct sentences in the past continuous tense."
+    ],
+    "teachingAids": "Table at the end of the lesson plan.",
+    "preparation": "Write the table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn more about the past continuous tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they can remember how to form the past continuous tense. Say: Look at the table on the board if you need help. (Answer: I, you, he, she, it, we, you, they + was/were + -ing form of the verb)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1604",
+          "b1605",
+          "b1606"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We learned about contractions with the present continuous tense. Now we are going to learn about contractions with the past continuous tense.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to look at contractions. Contractions are when we put two words together and shorten them into one word. We can use contractions when we use the past continuous tense. Remember, we use contractions when we are speaking or writing informally. We do not use contractions in formal writing.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at this sentence. Write on the board ‘I was fishing’.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can I put ‘I’ and ‘was’ together to make one word? (Answer: no)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can use contraction to make negative sentences, but we can’t use the short form to make positive sentences or questions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s see how to write the short form with negatives. Write the table on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "I was not",
+                "I wasn’t"
+              ],
+              [
+                "you were not",
+                "you weren’t"
+              ],
+              [
+                "he was not",
+                "he wasn’t"
+              ],
+              [
+                "she was not",
+                "she wasn’t"
+              ],
+              [
+                "it was not",
+                "it wasn’t"
+              ],
+              [
+                "we were not",
+                "we weren’t"
+              ],
+              [
+                "they were not",
+                "they weren’t"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "As a class, practise making negative sentence in the present continuous tense using the short form. For example, ‘We weren’t playing football yesterday’.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1607",
+          "b1608",
+          "b1609",
+          "b1610",
+          "b1611",
+          "b1612",
+          "b1613",
+          "b1614",
+          "b1615"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now you are all going to do an action. You can do anything you like. Maybe tapping your fingers. Standing up and sitting down. Yawning. Singing. Dancing. You have to do the action until I say stop.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Let pupils do their actions for 15 seconds and then say, ‘stop’.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What were you doing when I said stop? Listen to pupils’ answers. (Example answers: I was tapping my fingers when you said stop. I was dancing when you said stop.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 4 pupils to the front of the class. Tell those pupils to do an action until you say stop.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Let pupils do their actions for 15 seconds and then say, ‘stop’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What were they doing when I said stop? Listen to pupils’ answers. (Example answers: He was reading when you said stop. She was singing when you said stop. They were talking when you said stop.)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1616",
+          "b1617",
+          "b1618",
+          "b1619",
+          "b1620",
+          "b1621",
+          "b1622"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: This morning I was in my kitchen when suddenly I heard a loud bang outside. Ask: Which action is longer, a bang or washing dishes? (Answer: washing dishes)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use the past continuous for a longer action that was happening when something else, a shorter action, happened.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: he read on the bus/it crash",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which is the longer action? Read or crash? (Answer: read) Say: So let’s make a sentence. (Answer: He was reading on the bus when it crashed.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentence fragments on the board:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "he arrive at the wedding/they eat",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "you listen to the radio/she phone",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "he children not do homework/I leave",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write 1 positive sentence, 1 negative sentence and 1 question for a-c. Remind them that the short action is written in the past simple and the longer action in the past continuous. Ask pupils to use the short forms for continuous tenses when they can.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to make sure they understand the task and are doing it.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share their answers with the class. (Answers: He arrived at the wedding when they were eating. He arrived at the wedding when they weren’t eating. Were they eating when he arrived at the wedding? / You were listening to the radio when she phoned. You weren’t listening to the radio when she phoned. Were you listening to the radio when she phoned? The children were doing homework when I left. The children weren’t doing homework when I left. Were the children doing homework when I left?)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1623",
+          "b1624",
+          "b1625",
+          "b1626",
+          "b1627",
+          "b1628",
+          "b1629",
+          "b1630",
+          "b1631",
+          "b1632",
+          "b1633",
+          "b1634",
+          "b1635"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use the past continuous tense? Answer: (for a longer action that was happening when something else, a shorter action, happened)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "I/you/he/she/it/we/they",
+                "was/were",
+                "verb + ing"
+              ],
+              [
+                "I/you/he/she/it/we/they",
+                "was not/were not",
+                "verb + ing"
+              ],
+              [
+                "was/were",
+                "I/you/he/she/it/we/they",
+                "verb + ing?"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1636",
+          "b1637",
+          "b1638",
+          "b1639"
+        ]
+      }
+    ]
+  }
+}

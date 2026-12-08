@@ -1,0 +1,671 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-103",
+  "code": "PHL-07-103",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 103,
+  "title": "Prose",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-103.png",
+    "alt": "An open book showing Chapter 1 and Chapter 2, with a one-line summary: Hatty loves school."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Continue reading the different chapters.",
+      "2. Summarise chapters."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a chapter is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **chapter** is a division of a book or story. Each chapter has a number and sometimes a title. A chapter usually focuses on a main idea."
+          },
+          {
+            "kind": "text",
+            "text": "After you read a chapter you should be able to summarise it in your own words. This means that you have to identify the most important information from the chapter."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "A girl called Hatty",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Today you are going to read about a girl who is the same age as you. Her name is Hatty and she lives in the UK."
+          },
+          {
+            "kind": "text",
+            "text": "You can use the following table to help you summarise the chapters below:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Routine",
+                "People in Hatty’s life",
+                "Thoughts and feelings"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: Chapter 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following chapters. Pay attention to the most important information in each chapter."
+          },
+          {
+            "kind": "text",
+            "text": "Hatty"
+          },
+          {
+            "kind": "text",
+            "text": "Chapter 1"
+          },
+          {
+            "kind": "text",
+            "text": "Hatty loves school. Her father is a teacher at her school, so every day she puts on her uniform and they go to school together. Her older sister Mary goes with them as well. Hatty hates the uniform. Every day she gets up to put on her dark blue skirt, a white shirt and a blue and yellow tie. Her favourite subjects are Maths and Chemistry. She hates Art. She would like to be a doctor like her mother when she gets older. Her mother works in a hospital in London. She is a very important doctor, and people come from all over the UK to see her. Hatty wants to be a doctor too. She would like to be as important as her mother someday."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1: Chapters 2 and 3",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Chapter 2"
+          },
+          {
+            "kind": "text",
+            "text": "Hatty feels like every day is the same. Her routine never changes! She gets up at 7 a.m., eats breakfast and goes to school. After school she plays sport or has music class. She does her homework at 5 o’clock. She usually has dinner at 7 o’clock and watches television in the evening with her family. She goes to bed at 9.30. Hatty cannot wait until the school holiday when life is a bit more exciting."
+          },
+          {
+            "kind": "text",
+            "text": "Chapter 3"
+          },
+          {
+            "kind": "text",
+            "text": "Every day during school holidays, Hatty and her friends go to the park to play. Hatty and her friends love to play in the park because they live in London. London has too many people! More than 8.5 million people live in the city, and some days it feels very busy. When Hatty is in the park, she feels free. She can relax and daydream. She dreams of traveling to faraway places and having incredible adventures with her two best friends, Rachel and Gloria."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 4)",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about the chapters."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Answer the following comprehension questions about the chapters. What are Hatty’s favourite subjects at school?",
+            "mode": "choice",
+            "answerKey": "Hatty’s favourite subjects are Maths and Chemistry.",
+            "choices": [
+              {
+                "text": "Hatty’s favourite subjects are Maths and Chemistry.",
+                "correct": true,
+                "feedback": "Yes. Chapter 1 says ‘Her favourite subjects are Maths and Chemistry.’"
+              },
+              {
+                "text": "Hatty’s favourite subjects are Maths and Art.",
+                "correct": false,
+                "feedback": "Good try. Chapter 1 says she hates Art."
+              },
+              {
+                "text": "Hatty’s favourite subjects are sport and music.",
+                "correct": false,
+                "feedback": "Good try. Sport and music come after school in Chapter 2. Look for ‘favourite subjects’ in Chapter 1."
+              }
+            ],
+            "hint": "Look in Chapter 1 for the words ‘favourite subjects’. Be careful: there is also a subject she hates.",
+            "solution": [
+              "Look in Chapter 1 for the words ‘favourite subjects’.",
+              "It says: ‘Her favourite subjects are Maths and Chemistry. She hates Art.’",
+              "So the answer is: Hatty’s favourite subjects are Maths and Chemistry."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Answer the following comprehension questions about the chapters. What does she want to be when she grows up?",
+            "mode": "choice",
+            "answerKey": "Hatty wants to be a doctor when she grows up.",
+            "choices": [
+              {
+                "text": "Hatty wants to be a doctor when she grows up.",
+                "correct": true,
+                "feedback": "Yes. She would like to be a doctor like her mother."
+              },
+              {
+                "text": "Hatty wants to be a teacher when she grows up.",
+                "correct": false,
+                "feedback": "Good try. Her father is a teacher. Read the end of Chapter 1 again."
+              }
+            ],
+            "hint": "Look at the end of Chapter 1. What job does her mother do?",
+            "solution": [
+              "Look at the end of Chapter 1.",
+              "It says: ‘She would like to be a doctor like her mother when she gets older.’",
+              "So the answer is: Hatty wants to be a doctor when she grows up."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Answer the following comprehension questions about the chapters. Why does she want to be that when she grows up?",
+            "mode": "self-check",
+            "answerKey": "Hatty wants to be a doctor because her mother is one and she would like to be as important as her mother.",
+            "hint": "Read the last few sentences of Chapter 1. Who in her family does this job, and how does Hatty feel about that person?",
+            "solution": [
+              "Read the end of Chapter 1.",
+              "Her mother is a doctor: ‘a very important doctor’.",
+              "It says: ‘She would like to be as important as her mother someday.’",
+              "So the answer is: Hatty wants to be a doctor because her mother is one and she would like to be as important as her mother."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Answer the following comprehension questions about the chapters. Does Hatty seem happy with her life in Chapter 2?",
+            "mode": "choice",
+            "answerKey": "Hatty seems a little bored with her life in Chapter 2.",
+            "choices": [
+              {
+                "text": "Hatty seems a little bored with her life in Chapter 2.",
+                "correct": true,
+                "feedback": "Yes. Every day is the same, and she cannot wait for life to be a bit more exciting."
+              },
+              {
+                "text": "Hatty seems very excited with her life in Chapter 2.",
+                "correct": false,
+                "feedback": "Good try. She says every day is the same and she wants life to be more exciting."
+              }
+            ],
+            "hint": "Read the first two sentences and the last sentence of Chapter 2. How does Hatty feel about doing the same things every day?",
+            "solution": [
+              "Read Chapter 2 again.",
+              "It says ‘every day is the same’ and ‘Her routine never changes!’",
+              "She ‘cannot wait until the school holiday when life is a bit more exciting’, so her life now is not exciting.",
+              "So the answer is: Hatty seems a little bored with her life in Chapter 2."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (5 to 7)",
+        "source": [
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Answer the following comprehension questions about the chapters. What does Hatty do during school holidays?",
+            "mode": "choice",
+            "answerKey": "During school holidays, Hatty and her friends go to the park to play.",
+            "choices": [
+              {
+                "text": "During school holidays, Hatty and her friends go to the park to play.",
+                "correct": true,
+                "feedback": "Yes. Chapter 3 begins with this."
+              },
+              {
+                "text": "During school holidays, Hatty goes to music class.",
+                "correct": false,
+                "feedback": "Good try. Music class is after school in Chapter 2. Read the first sentence of Chapter 3."
+              }
+            ],
+            "hint": "Read the first sentence of Chapter 3.",
+            "solution": [
+              "Read the first sentence of Chapter 3.",
+              "It says: ‘Every day during school holidays, Hatty and her friends go to the park to play.’",
+              "So the answer is: During school holidays, Hatty and her friends go to the park to play."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Answer the following comprehension questions about the chapters. How does Hatty feel when she is in the park?",
+            "mode": "self-check",
+            "answerKey": "Hatty feels free in the park. She can relax and daydream.",
+            "hint": "Find ‘When Hatty is in the park’ in Chapter 3 and read the next two sentences.",
+            "solution": [
+              "Find ‘When Hatty is in the park’ in Chapter 3.",
+              "It says: ‘she feels free. She can relax and daydream.’",
+              "So the answer is: Hatty feels free in the park. She can relax and daydream."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Answer the following comprehension questions about the chapters. Where do you think Hatty would like to visit?",
+            "mode": "self-check",
+            "answerKey": "Answers will vary.",
+            "hint": "Read the last sentence of Chapter 3. What does Hatty dream about? Choose a place you think she would like.",
+            "solution": [
+              "This question asks what you think, so answers will vary.",
+              "At the end of Chapter 3, Hatty dreams of ‘traveling to faraway places and having incredible adventures’.",
+              "Choose a faraway place you think she would enjoy, and say why in a full sentence.",
+              "Answers will vary: your answer is your own idea."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b26"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Summarise the three different chapters. You can use the chart in the overview to help you."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Routine",
+                "People in Hatty’s life",
+                "Thoughts and feelings"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3",
+            "prompt": "Summarise the three different chapters. You can use the chart in the overview to help you.",
+            "mode": "self-check",
+            "answerKey": "Chapter 1\nHatty loves her school but hates her uniform. She also loves Maths and Chemistry but hates Art. She wants to be a doctor like her mother one day.\nChapter 2\nHatty feels a little bored because her routine is always the same. She cannot wait for the school holiday to start so that her life will be more exciting.\nChapter 3\nDuring Hatty’s school holiday, she goes to the park with her friends to play. Because London is so crowded with people, she feels free when she is in the park. Hatty and her friends daydream about having incredible adventures.",
+            "hint": "For each chapter, ask: what is the main idea? Use the chart: her routine, the people in her life, and her thoughts and feelings. Write two or three sentences.",
+            "solution": [
+              "To summarise means to say the most important information in your own words.",
+              "Chapter 1: what Hatty loves and hates at school, and what she wants to be.",
+              "Chapter 2: her routine, and how she feels about it.",
+              "Chapter 3: what she does in the school holiday, and how she feels in the park.",
+              "Write two or three sentences for each chapter, in your own words.",
+              "Your summaries will be different. The handbook’s example for Chapter 2: Hatty feels a little bored because her routine is always the same."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-103 Activity 1 (read the chapters) has no answer key, so it has no question block; the chapters are shown for Activity 2 and 3.",
+      "PHL-07-103 Activity 2 Q7 spells the name ‘Hattie’; it should be ‘Hatty’, as everywhere else. Corrected in Sensebod.",
+      "PHL-07-103 Chapter 3 uses the American spelling ‘traveling’; the British spelling is ‘travelling’. Kept as in the Word file.",
+      "PHL-07-103 Activity 3: the answer key’s Chapter 3 summary says ‘Hatty and her friends daydream about having incredible adventures’, but only Hatty daydreams; it should be ‘Hatty daydreams about having incredible adventures with her two best friends, Rachel and Gloria’. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-103",
+    "title": "Prose",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Continue reading the different chapters.",
+      "2. Summarise chapters."
+    ],
+    "teachingAids": "1. Text at the end of the lesson plan\n2. Questions and table at the end of the lesson plan",
+    "preparation": "1. Write chapter 2 and chapter 3 of the text at the end of the lesson plan on the board.\n2. Write the questions at the end of the lesson plan on the board.\n3. Draw the table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils if they know anything about London. Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to read a story about a girl who lives in London.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2121",
+          "b2122",
+          "b2123"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today you are going to read about a girl who is the same age as you. Her name is Hatty and she lives in the UK.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you guess what Hatty does every day?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down pupils’ ideas on the board. (Example answers: She gets up at 7 o’clock. She goes to school. She does her homework in the evening.)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am going to read the first chapter to you. This chapter introduces Hatty. After I finish reading, I want you to summarise what we have learnt about Hatty.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the first chapter to pupils (found at the end of the lesson plan). Read slowly and clearly with expression to make the text interesting.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the chapter again and ask pupils to write notes about Hatty.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their notes.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss the answers as a class. (Example answers: lives in London, loves school, dad is a teacher, mum is a doctor, sister is called Mary, wears a school uniform that she hates, loves maths and chemistry, hates art, wants to be a doctor)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2124",
+          "b2125",
+          "b2126",
+          "b2127",
+          "b2128",
+          "b2129",
+          "b2130",
+          "b2131",
+          "b2132"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to chapter 2 on the board. Say: Now we are going to read the second chapter of the story. I am going to read it to you and I want you to following along.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read chapter 2 to pupils. Read slowly and clearly with expression.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read chapter 2 by themselves. Give pupils time to read.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pupils have finished reading, ask pupils to work in pairs to answer the questions on the board about the story.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: 1. b, 2. a, 3. c, 4. c, 5. b, 6. b)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2133",
+          "b2134",
+          "b2135",
+          "b2136",
+          "b2137",
+          "b2138"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to chapter 3 on the board. Say: Now I want you to read the third chapter by yourself.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to read. Move around the classroom to help struggling readers.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to use a table to help us summarise the story. Look at the table on the board. I want you to fill in the missing information in the table. Use the headings to help you. For example, what is Hatty’s daily routine during the school term? She gets up, puts on her uniform and goes to school. What does she do every day during holidays?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table into their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure that pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Review the table as a class. Invite pupils to share what they have put in each part of the table.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: Routine - gets up, puts on her uniform, goes to school, studies, plays sport or has music class, does her homework, has dinner, watches TV, goes to bed, at holiday plays in the park every day; People in Hatty’s life - her father, her mother, her sister Mary, her friends Rachel and Gloria; Thoughts and feelings - loves school, loves maths and chemistry, hates art, would like to be a doctor, likes to be with her friends, wants to be important like her mother, feels free in the park, dreams of traveling and having adventures with her friends)"
+          }
+        ],
+        "source": [
+          "b2139",
+          "b2140",
+          "b2141",
+          "b2142",
+          "b2143",
+          "b2144",
+          "b2145",
+          "b2146",
+          "b2147"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Hatty wants to travel to faraway places with her friends and have adventures. Ask: Where do you think she would like to go? What kind of adventures would they have? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT: CHAPTER 1 IS A LISTENING TEXT, WRITE CHAPTERS 2 & 3 ON THE BOARD]"
+          },
+          {
+            "kind": "do",
+            "text": "Chapter 1"
+          },
+          {
+            "kind": "do",
+            "text": "Hatty loves school. Her father is a teacher at her school, so every day she puts on her uniform and they go to school together. Her older sister Mary goes with them as well. Hatty hates the uniform. Every day she gets up to put on her dark blue skirt, a white shirt and a blue and yellow tie. Her favourite subjects are maths and chemistry. She hates art. She would like to be a doctor like her mother when she gets older. Her mother works in a hospital in London. She is a very important doctor and people come from all over the UK to see her. Hatty wants to be a doctor too. She would like to be as important as her mother someday."
+          },
+          {
+            "kind": "do",
+            "text": "Chapter 2"
+          },
+          {
+            "kind": "do",
+            "text": "Hatty feels like every day is the same. Her routine never changes! She gets up at 7am, eats breakfast and goes to school. After school she plays sport or has music class. She does her homework at 5 o’clock. She usually has dinner at 7 o’clock and watches television in the evening with her family. She goes to bed at 9.30. Hatty cannot wait until the school holiday when life is a bit more exciting."
+          },
+          {
+            "kind": "do",
+            "text": "Chapter 3"
+          },
+          {
+            "kind": "do",
+            "text": "Every day during school holidays Hatty and her friends go to the park to play. Hatty and her friends love to play in the park because they live in London. London has too many people! More than 8.5 million people live in city and some days it feels very busy. When Hatty is in the park she feels free. She can relax and daydream. She dreams of traveling to faraway places and having incredible adventures with her two best friends, Rachel and Gloria."
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTIONS]"
+          },
+          {
+            "kind": "do",
+            "text": "Hatty lives in…………    a. Liverpool   b. London  c. Luton",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Her mother is a………   a. doctor     b. nurse    c. teacher",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Hatty has………….   a. 1 brother   b. 2 sisters  c. 1 sister",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Her favourite subjects at school are… a. Maths and Art   b. Chemistry and Art   c. Maths and Chemistry.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She plays sport………  a. at school   b. after school    c. in the evening",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "At half past 9 she……  a. watches television   b. goes to bed    c. has dinner",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Routine",
+                "People in Hatty’s life",
+                "Thoughts and feelings"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b2148",
+          "b2149",
+          "b2150",
+          "b2151",
+          "b2152",
+          "b2153",
+          "b2154",
+          "b2155",
+          "b2156",
+          "b2157",
+          "b2158",
+          "b2159",
+          "b2160",
+          "b2161",
+          "b2162",
+          "b2163",
+          "b2164",
+          "b2165"
+        ]
+      }
+    ]
+  }
+}

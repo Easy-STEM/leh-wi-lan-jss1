@@ -1,0 +1,575 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-053",
+  "code": "PHM-07-053",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 53,
+  "title": "Ratio Problems with Three or More Terms",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-053.png",
+    "alt": "Three stacks of 5s in the ratio 3 : 1 : 2 make 15, 5 and 10, sharing 30 among three people."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to share quantities among given ratios with three or more terms."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Three or more groups",
+        "source": [
+          "b384"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you shared a given quantity into 2 groups. In this lesson, you will share a quantity into 3 or more groups."
+          },
+          {
+            "kind": "text",
+            "text": "This means that the ratio in the problem will have 3 or more terms."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The three sisters problem",
+        "source": [
+          "b385",
+          "b386"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "For example, consider the problem: 3 sisters divided 30 pineapples between them in the ratio 3 : 1 : 2."
+          },
+          {
+            "kind": "text",
+            "text": "Note that this problem asks us to divide the 30 pineapples into 3 groups of different sizes."
+          },
+          {
+            "kind": "text",
+            "text": "For every 3 pineapples that the first sister gets, the second sister gets 1 pineapple and the third sister gets 2 pineapples."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Add up all the terms",
+        "source": [
+          "b387"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You will follow the same steps in the previous lesson to solve problems in this lesson."
+          },
+          {
+            "kind": "tip",
+            "text": "Instead of adding 2 terms to find the total parts, you will add up all of the terms in the ratio."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Steps for the example",
+        "source": [
+          "b388",
+          "b389"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "These are the steps to solve the problem above:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Step",
+                "Example Problem"
+              ],
+              [
+                "1. Find the total number of parts in the ratio. Add the 3 parts together to find the total parts.",
+                "In the example, there are 3 + 1 + 2 = 6 parts."
+              ],
+              [
+                "2. Write a fraction for each group you are sharing into.",
+                "Sister 1 gets $\\frac{3}{6}$ of the pineapples\nSister 2 gets $\\frac{1}{6}$ of the pineapples\nSister 3 gets $\\frac{2}{6}$ of the pineapples"
+              ],
+              [
+                "3. Multiply each fraction by the number you are sharing.",
+                "Sister 1 gets $\\frac{3}{6}×30=15$ pineapples\nSister 2 gets $\\frac{1}{6}×30=5$ pineapples\nSister 3 gets $\\frac{2}{6}×30=10$ pineapples"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Check your answer",
+        "source": [
+          "b390"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "You can check your answer by adding the results. They should equal the original amount you shared. In this example problem, $15+5+10=30$ pineapples."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b392",
+          "b393",
+          "b394",
+          "b395",
+          "b396",
+          "b397",
+          "b398",
+          "b399",
+          "b400"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Share $Le 100,000.00$ among 4 people, Fatu, David, Alice and Mustapha in the ratio $3 : 4 : 2 : 1$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find the total number of parts: $3+4+2+1 = 10$ parts",
+              "Step 2. Write a fraction for each group: $\\frac{3}{10}$, $\\frac{4}{10}$, $\\frac{2}{10}$, $\\frac{1}{10}$",
+              "Step 3. Multiply the total quantity (100,000) by each fraction to find the size of each person’s share:",
+              "Fatu’s share: $\\frac{3}{10}×100,000=3×10,000=Le 30,000.00$",
+              "David’s share: $\\frac{4}{10}×100,000=4×10,000=Le 40,000.00$",
+              "Alice’s share: $\\frac{2}{10}×100,000=2×10,000=Le 20,000.00$",
+              "Mustapha’s share: $\\frac{1}{10}×100,000=1×10,000=Le 10,000.00$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b401",
+          "b402",
+          "b403",
+          "b404",
+          "b405",
+          "b406",
+          "b407",
+          "b408"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Divide 72 plums among 3 friends in the ratio 4 : 2 : 3."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Find the total number of parts: $4+2+3 = 9$ parts",
+              "Step 2. Write a fraction for each group: $\\frac{4}{9}$, $\\frac{2}{9}$, $\\frac{3}{9}$",
+              "Step 3. Multiply the total quantity (72) by each fraction to find the size of each person’s share:",
+              "Friend 1: $\\frac{4}{9}×72=4×8=32$ plums",
+              "Friend 2: $\\frac{2}{9}×72=2×8=16$ plums",
+              "Friend 3: $\\frac{3}{9}×72=3×8=24$ plums"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b410"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Share Le 24,000.00 among 3 friends in the ratio 3 : 5 : 4.",
+            "mode": "self-check",
+            "answerKey": "Le 6,000.00, Le 10,000.00, and Le 8,000.00",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 3 : 5 : 4 means the money is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $3+5+4=12$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $24,000\\div12=2,000$ leones.",
+              "The first friend gets 3 parts: $3\\times2,000=6,000$ leones.",
+              "The second friend gets 5 parts: $5\\times2,000=10,000$ leones.",
+              "The third friend gets 4 parts: $4\\times2,000=8,000$ leones.",
+              "Check by adding the shares: $6,000+10,000+8,000=24,000$. This is the whole amount, so the shares are right.",
+              "The shares are Le 6,000.00, Le 10,000.00 and Le 8,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b411"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Divide 45 kg of pepper among 3 people in the ratio 2 : 3 : 4.",
+            "mode": "self-check",
+            "answerKey": "10 kg, 15 kg, and 20 kg",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 2 : 3 : 4 means the 45 kg of pepper is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $2+3+4=9$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $45\\div9=5$ kg.",
+              "The first person gets 2 parts: $2\\times5=10$ kg.",
+              "The second person gets 3 parts: $3\\times5=15$ kg.",
+              "The third person gets 4 parts: $4\\times5=20$ kg.",
+              "Check by adding the shares: $10+15+20=45$. This is the whole amount, so the shares are right.",
+              "The shares are 10 kg, 15 kg and 20 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b412"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Four friends, Ben, Juliet, Sia and John picked 48 mangoes from a tree. They want to divide them in the ratio 4 : 2 : 3 : 3. How many mangoes does each person get?",
+            "mode": "self-check",
+            "answerKey": "Ben’s share: 16 mangoes; Juliet’s share: 8 mangoes; Sia’s share: 12 mangoes; John’s share: 12 mangoes",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 4 : 2 : 3 : 3 means the 48 mangoes is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $4+2+3+3=12$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $48\\div12=4$ mangoes.",
+              "Ben gets 4 parts: $4\\times4=16$ mangoes.",
+              "Juliet gets 2 parts: $2\\times4=8$ mangoes.",
+              "Sia gets 3 parts: $3\\times4=12$ mangoes.",
+              "John gets 3 parts: $3\\times4=12$ mangoes.",
+              "Check by adding the shares: $16+8+12+12=48$. This is the whole amount, so the shares are right.",
+              "Ben gets 16 mangoes, Juliet gets 8 mangoes, Sia gets 12 mangoes and John gets 12 mangoes."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b413"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Share 60 bananas among 3 children in the ratio 3 : 2 : 5.",
+            "mode": "self-check",
+            "answerKey": "18 bananas, 12 bananas, 30 bananas",
+            "hint": "Add the numbers in the ratio to get the total number of parts. Divide the whole amount by that total to find 1 part. Then multiply 1 part by each number in the ratio.",
+            "solution": [
+              "Sharing in the ratio 3 : 2 : 5 means the 60 bananas is cut into equal parts, and each share gets the number of parts shown in the ratio.",
+              "Add the numbers in the ratio to find the total number of parts: $3+2+5=10$ parts.",
+              "Find the size of 1 part. Divide the total by the number of parts: $60\\div10=6$ bananas.",
+              "The first child gets 3 parts: $3\\times6=18$ bananas.",
+              "The second child gets 2 parts: $2\\times6=12$ bananas.",
+              "The third child gets 5 parts: $5\\times6=30$ bananas.",
+              "Check by adding the shares: $18+12+30=60$. This is the whole amount, so the shares are right.",
+              "The children get 18 bananas, 12 bananas and 30 bananas."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-053",
+    "title": "Ratio Problems with Three or More Terms",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to share quantities among given ratios with three or more terms."
+    ],
+    "teachingAids": "Questions",
+    "preparation": "Write the questions, in the Opening, Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board: Divide 18 oranges between Tom and Alie in the ratio 2:1.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 1 minute to find the answer.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give Tom’s share. (Answer: $\\frac{2}{3}×18=12$ oranges)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to give Alie’s share. (Answer: $\\frac{1}{3}×18=6$ oranges)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to share a quantity among a given ratio with three or more terms.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b412",
+          "b413",
+          "b414",
+          "b415",
+          "b416",
+          "b417"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the question on the board: 3 sisters divided 30 pineapples between them in the ratio 3:1:2.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the total ratio. (Answer: 3 + 1 + 2 = 6)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The first sister received 3 parts.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the number of pineapples in the first share on the board: $\\frac{3}{6} of 30 Pineapples=\\frac{3}{6}×30=15 Pineapples$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to calculate the number of pineapples in the second and third sisters’ shares in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to come to the board and write the two answers, while other pupils check their answers. (Answers: 2nd share $=\\frac{1}{6}×30=5$ pineapples; 3rd share $=\\frac{2}{6}×30=10$ pineapples)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read another question on the board: Share $Le 20,000$ among 4 boys, Alfred, Tejan, Jimmy and Frank in the ratio 3:8:5:4.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the total ratio. (Answer: $3+8+5+4=20$)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the initials of the boys with their respective ratios on the board:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$A:T:J:F$"
+          },
+          {
+            "kind": "do",
+            "text": "$3:8:5:4$"
+          },
+          {
+            "kind": "do",
+            "text": "Calculate Alfred’s share on the board:$\\frac{3}{20}×Le20,000=Le3000$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to find the shares of the other 3 boys.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to stand and give the 3 answers. Write their answers on the board for pupils to check their own work. (Answers: Tejan’s share  $=\\frac{8}{20}×Le20,000=Le8000$ Jimmy’s share $=\\frac{5}{20}×Le20,000=Le5000$ Frank’s share $=\\frac{4}{20}=Le20,000=Le4000$)",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b418",
+          "b419",
+          "b420",
+          "b421",
+          "b422",
+          "b423",
+          "b424",
+          "b425",
+          "b426",
+          "b427",
+          "b428",
+          "b429",
+          "b430",
+          "b431",
+          "b432"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board: Divide 90 oranges among 4 friends in the ratio 3:4:2:6.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Make sure that each pupil participates in the pair work.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around and check for any misconceptions and clarify it.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to stand and read out the answers for the first and second shares.  (Answers: First share $=\\frac{3}{15}×90=18$ oranges; Second share$=\\frac{4}{15}×90=24$oranges)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to stand and read out the answers for the third and fourth shares. (Answers: Third share $=\\frac{2}{15}×90=12$ oranges; Fourth share$=\\frac{6}{15}×90=36$ oranges)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b433",
+          "b434",
+          "b435",
+          "b436",
+          "b437",
+          "b438",
+          "b439"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the question on the board: Share$Le 60,000$ among four girls: Isata, M’balu, Fatu and Hawa in the ratio 4:1:2:5.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss their answers with the next pupil.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around and check on pupils’ work.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask four pupils to come to the board at once and write the solutions for the shares of the four girls (Answer: Isata’s share $=\\frac{4}{12}×Le60,000=Le20,000$ M’balu’s share $=\\frac{1}{12}×Le60,000=Le5000$; Fatu’s share $=\\frac{2}{12}×Le60,000=Le10,000$; Hawa’s share $=\\frac{5}{12}×Le60,000=Le25,000$)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b440",
+          "b441",
+          "b442",
+          "b443",
+          "b444",
+          "b445"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe in their own words the importance of ratio in everyday life. Allow them to discuss. (Example answers: it helps in sharing, it shows fairness and transparency in sharing, and it shows unbiased.)",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b446",
+          "b447"
+        ]
+      }
+    ]
+  }
+}

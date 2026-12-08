@@ -1,0 +1,841 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-100",
+  "code": "PHM-07-100",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 100,
+  "title": "Transversal of Parallel Lines",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-100.png",
+    "alt": "Two parallel lines cut by a transversal, with co-interior angles a and 76 degrees, worked out as a + 76 = 180 so a = 104 degrees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify angles that are supplementary and angles that are equal when a transversal cuts two parallel lines.",
+      "2. Find unknown angles formed by parallel lines and a transversal line."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a transversal is",
+        "source": [
+          "b2297",
+          "b2299"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A transversal line is one that intersects two or more parallel lines."
+          },
+          {
+            "kind": "text",
+            "text": "Parallel lines are two lines on a plane that never meet. They are always the same distance apart."
+          },
+          {
+            "kind": "text",
+            "text": "In the diagram, AB and CD are parallel lines. EF is a transversal line."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image199.png",
+            "alt": "Parallel lines AB and CD cut by transversal line EF"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Adjacent angles are supplementary",
+        "source": [
+          "b2300",
+          "b2301",
+          "b2302",
+          "b2303"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you know the measure of 1 angle in a set of parallel lines with a transversal, you can find all of the other angles."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image200.png",
+            "alt": "Two parallel lines cut by a transversal, with the 8 angles labelled a to h"
+          },
+          {
+            "kind": "text",
+            "text": "Many sets of supplementary angles are formed by the transversal. All adjacent angles are supplementary. See the letters labelling the angles in the second diagram. The following sets of angles are adjacent:"
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "$a+b=180°$",
+              "$b+c=180°$",
+              "$c+d=180°$",
+              "$d+a=180°$",
+              "$e+f=180°$",
+              "$f+g=180°$",
+              "$g+h=180°$",
+              "$h+e=180°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Co-interior angles",
+        "source": [
+          "b2304",
+          "b2305"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In the diagram, d and e are called co-interior angles, which means they are both inside the parallel lines on the same side of the transversal."
+          },
+          {
+            "kind": "text",
+            "text": "They are supplementary angles even though they are not next to each other. Co-interior angles always sum up to 180."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Co-interior angles:",
+            "lines": [
+              "$d+e=180°$",
+              "$c+f=180°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Opposite and corresponding angles",
+        "source": [
+          "b2306",
+          "b2307"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Recall that opposite angles are across from each other in an intersection and are always equal. For example, in this diagram, $a=c$ and $b=d$."
+          },
+          {
+            "kind": "text",
+            "text": "Corresponding angles are in the same position on the two different intersections and are always equal. For example, $a=e$ and $d=h$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2309",
+          "b2310",
+          "b2311",
+          "b2312",
+          "b2313"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $a$ in the diagram below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image201.png",
+            "alt": "Two parallel lines cut by a transversal, with co-interior angles a and 76°"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. $a$ and $76°$ are co-interior angles, so they are supplementary. Therefore:",
+            "lines": [
+              "$a+76°$ $=$ $180°$",
+              "$a$ $=$ $180°-76°$",
+              "$a$ $=$ $104°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2314",
+          "b2315",
+          "b2316",
+          "b2317",
+          "b2318"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $m$ in the diagrams below. State your reasons."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image202.png",
+            "alt": "Parallel lines and a transversal with angle m and an angle of 52°",
+            "caption": "a."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image203.png",
+            "alt": "Parallel lines and a transversal with angle m and an angle of 110°",
+            "caption": "b."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "a. $m=52°$, because they are corresponding angles.",
+              "b. $m=110°$, because they are corresponding angles."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b2319",
+          "b2320",
+          "b2321",
+          "b2322",
+          "b2323",
+          "b2324"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the measures of $p$ and $q$. State your reasons."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image204.png",
+            "alt": "Parallel lines and a transversal with an angle of 111° and angles p and q"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$p=111°$ because they are opposite angles.",
+              "$q$ and $111°$ are supplementary angles because they are adjacent:",
+              "$q+111°$ $=$ $180°$",
+              "$q$ $=$ $180°-111°$",
+              "$q$ $=$ $69°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b2325",
+          "b2326",
+          "b2327",
+          "b2328",
+          "b2329",
+          "b2330",
+          "b2331",
+          "b2332"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the angles marked with small letters in the diagram below. State your reasons."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image205.png",
+            "alt": "Parallel lines and a transversal with an angle of 102° and angles u, v, w and x"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$v=102°$, because it is an opposite angle to $102°$.",
+              "$u=102°$, because it is a corresponding angle to $102°$.",
+              "$x$ and $102°$ are supplementary angles; use this to find $x$:",
+              "$x+102°$ $=$ $180°$",
+              "$x$ $=$ $180°-102°$",
+              "$x$ $=$ $78°$",
+              "$w$ is a supplementary angle with $u$, which is also $102°$. Therefore, $w=78°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2334",
+          "b2335",
+          "b2336"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of the angles marked with small letters in the diagrams below. State your reasons."
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image206.png",
+            "alt": "Parallel lines and a transversal with angle u and an angle of 113°",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "a. Find the value of the angle marked with a small letter in the diagram. State your reasons.",
+            "mode": "choice",
+            "answerKey": "$u=113°$",
+            "hint": "Look at where each angle sits at its crossing: above or below the parallel line, and left or right of the transversal. Angles in the same position are equal.",
+            "solution": [
+              "A transversal is a line that crosses two parallel lines.",
+              "Corresponding angles are in the same position at each place where the transversal crosses a parallel line. They are equal.",
+              "$u$ is below the top line, on the left of the transversal.",
+              "$113°$ is below the bottom line, on the left of the transversal. It is in the same position.",
+              "So $u$ and $113°$ are corresponding angles, and they are equal. They are not next to each other, so they do not add to $180°$.",
+              "Answer: $u=113°$."
+            ],
+            "choices": [
+              {
+                "text": "$u=113°$",
+                "correct": true,
+                "feedback": "Yes. $u$ and $113°$ are in the same position on the two intersections, so they are corresponding angles, and corresponding angles are always equal."
+              },
+              {
+                "text": "$u=67°$",
+                "correct": false,
+                "feedback": "Good try. These angles are not adjacent, so they are not supplementary. They are in the same position on the two intersections: corresponding angles are equal."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image207.png",
+            "alt": "Parallel lines and a transversal with an angle of 68° and angles b and c",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "b. Find the value of the angles marked with small letters in the diagram. State your reasons.",
+            "mode": "self-check",
+            "answerKey": "$b=68°$, $c=68°$",
+            "hint": "Find the angle at the other crossing that sits in the same position as the known angle. Then use vertically opposite angles, which are equal.",
+            "solution": [
+              "A transversal is a line that crosses two parallel lines. Here the slanted line crosses two upright parallel lines.",
+              "Corresponding angles are in the same position at each place where the transversal crosses a parallel line. They are equal.",
+              "$68°$ is above the transversal, on the right of the left line. $b$ is above the transversal, on the right of the right line.",
+              "So $b$ and $68°$ are corresponding angles: $b=68°$.",
+              "Vertically opposite angles are the angles across from each other where two lines cross. They are always equal.",
+              "$c$ is across from $b$ at the same crossing, so $c=b=68°$. ($c$ and $68°$ are also alternate angles.)",
+              "Answer: $b=68°$, $c=68°$."
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image208.png",
+            "alt": "Parallel lines and a transversal with an angle of 75° and angles a, b, c and d",
+            "caption": "c."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "c. Find the value of the angles marked with small letters in the diagram. State your reasons.",
+            "mode": "self-check",
+            "answerKey": "$a=105°$, $b=75°$, $c=105°$, $d=75°$",
+            "hint": "Start at the crossing with the known angle: use the straight line ($180°$) and vertically opposite angles. Then copy the angles to the other crossing using corresponding angles.",
+            "solution": [
+              "Angles on a straight line add up to $180°$.",
+              "At the top crossing, $a$ is next to $75°$ on the top parallel line, so $a=180°-75°=105°$.",
+              "Vertically opposite angles are the angles across from each other where two lines cross. They are always equal.",
+              "$b$ is across from $75°$, so $b=75°$.",
+              "Corresponding angles are in the same position at each place where the transversal crosses a parallel line. They are equal.",
+              "$c$ is in the same position at the bottom crossing as $a$ at the top crossing, so $c=105°$.",
+              "$d$ is in the same position as $b$, so $d=75°$.",
+              "Answer: $a=105°$, $b=75°$, $c=105°$, $d=75°$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2337"
+        ],
+        "blocks": [
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image209.png",
+            "alt": "Parallel lines and a transversal with an angle of 55° and angles t, u, v, w, x, y and z"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find the measure of each angle in the diagram below:",
+            "mode": "self-check",
+            "answerKey": "$t=125°$, $u=55°$, $v=125°$, $w=55°$, $x=125°$, $y=55°$, $z=125°$",
+            "hint": "Find the four angles at the top crossing first, using the straight line ($180°$) and vertically opposite angles. Each angle at the bottom crossing equals the one in the same position at the top.",
+            "solution": [
+              "Angles on a straight line add up to $180°$.",
+              "At the top crossing, $t$ is next to $55°$ on the top line, so $t=180°-55°=125°$.",
+              "Vertically opposite angles are the angles across from each other where two lines cross. They are always equal.",
+              "$u$ is across from $55°$, so $u=55°$. $v$ is across from $t$, so $v=125°$.",
+              "Corresponding angles are in the same position at each place where the transversal crosses a parallel line. They are equal.",
+              "At the bottom crossing, $w$ is top left, like $55°$, so $w=55°$. $x$ is top right, like $t$, so $x=125°$.",
+              "$y$ is bottom right, like $u$, so $y=55°$. $z$ is bottom left, like $v$, so $z=125°$.",
+              "Answer: $t=125°$, $u=55°$, $v=125°$, $w=55°$, $x=125°$, $y=55°$, $z=125°$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-100",
+    "title": "Transversal of Parallel Lines",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify angles that are supplementary and angles that are equal when a transversal cuts two parallel lines.",
+      "2. Find unknown angles formed by parallel lines and a transversal line."
+    ],
+    "teachingAids": "None",
+    "preparation": "Draw the angle, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at this angle on the board. Find the missing angles in the diagram:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve for x, y, and z in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to give the answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $x=180°-43°=137°$ $y=180°-137°=43°$ $z=180°-43°=137°$)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn how to find unknown angles formed by parallel lines and a transversal line.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img-missing:media/image43.emf][img-missing:media/image47.emf]"
+          }
+        ],
+        "source": [
+          "b2845",
+          "b2846",
+          "b2847",
+          "b2848",
+          "b2849",
+          "b2850",
+          "b2851"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw the diagram below on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which of these lines are parallel? (Answer: AB and CD)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Parallel lines are two lines on a plane that never meet. They are always the same distance apart.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A transversal line, EF, cuts the two parallel lines. A transversal line is one that crosses two or more parallel lines.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label the angles in the diagram on the board as shown →",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name all the supplementary angles found in the diagram. Write their responses on the board. (Answer: $a+b=180°, b+c=180°, c+d=180°, d+a=180°,e+f=180°, f+g=180°,g+h=180°, h+e=180°$)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label angle a as 105 degrees.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What other angles can you find now?",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Encourage pupils to notice that they can already calculate b, c, and d. Lines EF and AB are intersecting lines.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve for b, c, and d on the board. (Answers: $b=180°-105°=75°$ $c=180°-75°=105°$ $d=180°-105°=75°$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Label angles b, c, and d in the diagram.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the angles d and e in the diagram. They are supplementary angles even though they are not next to each other. They are measures add up to 180°. They are called ‘interior’ angles, which is another for word for inside. To call them co-interior means they are both inside the parallel lines. Co-interior angles always sum up to 180°.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Co-interior angles: $d+e=180°$  $c+f=180°$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the measure of angle e?",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to think about it for a moment before sharing their answers. Encourage them to see that $180°-d$ will give angle e.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $e=180°-d=180°-75°=105°$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Follow the same process to find the measure of angle f. (Answer: $f=180°-c=180°-105°=75°$)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have now found all of the missing angles except g and h. Can you find these missing angles?",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve for g and h in their exercise books. Remind them that EF and CD are intersecting lines.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to stand and give their answers.",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: $g=180°-f=180°-75°=105°$"
+          },
+          {
+            "kind": "do",
+            "text": "$h=180°-e=180°-105°=75°$)"
+          },
+          {
+            "kind": "do",
+            "text": "Label all of the angles on the diagram.",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the diagram on the board and share anything they notice. (Example answers: there are only 2 angle measures, 75 and 105, the two intersections match each other, angles a, c, e, and g are equal to each other, angles b, d, f, and h are equal to each other)",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Recall that opposite angles are across from each other in an intersection and are always equal. For example, a=c and b=d.",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Corresponding angles are in the same position on the two different intersections and are always equal. For example, a=e and d=h.",
+            "label": "24.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which angle corresponds to b? (Answer: f)",
+            "label": "25.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which angle corresponds to c? (Answer: g)",
+            "label": "26.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2852",
+          "b2853",
+          "b2854",
+          "b2855",
+          "b2856",
+          "b2857",
+          "b2858",
+          "b2859",
+          "b2860",
+          "b2861",
+          "b2862",
+          "b2863",
+          "b2864",
+          "b2865",
+          "b2866",
+          "b2867",
+          "b2868",
+          "b2869",
+          "b2870",
+          "b2871",
+          "b2872",
+          "b2873",
+          "b2874",
+          "b2875",
+          "b2876",
+          "b2877",
+          "b2878",
+          "b2879",
+          "b2880"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Find the values of the angles marked p, q, r, and s.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[img-missing:media/image43.emf][img-missing:media/image47.emf]"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which angle is opposite the angle marked 112? (Answer: $q$)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which is a corresponding angle to 112? (Answer: $s$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to find the missing angles.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to make sure that each pupil participates in pair work.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check for pupils’ understanding of the concept and clear any misconceptions.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to give their answers for $p$ and $q$.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer:$p=180°-112°=68°$ $q=112°$ because opposite angles are equal)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pair to give the values of $r$ and $s$.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $s=112°$ because corresponding angles are equal $r=180°-112°=68°$)"
+          },
+          {
+            "kind": "picture",
+            "text": "[img-missing:media/image43.emf]"
+          },
+          {
+            "kind": "picture",
+            "text": "[img-missing:media/image47.emf]"
+          }
+        ],
+        "source": [
+          "b2881",
+          "b2882",
+          "b2883",
+          "b2884",
+          "b2885",
+          "b2886",
+          "b2887",
+          "b2888",
+          "b2889",
+          "b2890",
+          "b2891",
+          "b2892"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Find the values of the missing angles.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions where necessary.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to turn and share answers with their seatmates.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask different pupils to come to the board and label each of the missing angles.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: $m=o=q=69°$ and $n=p=r=t=111°$)"
+          }
+        ],
+        "source": [
+          "b2893",
+          "b2894",
+          "b2895",
+          "b2896",
+          "b2897",
+          "b2898",
+          "b2899"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions about the diagram in independent practice. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Which angle is opposite $m$? (Answer: $o$)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the opposite angle of $r$? (Answer: $t$)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the corresponding angle of $t$? (Answer: $p$)",
+            "label": "c.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b2900",
+          "b2901",
+          "b2902",
+          "b2903",
+          "b2904"
+        ]
+      }
+    ]
+  }
+}

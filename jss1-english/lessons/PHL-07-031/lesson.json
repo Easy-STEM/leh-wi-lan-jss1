@@ -1,0 +1,843 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-031",
+  "code": "PHL-07-031",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 31,
+  "title": "The Simple Past Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-031.png",
+    "alt": "Verbs changing to the past: walk becomes walked by adding ed, while the irregular verbs see and run become saw and ran."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define the simple past tense.",
+      "2. Make sentences in the simple past tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "The simple past tense",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **simple past tense** is used to describe actions that were completed in the past."
+          },
+          {
+            "kind": "text",
+            "text": "The simple past tense is formed by adding ‘-ed’ to the verb. For example: walk**ed**, talk**ed**, play**ed**, watch**ed**, listen**ed**, cook**ed**."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Irregular verbs",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Many common verbs are written differently in the simple past tense."
+          },
+          {
+            "kind": "text",
+            "text": "You have to learn these verbs by memorising them. We call these verbs ‘irregular verbs’."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Common irregular verbs",
+        "source": [
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Here is a table of some common irregular verbs in the simple past tense:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Verb",
+                "Simple past tense"
+              ],
+              [
+                "leave",
+                "left"
+              ],
+              [
+                "meet",
+                "met"
+              ],
+              [
+                "do",
+                "did"
+              ],
+              [
+                "see",
+                "saw"
+              ],
+              [
+                "sit",
+                "sat"
+              ],
+              [
+                "have/has",
+                "had"
+              ],
+              [
+                "am/is/are",
+                "was/were"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 5)",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the correct form of the verb in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: My mother _________ (help) me get ready this morning.",
+            "mode": "choice",
+            "answerKey": "helped",
+            "choices": [
+              {
+                "text": "helped",
+                "correct": true,
+                "feedback": "Yes. ‘Help’ is regular: help + ‘-ed’ = ‘helped’."
+              },
+              {
+                "text": "help",
+                "correct": false,
+                "feedback": "Good try. ‘Help’ is the verb from the brackets unchanged. The sentence tells what my mother did, so add ‘-ed’."
+              },
+              {
+                "text": "helpt",
+                "correct": false,
+                "feedback": "Good try. ‘Help’ is a regular verb, so it takes ‘-ed’."
+              }
+            ],
+            "hint": "Check the table of irregular verbs first. If the verb is not there, add ‘-ed’ (or just ‘d’ if it already ends in ‘e’).",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Help’ is regular: help + ‘-ed’ = ‘helped’.",
+              "So the answer is ‘helped’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: Sanaa _________ (leave) school early.",
+            "mode": "choice",
+            "answerKey": "left",
+            "choices": [
+              {
+                "text": "left",
+                "correct": true,
+                "feedback": "Yes. ‘Leave’ is irregular: the table gives ‘left’."
+              },
+              {
+                "text": "leaved",
+                "correct": false,
+                "feedback": "Good try. ‘Leave’ is an irregular verb, so it does not take ‘-ed’. Check the table."
+              },
+              {
+                "text": "leaving",
+                "correct": false,
+                "feedback": "Good try. ‘Leaving’ needs a helper, as in ‘was leaving’. The simple past is one word."
+              }
+            ],
+            "hint": "This is an irregular verb, so it does not take ‘-ed’. Look for it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Leave’ is irregular: the table gives ‘left’.",
+              "So the answer is ‘left’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: I __________ (see) her leave school early.",
+            "mode": "choice",
+            "answerKey": "saw",
+            "choices": [
+              {
+                "text": "saw",
+                "correct": true,
+                "feedback": "Yes. ‘See’ is irregular: the table gives ‘saw’."
+              },
+              {
+                "text": "seed",
+                "correct": false,
+                "feedback": "Good try. ‘See’ is an irregular verb, so it does not take ‘-ed’. Check the table."
+              },
+              {
+                "text": "seen",
+                "correct": false,
+                "feedback": "Good try. ‘Seen’ needs a helper like ‘have’. The simple past is in the table."
+              }
+            ],
+            "hint": "This is an irregular verb, so it does not take ‘-ed’. Look for it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘See’ is irregular: the table gives ‘saw’.",
+              "So the answer is ‘saw’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: We ___________ (practise) our spelling yesterday.",
+            "mode": "choice",
+            "answerKey": "practised",
+            "choices": [
+              {
+                "text": "practised",
+                "correct": true,
+                "feedback": "Yes. ‘Practise’ is regular and already ends in ‘e’, so add ‘d’: ‘practised’."
+              },
+              {
+                "text": "practiseed",
+                "correct": false,
+                "feedback": "Good try. ‘Practise’ already ends in ‘e’, so only add ‘d’."
+              },
+              {
+                "text": "practise",
+                "correct": false,
+                "feedback": "Good try. ‘Yesterday’ tells us it is past, so the verb must change."
+              }
+            ],
+            "hint": "Check the table of irregular verbs first. If the verb is not there, add ‘-ed’ (or just ‘d’ if it already ends in ‘e’).",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Practise’ is regular and already ends in ‘e’, so add ‘d’: ‘practised’.",
+              "So the answer is ‘practised’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: The book _______ (is) on the table last night.",
+            "mode": "choice",
+            "answerKey": "was",
+            "choices": [
+              {
+                "text": "was",
+                "correct": true,
+                "feedback": "Yes. ‘Is’ is irregular: the table gives ‘was/were’. For one book we use ‘was’."
+              },
+              {
+                "text": "were",
+                "correct": false,
+                "feedback": "Good try. ‘Were’ is for more than one (or ‘you’). There is one book."
+              },
+              {
+                "text": "is",
+                "correct": false,
+                "feedback": "Good try. ‘Last night’ is past, so ‘is’ must change."
+              }
+            ],
+            "hint": "This is an irregular verb, so it does not take ‘-ed’. Look for it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Is’ is irregular: the table gives ‘was/were’. For one book we use ‘was’.",
+              "So the answer is ‘was’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (6 to 10)",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: She __________ (run) for 30 minutes.",
+            "mode": "choice",
+            "answerKey": "ran",
+            "choices": [
+              {
+                "text": "ran",
+                "correct": true,
+                "feedback": "Yes. ‘Run’ is irregular: its simple past is ‘ran’."
+              },
+              {
+                "text": "runned",
+                "correct": false,
+                "feedback": "Good try. ‘Run’ is an irregular verb, so it does not take ‘-ed’."
+              },
+              {
+                "text": "running",
+                "correct": false,
+                "feedback": "Good try. ‘Running’ needs a helper, as in ‘was running’. The simple past is one word."
+              }
+            ],
+            "hint": "This is an irregular verb, so it does not take ‘-ed’. It is not in the table: think how you say ‘Yesterday she …’.",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Run’ is irregular: its simple past is ‘ran’.",
+              "So the answer is ‘ran’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: Darius _______ (kiss) his wife goodbye.",
+            "mode": "choice",
+            "answerKey": "kissed",
+            "choices": [
+              {
+                "text": "kissed",
+                "correct": true,
+                "feedback": "Yes. ‘Kiss’ is regular: kiss + ‘-ed’ = ‘kissed’."
+              },
+              {
+                "text": "kissing",
+                "correct": false,
+                "feedback": "Good try. ‘Kissing’ needs a helper, as in ‘was kissing’. The simple past is one word."
+              },
+              {
+                "text": "kist",
+                "correct": false,
+                "feedback": "Good try. ‘Kiss’ is a regular verb, so it takes ‘-ed’."
+              }
+            ],
+            "hint": "Check the table of irregular verbs first. If the verb is not there, add ‘-ed’ (or just ‘d’ if it already ends in ‘e’).",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Kiss’ is regular: kiss + ‘-ed’ = ‘kissed’.",
+              "So the answer is ‘kissed’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: The corn in the garden _______ (seem) taller this morning.",
+            "mode": "choice",
+            "answerKey": "seemed",
+            "choices": [
+              {
+                "text": "seemed",
+                "correct": true,
+                "feedback": "Yes. ‘Seem’ is regular: seem + ‘-ed’ = ‘seemed’."
+              },
+              {
+                "text": "seem",
+                "correct": false,
+                "feedback": "Good try. ‘Seem’ is the verb from the brackets unchanged. This activity practises the simple past, so add ‘-ed’."
+              },
+              {
+                "text": "seemd",
+                "correct": false,
+                "feedback": "Good try. ‘Seem’ does not end in ‘e’, so add the full ‘-ed’."
+              }
+            ],
+            "hint": "Check the table of irregular verbs first. If the verb is not there, add ‘-ed’ (or just ‘d’ if it already ends in ‘e’).",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Seem’ is regular: seem + ‘-ed’ = ‘seemed’.",
+              "So the answer is ‘seemed’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q9",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: They ________(meet) for breakfast at 9.00 am.",
+            "mode": "choice",
+            "answerKey": "met",
+            "choices": [
+              {
+                "text": "met",
+                "correct": true,
+                "feedback": "Yes. ‘Meet’ is irregular: the table gives ‘met’."
+              },
+              {
+                "text": "meeted",
+                "correct": false,
+                "feedback": "Good try. ‘Meet’ is an irregular verb, so it does not take ‘-ed’. Check the table."
+              },
+              {
+                "text": "meets",
+                "correct": false,
+                "feedback": "Good try. ‘Meets’ is the present. We need the past."
+              }
+            ],
+            "hint": "This is an irregular verb, so it does not take ‘-ed’. Look for it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Meet’ is irregular: the table gives ‘met’.",
+              "So the answer is ‘met’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q10",
+            "prompt": "Fill in the blanks with the correct form of the verb in brackets: I _________(have) a short break after the exam.",
+            "mode": "choice",
+            "answerKey": "had",
+            "choices": [
+              {
+                "text": "had",
+                "correct": true,
+                "feedback": "Yes. ‘Have’ is irregular: the table gives ‘had’."
+              },
+              {
+                "text": "haved",
+                "correct": false,
+                "feedback": "Good try. ‘Have’ is an irregular verb, so it does not take ‘-ed’. Check the table."
+              },
+              {
+                "text": "has",
+                "correct": false,
+                "feedback": "Good try. ‘Has’ is the present for he, she or it. We need the past."
+              }
+            ],
+            "hint": "This is an irregular verb, so it does not take ‘-ed’. Look for it in the table of irregular verbs.",
+            "solution": [
+              "The simple past tense describes actions that were completed in the past.",
+              "Regular verbs add ‘-ed’. Irregular verbs are written differently, and you learn them by memorising them.",
+              "‘Have’ is irregular: the table gives ‘had’.",
+              "So the answer is ‘had’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write 3-5 sentences about what you did last weekend using the simple past tense."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write 3-5 sentences about what you did last weekend using the simple past tense.",
+            "mode": "self-check",
+            "answerKey": "Last weekend I went to church with my family. We sang many songs. Then we had a big lunch with my grandparents. After lunch I played soccer with my cousins.",
+            "hint": "Think of three things you did, in order. Start with ‘Last weekend I …’ and put every verb in the past: add ‘-ed’, or use the irregular form.",
+            "solution": [
+              "The task asks for 3 to 5 sentences about last weekend, which is in the past.",
+              "Use the simple past tense: regular verbs add ‘-ed’ (played); irregular verbs change (had, went, sang).",
+              "Write what you did first, then what came next. Words like ‘Then’ and ‘After lunch’ join the ideas.",
+              "Read each sentence and check every verb is in the past.",
+              "Your sentences will be different. Example: Last weekend I went to church with my family. We sang many songs. Then we had a big lunch with my grandparents. After lunch I played soccer with my cousins."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-031 Activity 1 Q2, Q6, Q7 (‘Sanaa ___ (leave) school early’, ‘She ___ (run) for 30 minutes’, ‘Darius ___ (kiss) his wife goodbye’) have no past time marker, so the present (‘leaves’, ‘runs’, ‘kisses’) is also correct English; each sentence should have a marker such as ‘yesterday’. Kept as in the Word file; the present-tense wrong choices were replaced with ones that are really wrong.",
+      "PHL-07-031 Activity 1 Q6 (‘run’ → ‘ran’) is an irregular verb that is not in the lesson’s table. Kept as printed.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-031",
+    "title": "The Simple Past Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define simple past tense.",
+      "2. Make sentences in the simple past tense."
+    ],
+    "teachingAids": "Tenses Table at the end of the lesson plan",
+    "preparation": "Write the Tenses table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Can you tell me about your journey to school today? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Your journey to school ended when you reached school. It happened it the past. Today we are going to study the simple past tense.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1263",
+          "b1264",
+          "b1265"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board: I left my house at 7.00am. I walked down the road. I met my friend and we walked to school together. We talked about the test we did at school yesterday.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What tense do we use to describe the journey to school this morning? Raise your hand if you think it was the simple past tense. Raise your hand if you think it was the simple present tense. Raise your hand if you think it was the future tense. (Answer: simple past tense)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It was the simple past. We use the simple past tense to tell us what happened in the past.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use the simple past tense? (Answer: to tell a story and to describe events which happened in the past)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "On the board write this sentence. We use the simple past to tell a story and to describe something which happened in the past.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the sentence in their exercise books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Underline the verbs ‘walked’ and ‘talked’ in the sentences on the board. (I walked down the road. I met my friend and we walked to school together. We talked about the test we did at school yesterday.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the simple past of ‘walk’ and ‘talk’? (Answer: walked, talked)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "On the board write ‘walk + ed’ and ‘talk + ed’.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We usually form the simple past tense by adding ‘ed’ to the verb.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils for examples of simple past verbs ending in ‘ed.’ (Example answers: played, liked, waited, cooked, watched, listened, wanted)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A lot of common verbs are written differently in the simple past tense. There is no rule, liked add ‘ed’ for these verbs. You have to learn these verbs by memorising them. We call these verbs ‘irregular verbs’.",
+            "label": "12.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1266",
+          "b1267",
+          "b1268",
+          "b1269",
+          "b1270",
+          "b1271",
+          "b1272",
+          "b1273",
+          "b1274",
+          "b1275",
+          "b1276",
+          "b1277",
+          "b1278"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (found at the end of the lesson plan).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I am sure you know many examples of verbs that do not have ‘ed’ for the simple past tense.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board from the Introduction to New Material. Underline ‘left’ in the first sentence: I left my house at 7.00am. Ask: What is the simple past of ‘leave’? (Answer: left) Write ‘left’ next to ‘leave’ in the second column of the table. Repeat this for the verbs ‘meet’ and ‘do’. (Answers: met, did)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s complete the second column of the table for the other verbs. Ask pupils if they know the simple past tense of any of the other verbs in the table. Complete the table with pupils. (Answers: go-went, see-saw, sit-sat, can-could, have/has-had, am/is/are-was/were)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the third column of the table (the column with the heading ‘Example’).",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write an example sentence for ‘left’. You can use the sentence from step 1 in the Introduction to the New Material: I left my house at 7.00am.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and write an example sentence using the simple past tense for each of the verbs in the table.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure that pupils understand and are doing the task.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1279",
+          "b1280",
+          "b1281",
+          "b1282",
+          "b1283",
+          "b1284",
+          "b1285",
+          "b1286",
+          "b1287"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils a few minutes to work in pairs and talk about their journey to school this morning.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, ask pupils to write sentences about their journey to school today. Remind them that their sentences should be in the simple past tense because the journey to school already happened.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell them to write about:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What time they left home",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How they went to school",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Who they saw or met on the way",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What time they arrived at school",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What they did when they arrived at school",
+            "label": "e)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "4.  Invite two male and two female pupils to read their sentences to the class."
+          }
+        ],
+        "source": [
+          "b1288",
+          "b1289",
+          "b1290",
+          "b1291",
+          "b1292",
+          "b1293",
+          "b1294",
+          "b1295",
+          "b1296",
+          "b1297"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What tense did you use to write your sentences? Why? (Answer: simple past tense, because we described something which happened in the past)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will say the simple present tense of the verb. I want you to tell me the verb in the simple past tense.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the simple past of the verb ‘go’? (Answer: went) Repeat this for the verbs in the table.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Simple present",
+                "Simple past",
+                "Example"
+              ],
+              [
+                "leave",
+                "",
+                ""
+              ],
+              [
+                "meet",
+                "",
+                ""
+              ],
+              [
+                "do",
+                "",
+                ""
+              ],
+              [
+                "go",
+                "",
+                ""
+              ],
+              [
+                "see",
+                "",
+                ""
+              ],
+              [
+                "sit",
+                "",
+                ""
+              ],
+              [
+                "can",
+                "",
+                ""
+              ],
+              [
+                "have/has",
+                "",
+                ""
+              ],
+              [
+                "am/is/are",
+                "",
+                ""
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1298",
+          "b1299",
+          "b1300",
+          "b1301",
+          "b1302",
+          "b1303"
+        ]
+      }
+    ]
+  }
+}

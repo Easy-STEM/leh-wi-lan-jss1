@@ -1,0 +1,1083 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-031",
+  "code": "PHM-07-031",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 31,
+  "title": "Review of Addition and Subtraction With Decimals",
+  "theme": "Everyday Arithmetic",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-031.png",
+    "alt": "A vertical sum, 134.50 plus 12.31 equals 146.81, with the decimal points lined up in a gold column."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to add and subtract decimal numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Like whole numbers",
+        "source": [
+          "b1208"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Adding and subtracting decimal numbers is similar to adding and subtracting whole numbers."
+          },
+          {
+            "kind": "text",
+            "text": "Make sure that the digits are lined up according to their place value (tens under tens, and so on)."
+          },
+          {
+            "kind": "tip",
+            "text": "Also make sure the decimal points are lined up vertically in the problem and answer."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Carry over and borrowing",
+        "source": [
+          "b1209"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You may apply the same rules for carry over and borrowing that you applied for whole numbers."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1211",
+          "b1212",
+          "b1213",
+          "b1214",
+          "b1215"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add: $134.5+12.31$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Write the numbers with the decimal points lined up vertically, then add."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "1",
+                "3",
+                "4 .",
+                "5",
+                "0"
+              ],
+              [
+                "+",
+                "1",
+                "2 .",
+                "3",
+                "1"
+              ],
+              [
+                "1",
+                "4",
+                "6 .",
+                "8",
+                "1"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: 146.81"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1216",
+          "b1217",
+          "b1218",
+          "b1219",
+          "b1220"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add: $29.52 + 12.81$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem requires carry over. Note that 1 is carried over from the tenths place (to the right of the decimal point) to the ones place (to the left of the decimal point)."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "1",
+                "1",
+                "",
+                ""
+              ],
+              [
+                "2",
+                "9 .",
+                "5",
+                "2"
+              ],
+              [
+                "+ 1",
+                "2 .",
+                "8",
+                "1"
+              ],
+              [
+                "4",
+                "2 .",
+                "3",
+                "3"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: 42.33"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1221",
+          "b1222",
+          "b1223",
+          "b1224",
+          "b1225"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract: $215.93 – 42.6$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Write the numbers vertically, with the larger number on top."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "1",
+                "",
+                "",
+                "",
+                ""
+              ],
+              [
+                "",
+                "2",
+                "11",
+                "5 .",
+                "9",
+                "3"
+              ],
+              [
+                "−",
+                "",
+                "4",
+                "2 .",
+                "6",
+                "0"
+              ],
+              [
+                "",
+                "1",
+                "7",
+                "3 .",
+                "3",
+                "3"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: 173.33"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1226",
+          "b1227",
+          "b1228",
+          "b1229"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract: $19.05 – 5.32$"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. This problem requires borrowing. Note that 1 is borrowed from the ones place (to the left of the decimal point) to the tenths place (to the right of the decimal point)."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "",
+                "8",
+                "",
+                ""
+              ],
+              [
+                "",
+                "1",
+                "9 .",
+                "10",
+                "5"
+              ],
+              [
+                "−",
+                "",
+                "5 .",
+                "3",
+                "2"
+              ],
+              [
+                "",
+                "1",
+                "3 .",
+                "7",
+                "3"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1230",
+          "b1231",
+          "b1232",
+          "b1233",
+          "b1234"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Mr. Bangura sells rice in his shop. He sold 20.5 kg of rice in the morning, and 15.25 kg of rice in the afternoon. How much did he sell in total?"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. ‘In total’ tells us to add the numbers:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "2",
+                "0 .",
+                "5",
+                "0"
+              ],
+              [
+                "+ 1",
+                "5 .",
+                "2",
+                "5"
+              ],
+              [
+                "3",
+                "5 .",
+                "7",
+                "5"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: Mr. Bangura sold 35.75 kg of rice in total."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b1235",
+          "b1236",
+          "b1237",
+          "b1238",
+          "b1239",
+          "b1240"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Subtract $14-10.83$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember every whole number has a decimal point after the last digit. We can write 14 as 14.00",
+              "Note that you cannot borrow from 0, so you must go to the left until you reach a digit you can borrow from.",
+              "Borrow from 4 first to make 10 in the tenths place, then borrow from that 10 to make 10 in the hundredths place:"
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "3",
+                "9",
+                ""
+              ],
+              [
+                "1",
+                "4 .",
+                "10",
+                "10"
+              ],
+              [
+                "$-$ 1",
+                "0 .",
+                "8",
+                "3"
+              ],
+              [
+                "",
+                "3 .",
+                "1",
+                "7"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "lines": [
+              "Answer: 3.17"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1242",
+          "b1243"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add or subtract the numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Add or subtract the numbers: $215.98+125.2$",
+            "mode": "choice",
+            "answerKey": "341.18",
+            "choices": [
+              {
+                "text": "341.18",
+                "correct": true,
+                "feedback": "Yes. Line up the decimal points vertically, then add, carrying over when you get a number greater than 9."
+              },
+              {
+                "text": "228.50",
+                "correct": false,
+                "feedback": "Good try. The digits were lined up from the right instead of by place value. Make sure the decimal points are lined up vertically."
+              },
+              {
+                "text": "340.18",
+                "correct": false,
+                "feedback": "Good try. The tenths column gives a number greater than 9. Remember to carry the 1 to the ones place."
+              }
+            ],
+            "hint": "Write one number under the other with the decimal points in a line. Put a 0 at the end of 125.2 so both numbers have 2 decimal places.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "$215.98$ has 2 decimal places. $125.2$ has 1. Add a 0 to get $125.20$. This does not change its value.",
+              "Add the hundredths: $8+0=8$.",
+              "Add the tenths: $9+2=11$. Write 1 and carry 1 to the ones.",
+              "Add the ones: $5+5+1=11$. Write 1 and carry 1 to the tens.",
+              "Add the tens: $1+2+1=4$. Add the hundreds: $2+1=3$.",
+              "Put the decimal point under the other points. The answer is $215.98+125.20=341.18$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1244"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Add or subtract the numbers: $1.5-0.9$",
+            "mode": "choice",
+            "answerKey": "0.6",
+            "choices": [
+              {
+                "text": "0.6",
+                "correct": true,
+                "feedback": "Yes. 5 is less than 9, so borrow 1 from the ones place to the tenths place, then subtract."
+              },
+              {
+                "text": "1.4",
+                "correct": false,
+                "feedback": "Good try. You took the smaller digit from the larger one. 5 is less than 9, so you need to borrow from the ones place."
+              },
+              {
+                "text": "2.4",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, not an addition. Look at the sign again."
+              }
+            ],
+            "hint": "Line up the decimal points. You cannot take 9 tenths from 5 tenths, so borrow 1 from the ones.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "Write $1.5$ on top and $0.9$ under it.",
+              "Tenths: you cannot take 9 from 5. Borrow 1 one, which is 10 tenths. Now you have $10+5=15$ tenths and 0 ones.",
+              "Tenths: $15-9=6$. Ones: $0-0=0$.",
+              "The answer is $1.5-0.9=0.6$. Check: $0.6+0.9=1.5$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1245"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Add or subtract the numbers: $2.25-1.81$",
+            "mode": "choice",
+            "answerKey": "0.44",
+            "choices": [
+              {
+                "text": "0.44",
+                "correct": true,
+                "feedback": "Yes. Line up the decimal points. In the tenths place 2 is less than 8, so borrow 1 from the ones place."
+              },
+              {
+                "text": "1.64",
+                "correct": false,
+                "feedback": "Good try. You took the smaller digit from the larger one in the tenths place. 2 is less than 8, so you need to borrow."
+              },
+              {
+                "text": "4.06",
+                "correct": false,
+                "feedback": "Good try. This is a subtraction, not an addition. Look at the sign again."
+              }
+            ],
+            "hint": "Line up the decimal points. Work from the right. Borrow when the top digit is smaller than the bottom digit.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "Write $2.25$ on top and $1.81$ under it.",
+              "Hundredths: $5-1=4$.",
+              "Tenths: you cannot take 8 from 2. Borrow 1 one from the 2 ones. Now you have $10+2=12$ tenths and 1 one left.",
+              "Tenths: $12-8=4$. Ones: $1-1=0$.",
+              "The answer is $2.25-1.81=0.44$. Check: $0.44+1.81=2.25$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1246"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Add or subtract the numbers: $18.9+21.52$",
+            "mode": "choice",
+            "answerKey": "40.42",
+            "choices": [
+              {
+                "text": "40.42",
+                "correct": true,
+                "feedback": "Yes. Line up the decimal points, using 0 to fill the empty hundredths place, then add, carrying over where needed."
+              },
+              {
+                "text": "39.42",
+                "correct": false,
+                "feedback": "Good try. The tenths column gives a number greater than 9. Remember to carry the 1 to the ones place."
+              },
+              {
+                "text": "23.41",
+                "correct": false,
+                "feedback": "Good try. The digits were lined up from the right, so 18.9 was added as if it were 1.89: $1.89+21.52=23.41$. Line up the decimal points instead."
+              }
+            ],
+            "hint": "Write 18.9 as 18.90 so both numbers have 2 decimal places. Then add in columns, carrying when a column is 10 or more.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "$18.9$ has 1 decimal place. Write it as $18.90$ so it matches $21.52$.",
+              "Hundredths: $0+2=2$.",
+              "Tenths: $9+5=14$. Write 4 and carry 1 to the ones.",
+              "Ones: $8+1+1=10$. Write 0 and carry 1 to the tens.",
+              "Tens: $1+2+1=4$.",
+              "The answer is $18.90+21.52=40.42$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1247"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Add or subtract the numbers: $4.8+20.345$",
+            "mode": "choice",
+            "answerKey": "25.145",
+            "choices": [
+              {
+                "text": "25.145",
+                "correct": true,
+                "feedback": "Yes. Line up the decimal points vertically, then add, carrying over from the tenths place to the ones place."
+              },
+              {
+                "text": "24.145",
+                "correct": false,
+                "feedback": "Good try. The tenths column gives a number greater than 9. Remember to carry the 1 to the ones place."
+              },
+              {
+                "text": "20.393",
+                "correct": false,
+                "feedback": "Good try. The digits were lined up from the right, so 4.8 was added as if it were 0.048: $20.345+0.048=20.393$. Line up the decimal points instead."
+              }
+            ],
+            "hint": "Line up the decimal points, not the last digits. Write 4.8 as 4.800 so both numbers have 3 decimal places.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "$20.345$ has 3 decimal places. Write $4.8$ as $4.800$.",
+              "Thousandths: $0+5=5$. Hundredths: $0+4=4$.",
+              "Tenths: $8+3=11$. Write 1 and carry 1 to the ones.",
+              "Ones: $4+0+1=5$. Tens: $0+2=2$.",
+              "The answer is $4.800+20.345=25.145$.",
+              "A common mistake is to put the 8 under the 5. That lines up the last digits, not the decimal points, and gives 20.393, which is wrong."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1248"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Add or subtract the numbers: $247-21.8$",
+            "mode": "choice",
+            "answerKey": "225.2",
+            "choices": [
+              {
+                "text": "225.2",
+                "correct": true,
+                "feedback": "Yes. Every whole number has a decimal point after the last digit, so write a 0 in the tenths place of 247. Then borrow to subtract the tenths."
+              },
+              {
+                "text": "226.8",
+                "correct": false,
+                "feedback": "Good try. You cannot take 8 tenths from 0 tenths without borrowing. Write 247 as 247.0 and borrow from the ones place."
+              },
+              {
+                "text": "29",
+                "correct": false,
+                "feedback": "Good try. The decimal points were not lined up. Remember every whole number has a decimal point after the last digit."
+              }
+            ],
+            "hint": "A whole number has a decimal point at its end: 247 is the same as 247.0. Line up the points before you subtract.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "A whole number has its decimal point at the right end. So $247=247.0$.",
+              "Write $247.0$ on top and $21.8$ under it.",
+              "Tenths: you cannot take 8 from 0. Borrow 1 from the 7 ones. Now you have 10 tenths and 6 ones.",
+              "Tenths: $10-8=2$. Ones: $6-1=5$.",
+              "Tens: $4-2=2$. Hundreds: $2-0=2$.",
+              "The answer is $247.0-21.8=225.2$. Check: $225.2+21.8=247$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b1249"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Add or subtract the numbers: $314.98-42.7$",
+            "mode": "choice",
+            "answerKey": "272.28",
+            "choices": [
+              {
+                "text": "272.28",
+                "correct": true,
+                "feedback": "Yes. Line up the decimal points vertically. In the tens place 1 is less than 4, so borrow from the hundreds place."
+              },
+              {
+                "text": "332.28",
+                "correct": false,
+                "feedback": "Good try. In the tens place you took the smaller digit from the larger one. 1 is less than 4, so you need to borrow."
+              },
+              {
+                "text": "310.71",
+                "correct": false,
+                "feedback": "Good try. The digits were lined up from the right instead of by place value. Make sure the decimal points are lined up vertically."
+              }
+            ],
+            "hint": "Write 42.7 as 42.70 and line up the decimal points. Borrow when the top digit is too small.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "Write $42.7$ as $42.70$ so both numbers have 2 decimal places.",
+              "Hundredths: $8-0=8$. Tenths: $9-7=2$.",
+              "Ones: $4-2=2$.",
+              "Tens: you cannot take 4 from 1. Borrow 1 hundred, which is 10 tens. Now you have $10+1=11$ tens and 2 hundreds.",
+              "Tens: $11-4=7$. Hundreds: $2-0=2$.",
+              "The answer is $314.98-42.70=272.28$. Check: $272.28+42.7=314.98$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b1250"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Add or subtract the numbers: $2.98+3.762$",
+            "mode": "choice",
+            "answerKey": "6.742",
+            "choices": [
+              {
+                "text": "6.742",
+                "correct": true,
+                "feedback": "Yes. Line up the decimal points, using 0 to fill the empty thousandths place, then add, carrying over where needed."
+              },
+              {
+                "text": "6.642",
+                "correct": false,
+                "feedback": "Good try. The hundredths column gives a number greater than 9. Remember to carry the 1 to the tenths place."
+              },
+              {
+                "text": "5.742",
+                "correct": false,
+                "feedback": "Good try. The tenths column gives a number greater than 9. Remember to carry the 1 to the ones place."
+              }
+            ],
+            "hint": "Write 2.98 as 2.980 so both numbers have 3 decimal places. Then add each column from the right.",
+            "solution": [
+              "To add or subtract decimals, write the numbers in columns with the decimal points in a line, one under the other.",
+              "$3.762$ has 3 decimal places. Write $2.98$ as $2.980$.",
+              "Thousandths: $0+2=2$.",
+              "Hundredths: $8+6=14$. Write 4 and carry 1 to the tenths.",
+              "Tenths: $9+7+1=17$. Write 7 and carry 1 to the ones.",
+              "Ones: $2+3+1=6$.",
+              "The answer is $2.980+3.762=6.742$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 9",
+        "source": [
+          "b1251"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 9",
+            "prompt": "Mary had 6.25 yards of fabric. She used 2.5 yards to make a dress. How much fabric does she have left?",
+            "mode": "choice",
+            "answerKey": "3.75 yards",
+            "choices": [
+              {
+                "text": "3.75 yards",
+                "correct": true,
+                "feedback": "Yes. ‘Left’ tells us to subtract. Line up the decimal points vertically, and borrow where needed."
+              },
+              {
+                "text": "8.75 yards",
+                "correct": false,
+                "feedback": "Good try. ‘Left’ tells us to subtract, not add."
+              },
+              {
+                "text": "6.00 yards",
+                "correct": false,
+                "feedback": "Good try. The digits were lined up from the right instead of by place value. Make sure the decimal points are lined up vertically."
+              }
+            ],
+            "hint": "She used some of the fabric, so the amount gets smaller: subtract. Write 2.5 as 2.50 and line up the decimal points.",
+            "solution": [
+              "\"Used\" means taken away. To find what is left, subtract the yards she used from the yards she had.",
+              "Write the sum: $6.25-2.5$. Write $2.5$ as $2.50$ so the decimal points line up.",
+              "Hundredths: $5-0=5$.",
+              "Tenths: you cannot take 5 from 2. Borrow 1 one. Now you have $10+2=12$ tenths and 5 ones. $12-5=7$.",
+              "Ones: $5-2=3$.",
+              "So $6.25-2.50=3.75$. She has 3.75 yards left. Adding ($6.25+2.5=8.75$) would be wrong, because the fabric was used up, not added."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-031 Examples 3 and 4: the handbook writes the minus sign in the vertical working as a Symbol-font character (U+F02D) that phones cannot show; it is written here as −. A person may want to redraw the vertical working tables in Examples 1 to 6 as pictures.",
+      "PHM-07-031 Example 4: the handbook gives the vertical working only and no answer line (13.73); no line was added."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-031",
+    "title": "Review of Addition and Subtraction of Decimals",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to add and subtract decimal numbers"
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is important to consider in adding or subtracting whole numbers? (Example answers: We make sure that each number is in its correct column, according to place value. In subtraction, the greater number must be placed on top.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a review problem on the board. $47 +563+9$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to solve the problem on the board. Ask all other pupils to complete the task in their exercise books, and check their answer with the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to add and subtract decimal numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1455",
+          "b1456",
+          "b1457",
+          "b1458",
+          "b1459",
+          "b1460"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils at random to give examples of decimal numbers. (Answers: 0.98, 0.4, 0.125, etc.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is important to consider in adding and subtracting decimals?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. Guide them to understand the following answers. (Answers: (i) each number must be in its correct column; (ii) the points must be lined up together vertically; (iii) in subtracting decimals the greater number must be at the top).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board: (a) $11.54+10.30$    (b) $5.4-3.6$   (c) $5.82 + 13.6$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to arrange each problem on the board as explained. Ask all other pupils to complete the task in their exercise books.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Notice that for question c, we add a zero to the end of the decimal to hold the place. This makes it possible for us to line up the decimal points.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Each of these problems follows the same steps as adding and subtracting whole numbers. Remember to write the decimal place in the answer directly under the decimal points in the question.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to solve the problems on the board. Ask all other pupils to complete the task in their exercise books.  (Answers:  (a) 21.84     (b) 1.8     (c) 19.42)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In subtracting decimals, one decimal number may have more decimal places than the other. Always remember to add zeros to the decimal with less decimal place to make the digits equal in number.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write an example on the board: $4.8-0.357.$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which of the numbers has less decimal places? (Answer: 4.8)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we do to make the decimal places equal? (Answer: we add 2 zeros to 4.8)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board for the pupil to see:",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1461",
+          "b1462",
+          "b1463",
+          "b1464",
+          "b1465",
+          "b1466",
+          "b1467",
+          "b1468",
+          "b1469",
+          "b1470",
+          "b1471",
+          "b1472",
+          "b1473",
+          "b1474",
+          "b1475"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: a) $5.91+6.42$   b)$1.2-0.87$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss each of the problems on the board with their seatmates and solve.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each solve 1 problem on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare your answers with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1476",
+          "b1477",
+          "b1478",
+          "b1479",
+          "b1480",
+          "b1481",
+          "b1482"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board: a) $15.47+9.656$  b) $45.7-18.635$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work the problems individually in their exercise books. They may share ideas with their seatmates.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and check for understanding and clear misconception.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each solve 1 problem each on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answer:"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare the answer you got with the answer on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1483",
+          "b1484",
+          "b1485",
+          "b1486",
+          "b1487",
+          "b1488",
+          "b1489"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 1 problem on the board: $a) 1.2+2.3-1.4$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we will solve this problem? (Answer: We can do the addition first, then the subtraction.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve the problem and check your answer with a neighbour.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to read their answers to the class. (Answer: 2.1)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1490",
+          "b1491",
+          "b1492",
+          "b1493",
+          "b1494"
+        ]
+      }
+    ]
+  }
+}

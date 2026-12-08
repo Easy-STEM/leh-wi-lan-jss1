@@ -1,0 +1,863 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-019",
+  "code": "PHL-07-019",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 19,
+  "title": "Singular and Plural Nouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-019.png",
+    "alt": "Plural endings that change: knife to knives, leaf to leaves and city to cities, with the old and new endings coloured."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Form plural nouns from singular nouns ending with ‘-f’ or ‘-fe’.",
+      "2. Form plural nouns from singular nouns ending with ‘-y’ preceded by a consonant."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Singular and plural nouns",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Singular nouns** are one person, place, thing or idea. **Plural nouns** are more than one."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Nouns ending in -fe",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are many types of irregular plural nouns. Some of these plural nouns have rules:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "If the noun ends in ‘-fe’, you change ‘-fe’ to ‘-ves’ to form the plural"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Examples: knife – knives; wife - wives"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Nouns ending in -f",
+        "source": [
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "If the noun ends in ‘-f’, you usually change ‘-f’ to ‘-ves’ to form the plural. Some just add ‘-s’, for example roof – roofs."
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Examples: leaf – leaves; loaf – loaves"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Consonant + y",
+        "source": [
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "If the noun ends in a consonant + ‘-y’, we change ‘-y’ to ‘-ies’ to form the plural"
+            ],
+            "ordered": false
+          },
+          {
+            "kind": "text",
+            "text": "Examples: factory – factories; memory – memories"
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that vowels are a, e, i, o, u. All the other letters are consonants."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following singular nouns to plural nouns."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Singular",
+                "Plural"
+              ],
+              [
+                "life",
+                ""
+              ],
+              [
+                "day",
+                ""
+              ],
+              [
+                "city",
+                ""
+              ],
+              [
+                "boy",
+                ""
+              ],
+              [
+                "baby",
+                ""
+              ],
+              [
+                "knife",
+                ""
+              ],
+              [
+                "wolf",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Change the following singular nouns to plural nouns: life",
+            "mode": "choice",
+            "answerKey": "lives",
+            "choices": [
+              {
+                "text": "lives",
+                "correct": true,
+                "feedback": "Yes. ‘Life’ ends in ‘-fe’, so change ‘-fe’ to ‘-ves’: life – lives."
+              },
+              {
+                "text": "lifes",
+                "correct": false,
+                "feedback": "Good try. A noun ending in ‘-fe’ does not just add ‘-s’: change ‘-fe’ to ‘-ves’."
+              },
+              {
+                "text": "life",
+                "correct": false,
+                "feedback": "Good try. ‘Life’ is the singular. Change it to the plural."
+              }
+            ],
+            "hint": "Look at the last two letters of the word. Which rule in the lesson is for those letters?",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Life’ ends in ‘-fe’, so change ‘-fe’ to ‘-ves’: life – lives.",
+              "So the plural of ‘life’ is lives."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Change the following singular nouns to plural nouns: day",
+            "mode": "choice",
+            "answerKey": "days",
+            "choices": [
+              {
+                "text": "days",
+                "correct": true,
+                "feedback": "Yes. ‘Day’ ends in ‘-y’, but the letter before ‘y’ is ‘a’, a vowel. Nouns that have a vowel before ‘y’ just add ‘-s’: day – days."
+              },
+              {
+                "text": "daies",
+                "correct": false,
+                "feedback": "Good try. ‘-y’ changes to ‘-ies’ only after a consonant. ‘A’ is a vowel."
+              },
+              {
+                "text": "dayes",
+                "correct": false,
+                "feedback": "Good try. Nouns with a vowel before ‘y’ just add ‘-s’."
+              }
+            ],
+            "hint": "Is the letter before ‘y’ a vowel or a consonant? Remember that vowels are a, e, i, o, u. All the other letters are consonants.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Day’ ends in ‘-y’, but the letter before ‘y’ is ‘a’, a vowel. Nouns that have a vowel before ‘y’ just add ‘-s’: day – days.",
+              "So the plural of ‘day’ is days."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Change the following singular nouns to plural nouns: city",
+            "mode": "choice",
+            "answerKey": "cities",
+            "choices": [
+              {
+                "text": "cities",
+                "correct": true,
+                "feedback": "Yes. ‘City’ ends in ‘t’ + ‘-y’. ‘T’ is a consonant, so change ‘-y’ to ‘-ies’: city – cities."
+              },
+              {
+                "text": "citys",
+                "correct": false,
+                "feedback": "Good try. The letter before ‘y’ is ‘t’, a consonant, so change ‘-y’ to ‘-ies’."
+              },
+              {
+                "text": "cityes",
+                "correct": false,
+                "feedback": "Good try. After a consonant, ‘-y’ changes to ‘-ies’."
+              }
+            ],
+            "hint": "Is the letter before ‘y’ a vowel or a consonant? Remember that vowels are a, e, i, o, u. All the other letters are consonants.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘City’ ends in ‘t’ + ‘-y’. ‘T’ is a consonant, so change ‘-y’ to ‘-ies’: city – cities.",
+              "So the plural of ‘city’ is cities."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Change the following singular nouns to plural nouns: boy",
+            "mode": "choice",
+            "answerKey": "boys",
+            "choices": [
+              {
+                "text": "boys",
+                "correct": true,
+                "feedback": "Yes. ‘Boy’ ends in ‘-y’, but the letter before ‘y’ is ‘o’, a vowel. Nouns that have a vowel before ‘y’ just add ‘-s’: boy – boys."
+              },
+              {
+                "text": "boies",
+                "correct": false,
+                "feedback": "Good try. ‘-y’ changes to ‘-ies’ only after a consonant. ‘O’ is a vowel."
+              },
+              {
+                "text": "boyes",
+                "correct": false,
+                "feedback": "Good try. Nouns with a vowel before ‘y’ just add ‘-s’."
+              }
+            ],
+            "hint": "Is the letter before ‘y’ a vowel or a consonant? Remember that vowels are a, e, i, o, u. All the other letters are consonants.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Boy’ ends in ‘-y’, but the letter before ‘y’ is ‘o’, a vowel. Nouns that have a vowel before ‘y’ just add ‘-s’: boy – boys.",
+              "So the plural of ‘boy’ is boys."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Change the following singular nouns to plural nouns: baby",
+            "mode": "choice",
+            "answerKey": "babies",
+            "choices": [
+              {
+                "text": "babies",
+                "correct": true,
+                "feedback": "Yes. ‘Baby’ ends in ‘b’ + ‘-y’. ‘B’ is a consonant, so change ‘-y’ to ‘-ies’: baby – babies."
+              },
+              {
+                "text": "babys",
+                "correct": false,
+                "feedback": "Good try. The letter before ‘y’ is ‘b’, a consonant, so change ‘-y’ to ‘-ies’."
+              },
+              {
+                "text": "babyes",
+                "correct": false,
+                "feedback": "Good try. After a consonant, ‘-y’ changes to ‘-ies’."
+              }
+            ],
+            "hint": "Is the letter before ‘y’ a vowel or a consonant? Remember that vowels are a, e, i, o, u. All the other letters are consonants.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Baby’ ends in ‘b’ + ‘-y’. ‘B’ is a consonant, so change ‘-y’ to ‘-ies’: baby – babies.",
+              "So the plural of ‘baby’ is babies."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Change the following singular nouns to plural nouns: knife",
+            "mode": "choice",
+            "answerKey": "knives",
+            "choices": [
+              {
+                "text": "knives",
+                "correct": true,
+                "feedback": "Yes. ‘Knife’ ends in ‘-fe’, so change ‘-fe’ to ‘-ves’: knife – knives."
+              },
+              {
+                "text": "knifes",
+                "correct": false,
+                "feedback": "Good try. A noun ending in ‘-fe’ does not just add ‘-s’: change ‘-fe’ to ‘-ves’."
+              },
+              {
+                "text": "knifs",
+                "correct": false,
+                "feedback": "Good try. Change the whole ending ‘-fe’ to ‘-ves’."
+              }
+            ],
+            "hint": "Look at the last two letters of the word. Which rule in the lesson is for those letters?",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Knife’ ends in ‘-fe’, so change ‘-fe’ to ‘-ves’: knife – knives.",
+              "So the plural of ‘knife’ is knives."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Change the following singular nouns to plural nouns: wolf",
+            "mode": "choice",
+            "answerKey": "wolves",
+            "choices": [
+              {
+                "text": "wolves",
+                "correct": true,
+                "feedback": "Yes. ‘Wolf’ ends in ‘-f’, so change ‘-f’ to ‘-ves’: wolf – wolves."
+              },
+              {
+                "text": "wolfs",
+                "correct": false,
+                "feedback": "Good try. A noun ending in ‘-f’ does not just add ‘-s’: change ‘-f’ to ‘-ves’."
+              },
+              {
+                "text": "wolfes",
+                "correct": false,
+                "feedback": "Good try. Change ‘-f’ to ‘-ves’; do not keep the ‘f’."
+              }
+            ],
+            "hint": "Look at the last letter of the word. Which rule in the lesson is for that letter?",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Wolf’ ends in ‘-f’, so change ‘-f’ to ‘-ves’: wolf – wolves.",
+              "So the plural of ‘wolf’ is wolves."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the singular nouns in **bold** in the sentences to plural nouns."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Change the singular nouns in **bold** in the sentences to plural nouns: The **pony** and **turkey** were at the farm.",
+            "mode": "choice",
+            "answerKey": "The **ponies** and **turkeys** were at the farm.",
+            "choices": [
+              {
+                "text": "The **ponies** and **turkeys** were at the farm.",
+                "correct": true,
+                "feedback": "Yes. Each bold noun follows its rule."
+              },
+              {
+                "text": "The **ponys** and **turkies** were at the farm.",
+                "correct": false,
+                "feedback": "Good try. The rules are the other way round: ‘n’ before ‘y’ is a consonant, ‘e’ before ‘y’ is a vowel."
+              },
+              {
+                "text": "The **ponies** and **turkies** were at the farm.",
+                "correct": false,
+                "feedback": "Good try. ‘Ponies’ is right, but ‘turkey’ has a vowel (‘e’) before ‘y’, so it just adds ‘-s’."
+              }
+            ],
+            "hint": "For each bold word, look at the letter before ‘y’. Is it a vowel or a consonant?",
+            "solution": [
+              "‘Pony’ ends in ‘n’ + ‘-y’. ‘N’ is a consonant, so change ‘-y’ to ‘-ies’: ponies.",
+              "‘Turkey’ ends in ‘e’ + ‘-y’. ‘E’ is a vowel, so just add ‘-s’: turkeys.",
+              "So the sentence is: ‘The ponies and turkeys were at the farm.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Change the singular nouns in **bold** in the sentences to plural nouns: The **butterfly** flew out of the **box**.",
+            "mode": "choice",
+            "answerKey": "The **butterflies** flew out of the **boxes**.",
+            "choices": [
+              {
+                "text": "The **butterflies** flew out of the **boxes**.",
+                "correct": true,
+                "feedback": "Yes. Each bold noun follows its rule."
+              },
+              {
+                "text": "The **butterflys** flew out of the **boxs**.",
+                "correct": false,
+                "feedback": "Good try. After a consonant, ‘-y’ changes to ‘-ies’, and a noun ending in ‘x’ adds ‘-es’."
+              },
+              {
+                "text": "The **butterflies** flew out of the **boxs**.",
+                "correct": false,
+                "feedback": "Good try. ‘Butterflies’ is right, but ‘box’ ends in ‘x’, so it adds ‘-es’."
+              }
+            ],
+            "hint": "For ‘butterfly’, look at the letter before ‘y’. For ‘box’, remember what nouns ending in ‘x’ add.",
+            "solution": [
+              "‘Butterfly’ ends in ‘l’ + ‘-y’. ‘L’ is a consonant, so change ‘-y’ to ‘-ies’: butterflies.",
+              "‘Box’ ends in ‘x’, so add ‘-es’: boxes.",
+              "So the sentence is: ‘The butterflies flew out of the boxes.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Change the singular nouns in **bold** in the sentences to plural nouns: The **calf** did not want to leave.",
+            "mode": "choice",
+            "answerKey": "The **calves** did not want to leave.",
+            "choices": [
+              {
+                "text": "The **calves** did not want to leave.",
+                "correct": true,
+                "feedback": "Yes. Each bold noun follows its rule."
+              },
+              {
+                "text": "The **calfs** did not want to leave.",
+                "correct": false,
+                "feedback": "Good try. A noun ending in ‘-f’ changes ‘-f’ to ‘-ves’."
+              },
+              {
+                "text": "The **calfes** did not want to leave.",
+                "correct": false,
+                "feedback": "Good try. Do not keep the ‘f’: change ‘-f’ to ‘-ves’."
+              }
+            ],
+            "hint": "Look at the last letter of ‘calf’. Which rule in the lesson is for that letter?",
+            "solution": [
+              "‘Calf’ ends in ‘-f’, so change ‘-f’ to ‘-ves’: calves.",
+              "So the sentence is: ‘The calves did not want to leave.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Change the singular nouns in **bold** in the sentences to plural nouns: The **monkey** played in the **tree**.",
+            "mode": "choice",
+            "answerKey": "The **monkeys** played in the **trees**.",
+            "choices": [
+              {
+                "text": "The **monkeys** played in the **trees**.",
+                "correct": true,
+                "feedback": "Yes. Each bold noun follows its rule."
+              },
+              {
+                "text": "The **monkies** played in the **trees**.",
+                "correct": false,
+                "feedback": "Good try. The letter before ‘y’ in ‘monkey’ is ‘e’, a vowel, so just add ‘-s’."
+              },
+              {
+                "text": "The **monkeys** played in the **tree**.",
+                "correct": false,
+                "feedback": "Good try. ‘Monkeys’ is right, but ‘tree’ is in bold too. Change it to the plural."
+              }
+            ],
+            "hint": "Change both bold words. For ‘monkey’, look at the letter before ‘y’.",
+            "solution": [
+              "‘Monkey’ ends in ‘e’ + ‘-y’. ‘E’ is a vowel, so just add ‘-s’: monkeys.",
+              "‘Tree’ does not end in ‘-y’, ‘-f’ or ‘-fe’, so just add ‘-s’: trees.",
+              "So the sentence is: ‘The monkeys played in the trees.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Change the singular nouns in **bold** in the sentences to plural nouns: The **loaf** of bread cooled on the table.",
+            "mode": "choice",
+            "answerKey": "The **loaves** of bread cooled on the table.",
+            "choices": [
+              {
+                "text": "The **loaves** of bread cooled on the table.",
+                "correct": true,
+                "feedback": "Yes. Each bold noun follows its rule."
+              },
+              {
+                "text": "The **loafs** of bread cooled on the table.",
+                "correct": false,
+                "feedback": "Good try. A noun ending in ‘-f’ changes ‘-f’ to ‘-ves’."
+              },
+              {
+                "text": "The **loafes** of bread cooled on the table.",
+                "correct": false,
+                "feedback": "Good try. Do not keep the ‘f’: change ‘-f’ to ‘-ves’."
+              }
+            ],
+            "hint": "Look at the last letter of ‘loaf’. The lesson uses this word as an example.",
+            "solution": [
+              "‘Loaf’ ends in ‘-f’, so change ‘-f’ to ‘-ves’: loaves.",
+              "So the sentence is: ‘The loaves of bread cooled on the table.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a sentence using the plural form for each of the singular nouns below."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Write a sentence using the plural form for each of the singular nouns below: wife",
+            "mode": "self-check",
+            "answerKey": "The **wives** held a meeting.",
+            "hint": "First make the plural: look at how ‘wife’ ends and find its rule in the lesson. Then write a sentence about more than one.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Wife’ ends in ‘-fe’, so change ‘-fe’ to ‘-ves’: wife – wives.",
+              "Now write a sentence that uses ‘wives’. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The answer key’s example: ‘The wives held a meeting.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Write a sentence using the plural form for each of the singular nouns below: thief",
+            "mode": "self-check",
+            "answerKey": "The **thieves** ran off with the bread.",
+            "hint": "First make the plural: look at how ‘thief’ ends and find its rule in the lesson. Then write a sentence about more than one.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Thief’ ends in ‘-f’, so change ‘-f’ to ‘-ves’: thief – thieves.",
+              "Now write a sentence that uses ‘thieves’. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The answer key’s example: ‘The thieves ran off with the bread.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Write a sentence using the plural form for each of the singular nouns below: cry",
+            "mode": "self-check",
+            "answerKey": "The **cries** of the baby made me sad.",
+            "hint": "First make the plural: look at how ‘cry’ ends and find its rule in the lesson. Then write a sentence about more than one.",
+            "solution": [
+              "A plural noun is more than one. Some plural nouns have their own rules.",
+              "‘Cry’ ends in ‘r’ + ‘-y’. ‘R’ is a consonant, so change ‘-y’ to ‘-ies’: cry – cries.",
+              "Now write a sentence that uses ‘cries’. Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The answer key’s example: ‘The cries of the baby made me sad.’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-019 Activity 1: the table is answered one word at a time (7 tap questions). ‘Day’ and ‘boy’ use the vowel-before-‘y’ rule from PHL-07-018.",
+      "PHL-07-019 Activity 2 Q2: ‘box – boxes’ uses the ‘-es’ rule from PHL-07-018, not a rule of this lesson.",
+      "PHL-07-019 overview: the handbook says ‘If the noun ends in ‘-f’, you change ‘-f’ to ‘ves’’ as a rule with no exceptions; it should say ‘usually’, because some nouns just add ‘-s’ (roof – roofs, chief – chiefs), and ‘ves’ should be ‘-ves’. Corrected in Sensebod. The activity words (wolf, calf, loaf, thief) follow the rule, so no answer changes."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-019",
+    "title": "Singular and Plural Nouns (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Form plural nouns from singular nouns ending with –f or -fe.",
+      "2. Form plural nouns from singular nouns ending with -y preceded by a consonant."
+    ],
+    "teachingAids": "Singular and Plural Nouns table",
+    "preparation": "Write the Singular and Plural Nouns table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What rule about plural nouns did we study yesterday? Listen to pupils’ answers. (Answer: To make nouns plural we add ‘s’. If a noun ends in –ss, -sh, -ch, -s or -x, we add ‘-es’ to make the plural form.)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will look at some more irregular plural nouns.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b783",
+          "b784",
+          "b785"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the table on to the board (found at the end of the lesson plan). Ask pupils to copy it in their exercise books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work in pairs. Complete the table. Use the other words in the table to help you.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the room to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Wait until most pupils have finished. Invite 3 pupils to come to the board and complete one word in the table correctly. When they finish, ask the other pupils if they think the spellings are correct. (Answer: wives, leaves, countries)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: We can see 3 more irregular plural nouns. These plural nouns have rules.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the rules on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If the noun ends in ‘-fe’, we change ‘-fe’ to ‘-ves’ to form the plural."
+          },
+          {
+            "kind": "do",
+            "text": "If the noun ends in ‘-f ‘, we change ‘-f’ to ‘-ves’ to form the plural."
+          },
+          {
+            "kind": "do",
+            "text": "If the noun ends in consonant +’-y’, we change ‘-y’ to ‘-ies’ to form the plural."
+          },
+          {
+            "kind": "do",
+            "text": "Remind pupils of the difference between a vowel and a consonant. Ask: Which letters of the alphabet are vowels? (Answer: a, e, i, o, u) Ask: What are the other letters called? (Answer: consonants)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the rules to pupils. Ask pupils to copy the rules in their exercise books.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b786",
+          "b787",
+          "b788",
+          "b789",
+          "b790",
+          "b791",
+          "b792",
+          "b793",
+          "b794",
+          "b795",
+          "b796",
+          "b797"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: Let’s think of more examples for these rules.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a couple of minutes, invite different pupils to come to the board and write more examples of these irregular plural nouns. (Example answers: life-lives; calf-calves; loaf-loaves; baby-babies; berry-berries)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to raise their hand to identify which rule each example follows.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b798",
+          "b799",
+          "b800",
+          "b801"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Remind pupils of the rules they learned yesterday. If the noun ends in –ss, -sh, -ch, -s or -x, we add ‘-es’ to make the plural form. Write the rule on the board if pupils don’t remember.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these words on the board: ladies, matches, dishes, boxes, classes, wishes, churches, wives, lives, babies, thieves, parties. Help pupils with the meanings of any words they do not understand.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Say: You have five minutes to write a short story together. You must use at least five of the words on the board in your story.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After five minutes, ask pupils to stop writing.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to read their stories to the class. Have the rest of the pupils identify the plural nouns they used.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b802",
+          "b803",
+          "b804",
+          "b805",
+          "b806",
+          "b807"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: The wife of the thief cut the leaf with the knife at the party.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to help you write the sentence with plurals. (Answer: The wives of the thieves cut the leaves with the knives at the parties.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the sentence with plurals together as a class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Singular",
+                "Plural"
+              ],
+              [
+                "knife",
+                "knives"
+              ],
+              [
+                "wife",
+                ""
+              ],
+              [
+                "thief",
+                "thieves"
+              ],
+              [
+                "leaf",
+                ""
+              ],
+              [
+                "party",
+                "parties"
+              ],
+              [
+                "country",
+                ""
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b808",
+          "b809",
+          "b810",
+          "b811",
+          "b812",
+          "b813"
+        ]
+      }
+    ]
+  }
+}

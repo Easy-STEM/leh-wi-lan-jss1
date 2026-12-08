@@ -1,0 +1,953 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-141",
+  "code": "PHM-07-141",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 141,
+  "title": "Introduction to Probability",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-141.png",
+    "alt": "Four bars that fill up more and more: impossible is empty, unlikely is a quarter full, likely is three quarters full and certain is full."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify that probability describes the chance of something happening.",
+      "2. Discuss the probability of an event happening in words."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What probability is",
+        "source": [
+          "b1304"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In math, we can study the possibility of something happening. We call this probability."
+          },
+          {
+            "kind": "text",
+            "text": "In probability, we use numbers and math language to show the chances of something happening."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will describe the probability of different events happening in words."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Four probability words",
+        "source": [
+          "b1305",
+          "b1306"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are 4 words that you will use in this lesson to describe probability: Impossible, unlikely, likely and certain."
+          },
+          {
+            "kind": "text",
+            "text": "These are some words we use to talk about the chances of something happening."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Impossible means that something will not happen.",
+              "Unlikely means that it probably won’t happen.",
+              "Likely means that it probably will happen.",
+              "Certain means that it will definitely happen."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1308",
+          "b1309",
+          "b1310",
+          "b1311",
+          "b1312",
+          "b1313",
+          "b1314",
+          "b1315",
+          "b1316",
+          "b1317"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each sentence is impossible, unlikely, likely or certain:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. A fish will walk on land.",
+              "b. If you study hard, you will pass the maths exam.",
+              "c. If you travel on the highway you will get into a car accident.",
+              "d. The sun will rise in the morning."
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "a. Impossible. Fish can’t walk.",
+              "b. Likely. The more you study, the more likely it is that you will pass the exam.",
+              "c. Unlikely. A car accident could happen, but many people travel on the highway everyday without being in an accident.",
+              "d. Certain. The sun rises each day."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Examples 2 and 3",
+        "source": [
+          "b1318",
+          "b1319",
+          "b1320",
+          "b1321",
+          "b1322",
+          "b1323"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "2. What is the probability that next year is 2007?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "It is impossible.",
+              "2007 is in the past."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "3. What is the probability that there will be a Tuesday next week?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "It is certain.",
+              "There is a Tuesday in each week."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1324",
+          "b1325",
+          "b1326"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "What is the probability that it will rain tomorrow?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "The answer depends on the season.",
+              "If it is currently the rainy season, it is likely that it will rain tomorrow.",
+              "If it is currently the dry season, it is unlikely that it will rain tomorrow."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1328",
+          "b1329",
+          "b1330",
+          "b1331",
+          "b1332"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each sentence is impossible, unlikely, likely or certain:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Determine whether this sentence is impossible, unlikely, likely or certain: A mother is younger than her daughter.",
+            "mode": "choice",
+            "answerKey": "Impossible",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": true,
+                "feedback": "Yes. A mother is always older than her daughter, so this will not happen."
+              },
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Unlikely means it probably won’t happen. Can this ever happen at all?"
+              },
+              {
+                "text": "Certain",
+                "correct": false,
+                "feedback": "Good try. Think again: a mother is born before her daughter."
+              }
+            ],
+            "hint": "Think about how a mother and her child are born. Ask yourself: could this ever happen, even once?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "A daughter is born to her mother, so the mother was already alive and growing older before the daughter was born.",
+              "So a mother is always older than her daughter. She can never be younger.",
+              "Something that can never happen is impossible. 'Certain' is wrong because the sentence is never true.",
+              "Answer: Impossible."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Determine whether this sentence is impossible, unlikely, likely or certain: Your hair will become grey someday.",
+            "mode": "choice",
+            "answerKey": "Likely",
+            "choices": [
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Many people’s hair becomes grey as they get older. Does that make it probable?"
+              },
+              {
+                "text": "Likely",
+                "correct": true,
+                "feedback": "Yes. It probably will happen, but it is not definite, so it is likely."
+              },
+              {
+                "text": "Certain",
+                "correct": false,
+                "feedback": "Good try. It probably will happen, but not definitely for everyone."
+              }
+            ],
+            "hint": "Think about the old people you know. Does this happen to most people as they grow old? Does it happen to every single person?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "As people grow old, most of them get grey hair.",
+              "But not every person does. Some people lose their hair, and some die young. So it is not sure to happen.",
+              "It will probably happen, but it is not sure. That is likely. 'Certain' is wrong because a few people never get grey hair.",
+              "Answer: Likely."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Determine whether this sentence is impossible, unlikely, likely or certain: The capital city of Sierra Leone is Freetown.",
+            "mode": "choice",
+            "answerKey": "Certain",
+            "choices": [
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Is there any chance that this is not true?"
+              },
+              {
+                "text": "Certain",
+                "correct": true,
+                "feedback": "Yes. Freetown is the capital city of Sierra Leone, so this is definitely true."
+              },
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Think again about the capital city of Sierra Leone."
+              }
+            ],
+            "hint": "Ask yourself: is this a fact that is always true? If it is always true, choose the word for that.",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "Freetown is the capital city of Sierra Leone. This is a fact.",
+              "A fact is true every time, so there is no chance that it is false.",
+              "Something that is always true is certain. 'Likely' is wrong because likely means it might not happen.",
+              "Answer: Certain."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1d",
+            "prompt": "Determine whether this sentence is impossible, unlikely, likely or certain: The well is dry in the rainy season.",
+            "mode": "choice",
+            "answerKey": "Unlikely",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": false,
+                "feedback": "Good try. It could happen, so it is not impossible. But does it probably happen?"
+              },
+              {
+                "text": "Unlikely",
+                "correct": true,
+                "feedback": "Yes. In the rainy season the well will probably have water, so a dry well probably won’t happen."
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. In the rainy season there is a lot of rain, so the well probably has water."
+              }
+            ],
+            "hint": "Think about what rain does to a well. Could the well still be dry? Would that happen often?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "In the rainy season, a lot of rain falls, and rain water fills wells.",
+              "So most wells have water in the rainy season. A dry well would be very rare.",
+              "It could happen, for example if the well is broken, but it probably will not. That is unlikely.",
+              "'Impossible' is wrong because it can still happen sometimes.",
+              "Answer: Unlikely."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1333"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "What is the probability that a monkey falls from a tree?",
+            "mode": "choice",
+            "answerKey": "Unlikely",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": false,
+                "feedback": "Good try. It could happen, so it is not impossible."
+              },
+              {
+                "text": "Unlikely",
+                "correct": true,
+                "feedback": "Yes. Monkeys are good at climbing, so it probably won’t happen, but it could."
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Monkeys are good at climbing. Does a monkey probably fall?"
+              }
+            ],
+            "hint": "Think about how monkeys live. Do they fall often, or are they good at climbing? Could it ever happen?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "Monkeys live in trees and are very good at climbing, so they hold on well.",
+              "A monkey might fall now and then, for example if a branch breaks, so it is not impossible.",
+              "It could happen, but it probably will not. That is unlikely.",
+              "Answer: Unlikely."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1334"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "What is the probability that there will be a February next year?",
+            "mode": "choice",
+            "answerKey": "Certain",
+            "choices": [
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Every year has a February. Is there any chance it won’t?"
+              },
+              {
+                "text": "Certain",
+                "correct": true,
+                "feedback": "Yes. There is a February in each year, so it will definitely happen."
+              },
+              {
+                "text": "Impossible",
+                "correct": false,
+                "feedback": "Good try. Think about the months in a year."
+              }
+            ],
+            "hint": "Think about the months of the year. Does any year ever skip one of the 12 months?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "Every year has the same 12 months, from January to December.",
+              "February is the second month, so it is in every year.",
+              "So next year will surely have a February. Something that will surely happen is certain.",
+              "Answer: Certain."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1335"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "What is the probability that a dog has 8 legs?",
+            "mode": "choice",
+            "answerKey": "Impossible",
+            "choices": [
+              {
+                "text": "Impossible",
+                "correct": true,
+                "feedback": "Yes. A dog has 4 legs, so this will not happen."
+              },
+              {
+                "text": "Unlikely",
+                "correct": false,
+                "feedback": "Good try. Unlikely means it could happen. Can a dog ever have 8 legs?"
+              },
+              {
+                "text": "Likely",
+                "correct": false,
+                "feedback": "Good try. Think about how many legs a dog has."
+              }
+            ],
+            "hint": "Count the legs on a dog you know. Could a dog ever have that many legs?",
+            "solution": [
+              "Probability words go in order: impossible (it can never happen), unlikely (it could happen but probably will not), likely (it will probably happen), certain (it will always happen).",
+              "A dog has 4 legs.",
+              "No dog has 8 legs. That can never happen.",
+              "Something that can never happen is impossible. 'Unlikely' is wrong because unlikely means it could still happen.",
+              "Answer: Impossible."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1336",
+          "b1337",
+          "b1338",
+          "b1339",
+          "b1340"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write 1 statement of your own for each of the following probabilities. Work in your exercise book, then compare with the example statements."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5a",
+            "prompt": "Write 1 statement of your own for this probability: Impossible",
+            "mode": "self-check",
+            "answerKey": "Impossible: A cat has 3 heads.",
+            "hint": "Think of something that can never happen, like an animal with the wrong number of body parts. Check: could it ever be true, even once?",
+            "solution": [
+              "Impossible means the event can never happen, not even once.",
+              "Think of a fact you know, then change it so it can never be true. For example, a cat has 1 head.",
+              "Change it: a cat has 3 heads. No cat can have 3 heads.",
+              "Check your own statement: if it could happen even once, it is not impossible.",
+              "One possible answer: Impossible: A cat has 3 heads."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5b",
+            "prompt": "Write 1 statement of your own for this probability: Unlikely",
+            "mode": "self-check",
+            "answerKey": "Unlikely: A pupil gets lost on her way home from school.",
+            "hint": "Think of something that could happen but probably will not on most days. Check: is there a small chance?",
+            "solution": [
+              "Unlikely means the event could happen, but it probably will not.",
+              "Think of something that happens only rarely. For example, a pupil walks home from school every day and knows the way.",
+              "She could get lost one day, but it would be rare.",
+              "Check your own statement: it must be possible, but not expected.",
+              "One possible answer: Unlikely: A pupil gets lost on her way home from school."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5c",
+            "prompt": "Write 1 statement of your own for this probability: Likely",
+            "mode": "self-check",
+            "answerKey": "Likely: You will pass to JSS2.",
+            "hint": "Think of something that will probably happen but is not sure. Check: is there a small chance it will not happen?",
+            "solution": [
+              "Likely means the event will probably happen, but it is not sure.",
+              "Think of something that usually happens. For example, most pupils who work hard pass to the next class.",
+              "It is not sure, because a pupil could fail, but it will probably happen.",
+              "Check your own statement: it should be expected, but not sure.",
+              "One possible answer: Likely: You will pass to JSS2."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5d",
+            "prompt": "Write 1 statement of your own for this probability: Certain",
+            "mode": "self-check",
+            "answerKey": "Certain: Your mother gave birth to you.",
+            "hint": "Think of a fact that is always true and can never be false. Check: is there any chance it will not happen?",
+            "solution": [
+              "Certain means the event will surely happen, or is always true.",
+              "Think of a fact about your life that cannot change. For example, every person was born.",
+              "Your mother gave birth to you. This is true with no chance of being false.",
+              "Check your own statement: if there is any chance it is false, it is not certain.",
+              "One possible answer: Certain: Your mother gave birth to you."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-141",
+    "title": "Introduction to Probability",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the  lesson pupil will be able to:",
+      "1. Identify that probability describes the chance of something happening.",
+      "2. Discuss the probability of an event happening in words."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils open-ended questions to discuss. Allow them to give their own answers and discuss.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How likely is it that it will rain tomorrow?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: it will probably rain tomorrow, it will probably not rain tomorrow)"
+          },
+          {
+            "kind": "do",
+            "text": "How likely is it that the sun will set this evening?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: it will definitely happen, it will certainly happen)"
+          },
+          {
+            "kind": "do",
+            "text": "How likely is it that a person’s first-born child is a daughter?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: It’s possible, it might happen)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn that probability describes the chance of something happening. We will discuss the probability of different events happening.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1837",
+          "b1838",
+          "b1839",
+          "b1840",
+          "b1841",
+          "b1842",
+          "b1843",
+          "b1844",
+          "b1845"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 12,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Consider the question about rain. There are two possible outcomes for tomorrow: It will rain, or it will not rain.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In the rainy season, what are the chances that it would rain on any given day?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers and discuss as a class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: It is likely to rain; It rains most days; It would probably rain)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In the dry season, what are the chances that it would rain on any given day?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers and discuss as a class.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: It is unlikely that it would rain; It doesn’t rain often; It probably wouldn’t rain)"
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Impossible, unlikely, likely, certain",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are some words we use to talk about the chances of something happening. Impossible means that something will not happen. Unlikely means that it probably won’t happen, and likely means that it probably will happen. Certain means that it will definitely happen.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are some other words we use to talk about the possibility of something happening in our everyday lives?",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to give their answers and write them on the board. (Example answers: possibly, probably, maybe, might, definite)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions and encourage them to talk about probability in everyday language (they do not need to use numbers or math language yet). For example:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If today is Monday, what is the probability that tomorrow will be Tuesday?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: it is certain, it definitely will be)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the possibility of having one Sunday in every week?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: Certain, Each week has a Sunday)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the probability that you will meet a friend on the road going home today? (Example answers: Probably will, It’s possible, I might meet a friend)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the possibility that next year is 2015?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: Impossible, it can’t be 2015 next year because it’s in the past)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: In math, we can study the possibility of something happening. We call this probability. In probability, we use numbers and math language to show the chances of something happening.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1846",
+          "b1847",
+          "b1848",
+          "b1849",
+          "b1850",
+          "b1851",
+          "b1852",
+          "b1853",
+          "b1854",
+          "b1855",
+          "b1856",
+          "b1857",
+          "b1858",
+          "b1859",
+          "b1860",
+          "b1861",
+          "b1862",
+          "b1863",
+          "b1864",
+          "b1865",
+          "b1866"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 8,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Impossible, unlikely, likely, certain",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write the numbers 1 through 6 in your exercise books. I will ask you 6 questions, and you should work with your partner to decide which of these four words on the board is the best answer for each question. Write down your answer next to the number of the question.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the following questions:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that you will grow another nose?",
+            "label": "1)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that it will rain in the second week of August?",
+            "label": "2)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that April will be a cold month?",
+            "label": "3)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of a cat being able to drive a car?",
+            "label": "4)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability that a father is older than his son?",
+            "label": "5)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of curing a disease without taking a drug?",
+            "label": "6)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After reading the questions and allowing pairs to decide their own answers, ask pupils to share their answers and discuss as a class.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Encourage pupils to discuss when they disagree. For example, some pupils might think it’s impossible to cure a disease without drugs, and other pupils might think it’s unlikely. Either answer is okay. The discussion about probability is important.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Expected answers: (1) impossible (2) likely (3) unlikely (4) impossible (5) certain (6) unlikely)"
+          }
+        ],
+        "source": [
+          "b1867",
+          "b1868",
+          "b1869",
+          "b1870",
+          "b1871",
+          "b1872",
+          "b1873",
+          "b1874",
+          "b1875",
+          "b1876",
+          "b1877",
+          "b1878",
+          "b1879",
+          "b1880"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a statement on the board: The sun rises at 10 o’clock in the night.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is this statement impossible, unlikely, likely, or certain?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and give the answer.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: impossible; the sun rises in the morning, not at night.)"
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Write 4 statements. One should be an impossible statement, one unlikely, one likely, and one certain.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around and check that pupils are writing statements correctly. Clear any misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with a partner to check their statements. Pupils should discuss each of the statements with their partner.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 4 pupils to each read a statement to the class, one statement of each type. For example:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Impossible: Fish can walk on land."
+          },
+          {
+            "kind": "do",
+            "text": "Unlikely: It will rain too much in December."
+          },
+          {
+            "kind": "do",
+            "text": "Likely: It will be hot in March."
+          },
+          {
+            "kind": "do",
+            "text": "Certain: The sun will rise tomorrow morning."
+          }
+        ],
+        "source": [
+          "b1881",
+          "b1882",
+          "b1883",
+          "b1884",
+          "b1885",
+          "b1886",
+          "b1887",
+          "b1888",
+          "b1889",
+          "b1890",
+          "b1891",
+          "b1892",
+          "b1893"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of events that are likely to happen.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: we will all sleep tonight; we will understand probability well)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of events that are unlikely to happen.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: the president of Sierra Leone will come to our class tomorrow, we will forget how to write)"
+          }
+        ],
+        "source": [
+          "b1894",
+          "b1895",
+          "b1896",
+          "b1897",
+          "b1898"
+        ]
+      }
+    ]
+  }
+}

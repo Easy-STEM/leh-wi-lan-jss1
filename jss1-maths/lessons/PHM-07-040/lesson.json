@@ -1,0 +1,880 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-040",
+  "code": "PHM-07-040",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 40,
+  "title": "Expressing One Quantity as a Percentage of Another",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-040.png",
+    "alt": "25 mango dots with 3 orange for rotten (30 of 250 mangoes), beside 30 over 250 equals 12%."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate one quantity as a percentage of another."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Use the same unit",
+        "source": [
+          "b1593"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To express one quantity as a percentage of another, make sure both are in the same unit."
+          },
+          {
+            "kind": "text",
+            "text": "You may see problems with different units, for example kilometres and metres."
+          },
+          {
+            "kind": "tip",
+            "text": "Always convert the bigger units to the smaller one to avoid complications. If you have a problem with both kilometres and metres, convert the kilometres to metres before solving."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Write a fraction, multiply",
+        "source": [
+          "b1594"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To express a quantity as a percentage of another (both in the same unit) write the given quantity as a fraction of the total."
+          },
+          {
+            "kind": "text",
+            "text": "Multiply by 100% and simplify."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1596",
+          "b1597",
+          "b1598"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a bag containing 250 mangoes, 30 got rotten. What percentage of the mangoes got rotten?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "$Percentage of rotten mangoes$ $=\\frac{number of rotten mangoes}{total number of mangoes}×100\\%$",
+              "$=\\frac{30}{250}×\\frac{100}{1}\\%$",
+              "$=\\frac{3}{25}×\\frac{100}{1} \\%$",
+              "$=\\frac{3}{1}×\\frac{4}{1} \\%$",
+              "$=12\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1599",
+          "b1600",
+          "b1601",
+          "b1602"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "What percentage of Le $72,000.00$ is Le $1, 800.00$?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Calculate Le $1,800$ as a percentage of Le$72,000$:",
+            "lines": [
+              "$\\frac{1800}{72,000}×100\\%$",
+              "$=\\frac{18}{720}×100\\%$",
+              "$=\\frac{180}{72}$",
+              "$=\\frac{5}{2}=2.5\\%$  or $2\\frac{1}{2}\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1603",
+          "b1604",
+          "b1605",
+          "b1606"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "On a maths exam, Fatu scored 38 marks out of a total of 40 marks. What percentage did she score?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Calculate 38 as a percentage of 40:",
+            "lines": [
+              "$\\frac{38}{40}×100\\%$",
+              "$=\\frac{19}{20}×100\\%$",
+              "$=\\frac{1900}{20}\\%$",
+              "$=95\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1607",
+          "b1608",
+          "b1609",
+          "b1610",
+          "b1611",
+          "b1612",
+          "b1613"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Express 60 g as a percentage of 2 kg."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Use the fact that 1 kg = 1,000 g. Convert kg to g, because grammes are the smaller unit:",
+              "$2 kg=2 kg×\\frac{1,000 g}{1 kg}=2,000 g$",
+              "Step 2. Write the given quantity (60 g) as a fraction of the total (2,000 g): $\\frac{60}{2,000}$",
+              "Step 3. Multiply the fraction by 100%:",
+              "$\\frac{60}{2,000}×100\\%=\\frac{60}{20}\\%=3\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1614",
+          "b1615",
+          "b1616",
+          "b1617",
+          "b1618",
+          "b1619",
+          "b1620",
+          "b1621"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a class of 50 pupils, 35 are girls. Find the percentage of:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. Girls in the class",
+              "b. Boys in the class"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. Percentage of girls $=\\frac{number of girls in class}{number of pupils in class}×100$",
+              "$=\\frac{35}{50}×100$",
+              "$=70\\%$",
+              "b. Number of boys $=$ $number of pupils -number of girls$",
+              "$=$ $50-35$",
+              "$=$ $15 boys$",
+              "Percentage of boys $=$ $\\frac{number of boys in class}{number of pupils in class}×100$",
+              "$=$ $\\frac{15}{50}×100$",
+              "$=$ $30\\%$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1623"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Express Le $100.00$ as a percentage of Le $1,000.00$.",
+            "mode": "choice",
+            "answerKey": "10%",
+            "choices": [
+              {
+                "text": "10%",
+                "correct": true,
+                "feedback": "Yes. Write the given quantity as a fraction of the total, multiply by 100% and simplify."
+              },
+              {
+                "text": "1%",
+                "correct": false,
+                "feedback": "Good try. After writing $\\frac{100}{1,000}$, remember to multiply by 100%."
+              },
+              {
+                "text": "0.1%",
+                "correct": false,
+                "feedback": "Good try. 0.1 is the decimal. Multiply by 100% to get the percentage."
+              }
+            ],
+            "hint": "Write the part over the whole as a fraction, then multiply by 100%. Simplify the fraction first to make the sum easier.",
+            "solution": [
+              "To write one quantity as a percentage of another, write it as a fraction of the whole, then multiply by 100%.",
+              "The part is Le 100.00 and the whole is Le 1,000.00. The fraction is $\\frac{100}{1000}$.",
+              "Simplify: divide the top and the bottom by 100. $100÷100=1$ and $1000÷100=10$. This gives $\\frac{1}{10}$.",
+              "Multiply by 100: $\\frac{1}{10}$ of 100 is $100÷10=10$.",
+              "So Le 100.00 is 10% of Le 1,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1624"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Express 400 g as a percentage of 2 kg.",
+            "mode": "choice",
+            "answerKey": "20%",
+            "choices": [
+              {
+                "text": "20%",
+                "correct": true,
+                "feedback": "Yes. First convert 2 kg to g, the smaller unit. Then write 400 g as a fraction of the total, multiply by 100% and simplify."
+              },
+              {
+                "text": "20,000%",
+                "correct": false,
+                "feedback": "Good try. Both quantities must be in the same unit. Convert 2 kg to 2,000 g before you write the fraction."
+              },
+              {
+                "text": "2%",
+                "correct": false,
+                "feedback": "Good try. Check your working: $\\frac{400}{2,000}×100\\%$ simplifies to 20%."
+              }
+            ],
+            "hint": "Both amounts must be in the same unit before you make the fraction. Remember that 1 kg is 1,000 g.",
+            "solution": [
+              "To write one quantity as a percentage of another, both must be in the same unit. Use grams, the smaller unit.",
+              "1 kg is 1,000 g, so 2 kg is $2\\times1000=2000$ g.",
+              "Write the part over the whole: $\\frac{400}{2000}$.",
+              "Simplify: divide the top and the bottom by 400. $400÷400=1$ and $2000÷400=5$. This gives $\\frac{1}{5}$.",
+              "Multiply by 100: $\\frac{1}{5}$ of 100 is $100÷5=20$.",
+              "So 400 g is 20% of 2 kg."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1625"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "During a mathematics test lasting 1 hour, a pupil took 9 minutes to answer one question. What percentage of the test time was used to answer the question?",
+            "mode": "choice",
+            "answerKey": "15%",
+            "choices": [
+              {
+                "text": "15%",
+                "correct": true,
+                "feedback": "Yes. Convert 1 hour to minutes, the smaller unit. Then write 9 minutes as a fraction of the total, multiply by 100% and simplify."
+              },
+              {
+                "text": "9%",
+                "correct": false,
+                "feedback": "Good try. An hour is 60 minutes, not 100. Write 9 as a fraction of 60, then multiply by 100%."
+              },
+              {
+                "text": "900%",
+                "correct": false,
+                "feedback": "Good try. Both quantities must be in the same unit. Change 1 hour into 60 minutes first."
+              }
+            ],
+            "hint": "Change the hour into minutes first, so both times are in the same unit. An hour is not 100 minutes. Then write the question time over the whole test time and multiply by 100%.",
+            "solution": [
+              "To write one quantity as a percentage of another, both must be in the same unit. Use minutes, the smaller unit.",
+              "1 hour is 60 minutes.",
+              "Write the part over the whole: $\\frac{9}{60}$.",
+              "Multiply by 100: $9\\times100=900$, so we get $\\frac{900}{60}$.",
+              "Divide: $900÷60=15$.",
+              "So the question used 15% of the test time."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1626",
+          "b1627",
+          "b1628"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Koroma had 300 mangoes and sold 240 of them."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4a",
+            "prompt": "What percentage of the mangoes did he sell?",
+            "mode": "choice",
+            "answerKey": "80%",
+            "choices": [
+              {
+                "text": "80%",
+                "correct": true,
+                "feedback": "Yes. Write 240 as a fraction of 300, multiply by 100% and simplify."
+              },
+              {
+                "text": "20%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage left. The question asks about the mangoes he sold."
+              },
+              {
+                "text": "24%",
+                "correct": false,
+                "feedback": "Good try. The total is 300, not 1,000. Write 240 as a fraction of 300, then multiply by 100%."
+              }
+            ],
+            "hint": "Write the number sold over the number he had at the start. Simplify the fraction, then multiply by 100%.",
+            "solution": [
+              "To find a percentage, write the part as a fraction of the whole, then multiply by 100%.",
+              "The part is the 240 mangoes he sold. The whole is the 300 mangoes he had. The fraction is $\\frac{240}{300}$.",
+              "Simplify: divide the top and the bottom by 60. $240÷60=4$ and $300÷60=5$. This gives $\\frac{4}{5}$.",
+              "Multiply by 100: $4\\times100=400$, then $400÷5=80$.",
+              "So he sold 80% of the mangoes."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 4b",
+            "prompt": "What is the percentage of mangoes left?",
+            "mode": "choice",
+            "answerKey": "20%",
+            "choices": [
+              {
+                "text": "20%",
+                "correct": true,
+                "feedback": "Yes. Subtract to find the mangoes left, write that number as a fraction of 300, then multiply by 100%."
+              },
+              {
+                "text": "60%",
+                "correct": false,
+                "feedback": "Good try. 60 is the number of mangoes left, not the percentage. Write 60 as a fraction of 300, then multiply by 100%."
+              },
+              {
+                "text": "80%",
+                "correct": false,
+                "feedback": "Good try. That is the percentage he sold. The question asks about the mangoes left."
+              }
+            ],
+            "hint": "First subtract to find how many mangoes are left. Or use a quick way: all the mangoes make 100%, so take away the percentage he sold.",
+            "solution": [
+              "First find how many mangoes are left: $300-240=60$.",
+              "Write the part left over the whole: $\\frac{60}{300}$.",
+              "Simplify: divide the top and the bottom by 60. $60÷60=1$ and $300÷60=5$. This gives $\\frac{1}{5}$.",
+              "Multiply by 100: $\\frac{1}{5}$ of 100 is $100÷5=20$.",
+              "Check: sold and left make $80+20=100$ percent.",
+              "So 20% of the mangoes are left."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1629",
+          "b1630",
+          "b1631",
+          "b1632"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a farm there are 100 chickens, 700 goats, 200 sheep. What percentage of the total number of animals on the farm are:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5a",
+            "prompt": "What percentage of the total number of animals on the farm are chickens?",
+            "mode": "choice",
+            "answerKey": "10%",
+            "choices": [
+              {
+                "text": "10%",
+                "correct": true,
+                "feedback": "Yes. First add to find the total number of animals. Write the number of chickens as a fraction of the total, then multiply by 100%."
+              },
+              {
+                "text": "100%",
+                "correct": false,
+                "feedback": "Good try. 100 is the number of chickens, not the percentage. The total number of animals is 1,000."
+              },
+              {
+                "text": "1%",
+                "correct": false,
+                "feedback": "Good try. Check your working: $\\frac{100}{1,000}×100\\%$ simplifies to 10%."
+              }
+            ],
+            "hint": "Add all the animals first to find the total. Then write the chickens over that total and multiply by 100%.",
+            "solution": [
+              "First find the total number of animals: $100+700+200=1000$.",
+              "Write the chickens over the total: $\\frac{100}{1000}$.",
+              "Simplify: divide the top and the bottom by 100. $100÷100=1$ and $1000÷100=10$. This gives $\\frac{1}{10}$.",
+              "Multiply by 100: $\\frac{1}{10}$ of 100 is $100÷10=10$.",
+              "So 10% of the animals are chickens."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5b",
+            "prompt": "What percentage of the total number of animals on the farm are goats?",
+            "mode": "choice",
+            "answerKey": "70%",
+            "choices": [
+              {
+                "text": "70%",
+                "correct": true,
+                "feedback": "Yes. Write the number of goats as a fraction of the total, then multiply by 100%."
+              },
+              {
+                "text": "7%",
+                "correct": false,
+                "feedback": "Good try. Check your working: $\\frac{700}{1,000}×100\\%$ simplifies to 70%."
+              },
+              {
+                "text": "700%",
+                "correct": false,
+                "feedback": "Good try. 700 is the number of goats, not the percentage. Write it as a fraction of the total, 1,000, then multiply by 100%."
+              }
+            ],
+            "hint": "Use the total number of animals you found before. Write the goats over the total, then multiply by 100%.",
+            "solution": [
+              "The total number of animals is $100+700+200=1000$.",
+              "Write the goats over the total: $\\frac{700}{1000}$.",
+              "Simplify: divide the top and the bottom by 100. $700÷100=7$ and $1000÷100=10$. This gives $\\frac{7}{10}$.",
+              "Multiply by 100: $7\\times100=700$, then $700÷10=70$.",
+              "So 70% of the animals are goats."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 5c",
+            "prompt": "What percentage of the total number of animals on the farm are sheep?",
+            "mode": "choice",
+            "answerKey": "20%",
+            "choices": [
+              {
+                "text": "20%",
+                "correct": true,
+                "feedback": "Yes. Write the number of sheep as a fraction of the total, then multiply by 100%."
+              },
+              {
+                "text": "2%",
+                "correct": false,
+                "feedback": "Good try. Check your working: $\\frac{200}{1,000}×100\\%$ simplifies to 20%."
+              },
+              {
+                "text": "200%",
+                "correct": false,
+                "feedback": "Good try. 200 is the number of sheep, not the percentage. Write it as a fraction of the total, 1,000, then multiply by 100%."
+              }
+            ],
+            "hint": "Write the sheep over the total number of animals, then multiply by 100%. Check: the three percentages must add up to 100%.",
+            "solution": [
+              "The total number of animals is $100+700+200=1000$.",
+              "Write the sheep over the total: $\\frac{200}{1000}$.",
+              "Simplify: divide the top and the bottom by 100. $200÷100=2$ and $1000÷100=10$. This gives $\\frac{2}{10}$.",
+              "Multiply by 100: $2\\times100=200$, then $200÷10=20$.",
+              "Check: chickens, goats and sheep make $10+70+20=100$ percent.",
+              "So 20% of the animals are sheep."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-040",
+    "title": "Express One Quantity as a Percentage of Another",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate one quantity as a ercentage of another."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write these questions on the board:\n(i) Calculate 60% of 90\n(ii) Find the value of 25% of 900",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the questions on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call one pupil from the back of the class, and one from the front to come to the board to work through the questions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class to verify the calculations. Correct any errors.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: i. $\\frac{60}{100}×\\frac{90}{1}=54$       ii. $\\frac{25}{100}×\\frac{900}{1}=225$)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to express one quantity as a percentage of another.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1883",
+          "b1884",
+          "b1885",
+          "b1886",
+          "b1887",
+          "b1888"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In a box of 200 bananas, 180 are good. What percentage is good?",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Express 25 metres as a percentage of 1 kilometre",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to read the first problem out loud.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We want to find the percentage that is good out of all of the bananas in the box.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To express a quantity as a percentage of another, express the first quantity as a fraction of the second quantity. Multiply the fraction by 100%.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $Percentage good=\\frac{quantity of good bananas}{total quantity of bananas}×100\\%$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate the answer on the board:$\\frac{180}{200}×\\frac{100}{1}=\\frac{180}{2}=90\\%$",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 90% of the bananas are good.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to read the second question out loud: Express 25 metres as a percentage of 1 kilometre.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What can we say about the units in this question? (Answer: The first quantity is in metres while the second is in kilometres.)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What should we do when we have different units? (Answer: Change both quantities to the same unit.)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: So, what unit should we change the quantities to? (Answer: metres).",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain to pupils that we usually change from the larger unit to the smaller because it is easier to do the calculations with whole numbers rather than fractions or decimals.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many metres make 1 kilometre? (Answer: 1000 metres).",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 1000 m = 1 km",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We want to calculate 25 m as a percentage of 1000 m",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the fraction that we will use in the calculation. (Answer: $\\frac{25 metres}{1000 metres}$)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show the calculation to express 25 as a percentage of 1000:$\\frac{25}{1000}×\\frac{100}{1}=\\frac{2500}{1000}=2.5\\%$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: 25 metres is 2.5% of 1000 metres. This means that 25 is also 2.5% of 1 kilometre.",
+            "label": "18.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1889",
+          "b1890",
+          "b1891",
+          "b1892",
+          "b1893",
+          "b1894",
+          "b1895",
+          "b1896",
+          "b1897",
+          "b1898",
+          "b1899",
+          "b1900",
+          "b1901",
+          "b1902",
+          "b1903",
+          "b1904",
+          "b1905",
+          "b1906",
+          "b1907",
+          "b1908",
+          "b1909"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Get pupils to get into pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this question on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In a Mathematics examination, a girl scored 72 marks out of a total of 80 marks. What percentage did she score?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs for 3 minutes to discuss and answer the question.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check answers and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call a pupil from any of the pairs to come to the board to work through their answer. Allow other pupils to help as needed. (Answer: $\\frac{72}{80}×\\frac{100}{1}=\\frac{720}{8}=90\\%$)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss and correct any errors.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1910",
+          "b1911",
+          "b1912",
+          "b1913",
+          "b1914",
+          "b1915",
+          "b1916",
+          "b1917"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "In a mathematics lesson, 5 pupils are absent from a class of 25 pupils. What percentage of the class is absent?",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "7 out of every 10 people have watched a football match at the National Stadium. What is this as a percentage?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Work the questions on the board independently in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check answers and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to exchange books with their neighbour to check and discuss each other’s answer.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two pupils to come to the board to work through their answers.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss and correct any errors.\n(Answer: a.  $\\frac{5}{25}×\\frac{100}{1}=\\frac{500}{25}=20\\% b. \\frac{7}{10}×\\frac{100}{1}=\\frac{700}{10}=70\\%$)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1918",
+          "b1919",
+          "b1920",
+          "b1921",
+          "b1922",
+          "b1923",
+          "b1924",
+          "b1925",
+          "b1926"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What should we do if we want to calculate one quantity as a fraction of another? (Answer: write the first quantity as a fraction of the second and multiply by 100)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What if we have different units for the two quantities? (Example answers: Change to the same unit; Change to the smaller unit because it is easier to do the calculations with whole numbers rather than fractions or decimals)",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1927",
+          "b1928",
+          "b1929"
+        ]
+      }
+    ]
+  }
+}

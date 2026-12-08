@@ -1,0 +1,929 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-024",
+  "code": "PHM-07-024",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 24,
+  "title": "Decimals to Fractions",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-024.png",
+    "alt": "A 10 by 10 grid of 100 squares with 25 shaded, showing 0.25 = 25/100 = 1/4."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to express decimals as fractions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Decimals as fractions",
+        "source": [
+          "b913"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Decimal numbers are sometimes called fractional numbers because they can be easily expressed as fractions."
+          },
+          {
+            "kind": "text",
+            "text": "To change decimals to fractions, we look at the number of decimal places or the numbers after the decimal point. We write the decimal digits over a power of 10, and simplify."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Choosing the power of 10",
+        "source": [
+          "b913",
+          "b914",
+          "b915",
+          "b916"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Follow these rules to choose the power of 10 for the denominator:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "If there is 1 decimal place, then the number is expressed over 10.",
+              "If there are 2 decimal places, then the number is expressed over 100.",
+              "If there are 3 decimal places, the number is expressed over 1,000, and so on."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Decimals with whole numbers",
+        "source": [
+          "b917",
+          "b918"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the decimal has a whole number part, keep the whole number and change the decimal numbers to a fraction. For example, $2.3=2\\frac{3}{10}$."
+          },
+          {
+            "kind": "tip",
+            "text": "Simplify your answers if possible."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b920",
+          "b921",
+          "b922",
+          "b923"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert 0.25 to a fraction."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There are 2 decimal places, so express the digits (25) over 100. Then, simplify.",
+              "$0.25=\\frac{25}{100}$",
+              "$=\\frac{25÷25}{100÷25}$",
+              "$=\\frac{1}{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b924",
+          "b925",
+          "b926",
+          "b927"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert 0.025 to a fraction."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "There are 3 decimal places, so express the digits (025) over 1,000. Then, simplify.",
+              "$0.025$ $=\\frac{025}{1,000}=\\frac{25}{1,000}$",
+              "$=\\frac{1}{40}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b928",
+          "b929",
+          "b930",
+          "b931"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert 2.8 to a fraction."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Keep the whole number (2) and change the decimal numbers (0.8) to a fraction.",
+              "$2.8 =2\\frac{8}{10}$",
+              "$=2\\frac{4}{5}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b932",
+          "b933",
+          "b934",
+          "b935",
+          "b936",
+          "b937",
+          "b938",
+          "b939"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the following numbers to fractions: a. 0.6, b. 1.35, c. 2.302"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. $0.6 =\\frac{6}{10}=\\frac{3}{5}$",
+              "b. $1.35 =1\\frac{35}{100}=1\\frac{7}{20}$",
+              "c. $2.302 =2\\frac{302}{1,000}=2\\frac{151}{500}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b941",
+          "b942"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Convert the decimals to fractions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Convert the decimal to a fraction: 0.45",
+            "mode": "choice",
+            "answerKey": "$\\frac{9}{20}$",
+            "choices": [
+              {
+                "text": "$\\frac{9}{20}$",
+                "correct": true,
+                "feedback": "Yes. There are 2 decimal places, so express the digits over 100. Then, simplify to get $\\frac{9}{20}$."
+              },
+              {
+                "text": "$\\frac{45}{100}$",
+                "correct": false,
+                "feedback": "Good try. You expressed the digits over 100 correctly. Now simplify: divide the numerator and denominator by 5."
+              },
+              {
+                "text": "$\\frac{45}{10}$",
+                "correct": false,
+                "feedback": "Good try. There are 2 decimal places, so the number is expressed over 100, not 10."
+              }
+            ],
+            "hint": "Count the digits after the decimal point. Two digits means you write them over 100. Then divide the top and bottom by the same number until you cannot go further.",
+            "solution": [
+              "Count the decimal places (digits after the point). 0.45 has 2 decimal places.",
+              "2 decimal places means the digits go over 100: $0.45=\\frac{45}{100}$.",
+              "45 and 100 can both be divided by 5: $45÷5=9$ and $100÷5=20$.",
+              "So $\\frac{45}{100}=\\frac{9}{20}$. 9 and 20 have no common factor except 1, so stop here.",
+              "The answer is $\\frac{9}{20}$. ($\\frac{45}{100}$ is right but not simplified.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b943"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Convert the decimal to a fraction: 5.26",
+            "mode": "choice",
+            "answerKey": "$5\\frac{13}{50}$",
+            "choices": [
+              {
+                "text": "$5\\frac{13}{50}$",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 5. There are 2 decimal places, so express the digits over 100, then simplify to get $5\\frac{13}{50}$."
+              },
+              {
+                "text": "$5\\frac{26}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is right before simplifying. Divide the numerator and denominator by 2."
+              },
+              {
+                "text": "$5\\frac{26}{10}$",
+                "correct": false,
+                "feedback": "Good try. There are 2 decimal places, so the number is expressed over 100, not 10."
+              }
+            ],
+            "hint": "Keep the whole number in front. Write the digits after the point over 100 because there are two of them. Then simplify the fraction part.",
+            "solution": [
+              "Keep the whole number part, 5, in front.",
+              "The part after the point is 26. It has 2 decimal places, so write it over 100: $5\\frac{26}{100}$.",
+              "26 and 100 can both be divided by 2: $26÷2=13$ and $100÷2=50$.",
+              "So $\\frac{26}{100}=\\frac{13}{50}$. 13 is a prime number and does not divide 50, so stop here.",
+              "The answer is $5\\frac{13}{50}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b944"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Convert the decimal to a fraction: 0.005",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{200}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{200}$",
+                "correct": true,
+                "feedback": "Yes. There are 3 decimal places, so express the digits over 1,000. Then, simplify to get $\\frac{1}{200}$."
+              },
+              {
+                "text": "$\\frac{1}{20}$",
+                "correct": false,
+                "feedback": "Good try. Count the decimal places again. There are 3, so the number is expressed over 1,000."
+              },
+              {
+                "text": "$\\frac{5}{100}$",
+                "correct": false,
+                "feedback": "Good try. There are 3 decimal places, so the number is expressed over 1,000, not 100."
+              }
+            ],
+            "hint": "Count the decimal places carefully, including the zeros. Three decimal places means the digits go over 1,000. Then simplify.",
+            "solution": [
+              "Count the decimal places: 0.005 has 3 digits after the point.",
+              "3 decimal places means the digits go over 1,000: $0.005=\\frac{5}{1,000}$.",
+              "5 and 1,000 can both be divided by 5: $5÷5=1$ and $1000÷5=200$.",
+              "The answer is $\\frac{1}{200}$. ($\\frac{5}{100}$ uses only 2 places, but there are 3.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b945"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Convert the decimal to a fraction: 10.05",
+            "mode": "choice",
+            "answerKey": "$10\\frac{1}{20}$",
+            "choices": [
+              {
+                "text": "$10\\frac{1}{20}$",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 10. There are 2 decimal places, so express the digits over 100, then simplify to get $10\\frac{1}{20}$."
+              },
+              {
+                "text": "$10\\frac{5}{10}$",
+                "correct": false,
+                "feedback": "Good try. There are 2 decimal places, so the number is expressed over 100, not 10."
+              },
+              {
+                "text": "$10\\frac{5}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is right before simplifying. Divide the numerator and denominator by 5."
+              }
+            ],
+            "hint": "Keep the whole number. The zero right after the point counts as a decimal place, so count the places carefully before you choose 10, 100 or 1,000.",
+            "solution": [
+              "Keep the whole number part, 10, in front.",
+              "After the point we have 05. That is 2 decimal places, so write it over 100: $10\\frac{5}{100}$.",
+              "5 and 100 can both be divided by 5: $5÷5=1$ and $100÷5=20$.",
+              "So $\\frac{5}{100}=\\frac{1}{20}$.",
+              "The answer is $10\\frac{1}{20}$. ($10\\frac{5}{10}$ would be 10.5, not 10.05.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b946"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Convert the decimal to a fraction: 25.25",
+            "mode": "choice",
+            "answerKey": "$25\\frac{1}{4}$",
+            "choices": [
+              {
+                "text": "$25\\frac{1}{4}$",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 25. There are 2 decimal places, so express the digits over 100, then simplify to get $25\\frac{1}{4}$."
+              },
+              {
+                "text": "$25\\frac{25}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is right before simplifying. Divide the numerator and denominator by 25."
+              },
+              {
+                "text": "$\\frac{1}{4}$",
+                "correct": false,
+                "feedback": "Good try. The decimal has a whole number part. Keep the whole number 25 in your answer."
+              }
+            ],
+            "hint": "Keep the whole number in front. Write the two digits after the point over 100. Think: how many lots of 25 make 100?",
+            "solution": [
+              "Keep the whole number part, 25, in front.",
+              "After the point we have 25. That is 2 decimal places, so write it over 100: $25\\frac{25}{100}$.",
+              "25 and 100 can both be divided by 25: $25÷25=1$ and $100÷25=4$.",
+              "So $\\frac{25}{100}=\\frac{1}{4}$.",
+              "The answer is $25\\frac{1}{4}$. (Do not drop the whole number 25.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b947"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Convert the decimal to a fraction: 9.7",
+            "mode": "choice",
+            "answerKey": "$9\\frac{7}{10}$",
+            "choices": [
+              {
+                "text": "$9\\frac{7}{10}$",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 9. There is 1 decimal place, so the number is expressed over 10."
+              },
+              {
+                "text": "$9\\frac{7}{100}$",
+                "correct": false,
+                "feedback": "Good try. There is only 1 decimal place, so the number is expressed over 10, not 100."
+              },
+              {
+                "text": "$\\frac{7}{10}$",
+                "correct": false,
+                "feedback": "Good try. The decimal has a whole number part. Keep the whole number 9 in your answer."
+              }
+            ],
+            "hint": "Keep the whole number. One digit after the point means you write it over 10. Then check if the fraction can be made simpler.",
+            "solution": [
+              "Keep the whole number part, 9, in front.",
+              "After the point there is one digit, 7. 1 decimal place means it goes over 10: $9\\frac{7}{10}$.",
+              "7 and 10 have no common factor except 1, so the fraction cannot be made simpler.",
+              "The answer is $9\\frac{7}{10}$. ($9\\frac{7}{100}$ would be 9.07.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b948"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Convert the decimal to a fraction: 0.08",
+            "mode": "choice",
+            "answerKey": "$\\frac{2}{25}$",
+            "choices": [
+              {
+                "text": "$\\frac{2}{25}$",
+                "correct": true,
+                "feedback": "Yes. There are 2 decimal places, so express the digits over 100. Then, simplify to get $\\frac{2}{25}$."
+              },
+              {
+                "text": "$\\frac{8}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is right before simplifying. Divide the numerator and denominator by 4."
+              },
+              {
+                "text": "$\\frac{8}{10}$",
+                "correct": false,
+                "feedback": "Good try. There are 2 decimal places, so the number is expressed over 100, not 10."
+              }
+            ],
+            "hint": "Two digits after the point means the number goes over 100. Then divide the top and bottom by the biggest number that goes into both.",
+            "solution": [
+              "Count the decimal places: 0.08 has 2 digits after the point.",
+              "2 decimal places means the digits go over 100: $0.08=\\frac{8}{100}$.",
+              "8 and 100 can both be divided by 4: $8÷4=2$ and $100÷4=25$.",
+              "So $\\frac{8}{100}=\\frac{2}{25}$. 2 and 25 have no common factor except 1.",
+              "The answer is $\\frac{2}{25}$. ($\\frac{8}{10}$ would be 0.8, not 0.08.)"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b949"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Convert the decimal to a fraction: 3.30",
+            "mode": "choice",
+            "answerKey": "$3\\frac{3}{10}$",
+            "choices": [
+              {
+                "text": "$3\\frac{3}{10}$",
+                "correct": true,
+                "feedback": "Yes. Keep the whole number 3. There are 2 decimal places, so express the digits over 100, then simplify to get $3\\frac{3}{10}$."
+              },
+              {
+                "text": "$3\\frac{30}{100}$",
+                "correct": false,
+                "feedback": "Good try. This is right before simplifying. Divide the numerator and denominator by 10."
+              },
+              {
+                "text": "$3\\frac{3}{100}$",
+                "correct": false,
+                "feedback": "Good try. The digits after the point are 30, not 3. Express 30 over 100, then simplify."
+              }
+            ],
+            "hint": "Keep the whole number. Write the two digits after the point over 100, then simplify. A zero at the end of a decimal does not change its value.",
+            "solution": [
+              "Keep the whole number part, 3, in front.",
+              "After the point we have 30. That is 2 decimal places, so write it over 100: $3\\frac{30}{100}$.",
+              "30 and 100 can both be divided by 10: $30÷10=3$ and $100÷10=10$.",
+              "So $\\frac{30}{100}=\\frac{3}{10}$.",
+              "The answer is $3\\frac{3}{10}$. ($3\\frac{3}{100}$ would be 3.03.)"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-024 Learn (choosing the power of 10): the handbook says \"If there are more decimal places, the number is expressed over 1,000\"; it should be \"If there are 3 decimal places\", since 4 places go over 10,000. Corrected in the lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-024",
+    "title": "Decimals to Fractions",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to express decimals as fractions."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of fractions. (Example answers: $3\\frac{1}{6},\\frac{4}{9},\\frac{8}{15},5\\frac{1}{2}$)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of decimal numbers. (Example answers: 1.54, 0.8, 6.636, 13.1)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name the 2 parts of a fraction. (Answer: numerator and denominator)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the numbers before the point in a decimal? (Answer: whole numbers)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the numbers after the point in a decimal? (Answer: decimal numbers; part of a whole)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: You have learned that both fractions and decimals describe part of a whole. Today we are going to learn how to change decimals to fractions.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1093",
+          "b1094",
+          "b1095",
+          "b1096",
+          "b1097",
+          "b1098",
+          "b1099"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Decimal numbers are sometimes called fractional numbers because they can be easily expressed as fraction.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To change decimals to fractions, we look at the number of decimal places or the numbers after the point.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If there is 1 number after the point, then that number is expressed over 10.",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If there are 2 numbers after point, then it is expressed over 100.",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If there are more numbers after the point, it is expressed over 1000 and so on.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write 3 decimal numbers on the board: $(a) 0.25 (b) 0.3 (c) 0.108$",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many decimal places are there in question a? (Answer: 2 decimal places)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $0.25=\\frac{25}{100}$",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We write 100 in the denominator because there are two decimal places in 0.25",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many decimal places are there in question b? (Answer: 1 decimal place)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If we write 0.3 as a fraction, what number will be in the denominator? (Answer: 10)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the fraction for 0.3 on the board. Ask all other pupils to complete the task in their exercise book. (Answer: $0.3=\\frac{3}{10}$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If we write 0.108 as a fraction, what number will be in the denominator? (Answer: 1000)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to write the fraction for 0.108 on the board. Ask all other pupils to complete the task in their exercise book. (Answer: $0.108=\\frac{108}{1000}$)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that we can simplify fractions if one of the numbers can go into the other without a remainder, or we find a common factor.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can we simplify any of the fractions on the board? (Answer: Yes, we can simplify $\\frac{25}{100}$ and $\\frac{108}{1000}$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to simplify $\\frac{25}{100}$ in their exercise books.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board: $0.25=\\frac{25}{100}=\\frac{1}{4}$",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We simplified $\\frac{25}{100}$ because 25 can go into itself and 100. We found that 0.25 equals $\\frac{1}{4}$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to simplify $\\frac{108}{1000}$ in their exercise books.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution on the board: $0.108=\\frac{108}{1000}=\\frac{54}{500}=\\frac{27}{250}$",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can easily see that $\\frac{108}{1000}$ can be simplified because both the numerator and denominator are even. We divide both numbers by 2 twice to find that 0.108 equals $\\frac{27}{250}$",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another decimal on the board: 1.25",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How will we convert this to a fraction?",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. Guide them to see that we will keep the whole number (1) and change the decimal numbers (0.25) to a fraction.",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $1.25=1\\frac{25}{100}=1\\frac{1}{4}$",
+            "label": "23.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1100",
+          "b1101",
+          "b1102",
+          "b1103",
+          "b1104",
+          "b1105",
+          "b1106",
+          "b1107",
+          "b1108",
+          "b1109",
+          "b1110",
+          "b1111",
+          "b1112",
+          "b1113",
+          "b1114",
+          "b1115",
+          "b1116",
+          "b1117",
+          "b1118",
+          "b1119",
+          "b1120",
+          "b1121",
+          "b1122",
+          "b1123",
+          "b1124",
+          "b1125",
+          "b1126"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  Express the following as fractions in their lowest terms:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "0.75",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "0.105",
+            "label": "(ii)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round the class assisting the pupils and clearing any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pairs or groups to each solve a problem on the board. (Answers: (a) 0.75= $\\frac{75}{100}$ =$\\frac{3}{4}$                 (b) 0.105= $\\frac{105}{1000}$=$\\frac{21}{200}$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to compare their answers to the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1127",
+          "b1128",
+          "b1129",
+          "b1130",
+          "b1131",
+          "b1132",
+          "b1133",
+          "b1134"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently the following exercises in their books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Express the following as fractions in their lowest terms:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "5.32",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "0.325",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "0.66",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Move round the class to see pupils at work and clear any misconception.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask three pupils to come to the board and explain to the class, how to change a decimal to a fraction (in their own words). Answer: (a)  5.32 = $5\\frac{32}{100}$ = $5\\frac{8}{25}$    (b) 0.325 = $\\frac{325}{1000}$ = $\\frac{13}{40}$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(c)  0.66= $\\frac{66}{100}$ = $\\frac{33}{50}$)"
+          }
+        ],
+        "source": [
+          "b1135",
+          "b1136",
+          "b1137",
+          "b1138",
+          "b1139",
+          "b1140",
+          "b1141",
+          "b1142",
+          "b1143"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give an exit ticket problem.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to solve the following problem as a class exercise: Express 0.2 as a fraction in its lowest terms",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to submit their work for correction before you leave class. Make sure they understood the topic. (Answer: 0.2 = $\\frac{2}{10}$ = $\\frac{1}{5}$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1144",
+          "b1145",
+          "b1146",
+          "b1147"
+        ]
+      }
+    ]
+  }
+}

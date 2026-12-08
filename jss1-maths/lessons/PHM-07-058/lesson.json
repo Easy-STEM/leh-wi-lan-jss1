@@ -1,0 +1,990 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-058",
+  "code": "PHM-07-058",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 58,
+  "title": "Comparing Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-058.png",
+    "alt": "A number line with 5 marked far to the right of −6, above the comparison 5 > −6."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to compare positive and negative integers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Greater than and less than",
+        "source": [
+          "b558",
+          "b559"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will compare and order positive and negative integers."
+          },
+          {
+            "kind": "text",
+            "text": "Recall the symbols for greater than (>) and less than (<) that are used to compare 2 numbers. The symbol opens to the larger number."
+          },
+          {
+            "kind": "text",
+            "text": "You have compared positive numbers with these symbols. For example, 6 < 9."
+          },
+          {
+            "kind": "text",
+            "text": "You can use the number line to help compare 2 integers:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image14.png",
+            "alt": "A number line marked with the integers from -10 to 10, with 0 in the middle."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Right is bigger",
+        "source": [
+          "b560",
+          "b561",
+          "b562"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that numbers to the right on a number line are bigger than numbers to the left."
+          },
+          {
+            "kind": "text",
+            "text": "The farther positive integers are to the right of zero, the greater their value. For example, 9 > 8 because 9 is to the right of 8."
+          },
+          {
+            "kind": "text",
+            "text": "The farther negative integers are to the left of zero, the lesser the value. For example, −9 < −8 because −9 is to the left of −8."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Positive beats negative",
+        "source": [
+          "b563"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Also, positive numbers are always greater than negative numbers."
+          },
+          {
+            "kind": "text",
+            "text": "That is, integers on the right of zero are always greater than those on the left. For example, 9 > −9 and 8 > −8."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Imagine the number line",
+        "source": [
+          "b564"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You may be asked to compare numbers beyond what you can draw on the number line. For example, −21 and −40."
+          },
+          {
+            "kind": "reveal",
+            "intro": "You can imagine the number line.",
+            "lines": [
+              "−21 is to the right of −40.",
+              "It is closer to 0.",
+              "This tells us that −21 > −40."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b566",
+          "b567",
+          "b568",
+          "b569",
+          "b570",
+          "b571"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the correct symbol in between each set of numbers, > or <. a. 5 __ −6, b. −3 __ 3, c. 0 __ −6"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. 5 > −6 because positive numbers are always greater than negative numbers.",
+              "b. −3 < 3 because positive numbers are always greater than negative numbers.",
+              "c. 0 > −6. Because -6 is to the left of 0 on the number line."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b572",
+          "b573",
+          "b574",
+          "b575",
+          "b576",
+          "b577"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the correct symbol in between each set of numbers, > or <. a. 8 __ 12, b. 15 __ 14, c. 9 __ 2"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. 8 < 12 because 12 is to the right of 8 on the number line.",
+              "b. 15 > 14 because 15 is to the right of 14 on the number line.",
+              "c. 9 > 2 because 9 is to the right of 2 on the number line."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b578",
+          "b579",
+          "b580",
+          "b581",
+          "b582",
+          "b583"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the correct symbol in between each set of numbers, > or <. a. −2 __ −3, b. −19 __ −8, c. −7 __ −2"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. −2 > −3 because −2 is to the right of −3 on the number line.",
+              "b. −19 < −8 because −8 is to the right of −19 on the number line.",
+              "c. −7 < −2 because −2 is to the right of −7 on the number line."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b584",
+          "b585",
+          "b586",
+          "b587",
+          "b588",
+          "b589"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "List these integers in order from least to greatest: −9, 15, −8, −12, 4, 7"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that negative numbers are always less than positive numbers.",
+              "You can start ordering them by writing negative integers first: −9, −8, −12, 15, 4, 7",
+              "Now, compare the negative numbers to write them in order. Note that −12 < −9 and −9 < −8.",
+              "From least to greatest, the negative numbers are −12, −9, −8.",
+              "Next, compare the positive numbers to write them in order. Note that 4 < 7 and 7 < 15.",
+              "From least to greatest, the positive numbers are 4, 7, 15.",
+              "Write the entire list of numbers in order from least to greatest: $-12,-9, -8, 4, 7, 15$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b590",
+          "b591",
+          "b592",
+          "b593",
+          "b594",
+          "b595"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "List these integers in order from greatest to least: −20, 30, 40, −50, −60, 70, −80, 90."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "In this problem we want to start with the greater numbers.",
+              "Start ordering them by writing the positive integers first: 30, 40, 70, 90, −20, −50, −60, −80.",
+              "Compare the positive numbers to write them in order. Note that 90 > 70, 70 > 40, and 40 > 30.",
+              "From greatest to least, the positive numbers are 90, 70, 40, 30.",
+              "Compare the negative numbers to write them in order. Note that −20 > −50, −50 > −60, and −60 > −80.",
+              "From greatest to least, the negative numbers are −20, −50, −60, −80.",
+              "Write the entire list of numbers from greatest to least: 90, 70, 40, 30, −20, −50, −60, −80"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b597",
+          "b598"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the correct symbol in between each set of numbers, > or <."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Write the correct symbol in between the numbers, > or <: −8 __ 7",
+            "mode": "choice",
+            "answerKey": "−8 < 7",
+            "choices": [
+              {
+                "text": "<",
+                "correct": true,
+                "feedback": "Yes. −8 < 7 because positive numbers are always greater than negative numbers."
+              },
+              {
+                "text": ">",
+                "correct": false,
+                "feedback": "Good try. 8 is bigger than 7, but −8 is negative. Positive numbers are always greater than negative numbers."
+              }
+            ],
+            "hint": "Picture both numbers on a number line. Any positive number is to the right of every negative number.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "$-8$ is negative, so it is to the left of $0$. $7$ is positive, so it is to the right of $0$.",
+              "So $7$ is greater and $-8$ is less. Do not be fooled because 8 is bigger than 7: the minus sign makes $-8$ less than zero.",
+              "So the answer is $-8 < 7$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Write the correct symbol in between the numbers, > or <: −9 __ 9",
+            "mode": "choice",
+            "answerKey": "−9 < 9",
+            "choices": [
+              {
+                "text": ">",
+                "correct": false,
+                "feedback": "Good try. −9 is to the left of 9 on the number line, so it is smaller."
+              },
+              {
+                "text": "<",
+                "correct": true,
+                "feedback": "Yes. −9 < 9 because positive numbers are always greater than negative numbers."
+              }
+            ],
+            "hint": "One number is positive and one is negative. Think about which one is to the right on the number line.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "$-9$ is negative, so it is to the left of $0$. $9$ is positive, so it is to the right of $0$.",
+              "So $9$ is greater and $-9$ is less.",
+              "So the answer is $-9 < 9$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Write the correct symbol in between the numbers, > or <: −12 __ 0",
+            "mode": "choice",
+            "answerKey": "−12 < 0",
+            "choices": [
+              {
+                "text": "<",
+                "correct": true,
+                "feedback": "Yes. −12 < 0 because −12 is to the left of 0 on the number line."
+              },
+              {
+                "text": ">",
+                "correct": false,
+                "feedback": "Good try. Negative numbers are less than zero. −12 is to the left of 0 on the number line."
+              }
+            ],
+            "hint": "Every negative number is to the left of 0 on the number line.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "$-12$ is negative, so it is to the left of $0$.",
+              "So $0$ is greater and $-12$ is less.",
+              "So the answer is $-12 < 0$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b599",
+          "b600"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the correct symbol in between each set of numbers, > or <."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Write the correct symbol in between the numbers, > or <: 21 __ 12",
+            "mode": "choice",
+            "answerKey": "21 > 12",
+            "choices": [
+              {
+                "text": ">",
+                "correct": true,
+                "feedback": "Yes. 21 > 12 because 21 is to the right of 12 on the number line."
+              },
+              {
+                "text": "<",
+                "correct": false,
+                "feedback": "Good try. The symbol opens to the larger number, and 21 is larger than 12."
+              }
+            ],
+            "hint": "Both numbers are positive, so compare them the usual way. Look at the tens digit first.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "Both numbers are positive. Compare the tens digits: 21 has 2 tens and 12 has 1 ten.",
+              "So $21$ is to the right of $12$, and $21$ is greater.",
+              "So the answer is $21 > 12$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Write the correct symbol in between the numbers, > or <: 9 __ 8",
+            "mode": "choice",
+            "answerKey": "9 > 8",
+            "choices": [
+              {
+                "text": "<",
+                "correct": false,
+                "feedback": "Good try. The symbol opens to the larger number, and 9 is larger than 8."
+              },
+              {
+                "text": ">",
+                "correct": true,
+                "feedback": "Yes. 9 > 8 because 9 is to the right of 8 on the number line."
+              }
+            ],
+            "hint": "Both numbers are positive. Count up from 0: which one do you reach later?",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "Both numbers are positive. Counting up, 8 comes before 9.",
+              "So $9$ is to the right of $8$, and $9$ is greater.",
+              "So the answer is $9 > 8$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Write the correct symbol in between the numbers, > or <: 17 __ 21",
+            "mode": "choice",
+            "answerKey": "17 < 21",
+            "choices": [
+              {
+                "text": "<",
+                "correct": true,
+                "feedback": "Yes. 17 < 21 because 21 is to the right of 17 on the number line."
+              },
+              {
+                "text": ">",
+                "correct": false,
+                "feedback": "Good try. The symbol opens to the larger number, and 21 is larger than 17."
+              }
+            ],
+            "hint": "Both numbers are positive, so compare the tens digits first.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "Both numbers are positive. Compare the tens digits: 17 has 1 ten and 21 has 2 tens.",
+              "So $21$ is to the right of $17$. $17$ is less than $21$.",
+              "So the answer is $17 < 21$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b601",
+          "b602"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write the correct symbol in between each set of numbers, > or <."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "Write the correct symbol in between the numbers, > or <: −12 __ −30",
+            "mode": "choice",
+            "answerKey": "−12 > −30",
+            "choices": [
+              {
+                "text": ">",
+                "correct": true,
+                "feedback": "Yes. −12 > −30 because −12 is to the right of −30 on the number line. It is closer to 0."
+              },
+              {
+                "text": "<",
+                "correct": false,
+                "feedback": "Good try. For negative numbers, the farther left of zero, the lesser the value. −30 is farther left."
+              }
+            ],
+            "hint": "Both numbers are negative. The one closer to 0 is the greater one.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "Both numbers are negative, so both are left of $0$.",
+              "$-12$ is 12 steps left of $0$. $-30$ is 30 steps left of $0$. So $-30$ is further left.",
+              "So $-12$ is greater. Do not be fooled because 30 is bigger than 12.",
+              "So the answer is $-12 > -30$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "Write the correct symbol in between the numbers, > or <: −20 __ −80",
+            "mode": "choice",
+            "answerKey": "−20 > −80",
+            "choices": [
+              {
+                "text": "<",
+                "correct": false,
+                "feedback": "Good try. For negative numbers, the farther left of zero, the lesser the value. −80 is farther left."
+              },
+              {
+                "text": ">",
+                "correct": true,
+                "feedback": "Yes. −20 > −80 because −20 is to the right of −80 on the number line. It is closer to 0."
+              }
+            ],
+            "hint": "For negative numbers, the further from 0, the smaller the number.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "Both numbers are negative, so both are left of $0$.",
+              "$-20$ is 20 steps left of $0$. $-80$ is 80 steps left of $0$. So $-80$ is further left.",
+              "So $-20$ is greater.",
+              "So the answer is $-20 > -80$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "Write the correct symbol in between the numbers, > or <: −9 __ −7",
+            "mode": "choice",
+            "answerKey": "−9 < −7",
+            "choices": [
+              {
+                "text": "<",
+                "correct": true,
+                "feedback": "Yes. −9 < −7 because −7 is to the right of −9 on the number line."
+              },
+              {
+                "text": ">",
+                "correct": false,
+                "feedback": "Good try. 9 is bigger than 7, but −9 is farther left of zero, so it has the lesser value."
+              }
+            ],
+            "hint": "Both numbers are negative. Think about which one is closer to 0 on the number line.",
+            "solution": [
+              "On a number line, numbers get bigger as you go to the right. The number further to the right is the greater number.",
+              "The symbol $>$ means 'is greater than' and $<$ means 'is less than'. The open side of the symbol faces the greater number.",
+              "Both numbers are negative, so both are left of $0$.",
+              "$-9$ is 9 steps left of $0$. $-7$ is 7 steps left of $0$. So $-9$ is further left.",
+              "So $-9$ is less than $-7$. Do not be fooled because 9 is bigger than 7.",
+              "So the answer is $-9 < -7$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b603"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "List these integers in order from least to greatest: −14, 18, 17, −15, −19, 13, −12, −16",
+            "mode": "self-check",
+            "answerKey": "−19, −16, −15, −14, −12, 13, 17, 18",
+            "hint": "Put the negative numbers first, starting with the one furthest from 0. Then put the positive numbers, starting with the smallest. Count the numbers at the end to check you have all 8.",
+            "solution": [
+              "Least to greatest means smallest first. On a number line, this is reading from left to right.",
+              "Negative numbers are less than positive numbers, so all the negative numbers come first.",
+              "The negative numbers are $-14, -15, -19, -12, -16$. The one furthest from $0$ is least: $-19$, then $-16$, $-15$, $-14$, $-12$.",
+              "The positive numbers are $18, 17, 13$. From smallest: $13$, $17$, $18$.",
+              "Check: 5 negative and 3 positive numbers, and $5+3=8$.",
+              "The order is $-19, -16, -15, -14, -12, 13, 17, 18$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b604"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "List these integers in order from greatest to least: −9, 18, −15, −7, 16, 5, −6, −16, 7",
+            "mode": "self-check",
+            "answerKey": "18, 16, 7, 5, −6, −7, −9, −15, −16.",
+            "hint": "Start with the positive numbers, biggest first. Then the negative numbers, starting with the one closest to 0. Count to check you have all 9.",
+            "solution": [
+              "Greatest to least means biggest first. On a number line, this is reading from right to left.",
+              "Positive numbers are greater than negative numbers, so all the positive numbers come first.",
+              "The positive numbers are $18, 16, 5, 7$. From biggest: $18$, $16$, $7$, $5$.",
+              "The negative numbers are $-9, -15, -7, -6, -16$. The one closest to $0$ is greatest: $-6$, then $-7$, $-9$, $-15$, $-16$.",
+              "Check: 4 positive and 5 negative numbers, and $4+5=9$.",
+              "The order is $18, 16, 7, 5, -6, -7, -9, -15, -16$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-058: the source text and answers.json lost the Symbol-font minus signs (w:sym F02D) throughout, e.g. 'For example, 9 < 8 because 9 is to the left of 8' and answer key 'a.8 < 7; b. 9 < 9; c. 12 < 0'. They were put back as '−' from the handbook's Word file and the answer key's Word file, e.g. −9 < −8, and answer keys −8 < 7, −9 < 9, −12 < 0, −12 > −30, −20 > −80, −9 < −7, and '−19, −16, −15, −14, −12, 13, 17, 18'. Because answers.json has no minus signs, hb.py check reports these answer keys as 'not copied from the answer key'. answers.json (and the extractor) should be fixed; the answer keys here are the answer key document's true text.",
+      "PHM-07-058 Example 3b: the handbook says '−19 < −8 because −8 is to the right of −10 on the number line'. It should say '−19', not '−10'. Corrected in the interactive version.",
+      "PHM-07-058 Practice 5: the answer key '18, 16, 7, 5, -6, -7, -9, -15, -16.' uses hyphens as minus signs; they should be '−' and are corrected in the interactive version. The values are right; the trailing full stop is left as printed."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-058",
+    "title": "Comparing Integers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to compare positive and negative integers."
+    ],
+    "teachingAids": "Number lines",
+    "preparation": "Draw the number line, in the opening and Guided Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give 2 examples of positive integers and 2 examples of negative integers. (Answer: 30, 9, -16 , -52)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the number line on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to locate a few different numbers from the number line. Call out each number and ask a pupil from the class to point to it on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we learn how to compare and order positive and negative integers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b619",
+          "b620",
+          "b621",
+          "b622",
+          "b623"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw 2 symbols on the board: > <",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to name these symbols. (Answers: ‘greater than’ and ‘less than’)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we use these symbols for? (Answer: to compare two numbers)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will use these symbols to compare both positive and negative numbers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the number line on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that numbers to the right on a number line are bigger than numbers to the left. The farther positive integers are to the right of zero, the greater their value. The farther negative integers are to the left of zero, the lesser the value. Also, positive numbers are always greater than negative numbers. That is, integers on the right of zero are always greater than those on the left.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to circle +1 and +7 on the number line.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which of these numbers is farther to the right on the number line? (Answer: 7).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Since +7 is farther to the right, +7 is greater than +1",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $7 > 1$",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to circle -3 and -8 on the number line.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which of the numbers is farther to the right on the number line? (Answer: -3).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Since -3 is farther to the right, then -3 is greater than -8",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $-3>8$",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The bigger positive integers are, the greater their value. The bigger negative integers are the, the lesser their value. A low negative number (like -3) is greater than a higher negative number (like -8).",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Compare zero to negative integers and positive integers.",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at zero and -5 on the number line.",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which is farther to the right? (Answer: 0)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does that mean? (Answer: That zero is greater in value than -5)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $0 > -5$",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Compare zero with other integers and write them on the board. (Examples: $0 < 4$, $0 > -8$)",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 4, -2 , -5 , 3, -1",
+            "label": "22.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s look at the integers on the number line and arrange these in order from the least to greatest (or from the left of zero to the right).",
+            "label": "23.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the numbers in order as you write them on the board. (Answer: -5, -2, -1, 3, 4)",
+            "label": "24.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b624",
+          "b625",
+          "b626",
+          "b627",
+          "b628",
+          "b629",
+          "b630",
+          "b631",
+          "b632",
+          "b633",
+          "b634",
+          "b635",
+          "b636",
+          "b637",
+          "b638",
+          "b639",
+          "b640",
+          "b641",
+          "b642",
+          "b643",
+          "b644",
+          "b645",
+          "b646",
+          "b647",
+          "b648"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at this number line on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two sets of numbers on the board: (a) -20 and 70   (b) 10 and -100",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare these numbers and decide which one is greater in value. Write down the comparison with a greater than or less than sign.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Let pupils discuss the problems with a peer sitting next to them.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and misconceptions.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask two pupils to stand and give an answer. (Answers: (a) $-20 < 70$ (b) $10 > -100$)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b649",
+          "b650",
+          "b651",
+          "b652",
+          "b653",
+          "b654",
+          "b655"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 2 problems on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "List these integers in order from greatest to least: -9, 8, 15, -8, -1, 9",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Use < or > to compare each pair of integers: (i) -30 and 8    (ii) -3 and -12",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain why -10 is less than +10, even though both numbers are the same distance from 0.",
+            "label": "c.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve the problems on the board individually in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to write their answers to questions a and b on the board. (Answers: (a) 15, 9, 8, -1, -9, -18  (b) (i$) -30 < 8$, (ii) $-3 > -12$)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain their answer to question c and discuss. (Example answers: All negative numbers are less than positive numbers -10 is to the left of +10 on the number line)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b656",
+          "b657",
+          "b658",
+          "b659",
+          "b660",
+          "b661",
+          "b662",
+          "b663",
+          "b664"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils an exit ticket problem before leaving class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Arrange in order from the least to greatest: -28, 34, -15, -9 and 7.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write them in order in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check their answers briefly before leaving class, and make sure they understand how to order integers. (Answer: -28, -15, -9, 7, 34)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Our next topic is addition of integers using a number line.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b665",
+          "b666",
+          "b667",
+          "b668",
+          "b669",
+          "b670"
+        ]
+      }
+    ]
+  }
+}

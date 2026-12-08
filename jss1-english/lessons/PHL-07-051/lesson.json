@@ -1,0 +1,774 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-051",
+  "code": "PHL-07-051",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 51,
+  "title": "Possessive Pronouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-051.png",
+    "alt": "A school bag with a tag saying his, beside the pairs I to mine, you to yours and she to hers."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define possessive pronouns.",
+      "2. Identify singular possessive pronouns.",
+      "3. Use them in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What possessive pronouns are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Possessive pronouns** describe whom things belong to."
+          },
+          {
+            "kind": "text",
+            "text": "If something belongs to me, it is mine. If something belongs to you, it is yours."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The possessive pronouns",
+        "source": [
+          "b4",
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below explains possessive pronouns:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Subject",
+                "Possessive pronoun",
+                "Example"
+              ],
+              [
+                "I",
+                "mine",
+                "I am wearing shoes. The shoes are **mine**."
+              ],
+              [
+                "you",
+                "yours",
+                "You are wearing uniforms. The uniforms are **yours**."
+              ],
+              [
+                "he",
+                "his",
+                "The bag belongs to the boy. This bag is **his.**"
+              ],
+              [
+                "she",
+                "hers",
+                "The necklace belongs to the girl. The necklace is **hers**."
+              ],
+              [
+                "it",
+                "its",
+                "The food belongs to the bird. The bird pecked at **its** food. We use ‘it’ for a thing or an animal, or if you don’t know whether something is female or male."
+              ],
+              [
+                "we",
+                "ours",
+                "We have a mobile phone we share. The phone is **ours**."
+              ],
+              [
+                "they",
+                "theirs",
+                "They live at the house on the corner. The house is **theirs**."
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the possessive pronoun in each sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the possessive pronoun in each sentence. The baby bird cannot fly. It fell out of its nest.",
+            "mode": "choice",
+            "answerKey": "The baby bird cannot fly. It fell out of **its** nest.",
+            "choices": [
+              {
+                "text": "its",
+                "correct": true,
+                "feedback": "Yes. The word that tells us this is ‘its’: the bird’s nest is its nest."
+              },
+              {
+                "text": "It",
+                "correct": false,
+                "feedback": "Good try. ‘It’ is the subject: it does the falling. Look for the word that tells whom the nest belongs to."
+              },
+              {
+                "text": "nest",
+                "correct": false,
+                "feedback": "Good try. ‘Nest’ is a noun, the thing that belongs to someone. Look for the word that tells whose it is."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The nest belongs to the baby bird.",
+              "The word that tells us this is ‘its’: the bird’s nest is its nest.",
+              "So the possessive pronoun is ‘its’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the possessive pronoun in each sentence. Those bananas are mine, but I will share them with you.",
+            "mode": "choice",
+            "answerKey": "Those bananas are **mine**, but I will share them with you.",
+            "choices": [
+              {
+                "text": "mine",
+                "correct": true,
+                "feedback": "Yes. If something belongs to me, it is mine."
+              },
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "Good try. ‘I’ is a subject pronoun. Look for the word that tells whom the bananas belong to."
+              },
+              {
+                "text": "you",
+                "correct": false,
+                "feedback": "Good try. ‘You’ is the person the bananas will be shared with. Look for the word that tells whom they belong to."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The bananas belong to the speaker, ‘I’.",
+              "If something belongs to me, it is mine.",
+              "So the possessive pronoun is ‘mine’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the possessive pronoun in each sentence. Jonathan and Sam’s car is in the parking lot. That red one is theirs.",
+            "mode": "choice",
+            "answerKey": "Jonathan and Sam’s car is in the parking lot. That red one is **theirs**.",
+            "choices": [
+              {
+                "text": "theirs",
+                "correct": true,
+                "feedback": "Yes. With ‘they’ the possessive pronoun is ‘theirs’."
+              },
+              {
+                "text": "Sam’s",
+                "correct": false,
+                "feedback": "Good try. ‘Sam’s’ shows belonging, but it is a name, not a pronoun. Look for a pronoun that replaces the names."
+              },
+              {
+                "text": "one",
+                "correct": false,
+                "feedback": "Good try. ‘One’ stands for the car. Look for the word that tells whom it belongs to."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The car belongs to Jonathan and Sam: two people, like ‘they’.",
+              "With ‘they’ the possessive pronoun is ‘theirs’.",
+              "So the possessive pronoun is ‘theirs’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the possessive pronoun in each sentence. Solomon, is this pen yours?",
+            "mode": "choice",
+            "answerKey": "Solomon, is this pen **yours**?",
+            "choices": [
+              {
+                "text": "yours",
+                "correct": true,
+                "feedback": "Yes. If something belongs to you, it is yours."
+              },
+              {
+                "text": "this",
+                "correct": false,
+                "feedback": "Good try. ‘This’ points to the pen. Look for the word that asks whom the pen belongs to."
+              },
+              {
+                "text": "Solomon",
+                "correct": false,
+                "feedback": "Good try. Solomon is the person being spoken to, a noun. Look for the pronoun."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The speaker asks Solomon if the pen belongs to him, ‘you’.",
+              "If something belongs to you, it is yours.",
+              "So the possessive pronoun is ‘yours’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the possessive pronoun in each sentence. His uniform is being washed right now.",
+            "mode": "choice",
+            "answerKey": "**His** uniform is being washed right now.",
+            "choices": [
+              {
+                "text": "His",
+                "correct": true,
+                "feedback": "Yes. With ‘he’ the possessive pronoun is ‘his’."
+              },
+              {
+                "text": "uniform",
+                "correct": false,
+                "feedback": "Good try. ‘Uniform’ is a noun, the thing that belongs to someone. Look for the word that tells whose it is."
+              },
+              {
+                "text": "washed",
+                "correct": false,
+                "feedback": "Good try. ‘Washed’ tells what is happening to the uniform. Look for the word that tells whose it is."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The uniform belongs to a boy, ‘he’.",
+              "With ‘he’ the possessive pronoun is ‘his’.",
+              "Here ‘His’ comes just before the thing it owns, like ‘its food’ in the table.",
+              "So the possessive pronoun is ‘His’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify the possessive pronoun in each sentence. Do you see that girl in the blue sweater? Is this book bag hers?",
+            "mode": "choice",
+            "answerKey": "Do you see that girl in the blue sweater? Is this book bag **hers**?",
+            "choices": [
+              {
+                "text": "hers",
+                "correct": true,
+                "feedback": "Yes. With ‘she’ the possessive pronoun is ‘hers’."
+              },
+              {
+                "text": "girl",
+                "correct": false,
+                "feedback": "Good try. ‘Girl’ is a noun. Look for the pronoun that tells whom the book bag belongs to."
+              },
+              {
+                "text": "you",
+                "correct": false,
+                "feedback": "Good try. ‘You’ is the person being asked. Look for the word that tells whom the book bag belongs to."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The question asks if the book bag belongs to the girl, ‘she’.",
+              "With ‘she’ the possessive pronoun is ‘hers’.",
+              "So the possessive pronoun is ‘hers’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Identify the possessive pronoun in each sentence. We need to get a slice of cake before someone eats ours!",
+            "mode": "choice",
+            "answerKey": "We need to get a slice of cake before someone eats **ours**!",
+            "choices": [
+              {
+                "text": "ours",
+                "correct": true,
+                "feedback": "Yes. With ‘we’ the possessive pronoun is ‘ours’."
+              },
+              {
+                "text": "We",
+                "correct": false,
+                "feedback": "Good try. ‘We’ is the subject pronoun. Look for the word that tells whom the cake belongs to."
+              },
+              {
+                "text": "someone",
+                "correct": false,
+                "feedback": "Good try. ‘Someone’ is the person who might eat the cake. Look for the word that tells whose cake it is."
+              }
+            ],
+            "hint": "Look for the word that tells whom something belongs to. Check it against the list in the table: mine, yours, his, hers, its, ours, theirs.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "The cake belongs to us, ‘we’.",
+              "With ‘we’ the possessive pronoun is ‘ours’.",
+              "So the possessive pronoun is ‘ours’."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write a sentence for each possessive pronoun."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Write a sentence for each possessive pronoun. yours",
+            "mode": "self-check",
+            "answerKey": "This pen on the ground is **yours**.",
+            "hint": "First think of something that belongs to you (‘you’). Then say it belongs using ‘yours’, like the examples in the table.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘Yours’ goes with the subject ‘you’: it tells us that something belongs to you (‘you’).",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: This pen on the ground is yours."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Write a sentence for each possessive pronoun. his",
+            "mode": "self-check",
+            "answerKey": "**His** hair is cut short now.",
+            "hint": "First think of something that belongs to him (‘he’). Then say it belongs using ‘his’: it can stand alone (This bag is his.) or come just before the thing.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘His’ goes with the subject ‘he’: it tells us that something belongs to him (‘he’).",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "‘His’ can come at the end (This bag is his.) or just before the thing it owns (his bag).",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: His hair is cut short now."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Write a sentence for each possessive pronoun. mine",
+            "mode": "self-check",
+            "answerKey": "That coat on the rack is **mine**.",
+            "hint": "First think of something that belongs to me (‘I’). Then say it belongs using ‘mine’, like the examples in the table.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘Mine’ goes with the subject ‘I’: it tells us that something belongs to me (‘I’).",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: That coat on the rack is mine."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Write a sentence for each possessive pronoun. ours",
+            "mode": "self-check",
+            "answerKey": "That bike is **ours**.",
+            "hint": "First think of something that belongs to us (‘we’). Then say it belongs using ‘ours’, like the examples in the table.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘Ours’ goes with the subject ‘we’: it tells us that something belongs to us (‘we’).",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: That bike is ours."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Write a sentence for each possessive pronoun. its",
+            "mode": "self-check",
+            "answerKey": "**Its** tail is long.",
+            "hint": "First think of an animal or a thing and something that belongs to it. Then put ‘its’ just before that thing, as in ‘its food’ in the table.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘Its’ goes with the subject ‘it’: it tells us that something belongs to it.",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "‘Its’ goes just before the thing it owns, as in ‘its food’ in the table.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: Its tail is long."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Write a sentence for each possessive pronoun. hers",
+            "mode": "self-check",
+            "answerKey": "The book is **hers**.",
+            "hint": "First think of something that belongs to her (‘she’). Then say it belongs using ‘hers’, like the examples in the table.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘Hers’ goes with the subject ‘she’: it tells us that something belongs to her (‘she’).",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: The book is hers."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Write a sentence for each possessive pronoun. theirs",
+            "mode": "self-check",
+            "answerKey": "The car is **theirs**.",
+            "hint": "First think of something that belongs to them (‘they’). Then say it belongs using ‘theirs’, like the examples in the table.",
+            "solution": [
+              "Possessive pronouns describe whom things belong to: mine, yours, his, hers, its, ours, theirs.",
+              "‘Theirs’ goes with the subject ‘they’: it tells us that something belongs to them (‘they’).",
+              "Choose a thing, then write a sentence that says whom it belongs to, using the possessive pronoun.",
+              "Start with a capital letter and end with a full stop.",
+              "Your sentence will be different. The handbook’s example: The car is theirs."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-051 table and Activity 1 Q1, Q5, Activity 2 Q2, Q5: ‘its’ and ‘his’ before a noun (‘its food’, ‘His uniform’, ‘Its tail’) are possessive adjectives in most grammars; the handbook counts them as possessive pronouns. Left as in the handbook, because the questions and answers depend on it; our hints and solutions now say that ‘his’ and ‘its’ can come just before the thing owned.",
+      "PHL-07-051 table, ‘it’ row: the handbook says ‘We use ‘it’ if you don’t know whether something is female or male.’; it should say that ‘it’ is for a thing or an animal, or when we don’t know. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-051",
+    "title": "Possessive Pronouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define possessive pronouns.",
+      "2. Identify singular possessive pronouns.",
+      "3. Use them in sentences."
+    ],
+    "teachingAids": "Drawing of a boy, girl and dog",
+    "preparation": "Display or draw a picture of a boy, a girl and a dog on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Hold up a book and Ask: What do I have? (Answer: a book)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I have a book. This is my book. This book is mine.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to talk about possessive pronouns. We will practise saying whom things belong to.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2128",
+          "b2129",
+          "b2130",
+          "b2131"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the picture of a boy, a girl and a dog on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to think about some things the boy, the girl and the dog can have, things that belong to them. For example, maybe the girl has a phone, the boy has a bag and the dog has a tail. Give pupils a moment to think.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell me what the girl has? Listen to pupils’ answers. Write pupils’ answers beside the picture of a girl on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell me what the boy has? Listen to pupils’ answers. Write pupils’ answers beside the picture of a boy on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell me what the dog has? Listen to pupils’ answers. Write pupils’ answers beside the picture of a dog on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw the table on the board. Ask pupils to copy it in their books.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Subject",
+                "Possessive Pronoun"
+              ],
+              [
+                "I",
+                "mine"
+              ],
+              [
+                "you",
+                "yours"
+              ],
+              [
+                "he",
+                "his"
+              ],
+              [
+                "she",
+                "hers"
+              ],
+              [
+                "it",
+                "its"
+              ],
+              [
+                "we",
+                "ours"
+              ],
+              [
+                "they",
+                "theirs"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Review the subjects and possessive pronouns with pupils.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If something belongs to me, it is mine. Hold up a piece of chalk and Say: This chalk belongs to me. It is mine.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If something belongs to you, it is yours. All of you have uniforms. The uniforms are yours.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The bag belongs to the boy. Ask: Whose bag is this? (Answer: his)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The phone belongs to the girl. Ask: Whose phone is this? (Answer: hers)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The tail belongs to the dog. Ask: Whose tail is this? (Answer: The tail is its. We use its because we do not know if the dog is male or female.)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have a classroom. The classroom is ours.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The football team has a football. The football is theirs.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What do we say for me? (Answer: mine) What do we say for you? (Answer: yours) What do we say for he? (Answer: his) What do we say for her? (Answer: hers) What do we say for it? (Answer: its) What do we say for we? (Answer: ours) What do we say for they? (Answer: theirs)",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2132",
+          "b2133",
+          "b2134",
+          "b2135",
+          "b2136",
+          "b2137",
+          "b2138",
+          "b2139",
+          "b2140",
+          "b2141",
+          "b2142",
+          "b2143",
+          "b2144",
+          "b2145",
+          "b2146",
+          "b2147",
+          "b2148"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now I want us to write sentences about the people and the things on the board. Remember to use possessive pronouns. For example you can write ‘The phone is hers.’",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can tell us a sentence about the dog? Listen pupils’ answers and write a few examples correctly on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We have written sentences about the dog as a class. Now I want you to write sentences about the boy and the girl in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 5 minutes to work in pairs to write as many sentences as they can. Move around the class and make sure understand the task and are doing it.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you their sentences. Write them on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2149",
+          "b2150",
+          "b2151",
+          "b2152",
+          "b2153",
+          "b2154"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now I want you to write sentences using the other possessive pronouns: mine, yours, ours, theirs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 5 minutes to write as many sentences as they can. Move around the class and make sure understand the task and are doing it.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to share and compare their sentences.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Visit different pairs and invite as many pupils as possible to tell you some of their sentences. Correct any mistakes you hear.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2155",
+          "b2156",
+          "b2157",
+          "b2158",
+          "b2159"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to tell you the possessive pronouns for I, you, he, she, it. (Answer: mine, yours, his, hers, it)",
+            "label": "1.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you a sentence for each of the possessive pronouns they learned about today.",
+            "label": "2.",
+            "level": 3
+          }
+        ],
+        "source": [
+          "b2160",
+          "b2161",
+          "b2162"
+        ]
+      }
+    ]
+  }
+}

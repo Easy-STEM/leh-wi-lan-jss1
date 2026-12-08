@@ -1,0 +1,644 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-056",
+  "code": "PHM-07-056",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 56,
+  "title": "Introduction to Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-056.png",
+    "alt": "A thermometer scale from −10 to +10 reading −5, with numbers above zero marked positive and numbers below zero marked negative."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to recognise and count positive and negative numbers, and zero."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Numbers less than zero",
+        "source": [
+          "b499"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is possible for numbers to be less than zero. We call these negative numbers, and they are the topic of this lesson."
+          },
+          {
+            "kind": "text",
+            "text": "All numbers greater than zero are positive numbers and all numbers less than zero are negative numbers. Most of the numbers that you have been using in maths are positive numbers."
+          },
+          {
+            "kind": "tip",
+            "text": "Integers are all of the positive and negative numbers, and zero."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Positive and negative signs",
+        "source": [
+          "b500"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Positive integers are numbers that have a plus sign before the number. If a number has no sign, it is also a positive number. These are examples of positive numbers: 3, +5, 1, +10."
+          },
+          {
+            "kind": "text",
+            "text": "Negative integers have a minus sign before the number. These are examples of negative numbers: −3, −1, −12, −60."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Zero and the number line",
+        "source": [
+          "b501",
+          "b502",
+          "b503"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Zero is neither positive nor negative."
+          },
+          {
+            "kind": "text",
+            "text": "Positive and negative numbers can be shown on a number line:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image11.png",
+            "alt": "A number line from −3 to 3 with 0 in the middle."
+          },
+          {
+            "kind": "text",
+            "text": "Remember that numbers to the right on a number line are bigger than numbers to the left. This number line shows that positive numbers are greater than zero and negative numbers are less than zero."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negative numbers in real life",
+        "source": [
+          "b504",
+          "b505",
+          "b506"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "These are some real-life situations when we use negative numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "If you have money, you have a positive amount. If you owe people money, you have a negative amount.",
+              "When we talk about temperature, very cold temperatures are negative. The temperature of anything frozen, such as ice, is negative degrees Celsius. Hot temperatures are positive."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Elevation below sea level",
+        "source": [
+          "b507"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we talk about elevation, we measure height above or below sea level in metres. The highest point in Sierra Leone is Bintimani, which is 1,948 metres above sea level."
+          },
+          {
+            "kind": "text",
+            "text": "If we enter the ocean and touch the bottom, we are below sea level. Below sea level, we talk about elevation in negative numbers."
+          },
+          {
+            "kind": "text",
+            "text": "The Atlantic Ocean, which lies next to Sierra Leone, is about 8,605 metres deep at its deepest point. That is an elevation of negative 8,605 metres."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b509",
+          "b510",
+          "b511",
+          "b512",
+          "b513"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the negative integers: a. −2, b. 0, c. 9, d. +10, e. −15"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "The negative numbers are a. −2 and e. −15. These are the only numbers with minus signs.",
+              "Remember that 0 is neither positive nor negative.",
+              "The other integers, 9 and +10, are both positive numbers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b514",
+          "b515",
+          "b516",
+          "b517",
+          "b518"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Determine whether each of the integers in the box below is positive or negative. Write each number in the correct box on the right."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "21    −30    4    0    +12    9    −39    40    +91    −20    +7    −18    8    −1    16    87    −100    +101    −56    99"
+              ],
+              [
+                "Positive Integers:"
+              ],
+              [
+                "Negative Integers:"
+              ]
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Any number with a minus sign is negative. Any integer with a plus sign or no sign is positive.",
+              "The only exception is 0, which is not positive or negative. It cannot be written in either box.",
+              "Positive Integers: 21, 4, 9, +12, 40, +91, +7, 8, 16, 87, +101, 99",
+              "Negative Integers: −30, −39, −20, −18, −1, −100, −56"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b520",
+          "b521"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Determine which of the numbers are negative: a. −5, b. + 5, c. −16, d. 16, e. −1",
+            "mode": "self-check",
+            "answerKey": "a −5, c. −16, e. −1",
+            "hint": "Look at the sign in front of each number. A number with a minus sign is below zero.",
+            "solution": [
+              "A negative number has a minus sign in front of it. It is less than zero.",
+              "A number with a plus sign, or with no sign, is positive. So $+5$ and $16$ are not negative.",
+              "Now look at each number. $-5$ has a minus sign, so it is negative.",
+              "$-16$ has a minus sign, so it is negative.",
+              "$-1$ has a minus sign, so it is negative.",
+              "The negative numbers are a. $-5$, c. $-16$ and e. $-1$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b522",
+          "b523"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Determine which of the numbers are positive: a. 0, b. 1, c. +3, d. −4, e. 5",
+            "mode": "self-check",
+            "answerKey": "b. 1, c. +3, e. 5",
+            "hint": "Positive numbers are bigger than zero. Remember that zero itself is neither positive nor negative.",
+            "solution": [
+              "A positive number is bigger than zero. It may have a plus sign in front of it, or no sign at all.",
+              "Zero is neither positive nor negative. So a. $0$ is not positive.",
+              "$-4$ has a minus sign, so it is negative, not positive.",
+              "$1$ has no sign, so it is positive. $+3$ has a plus sign, so it is positive. $5$ has no sign, so it is positive.",
+              "The positive numbers are b. $1$, c. $+3$ and e. $5$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b524",
+          "b525"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Copy the numbers into your exercise book, then check your answer."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "+10    −21    16    −6    −8    47    91    −80    1    −19"
+              ],
+              [
+                "3    100    −24    +4    11    −70    +5    −99    −14    +75"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Circle the positive numbers, and draw a triangle around the negative numbers.",
+            "mode": "self-check",
+            "answerKey": "Circled numbers: +10, 16, 47, 91, 1, 3, 100, +4, 11, 5, +75; Triangle numbers: −21, −6, −8, −80, −19, −24, −70, −99, −14",
+            "hint": "Go through the numbers one at a time. If you see a minus sign, draw a triangle. If you see a plus sign or no sign, draw a circle. Count both groups at the end to check you did not miss any.",
+            "solution": [
+              "A negative number has a minus sign in front of it. It is less than zero. Draw a triangle around each one.",
+              "A positive number is bigger than zero. It may have a plus sign in front of it, or no sign at all. Draw a circle around each one.",
+              "Go along the first row: $+10$ circle, $-21$ triangle, $16$ circle, $-6$ triangle, $-8$ triangle, $47$ circle, $91$ circle, $-80$ triangle, $1$ circle, $-19$ triangle.",
+              "Go along the second row: $3$ circle, $100$ circle, $-24$ triangle, $+4$ circle, $11$ circle, $-70$ triangle, $+5$ circle, $-99$ triangle, $-14$ triangle, $+75$ circle.",
+              "Check: there are 20 numbers. You should have 11 circles and 9 triangles, and $11+9=20$.",
+              "Circled numbers: +10, 16, 47, 91, 1, 3, 100, +4, 11, +5, +75. Triangle numbers: −21, −6, −8, −80, −19, −24, −70, −99, −14."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-056: the source text (pupil.source.json) lost every minus sign that the handbook typed with the Word Symbol font (w:sym F02D), e.g. 'examples of negative numbers: 3, 1, 12, 60'. The minus signs were put back as '−' by reading the handbook's Word file (word/document.xml) directly: −3, −1, −12, −60; Example 1 −2 and −15; Example 2 box; Practice 1 −5, −16, −1; Practice 2 −4; Practice 3 table. The extractor (docx_extract) should be fixed to keep Symbol-font characters.",
+      "PHM-07-056 Practice 3: the answer key lists '5' among the circled numbers; in the question it is written '+5'. Same number, so the key's '5' is not wrong and is left as printed (the worked solution shows '+5'). The key's hyphens used as minus signs ('-21', '-6', ...) should be '−'; corrected in the interactive version.",
+      "PHM-07-056 Practice 1: the answer key 'a -5, c. -16, e. -1' uses hyphens as minus signs; they should be '−' and are corrected in the interactive version. The missing full stop after 'a' is left as printed, since the key must stay copied from the handbook.",
+      "PHM-07-056 Elevation below sea level: the handbook says 'The Atlantic Ocean next to Sierra Leone is 8,605 metres deep at its deepest point', which reads as if the deepest point is next to Sierra Leone. It should say the Atlantic, which lies next to Sierra Leone, is about 8,605 m deep at its deepest point (that point is the Puerto Rico Trench in the Caribbean; newer surveys give about 8,376 m). Reworded to 'The Atlantic Ocean, which lies next to Sierra Leone, is about 8,605 metres deep'; the number is kept because it is used in the lesson."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-056",
+    "title": "Introduction to Integers",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to recognise and count positive and negative numbers, and zero."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils at random to give examples of whole numbers. (Example answers: 38, 7, 29, 45)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: All of these whole numbers are greater than 0.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Is it possible for numbers to be less than 0?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their answers and discuss. (Example answers: no, numbers must be greater than zero; yes, numbers can be less than 0)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: It is possible for numbers to be less than zero! We call these negative numbers, and they are our topic for today.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b530",
+          "b531",
+          "b532",
+          "b533",
+          "b534",
+          "b535"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: All numbers greater than zero are positive numbers and all numbers less than zero are negative numbers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Most of the numbers that you have been using in math are positive numbers. To understand negative numbers, please listen to a story.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Issa owes his brother Le10,000. He doesn’t have any money right now, and he needs to work before he can pay his brother back. We can say that Issa has zero Leones. However, we can also talk about the money he owes with negative numbers. Issa has negative Le10,000. Even if he works and earns Le10,000 he will still have zero Leones because he needs to pay his brother.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask questions about the story to check for understanding:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "How much money does Issa owe his brother? (Answer: 10,000 Leones)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "How much money does Issa have, in a negative number? (Answer: negative 10,000 Leones)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come stand in front of the class. Ask him or her to take 2 steps forward, and then 3 steps backward.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Where is he/she now, compared to where he/she started?",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Imagine that steps forward are positive, and steps backward are negative. He/she is 1 step behind where he/she started, at negative 1.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If pupils have difficulty understanding, do another example: 3 forward steps (positive) and 5 backward steps (negative). The pupil will stop at −2.",
+            "label": "•",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are some other times when talking about negative numbers makes sense?",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Encourage pupils to share their own ideas. Guide them to some examples if needed (see below for ideas).",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When we talk about temperature, very cold temperatures are negative. The temperature of anything frozen, such as ice, is negative degrees Celsius. Hot temperatures are positive.",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "When we talk about elevation, we measure height above or below sea level in metres. The highest point in Sierra Leone is Bintimani, which is 1,948 metres above sea level. If we enter the ocean and touch the bottom, we are below sea level. Below sea level, we talk about elevation in negative numbers. The Atlantic Ocean next to Sierra Leone is 8605 metres deep at its deepest point. That is an elevation of negative 8605 metres.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: Positive numbers are numbers that have a ‘plus’ sign before the number and negative number have a ‘minus’ sign before the number. Sometimes positive numbers are written without any sign. Zero is neither positive nor negative.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a number line on the board from -3 to 3 to show a few positive and negative numbers:",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that numbers to the right on a number line are bigger than numbers to the left. This number line shows that positive numbers are greater than zero and negative numbers are less than zero.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write some numbers on the board: -4  +12  -82  -493    0  350",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the negative numbers on the board. (Answer: -4, -82, -493)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the positive numbers on the board. (Answer: 12, 350)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give examples of positive numbers and then negative numbers. Make sure they call them out correctly. Write their examples on the board as they call them out. (Example answers: ‘positive 29’ is written +29 or 29, ‘negative 8’ is written $-8$)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Both positive and negative whole numbers are called integers.",
+            "label": "18.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b536",
+          "b537",
+          "b538",
+          "b539",
+          "b540",
+          "b541",
+          "b542",
+          "b543",
+          "b544",
+          "b545",
+          "b546",
+          "b547",
+          "b548",
+          "b549",
+          "b550",
+          "b551",
+          "b552",
+          "b553",
+          "b554",
+          "b555",
+          "b556",
+          "b557",
+          "b558",
+          "b559"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following numbers on the board:\n(a)  +7   (b) -12    (c) -6    (d) 14    (e) 0",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Determine whether each number is positive or negative. Write your answers in your exercise book.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils to say whether the numbers are positive integers or negative integers. (Answer: (a) positive (b) negative (c) negative (d) positive (e) neither positive nor negative)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b560",
+          "b561",
+          "b562",
+          "b563",
+          "b564"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Write 5 positive and 5 negative numbers in your exercise books. Write them in any order. Then, you will exchange exercise books with a partner. You will identify the positive and negative numbers that your partner wrote.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 2-3 minutes to write their list of numbers. (Example: 10, 35, -52, -7, 135, -169, 36, 742, -8, -82)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now exchange exercise books with a partner. Circle all of the negative numbers your partner wrote. Draw a square around all of the positive numbers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 2-3 minutes to work, then ask them to check answers with their partner.\nExample answer:",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a few pupils to call out an integer written by their partner. (For example, ‘negative seven’ or ‘positive thirty-six’)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b565",
+          "b566",
+          "b567",
+          "b568",
+          "b569",
+          "b570",
+          "b571"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask the following questions. Allow pupils to discuss and share their ideas before guiding them to the answer.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A frozen fish has a temperature that is 13 degrees below zero Celsius. What is the temperature of the fish? (Answer: $-13$ degrees)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Mariam owes her mother Le 20,000 but she doesn’t have any money to pay her. How can we describe the amount of money Mariam has with negative numbers? (Answer$: -20,000$ Leones)",
+            "label": "b.",
+            "level": 1
+          }
+        ],
+        "source": [
+          "b572",
+          "b573",
+          "b574",
+          "b575"
+        ]
+      }
+    ]
+  }
+}

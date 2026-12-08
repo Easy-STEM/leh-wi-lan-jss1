@@ -1,0 +1,773 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-092",
+  "code": "PHL-07-092",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 92,
+  "title": "Interrogative Adjectives",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-092.png",
+    "alt": "The question 'Which dog is yours?' with 'Which' marked as the adjective and an arrow pointing to the noun 'dog'."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Define interrogative adjectives.",
+      "2. Identify interrogative adjectives in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What interrogative adjectives are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Interrogative adjectives** modify nouns. They are used in interrogative sentences."
+          },
+          {
+            "kind": "text",
+            "text": "**Interrogative sentences** are sentences that ask a question. Interrogative adjectives modify nouns found in the questions."
+          },
+          {
+            "kind": "text",
+            "text": "The interrogative adjectives are: which, whose, what."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Which, whose and what",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "list",
+            "items": [
+              "Use **which** if the speaker knows the options they can choose from.",
+              "Which subject is your favourite?",
+              "Use **whose** to ask about a person.",
+              "Whose book is that?",
+              "Use **what** if the speaker does not know the options they can choose from.",
+              "What book will you read?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify the interrogative adjectives and the nouns they modify in the following sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify the interrogative adjectives and the nouns they modify in the following sentences: Which dog is yours?",
+            "mode": "choice",
+            "answerKey": "1. which, dog",
+            "choices": [
+              {
+                "text": "which, dog",
+                "correct": true,
+                "feedback": "Yes. ‘Which’ asks the question and modifies the noun ‘dog’ that comes straight after it."
+              },
+              {
+                "text": "which, yours",
+                "correct": false,
+                "feedback": "Good try. ‘Which’ is right, but ‘yours’ is a pronoun. Which noun comes straight after ‘which’?"
+              },
+              {
+                "text": "dog, yours",
+                "correct": false,
+                "feedback": "Good try. ‘Dog’ is the noun, but the interrogative adjective is the question word."
+              }
+            ],
+            "hint": "An interrogative adjective is one of three question words, and it comes straight before a noun. Find the question word, then look at the very next word.",
+            "solution": [
+              "Interrogative adjectives modify nouns in questions. They are: which, whose, what.",
+              "The question word in this sentence is ‘Which’.",
+              "The word straight after it is ‘dog’, a noun. So ‘which’ modifies ‘dog’.",
+              "So the answer is: which, dog."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify the interrogative adjectives and the nouns they modify in the following sentences: What colour do you want to use in your painting?",
+            "mode": "choice",
+            "answerKey": "2. what, colour",
+            "choices": [
+              {
+                "text": "what, colour",
+                "correct": true,
+                "feedback": "Yes. ‘What’ asks the question and modifies the noun ‘colour’ that comes straight after it."
+              },
+              {
+                "text": "what, painting",
+                "correct": false,
+                "feedback": "Good try. ‘What’ is right, but it modifies the noun straight after it, not ‘painting’."
+              },
+              {
+                "text": "colour, painting",
+                "correct": false,
+                "feedback": "Good try. These are both nouns. The interrogative adjective is the question word."
+              }
+            ],
+            "hint": "An interrogative adjective is one of three question words, and it comes straight before a noun. Find the question word, then look at the very next word.",
+            "solution": [
+              "Interrogative adjectives modify nouns in questions. They are: which, whose, what.",
+              "The question word in this sentence is ‘What’.",
+              "The word straight after it is ‘colour’, a noun. So ‘what’ modifies ‘colour’.",
+              "So the answer is: what, colour."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify the interrogative adjectives and the nouns they modify in the following sentences: Whose shirt is this?",
+            "mode": "choice",
+            "answerKey": "3. whose, shirt",
+            "choices": [
+              {
+                "text": "whose, shirt",
+                "correct": true,
+                "feedback": "Yes. ‘Whose’ asks the question and modifies the noun ‘shirt’ that comes straight after it."
+              },
+              {
+                "text": "whose, this",
+                "correct": false,
+                "feedback": "Good try. ‘Whose’ is right, but ‘this’ is not a noun. Which noun comes straight after ‘whose’?"
+              },
+              {
+                "text": "this, shirt",
+                "correct": false,
+                "feedback": "Good try. ‘Shirt’ is the noun, but ‘this’ is not a question word."
+              }
+            ],
+            "hint": "An interrogative adjective is one of three question words, and it comes straight before a noun. Find the question word, then look at the very next word.",
+            "solution": [
+              "Interrogative adjectives modify nouns in questions. They are: which, whose, what.",
+              "The question word in this sentence is ‘Whose’.",
+              "The word straight after it is ‘shirt’, a noun. So ‘whose’ modifies ‘shirt’.",
+              "So the answer is: whose, shirt."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify the interrogative adjectives and the nouns they modify in the following sentences: Which car was involved in the accident?",
+            "mode": "choice",
+            "answerKey": "4. which, car",
+            "choices": [
+              {
+                "text": "which, car",
+                "correct": true,
+                "feedback": "Yes. ‘Which’ asks the question and modifies the noun ‘car’ that comes straight after it."
+              },
+              {
+                "text": "which, accident",
+                "correct": false,
+                "feedback": "Good try. ‘Which’ is right, but it modifies the noun straight after it, not ‘accident’."
+              },
+              {
+                "text": "car, accident",
+                "correct": false,
+                "feedback": "Good try. These are both nouns. The interrogative adjective is the question word."
+              }
+            ],
+            "hint": "An interrogative adjective is one of three question words, and it comes straight before a noun. Find the question word, then look at the very next word.",
+            "solution": [
+              "Interrogative adjectives modify nouns in questions. They are: which, whose, what.",
+              "The question word in this sentence is ‘Which’.",
+              "The word straight after it is ‘car’, a noun. So ‘which’ modifies ‘car’.",
+              "So the answer is: which, car."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify the interrogative adjectives and the nouns they modify in the following sentences: What house is hers?",
+            "mode": "choice",
+            "answerKey": "5. what, house",
+            "choices": [
+              {
+                "text": "what, house",
+                "correct": true,
+                "feedback": "Yes. ‘What’ asks the question and modifies the noun ‘house’ that comes straight after it."
+              },
+              {
+                "text": "what, hers",
+                "correct": false,
+                "feedback": "Good try. ‘What’ is right, but ‘hers’ is a pronoun. Which noun comes straight after ‘what’?"
+              },
+              {
+                "text": "house, hers",
+                "correct": false,
+                "feedback": "Good try. ‘House’ is the noun, but the interrogative adjective is the question word."
+              }
+            ],
+            "hint": "An interrogative adjective is one of three question words, and it comes straight before a noun. Find the question word, then look at the very next word.",
+            "solution": [
+              "Interrogative adjectives modify nouns in questions. They are: which, whose, what.",
+              "The question word in this sentence is ‘What’.",
+              "The word straight after it is ‘house’, a noun. So ‘what’ modifies ‘house’.",
+              "So the answer is: what, house."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify the interrogative adjectives and the nouns they modify in the following sentences: Whose umbrella is this?",
+            "mode": "choice",
+            "answerKey": "6. whose, umbrella",
+            "choices": [
+              {
+                "text": "whose, umbrella",
+                "correct": true,
+                "feedback": "Yes. ‘Whose’ asks the question and modifies the noun ‘umbrella’ that comes straight after it."
+              },
+              {
+                "text": "whose, this",
+                "correct": false,
+                "feedback": "Good try. ‘Whose’ is right, but ‘this’ is not a noun. Which noun comes straight after ‘whose’?"
+              },
+              {
+                "text": "this, umbrella",
+                "correct": false,
+                "feedback": "Good try. ‘Umbrella’ is the noun, but ‘this’ is not a question word."
+              }
+            ],
+            "hint": "An interrogative adjective is one of three question words, and it comes straight before a noun. Find the question word, then look at the very next word.",
+            "solution": [
+              "Interrogative adjectives modify nouns in questions. They are: which, whose, what.",
+              "The question word in this sentence is ‘Whose’.",
+              "The word straight after it is ‘umbrella’, a noun. So ‘whose’ modifies ‘umbrella’.",
+              "So the answer is: whose, umbrella."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the correct interrogative adjective."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Fill in the blanks with the correct interrogative adjective: ________ name is on this book?",
+            "mode": "choice",
+            "answerKey": "1. What",
+            "choices": [
+              {
+                "text": "What",
+                "correct": true,
+                "feedback": "Yes. The speaker does not know the options, so we use ‘what’: What name is on this book?"
+              },
+              {
+                "text": "Which",
+                "correct": false,
+                "feedback": "Good try. ‘Which’ is used when the speaker knows the options. A name could be anything."
+              },
+              {
+                "text": "Whose",
+                "correct": false,
+                "feedback": "Good try. ‘Whose’ asks who something belongs to. Here we ask for the name itself, not who owns the book."
+              }
+            ],
+            "hint": "Any name could be on the book, so the speaker does not know the options. Which question word fits?",
+            "solution": [
+              "Use which if the speaker knows the options they can choose from. Use whose to ask about a person. Use what if the speaker does not know the options.",
+              "The word after the blank is ‘name’, a noun, so the question word is an interrogative adjective.",
+              "Any name could be on the book, so the speaker does not know the options.",
+              "So the answer is: What name is on this book?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Fill in the blanks with the correct interrogative adjective: ________ school do you go to?",
+            "mode": "choice",
+            "answerKey": "2. Which or What",
+            "choices": [
+              {
+                "text": "Which or What",
+                "correct": true,
+                "feedback": "Yes. Both work: ‘which’ if the speaker knows the schools to choose from, ‘what’ if not."
+              },
+              {
+                "text": "Whose",
+                "correct": false,
+                "feedback": "Good try. ‘Whose’ asks about a person (who something belongs to). This question asks about the school you go to."
+              }
+            ],
+            "hint": "Think: does the speaker know the options or not? Here it could be either way.",
+            "solution": [
+              "Use which if the speaker knows the options they can choose from. Use what if the speaker does not know the options.",
+              "If the speaker knows the schools nearby, they use one word. If they do not know the options, they use the other.",
+              "‘Whose’ asks about a person, so it does not fit a question about which school you go to.",
+              "So the answer is: Which or What school do you go to?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Fill in the blanks with the correct interrogative adjective: ________ movie do you want to see?",
+            "mode": "choice",
+            "answerKey": "3. What or Which",
+            "choices": [
+              {
+                "text": "What or Which",
+                "correct": true,
+                "feedback": "Yes. Both work: ‘what’ if the speaker does not know the options, ‘which’ if they do."
+              },
+              {
+                "text": "Whose",
+                "correct": false,
+                "feedback": "Good try. ‘Whose’ asks about a person (who something belongs to). This question asks about the movie you want to see."
+              }
+            ],
+            "hint": "Does the speaker know which movies are showing? Think about both cases.",
+            "solution": [
+              "Use which if the speaker knows the options they can choose from. Use what if the speaker does not know the options.",
+              "If the speaker does not know the movies, they use one word. If they know the list of movies, they use the other.",
+              "‘Whose’ asks about a person, so it does not fit here.",
+              "So the answer is: What or Which movie do you want to see?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Fill in the blanks with the correct interrogative adjective: _______ daughter is that?",
+            "mode": "self-check",
+            "answerKey": "4. Whose",
+            "hint": "Every daughter has a parent. Which question word asks about a person?",
+            "solution": [
+              "Use whose to ask about a person.",
+              "A daughter belongs to a family: the question asks about the person she is the daughter of.",
+              "So the answer is: Whose daughter is that?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Fill in the blanks with the correct interrogative adjective: _______ hat is that?",
+            "mode": "self-check",
+            "answerKey": "5. Whose",
+            "hint": "The question is about the owner of the hat. Which question word asks about a person?",
+            "solution": [
+              "Use whose to ask about a person.",
+              "The question asks which person the hat belongs to.",
+              "So the answer is: Whose hat is that?"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-092 Overview: ‘The interrogative nouns are: which, whose, what.’ is wrong; it should be ‘The interrogative adjectives are: which, whose, what.’ Corrected in Sensebod.",
+      "PHL-07-092 Activity 2 Q4 and Q5: the key gives ‘Whose’ only, but ‘Which daughter is that?’ and ‘Which hat is that?’ can also be argued to be correct. Made self-check, not tap-to-answer, so no wrong choice is marked wrong unfairly.",
+      "PHL-07-092 Activity 2 Q1: the handbook’s ‘________ is your name?’ is wrong for this activity: no noun follows the blank, so ‘what’ there is not an interrogative adjective (PHL-07-093 teaches that a noun must follow). It should be ‘________ name is on this book?’ (answer ‘What’, as in the key). Corrected in Sensebod.",
+      "PHL-07-092 Activity 1 Q5: ‘What house is hers?’ is odd (‘Which house is hers?’ is more natural), but it is still a question with ‘what’ before a noun and the key ‘what, house’ fits it. Left as in the handbook.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-092",
+    "title": "Interrogative Adjectives",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Define interrogative adjectives.",
+      "2. Identify interrogative adjectives in sentences."
+    ],
+    "teachingAids": "1. 3 pencils\n2. Dialogue at the end of the lesson plan.",
+    "preparation": "Write the dialogue at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following mixed up words on the board: hwcih   hwta  sehow",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: All these words begin with -w. Can you find out what they are?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite selected pupils to say what the words are and write the answers on the board. (Answers: which, what, whose)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn more about these 3 words. We call them interrogative adjectives.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1706",
+          "b1707",
+          "b1708",
+          "b1709",
+          "b1710"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write ‘Interrogative Adjectives’ at the top of the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pupils to give you a pencil.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Choose a pencil and Ask: Whose pencil is this? Ask a pupil to say the name of the pupil.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What book will you read tonight? Ask a pupil to say the name of a book.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which school subject is your favourite? Ask a pupil to say his/her favourite subject.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to practise asking questions using ‘Whose…?’, ‘What…?’ and ‘Which…?’",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these questions on the board:",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Whose pencil is this?"
+          },
+          {
+            "kind": "do",
+            "text": "What book will you read?"
+          },
+          {
+            "kind": "do",
+            "text": "Which subject is your favourite?"
+          },
+          {
+            "kind": "write",
+            "text": "Write the following answers next to the questions on the board:",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Question        Answer"
+          },
+          {
+            "kind": "do",
+            "text": "Whose pencil case is this?        Gabriel’s"
+          },
+          {
+            "kind": "do",
+            "text": "What book will you read?      A short story book"
+          },
+          {
+            "kind": "do",
+            "text": "Which school subject is your favourite?    English"
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use ‘Whose…..?’ to ask about a person.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use ‘What…?’ if the speaker doesn’t know the choice of things available.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We use ‘Which…?’ if the speaker knows there are many things to choose from.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the 3 questions on the board and tell you which words are the interrogative adjectives. Underline the interrogative adjectives. (Answer: whose, what, which) Now ask pupils to tell you which words are the nouns. Circle the nouns. (Answer: pencil, book, subject).",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can an interrogative adjective be separated from the noun? (Answer: no)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: If we use ‘whose’, ‘what’ and ‘which’ alone then they are not interrogative adjectives.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the questions and answers into their exercise books. Tell them to underline the interrogative adjectives and circle the nouns.",
+            "label": "15.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1711",
+          "b1712",
+          "b1713",
+          "b1714",
+          "b1715",
+          "b1716",
+          "b1717",
+          "b1718",
+          "b1719",
+          "b1720",
+          "b1721",
+          "b1722",
+          "b1723",
+          "b1724",
+          "b1725",
+          "b1726",
+          "b1727",
+          "b1728",
+          "b1729",
+          "b1730",
+          "b1731",
+          "b1732",
+          "b1733"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Look at the dialogue on the board. It’s a conversation between Hussein and Osman. Fill in the gaps with the missing words, ‘whose,’ ‘what’ or ‘which’. Remember to use a noun after the interrogative adjective.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the dialogue slowly and clearly. Try to use different voices for Hussein and Osman.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to check their answers in pairs then check the answers with the whole class (Answers: 1. Which team… 2. What time…? 3. Whose house…?)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Divide the class into two halves. The half on the right will be Hussein. The half on the left will be Osman.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Model the first line of the dialogue and ask ‘Hussein’ to repeat after you. Model the second line of the dialogue and ask ‘Osman’ to repeat after you. Continue to the end of the dialogue.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the dialogue into their exercise books and underline the interrogative adjectives.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1734",
+          "b1735",
+          "b1736",
+          "b1737",
+          "b1738",
+          "b1739",
+          "b1740"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and practise the dialogue together. One pupil should be ‘Hussein’ and the other should be ‘Osman’.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After pupils have practised the dialogue once, ask them to switch roles and practise again.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to write questions using ‘whose,’ ‘what’ and ‘which’ in their exercise books.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books to share and compare their questions.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1741",
+          "b1742",
+          "b1743",
+          "b1744",
+          "b1745",
+          "b1746"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘whose’? (Answer: to ask about a person)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘what’? (Answer: if the speaker doesn’t know the choice of things available)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use ‘which’? (Answer: if the speaker knows there are many things to choose from)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[DIALOGUE]"
+          },
+          {
+            "kind": "do",
+            "text": "Hussein:  Hey Osman! Are you going to watch the match tonight?"
+          },
+          {
+            "kind": "do",
+            "text": "Osman:    Yeah, definitely. Who’s playing?"
+          },
+          {
+            "kind": "do",
+            "text": "Hussein:  Manchester United against Arsenal. It should be good!"
+          },
+          {
+            "kind": "do",
+            "text": "Osman:    _____(1)______ do you support?"
+          },
+          {
+            "kind": "do",
+            "text": "Hussein:  Manchester United of course. _____(2)_____ is kick-off?"
+          },
+          {
+            "kind": "do",
+            "text": "Osman:    7.30, I think. ______(3)_______ shall we watch it in – yours or mine?"
+          }
+        ],
+        "source": [
+          "b1747",
+          "b1748",
+          "b1749",
+          "b1750",
+          "b1751",
+          "b1752",
+          "b1753",
+          "b1754",
+          "b1755",
+          "b1756",
+          "b1757"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-117",
+  "code": "PHL-07-117",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 117,
+  "title": "Reading Strategies",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-117.png",
+    "alt": "A page of text with a magnifying glass over one highlighted line, beside the words Skim and Scan."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of this lesson, you will be able to demonstrate reading skills such as skimming and scanning."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Look at the questions first",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Sometimes reading a text in examinations like BECE can make you nervous."
+          },
+          {
+            "kind": "text",
+            "text": "Before you start reading a text, you should look at the comprehension questions. They can tell you what to look for in the text when you are reading."
+          },
+          {
+            "kind": "text",
+            "text": "The questions may ask you to look for specific information or identify general ideas – not understand every word."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two reading strategies",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Skimming and scanning are two reading strategies that can help you quickly find information and understand a text better."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What skimming is",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Skimming** is when you quickly read a text to try to understand the main ideas, not the details."
+          },
+          {
+            "kind": "text",
+            "text": "It is a good reading strategy because the main idea of any text is often found in just a few places."
+          },
+          {
+            "kind": "text",
+            "text": "Here are some ways that you can skim a text:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Read the first paragraph and the last paragraph.",
+              "Read the first sentence of each paragraph.",
+              "Look for important vocabulary."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What scanning is",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Scanning** is looking for specific information as you read."
+          },
+          {
+            "kind": "text",
+            "text": "Scanning is a good reading strategy because you can quickly find the information you are looking for and ignore the rest."
+          },
+          {
+            "kind": "text",
+            "text": "Here are some ways that you can scan a text:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Look for numbers and statistics.",
+              "Look for vocabulary related to the information you want."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Skim the passage to answer the comprehension questions."
+          },
+          {
+            "kind": "text",
+            "text": "Climate Change"
+          },
+          {
+            "kind": "text",
+            "text": "Climate change is a global problem. It affects people and animals all over the world. But some places are more affected than others, and some animals are suffering more than others. Polar bears in particular are at risk because the ice they live on is melting. In fact, some experts think that 9% of the ice in the Arctic Sea is melting every decade."
+          },
+          {
+            "kind": "text",
+            "text": "Comprehension questions"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Skim the passage to answer the comprehension questions. What is the main idea of the passage?",
+            "mode": "choice",
+            "answerKey": "The passage is about climate change.",
+            "choices": [
+              {
+                "text": "The passage is about polar bears.",
+                "correct": false,
+                "feedback": "Good try. Polar bears are one detail, an example. Skimming looks for the main idea, which the title and first sentence give."
+              },
+              {
+                "text": "The passage is about climate change.",
+                "correct": true,
+                "feedback": "Yes. The title and the first sentence are both about climate change; the rest gives details."
+              },
+              {
+                "text": "The passage is about the Arctic Sea.",
+                "correct": false,
+                "feedback": "Good try. The Arctic Sea is a detail at the end. Look at the title and the first sentence for the main idea."
+              }
+            ],
+            "hint": "Skim: read the title and the first sentence. The main idea of a text is often found there.",
+            "solution": [
+              "Skimming is when you quickly read a text to try to understand the main ideas, not the details.",
+              "One way to skim is to read the first sentence of each paragraph. The main idea is often found there and in the title.",
+              "The title is ‘Climate Change’. The first sentence says: ‘Climate change is a global problem.’",
+              "Polar bears and the Arctic Sea are details that give an example.",
+              "So the main idea: The passage is about climate change."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Skim the passage to answer the comprehension questions. Summarise the passage in two sentences.",
+            "mode": "self-check",
+            "answerKey": "Answers will vary. Example: Climate change is happening everywhere but some places and animals are more affected. For example, polar bears are at risk because of the melting ice in the Arctic Sea.",
+            "hint": "Write one sentence for the main idea and one sentence for the example the passage gives.",
+            "solution": [
+              "To summarise is to say the most important points in a few words.",
+              "Sentence 1 gives the main idea: climate change affects people and animals all over the world, but some more than others.",
+              "Sentence 2 gives the most important example: polar bears are at risk because the ice they live on is melting.",
+              "Answers will vary. The key’s example: Climate change is happening everywhere but some places and animals are more affected. For example, polar bears are at risk because of the melting ice in the Arctic Sea."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Scan the passage to find the following words as quickly as possible: clever, home, unite, distress, marriage, early. Then answer the comprehension questions."
+          },
+          {
+            "kind": "text",
+            "text": "Mary Koroma, beautiful, clever and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived 21 years in the world with very little to distress or vex her."
+          },
+          {
+            "kind": "text",
+            "text": "She was the youngest of two daughters of a most affectionate, indulgent father, and had, in consequence of her sister’s marriage, been mistress of her house from a very early period."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 words",
+            "prompt": "Scan the passage to find the following words as quickly as possible: clever, home, unite, distress, marriage, early. Then answer the comprehension questions.",
+            "mode": "self-check",
+            "answerKey": "Mary Koroma, beautiful, **clever**, and rich, with a comfortable **home** and happy disposition, seemed to **unite** some of the best blessings of existence; and had lived 21 years in the world with very little to **distress** or vex her.\nShe was the youngest of two daughters of a most affectionate, indulgent father, and had, in consequence of her sister’s **marriage**, been mistress of her house from a very **early** period.",
+            "hint": "Do not read every word. Move your eyes quickly along the lines and look only for the shape of each word you need.",
+            "solution": [
+              "Scanning is looking for specific information as you read.",
+              "Hold the six words in your mind: clever, home, unite, distress, marriage, early.",
+              "Move your eyes quickly over the first paragraph. ‘clever’, ‘home’, ‘unite’ and ‘distress’ are all in it.",
+              "Then the second paragraph: ‘marriage’ and ‘early’ are in it.",
+              "The answer key shows each word in bold in the passage."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "Comprehension questions"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Scan the passage to answer the comprehension questions: Who is the passage about?",
+            "mode": "choice",
+            "answerKey": "The passage is about Mary Koroma.",
+            "choices": [
+              {
+                "text": "The passage is about her father.",
+                "correct": false,
+                "feedback": "Good try. Her father is mentioned, but the passage tells us about his daughter. Look at the first words."
+              },
+              {
+                "text": "The passage is about her sister.",
+                "correct": false,
+                "feedback": "Good try. Her sister’s marriage is one detail. Look at the name at the start of the passage."
+              },
+              {
+                "text": "The passage is about Mary Koroma.",
+                "correct": true,
+                "feedback": "Yes. The passage starts with her name, and every sentence after it tells us about her."
+              }
+            ],
+            "hint": "Scan for a name: names start with a capital letter.",
+            "solution": [
+              "Scanning is looking for specific information as you read.",
+              "To find a person, scan for a name. Names start with a capital letter.",
+              "The first words of the passage are a name, and ‘she’ and ‘her’ later all mean that person.",
+              "So: The passage is about Mary Koroma."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Scan the passage to answer the comprehension questions: How many years did she live without distress?",
+            "mode": "choice",
+            "answerKey": "She lived 21 years without distress.",
+            "choices": [
+              {
+                "text": "She lived 21 years without distress.",
+                "correct": true,
+                "feedback": "Yes. The passage says she ‘had lived 21 years in the world with very little to distress or vex her’."
+              },
+              {
+                "text": "She lived 2 years without distress.",
+                "correct": false,
+                "feedback": "Good try. Read the number again: it has two figures."
+              },
+              {
+                "text": "She lived 12 years without distress.",
+                "correct": false,
+                "feedback": "Good try. Look again at the number in the first paragraph and read it carefully."
+              }
+            ],
+            "hint": "Scanning tip from the lesson: look for numbers. There is only one number in the passage.",
+            "solution": [
+              "Scanning is looking for specific information as you read.",
+              "The question asks ‘how many years’, so look for a number.",
+              "The first paragraph says she ‘had lived 21 years in the world with very little to distress or vex her’.",
+              "So: She lived 21 years without distress."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Scan the passage to answer the comprehension questions: How many daughters did her father have?",
+            "mode": "choice",
+            "answerKey": "Her father had two daughters.",
+            "choices": [
+              {
+                "text": "Her father had one daughter.",
+                "correct": false,
+                "feedback": "Good try. Mary had a sister, so there was more than one daughter."
+              },
+              {
+                "text": "Her father had two daughters.",
+                "correct": true,
+                "feedback": "Yes. ‘She was the youngest of two daughters.’"
+              },
+              {
+                "text": "Her father had three daughters.",
+                "correct": false,
+                "feedback": "Good try. Look for the word ‘daughters’ in the second paragraph and read the number before it."
+              }
+            ],
+            "hint": "Scan for the word ‘daughters’ and read the words just before it.",
+            "solution": [
+              "Scanning is looking for specific information as you read.",
+              "Look for vocabulary related to the information you want: here, the word ‘daughters’.",
+              "The second paragraph says: ‘She was the youngest of two daughters.’",
+              "So: Her father had two daughters."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-117 Activity 2: the passage has ‘clever and rich’; the answer key has ‘clever, and rich’. Kept as in the Word file.",
+      "PHL-07-117 Activity 2: the scanning task (find the six words) is a self-check question against the key's passage with the words in bold.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars.",
+      "PHL-07-117 Activity 2 Q2: the question says ‘without distress’, but the passage says ‘with very little to distress or vex her’; it should be ‘with very little to distress her’. Kept as printed: the answer, 21 years, is still right."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-117",
+    "title": "Reading Strategies",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to demonstrate reading skills such as skimming and scanning."
+    ],
+    "teachingAids": "Text in lesson plan",
+    "preparation": "Write the text at the end of the lesson plan on the board. If possible, cover it with something so pupils cannot see it.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are some ways to make your reading quicker? (Answers: look for important words, cut the text into small phrases, do not read every word)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we practised reading quickly by cutting texts into phrases and identifying important words. Today we are going to practice two more reading strategies, skimming and scanning.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b491",
+          "b492",
+          "b493"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Today I saw an advert for a party. There was a poster by a shop in the market. I need you to help me understand it.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the board. What do you see? (Answer: an invitation, an advert)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you know? (Possible answers: it has a time, a date, it says party)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I want you to read this text very quickly. Do not read every word. I want you to tell me what kind of information it gives. Just tell me the general topics. For example ‘time’ or ‘when’. You have 30 seconds to read it quickly.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 30 seconds to read.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask:  Which topics did you find? (Answers: event, reason, place, date, time, people, entertainment, food, price/cost. Other possible answers: what, why, where, when, who, how much)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How did you find this information? Listen to pupils’ answers.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "This reading strategy is called skimming. Looking at a text to find the main information without details. It is useful to get the main idea.",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b494",
+          "b495",
+          "b496",
+          "b497",
+          "b498",
+          "b499",
+          "b500",
+          "b501",
+          "b502"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Now I am going to ask you questions and you are going to find the information. Do not read every word. Just look over the text quickly until you find the place that has the information.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Where is the party? You have 10 seconds to find it. (Answer: in the garden behind the church)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the name of the church? You have 10 seconds to find it. (Answer: Morrow Church)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the party for? What is the reason? You have 10 seconds to find it. (50th anniversary)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What food will there be? You have 10 seconds. (Answer: BBQ)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What can you drink? You have 10 seconds. (Answer: soft drinks)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who can go? You have 10 seconds. (Answer: everyone)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How much is the party? You have 10 seconds. (Answer: 20,000 Leone)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the entertainment? You have 10 seconds. (Answers: music and games)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What time is the party? You have 10 seconds. (Answer: 2pm – 8pm)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Well done, that was very quick. This is called scanning. Scanning is the opposite of skimming. Skimming is looking for general information to get the main idea, scanning is just looking for the specific information you need.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b503",
+          "b504",
+          "b505",
+          "b506",
+          "b507",
+          "b508",
+          "b509",
+          "b510",
+          "b511",
+          "b512",
+          "b513",
+          "b514"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you to write your own advert for a party. Make sure that you include the date, time, place and reason for the party. Include details such as entertainment, cost and any other interesting information about the party you want.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to work in pairs to share and compare their adverts.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to answer these questions about their partner’s advert: Where? Why? When?",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When you looked at your partner’s advert did you use skimming or scanning? Why? Listen to pupils’ answers. (Answer: scanning because you want to find specific information)",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b515",
+          "b516",
+          "b517",
+          "b518",
+          "b519",
+          "b520"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What are our new ways to make your reading quicker? (Answers: skimming and scanning)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Try to practise this when you read this week. Practise reading in small pieces and finding the important words. You can do it in English but also in Krio or another language.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Come to our party! Big celebration!\n50th anniversary of Morrow Church Opening\nIn the garden behind the church\n25th of November\n2pm – 8pm\nEveryone welcome! All religions, bring your family and friends\nMusic from Papa Sam’s Maringa band      BBQ and soft drinks\nGames for children          Only 20,000 Leone"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b521",
+          "b522",
+          "b523",
+          "b524",
+          "b525"
+        ]
+      }
+    ]
+  }
+}

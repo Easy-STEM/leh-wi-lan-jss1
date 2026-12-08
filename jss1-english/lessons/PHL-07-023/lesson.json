@@ -1,0 +1,973 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-023",
+  "code": "PHL-07-023",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 23,
+  "title": "Pronouns",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-023.png",
+    "alt": "The sentence Give the ball to Abu, with Abu crossed out and replaced by the pronoun him."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify pronouns in sentences.",
+      "2. Define pronouns.",
+      "3. Use pronouns in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What a pronoun is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **pronoun** is a word that takes the place of a noun. I, he, she, you, it, we or they are all examples of pronouns."
+          },
+          {
+            "kind": "text",
+            "text": "A pronoun can replace a noun in a sentence."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Replacing a noun",
+        "source": [
+          "b4",
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Example:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Please give the ball to Abu.",
+              "Please give the ball to **him**."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Avoiding repetition",
+        "source": [
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We often use pronouns to avoid repeating the same noun again and again."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Saidu loves the beach and the sea because **he** loves swimming. ‘Saidu’ is the noun. ‘he’ is the pronoun representing Saidu.",
+              "Patrick, what time is it? **You** are late. ‘Patrick’ is the noun. ‘You’ is the pronoun representing Patrick.",
+              "Uncle Ali and I are going to the store. **We** will get eggs. ‘Uncle Ali’ is the noun and ‘I’ is a pronoun. ‘We’ is the pronoun representing both Uncle Ali and me."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the following sentences. Identify the noun(s) that the pronoun replaces, and the pronoun."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Read the following sentences. Identify the noun(s) that the pronoun replaces, and the pronoun: Almamy played at school today. He played with broken tree branches.",
+            "mode": "choice",
+            "answerKey": "noun – Almamy; pronoun – he",
+            "choices": [
+              {
+                "text": "noun – Almamy; pronoun – he",
+                "correct": true,
+                "feedback": "Yes. The pronoun takes the place of the noun."
+              },
+              {
+                "text": "noun – He; pronoun – Almamy",
+                "correct": false,
+                "feedback": "Good try. It is the other way round: ‘Almamy’ is a name (a noun), and ‘he’ takes its place."
+              },
+              {
+                "text": "noun – Almamy; pronoun – played",
+                "correct": false,
+                "feedback": "Good try. ‘Played’ is an action (a verb). Find the word that takes the place of ‘Almamy’."
+              }
+            ],
+            "hint": "A pronoun takes the place of a noun. Find the word in the second sentence that stands for the person or thing in the first sentence.",
+            "solution": [
+              "A noun names a person, place or thing. A pronoun is a word that takes the place of a noun.",
+              "The first sentence is about Almamy. The second sentence says ‘He played…’ instead of saying ‘Almamy’ again.",
+              "So ‘he’ is the pronoun representing Almamy.",
+              "So the answer is: noun – Almamy; pronoun – he."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Read the following sentences. Identify the noun(s) that the pronoun replaces, and the pronoun: Juana and I are practicing the guitar. We like to play music together.",
+            "mode": "choice",
+            "answerKey": "noun – Juana; pronoun – I, we",
+            "choices": [
+              {
+                "text": "noun – Juana; pronoun – I, we",
+                "correct": true,
+                "feedback": "Yes. The pronoun takes the place of the noun."
+              },
+              {
+                "text": "noun – Juana; pronoun – we",
+                "correct": false,
+                "feedback": "Good try. ‘We’ is a pronoun, but there is another one in the first sentence: the speaker’s word for themself."
+              },
+              {
+                "text": "noun – We; pronoun – Juana",
+                "correct": false,
+                "feedback": "Good try. It is the other way round: ‘Juana’ is a name (a noun), and ‘we’ takes its place."
+              }
+            ],
+            "hint": "A pronoun takes the place of a noun. Look at both sentences: the speaker uses one pronoun for themself, and another one for the speaker and Juana together.",
+            "solution": [
+              "A noun names a person, place or thing. A pronoun is a word that takes the place of a noun.",
+              "‘Juana’ is a name, so it is a noun.",
+              "‘I’ is a pronoun: the speaker uses it instead of their own name.",
+              "‘We’ is the pronoun representing both Juana and me.",
+              "So the answer is: noun – Juana; pronoun – I, we."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Read the following sentences. Identify the noun(s) that the pronoun replaces, and the pronoun: Kabba and Mayeh sang loudly. They sing in the school choir.",
+            "mode": "self-check",
+            "answerKey": "noun – Kabaa, Mayeh; pronoun – they",
+            "hint": "Who sang loudly? Find the word in the second sentence that stands for both of them.",
+            "solution": [
+              "A noun names a person, place or thing. A pronoun is a word that takes the place of a noun.",
+              "‘Kabba’ and ‘Mayeh’ are names, so they are nouns.",
+              "The second sentence uses one word for both of them, so it does not repeat their names: ‘They sing in the school choir.’",
+              "So the nouns are Kabba and Mayeh, and the pronoun is they."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Read the following sentences. Identify the noun(s) that the pronoun replaces, and the pronoun: Sannoh always tells jokes. She makes me laugh.",
+            "mode": "choice",
+            "answerKey": "noun – Sannoh; pronoun – she",
+            "choices": [
+              {
+                "text": "noun – Sannoh; pronoun – she",
+                "correct": true,
+                "feedback": "Yes. The pronoun takes the place of the noun."
+              },
+              {
+                "text": "noun – She; pronoun – Sannoh",
+                "correct": false,
+                "feedback": "Good try. It is the other way round: ‘Sannoh’ is a name (a noun), and ‘she’ takes its place."
+              },
+              {
+                "text": "noun – Sannoh; pronoun – tells",
+                "correct": false,
+                "feedback": "Good try. ‘Tells’ is an action (a verb). Find the word that takes the place of ‘Sannoh’."
+              }
+            ],
+            "hint": "A pronoun takes the place of a noun. Find the word in the second sentence that stands for the person or thing in the first sentence.",
+            "solution": [
+              "A noun names a person, place or thing. A pronoun is a word that takes the place of a noun.",
+              "The first sentence is about Sannoh. The second sentence says ‘She makes me laugh’ instead of repeating ‘Sannoh’.",
+              "‘Me’ is also a pronoun, but it stands for the speaker, not for Sannoh.",
+              "So ‘she’ is the pronoun representing Sannoh.",
+              "So the answer is: noun – Sannoh; pronoun – she."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Read the following sentences. Identify the noun(s) that the pronoun replaces, and the pronoun: The bird flew under the bush. It was scared off by the loud noise.",
+            "mode": "choice",
+            "answerKey": "noun – bird; pronoun – it",
+            "choices": [
+              {
+                "text": "noun – bird; pronoun – it",
+                "correct": true,
+                "feedback": "Yes. The pronoun takes the place of the noun."
+              },
+              {
+                "text": "noun – It; pronoun – bird",
+                "correct": false,
+                "feedback": "Good try. It is the other way round: ‘bird’ names a thing (a noun), and ‘it’ takes its place."
+              },
+              {
+                "text": "noun – bird; pronoun – flew",
+                "correct": false,
+                "feedback": "Good try. ‘Flew’ is an action (a verb). Find the word that takes the place of ‘bird’."
+              }
+            ],
+            "hint": "A pronoun takes the place of a noun. Find the word in the second sentence that stands for the person or thing in the first sentence.",
+            "solution": [
+              "A noun names a person, place or thing. A pronoun is a word that takes the place of a noun.",
+              "The first sentence is about the bird. The second sentence says ‘It was scared off…’ instead of ‘The bird was scared off…’.",
+              "So ‘it’ is the pronoun representing the bird.",
+              "So the answer is: noun – bird; pronoun – it."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b21",
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Replace the following noun(s) with pronouns in the sentence."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Replace the following noun(s) with pronouns in the sentence: Quee had to leave school early.",
+            "mode": "choice",
+            "answerKey": "she",
+            "choices": [
+              {
+                "text": "she",
+                "correct": true,
+                "feedback": "Yes. ‘Quee’ is one person, and the answer key takes Quee to be a girl. A girl or woman is replaced with ‘she’."
+              },
+              {
+                "text": "it",
+                "correct": false,
+                "feedback": "Good try. ‘Quee’ is a person, not a thing."
+              },
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "Good try. ‘Quee’ is only one person."
+              }
+            ],
+            "hint": "Quee is one person. Which pronoun from the lesson’s list is used for a girl or woman?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun.",
+              "‘Quee’ is one person, and the answer key takes Quee to be a girl. A girl or woman is replaced with ‘she’.",
+              "So the answer is she: ‘She had to leave school early.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Replace the following noun(s) with pronouns in the sentence: The book was not on the table.",
+            "mode": "choice",
+            "answerKey": "it",
+            "choices": [
+              {
+                "text": "it",
+                "correct": true,
+                "feedback": "Yes. ‘The book’ is one thing. One thing is replaced with ‘it’."
+              },
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "Good try. There is only one book."
+              },
+              {
+                "text": "he",
+                "correct": false,
+                "feedback": "Good try. A book is a thing, not a man or boy."
+              }
+            ],
+            "hint": "A book is a thing, not a person. Which pronoun from the lesson’s list is used for one thing?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun.",
+              "‘The book’ is one thing. One thing is replaced with ‘it’.",
+              "So the answer is it: ‘It was not on the table.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Replace the following noun(s) with pronouns in the sentence: Lamin wanted to go play.",
+            "mode": "choice",
+            "answerKey": "he",
+            "choices": [
+              {
+                "text": "he",
+                "correct": true,
+                "feedback": "Yes. ‘Lamin’ is one person, a boy. A man or boy is replaced with ‘he’."
+              },
+              {
+                "text": "it",
+                "correct": false,
+                "feedback": "Good try. ‘Lamin’ is a person, not a thing."
+              },
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "Good try. ‘Lamin’ is only one person."
+              }
+            ],
+            "hint": "Lamin is one boy. Which pronoun from the lesson’s list is used for a man or boy?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun.",
+              "‘Lamin’ is one person, a boy. A man or boy is replaced with ‘he’.",
+              "So the answer is he: ‘He wanted to go play.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Replace the following noun(s) with pronouns in the sentence: Umaru and Bah ran to the bus stop.",
+            "mode": "choice",
+            "answerKey": "they",
+            "choices": [
+              {
+                "text": "they",
+                "correct": true,
+                "feedback": "Yes. ‘Umaru and Bah’ are two people. Two or more people are replaced with ‘they’."
+              },
+              {
+                "text": "he",
+                "correct": false,
+                "feedback": "Good try. There are two people, not one."
+              },
+              {
+                "text": "we",
+                "correct": false,
+                "feedback": "Good try. The speaker is not one of them."
+              }
+            ],
+            "hint": "There are two people here, and the speaker is not one of them. Which pronoun is used for more than one person?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun.",
+              "‘Umaru and Bah’ are two people. Two or more people are replaced with ‘they’.",
+              "So the answer is they: ‘They ran to the bus stop.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Replace the following noun(s) with pronouns in the sentence: My parents were upset that I was late.",
+            "mode": "choice",
+            "answerKey": "they",
+            "choices": [
+              {
+                "text": "they",
+                "correct": true,
+                "feedback": "Yes. ‘My parents’ are two people, and the speaker is not one of them. They are replaced with ‘they’."
+              },
+              {
+                "text": "we",
+                "correct": false,
+                "feedback": "Good try. The speaker is not one of the parents."
+              },
+              {
+                "text": "it",
+                "correct": false,
+                "feedback": "Good try. Parents are people, not a thing."
+              }
+            ],
+            "hint": "Parents are two people. Is the speaker one of them? Choose the pronoun for two or more other people.",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun.",
+              "‘My parents’ are two people, and the speaker is not one of them. They are replaced with ‘they’.",
+              "So the answer is they: ‘They were upset that I was late.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32",
+          "b33"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blank with the appropriate pronoun."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Fill in the blank with the appropriate pronoun: Marah, will _________ be going to the game after school?",
+            "mode": "choice",
+            "answerKey": "you",
+            "choices": [
+              {
+                "text": "you",
+                "correct": true,
+                "feedback": "Yes. The speaker is talking straight to Marah and asking a question. The person you speak to is ‘you’."
+              },
+              {
+                "text": "she",
+                "correct": false,
+                "feedback": "Good try. The speaker is talking to Marah, not about her."
+              },
+              {
+                "text": "we",
+                "correct": false,
+                "feedback": "Good try. The question is only about Marah."
+              }
+            ],
+            "hint": "The speaker is talking straight to Marah. Which pronoun is used for the person someone is speaking to?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun. We often use pronouns to avoid repeating the same noun.",
+              "The speaker is talking straight to Marah and asking a question. The person you speak to is ‘you’.",
+              "So the answer is you: ‘Marah, will you be going to the game after school?’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Fill in the blank with the appropriate pronoun: The football players practised in the field. __________ were good.",
+            "mode": "choice",
+            "answerKey": "They",
+            "choices": [
+              {
+                "text": "They",
+                "correct": true,
+                "feedback": "Yes. ‘The football players’ are more than one person, so they are replaced with ‘They’."
+              },
+              {
+                "text": "It",
+                "correct": false,
+                "feedback": "Good try. The players are people, not a thing."
+              },
+              {
+                "text": "We",
+                "correct": false,
+                "feedback": "Good try. The speaker is not one of the players."
+              }
+            ],
+            "hint": "The players are more than one person, and the speaker is not one of them.",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun. We often use pronouns to avoid repeating the same noun.",
+              "‘The football players’ are more than one person, so they are replaced with ‘They’.",
+              "So the answer is They: ‘The football players practised in the field. They were good.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Fill in the blank with the appropriate pronoun: Where is the banana I left here? I know ______ did not walk away!",
+            "mode": "choice",
+            "answerKey": "it",
+            "choices": [
+              {
+                "text": "it",
+                "correct": true,
+                "feedback": "Yes. ‘The banana’ is one thing, so it is replaced with ‘it’."
+              },
+              {
+                "text": "she",
+                "correct": false,
+                "feedback": "Good try. A banana is a thing, not a woman or girl."
+              },
+              {
+                "text": "they",
+                "correct": false,
+                "feedback": "Good try. There is only one banana."
+              }
+            ],
+            "hint": "A banana is a thing. Which pronoun from the lesson’s list is used for one thing?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun. We often use pronouns to avoid repeating the same noun.",
+              "‘The banana’ is one thing, so it is replaced with ‘it’.",
+              "So the answer is it: ‘Where is the banana I left here? I know it did not walk away!’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Fill in the blank with the appropriate pronoun: Bendu and Janneh do well on examinations. ________ always study after school.",
+            "mode": "choice",
+            "answerKey": "They",
+            "choices": [
+              {
+                "text": "They",
+                "correct": true,
+                "feedback": "Yes. ‘Bendu and Janneh’ are two people, and the speaker is not one of them. So they are replaced with ‘They’."
+              },
+              {
+                "text": "She",
+                "correct": false,
+                "feedback": "Good try. There are two people, not one."
+              },
+              {
+                "text": "We",
+                "correct": false,
+                "feedback": "Good try. The speaker is not Bendu or Janneh."
+              }
+            ],
+            "hint": "Bendu and Janneh are two people, and the speaker is not one of them.",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun. We often use pronouns to avoid repeating the same noun.",
+              "‘Bendu and Janneh’ are two people, and the speaker is not one of them. So they are replaced with ‘They’.",
+              "So the answer is They: ‘Bendu and Janneh do well on examinations. They always study after school.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Fill in the blank with the appropriate pronoun: Can Kabba and I go to the store? ________ need to get milk.",
+            "mode": "choice",
+            "answerKey": "We",
+            "choices": [
+              {
+                "text": "We",
+                "correct": true,
+                "feedback": "Yes. ‘Kabba and I’ means the speaker and one other person. Together they are ‘We’."
+              },
+              {
+                "text": "They",
+                "correct": false,
+                "feedback": "Good try. The speaker is one of the people going, so do not use the word for other people."
+              },
+              {
+                "text": "I",
+                "correct": false,
+                "feedback": "Good try. Two people need milk: Kabba and the speaker."
+              }
+            ],
+            "hint": "The speaker asks about Kabba and the speaker. Which pronoun stands for the speaker and another person together?",
+            "solution": [
+              "A pronoun is a word that takes the place of a noun. We often use pronouns to avoid repeating the same noun.",
+              "‘Kabba and I’ means the speaker and one other person. Together they are ‘We’.",
+              "So the answer is We: ‘Can Kabba and I go to the store? We need to get milk.’"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-023 Activity 1 Q3: the answer key spells ‘Kabba’ as ‘Kabaa’; it should be ‘Kabba’. Corrected in Sensebod (jss1-english.corrections.json).",
+      "PHL-07-023 Activity 1: the handbook asks ‘Identify the noun(s) and the pronoun’, but the key gives only the noun the pronoun stands for (not school, tree branches, guitar, music, choir, jokes, bush, noise); the instruction should be ‘Identify the noun(s) that the pronoun replaces, and the pronoun’. Corrected in Sensebod.",
+      "PHL-07-023 Activity 2 Q1: the key's ‘she’ takes ‘Quee’ to be a girl; the sentence does not say so.",
+      "PHL-07-023 overview, third example: the handbook says ‘‘Uncle Ali’ and ‘I’ are the nouns … representing both Uncle Ali and I’; this is wrong, because ‘I’ is a pronoun (the lesson’s own list and the Activity 1 Q2 key say so). It should be ‘‘Uncle Ali’ is the noun and ‘I’ is a pronoun … both Uncle Ali and me’. Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-023",
+    "title": "Pronouns",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify pronouns in sentences.",
+      "2. Define pronouns.",
+      "3. Use pronouns in sentences."
+    ],
+    "teachingAids": "Sentences",
+    "preparation": "Write the sentences a-e, in the Introduction to the New Material, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: What do you like doing after school?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Listen to pupils’ answers. Write some of the pupils’ answers on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: My mother likes cooking. She is a good cook.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn about pronouns. Pronouns are words like ‘she’.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b926",
+          "b927",
+          "b928",
+          "b929",
+          "b930"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following sentence on the board: ‘I like talking to Uncle Ali,’ said Joy.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the sentence to the pupils. Ask: Who is speaking? (Answer: Joy)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle the word ‘Joy’ on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The name of the person speaking is Joy. What did Joy say? (Answer: I like talking to Uncle Ali.) Say: Yes, Joy said, ‘I like talking to Uncle Ali.’",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle the word ‘I’ on the board. Draw a line from the circle with ‘I’ to the circle with ‘Joy’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you think ‘Joy’ and ‘I’ is the same person? (Answer: Yes, they are the same person.)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: ‘Joy’ and ‘I’ is the same person. The word ‘Joy’ is a noun. The word ‘I’ is a pronoun. We can use a pronoun to replace a noun in a sentence.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "On the board, write the heading ‘nouns’ and write ‘Joy’ under the heading. On the board, write the heading ‘pronouns’ and write ‘I’ under the heading.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this definition on the board: A pronoun can replace a noun in a sentence.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the sentence to pupils.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence. Saidu loves the beach and the sea because he loves swimming.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Circle ‘Saidu’ and circle ‘he’. Ask: Which is the noun and which is the pronoun? (Answer: Saidu is a noun and ‘he’ is a pronoun.)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain to pupils that we often use pronouns to avoid repeating the same noun(s) again and again.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Look at the sentences (a-e) on the board. Ask pupils to copy the sentences.",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Teacher to student) Patrick, what time is it? You are late.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Lungi is to the north of Freetown. It is near the international airport.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Teacher to pupils) Marie and Suzan stand up. You must listen carefully.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solomon and I are best friends. We were born on the same day in the same village.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My parents are visiting my aunt this weekend. They will be come back on Sunday evening.",
+            "label": "e)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b931",
+          "b932",
+          "b933",
+          "b934",
+          "b935",
+          "b936",
+          "b937",
+          "b938",
+          "b939",
+          "b940",
+          "b941",
+          "b942",
+          "b943",
+          "b944",
+          "b945",
+          "b946",
+          "b947",
+          "b948",
+          "b949",
+          "b950"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask pupils to circle the pronoun that goes with the underlined nouns in the sentences. Move around the classroom to check that pupils understand the task and check their work.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In sentence a) the teacher is speaking to the student, Patrick. Ask: Can you tell me the pronoun in the sentence? (Answer: You)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In sentence b) can you tell me the pronoun for the noun ‘Lungi’? (Answer: It)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In sentence c) the teacher is talking to 2 pupils. Which pronoun replaces ‘Marie and Suzan’? (Answer: You)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In sentence d) which pronoun replaces ‘Solomon and I’? (Answer: We)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In sentence e) which pronoun replaces ‘My parents’? (Answer: They)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the table on the board. Ask pupils to copy and complete table.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "",
+                "Pronoun"
+              ],
+              [
+                "1. Patrick",
+                ""
+              ],
+              [
+                "2. Lungi",
+                ""
+              ],
+              [
+                "3. Marie and Suzan",
+                ""
+              ],
+              [
+                "4. Solomon and I",
+                ""
+              ],
+              [
+                "5. My parents",
+                ""
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: 1. you, 2. it, 3. you, 4. we, 5. they)"
+          }
+        ],
+        "source": [
+          "b951",
+          "b952",
+          "b953",
+          "b954",
+          "b955",
+          "b956",
+          "b957",
+          "b958",
+          "b959",
+          "b960"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the sentences on the board. Ask pupils to work in pairs and complete the sentences.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Claudetta studies hard at school because _____ wants to go to university.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The teachers are preparing their lessons after school. _____ have classes all day today.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "George is studying hard because _____ has exams tomorrow.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The Mano River is in Sierra Leone. _____ is on the border with Liberia.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a few minutes, check their answers as a class. (Answers: a. She, b. They, c. He, d. It)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now write three sentences of your own. For example, write what you and your friends do after school. Write what your parents do in the evenings. Remember to use nouns and pronouns.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b961",
+          "b962",
+          "b963",
+          "b964",
+          "b965",
+          "b966",
+          "b967",
+          "b968"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite different pupils to read one of their sentences to the class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What does a pronoun replace? (Answer: a noun)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we often use pronouns? (Answer: to avoid repeating the same noun)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b969",
+          "b970",
+          "b971",
+          "b972"
+        ]
+      }
+    ]
+  }
+}

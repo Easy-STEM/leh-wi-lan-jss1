@@ -1,0 +1,740 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-033",
+  "code": "PHL-07-033",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 33,
+  "title": "Pronunciation",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-033.png",
+    "alt": "The five vowels a, e, i, o and u in gold circles, the consonants b, d, m and t in boxes, and the word weather with its th sound marked."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify and produce consonant sounds.",
+      "2. Differentiate between different consonant sounds."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Vowels",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are two types of letters in the English alphabet: vowels and consonants."
+          },
+          {
+            "kind": "text",
+            "text": "The English vowels are: a, e, i, o, u. There are 20 different vowel sounds in the English language."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Consonants",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Consonants** are all the letters that are not vowels. There are 21 **consonants** in the alphabet."
+          },
+          {
+            "kind": "text",
+            "text": "Consonant sounds are the sounds that consonants make when we say them."
+          },
+          {
+            "kind": "text",
+            "text": "We can make consonant sounds by stopping the air coming from our mouths in different ways. We use our lips and our tongues and teeth."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Two letters, one sound",
+        "source": [
+          "b5",
+          "b6"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Some English consonant sounds are shown by two letters. These two letters blend together to make one sound."
+          },
+          {
+            "kind": "text",
+            "text": "An important one is the sound for ‘th’. Sometimes the ‘th’ sound gets confused with the sounds for ‘d’ or ‘t’."
+          },
+          {
+            "kind": "text",
+            "text": "Example: win**d**, win**t**er, wea**th**er"
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Practise saying the words in the table aloud three times. Notice the way your mouth feels and moves when you say each word."
+          },
+          {
+            "kind": "text",
+            "text": "For example, when you say ‘baby’ you pull your lips together. When you say ‘time’ you feel your tongue on the back of your teeth."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "b",
+                "baby",
+                "k",
+                "key",
+                "s",
+                "sun"
+              ],
+              [
+                "c",
+                "car",
+                "l",
+                "love",
+                "t",
+                "time"
+              ],
+              [
+                "d",
+                "day",
+                "m",
+                "man",
+                "v",
+                "village"
+              ],
+              [
+                "f",
+                "fire",
+                "n",
+                "new",
+                "w",
+                "water"
+              ],
+              [
+                "g",
+                "green",
+                "p",
+                "path",
+                "x",
+                "fix"
+              ],
+              [
+                "h",
+                "hand",
+                "q",
+                "queen",
+                "y",
+                "yes"
+              ],
+              [
+                "j",
+                "jeans",
+                "r",
+                "rain",
+                "z",
+                "zebra"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b12"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify another example word for each of the letters in the table above. Remember that some letters like ‘c’ and ‘k’ make the same sound."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "b",
+                "baby",
+                "k",
+                "key",
+                "s",
+                "sun"
+              ],
+              [
+                "c",
+                "car",
+                "l",
+                "love",
+                "t",
+                "time"
+              ],
+              [
+                "d",
+                "day",
+                "m",
+                "man",
+                "v",
+                "village"
+              ],
+              [
+                "f",
+                "fire",
+                "n",
+                "new",
+                "w",
+                "water"
+              ],
+              [
+                "g",
+                "green",
+                "p",
+                "path",
+                "x",
+                "fix"
+              ],
+              [
+                "h",
+                "hand",
+                "q",
+                "queen",
+                "y",
+                "yes"
+              ],
+              [
+                "j",
+                "jeans",
+                "r",
+                "rain",
+                "z",
+                "zebra"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Identify another example word for each of the letters in the table above: b, k, s",
+            "mode": "self-check",
+            "answerKey": "b | book | k | kick | s | snake",
+            "hint": "Say each table word aloud (baby, key, sun) and listen to its first sound. Think of another word that has the same sound. For ‘k’, think of words that start like ‘key’.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: b – baby, k – key, s – sun. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: b – book, k – kick, s – snake."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Identify another example word for each of the letters in the table above: c, l, t",
+            "mode": "self-check",
+            "answerKey": "c | cat | l | line | t | ten",
+            "hint": "Say each table word aloud (car, love, time) and listen to its first sound. Think of another word that has the same sound. Remember that ‘c’ and ‘k’ make the same sound, so a ‘c’ word must start with the same sound as ‘car’.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: c – car, l – love, t – time. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: c – cat, l – line, t – ten."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Identify another example word for each of the letters in the table above: d, m, v",
+            "mode": "self-check",
+            "answerKey": "d | duck | m | mother | v | van",
+            "hint": "Say each table word aloud (day, man, village) and listen to its first sound. Think of another word that has the same sound.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: d – day, m – man, v – village. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: d – duck, m – mother, v – van."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Identify another example word for each of the letters in the table above: f, n, w",
+            "mode": "self-check",
+            "answerKey": "f | fat | n | now | w | went",
+            "hint": "Say each table word aloud (fire, new, water) and listen to its first sound. Think of another word that has the same sound.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: f – fire, n – new, w – water. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: f – fat, n – now, w – went."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Identify another example word for each of the letters in the table above: g, p, x",
+            "mode": "self-check",
+            "answerKey": "g | girl | p | park | x | fox",
+            "hint": "Say each table word aloud (green, path, fix) and listen to its first sound. Think of another word that has the same sound. For ‘x’, the sound is often at the end of a word, as in ‘fix’.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: g – green, p – path, x – fix. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: g – girl, p – park, x – fox."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Identify another example word for each of the letters in the table above: h, q, y",
+            "mode": "self-check",
+            "answerKey": "h | hot | q | quiet | y | year",
+            "hint": "Say each table word aloud (hand, queen, yes) and listen to its first sound. Think of another word that has the same sound.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: h – hand, q – queen, y – yes. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: h – hot, q – quiet, y – year."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Identify another example word for each of the letters in the table above: j, r, z",
+            "mode": "self-check",
+            "answerKey": "j | joke | r | run | z | zoo",
+            "hint": "Say each table word aloud (jeans, rain, zebra) and listen to its first sound. Think of another word that has the same sound.",
+            "solution": [
+              "A consonant sound is the sound a consonant makes when we say it.",
+              "Say the table words aloud: j – jeans, r – rain, z – zebra. Notice the sound each letter makes.",
+              "For each letter, think of a different word that makes the same sound, and say it aloud to check.",
+              "Your words will be different. Example words: j – joke, r – run, z – zoo."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-033 overview: ‘These two sounds blend together’ is wrong for ‘th’: the two letters make one sound. It should be ‘These two letters blend together to make one sound’. Corrected in Sensebod.",
+      "PHL-07-033 Activity 1 is saying words aloud: the answer key has nothing for it, so it is a practice step without a question (RULES.md, English lessons).",
+      "PHL-07-033 Activity 2: the key is one table of example words; it is split into seven self-check questions, one per row of the table (three letters each).",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-033",
+    "title": "Pronunciation (Continuation)",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify and produce consonant sounds.",
+      "2. Differentiate between different consonant sounds."
+    ],
+    "teachingAids": "Consonant Table at the end of the lesson plan.",
+    "preparation": "Write the Consonant table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the alphabet in a line at the top of the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A few weeks ago we talked about vowels. Ask: Which letters are vowels? (Answer: a, e, i, o, u). Circle the vowels on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you remember how many vowel sounds there are in the English language? (Answer: 20)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils that today they are going to study the rest of the letters and their sounds.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1342",
+          "b1343",
+          "b1344",
+          "b1345",
+          "b1346"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Look at the other letters (the letters which are not circled). Ask: Who knows the name for these letters? Wait for pupils to answer. Say: The correct name for these letters is consonants. Write the word ‘consonants’ on the board. Ask: How many letters are consonants? (Answer: 21)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Consonant sounds are the sounds that consonants make when we say them. We can make consonant sounds by stopping the air coming from our mouths in different ways. We use our lips and our tongues and our teeth.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell the pupils they will practise consonant sounds. Say: Say ‘b’ as in ‘baby’. Pause as pupils repeat the sound. Say: Press your lips together.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Now Say: ‘t’ as in ‘tea’. Pause as pupils repeat the sound. Say: Feel your tongue on the back of your teeth.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now let’s read the list of English consonant sounds. We will find an example for each one.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go to the board. Point to the Consonant table.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to each consonant in turn. First say the example word and then say the sound. Repeat the example word again. For example, Say: man, ‘m’, man. Practise together as a class. Ask pupils to feel what their mouth does when they say each word and sound.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1347",
+          "b1348",
+          "b1349",
+          "b1350",
+          "b1351",
+          "b1352",
+          "b1353",
+          "b1354"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the table in their exercise books. Ask them to write another word for each consonant sound.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to work in pairs to share and compare the words they have added to the table.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to volunteer to share words with the class.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Some English consonant sounds are shown by two letters. These two sounds blend together. An important one is the sound for ‘th’. Sometimes we confuse it with the sounds for ‘d’ or ‘t’.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Divide the board in 3 columns. Write the headings ‘d’, ‘t’ and ‘th’ in each column.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "d",
+                "t",
+                "th"
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can you hear the difference between these sounds? Listen carefully. The first is ‘d’",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "like ‘dog’ or ‘danger’. The second is ‘t’ like ‘top’ or ‘ten’. The last is ‘th’ like ‘think’ or ‘thank’."
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will read some words. Listen carefully and write the word in column 1 if the sound is ‘d’, column 2 if the sound is ‘t’ and column 3 if the sound is ‘th’.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these words to the class: thank, tank, den, ten, theme, team, dinner, thinner, dog. Pause after each word so that pupils have time to write the word in the correct column.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say each word again. Ask pupils which column the word belongs in. (answers below)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "d",
+                "t",
+                "th"
+              ],
+              [
+                "den, dinner, dog",
+                "tank, ten, team",
+                "thank, theme, thinner"
+              ]
+            ]
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Did anybody get all of the words right? Well done. We all need to practise listening carefully.",
+            "label": "10.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1355",
+          "b1356",
+          "b1357",
+          "b1358",
+          "b1359",
+          "b1360",
+          "b1361",
+          "b1362",
+          "b1363",
+          "b1364",
+          "b1365",
+          "b1366",
+          "b1367",
+          "b1368"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I am going to write some sentences on the board. These sentences are called ‘tongue twisters’. A tongue twister is a sentence with sounds that are difficult to say together.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Tongue twisters can help us with our pronunciation. These tongue twisters will help us with the ‘t’ and ‘th’ consonant sounds.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the tongue twisters below on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Ten teachers are teaching ten twins.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Three thousand three hundred and thirty three.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He threw three free throws.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If I don’t eat dinner, I’ll get thinner.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Ten thin thieves are thinking.",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Practise saying the tongue twisters together as a class.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask pupils to practise saying the tongue twisters to each other. Tell pupils to say the tongue twisters slowly first and then try and say them faster and faster. Move around the room to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1369",
+          "b1370",
+          "b1371",
+          "b1372",
+          "b1373",
+          "b1374",
+          "b1375",
+          "b1376",
+          "b1377",
+          "b1378",
+          "b1379"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Can you say the alphabet using only consonants and no vowels? Say: Let’s try!",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the alphabet on the board and say it together as a class, without saying the consonants.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Good. Now I am sure everyone knows what consonants are.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE] Consonants"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "b",
+                "baby",
+                "k",
+                "key",
+                "s",
+                "sun"
+              ],
+              [
+                "c",
+                "city",
+                "l",
+                "love",
+                "t",
+                "time"
+              ],
+              [
+                "d",
+                "day",
+                "m",
+                "man",
+                "v",
+                "village"
+              ],
+              [
+                "f",
+                "fire",
+                "n",
+                "new",
+                "w",
+                "water"
+              ],
+              [
+                "g",
+                "green",
+                "p",
+                "path",
+                "x",
+                "fix"
+              ],
+              [
+                "h",
+                "hand",
+                "q",
+                "queen",
+                "y",
+                "yes"
+              ],
+              [
+                "j",
+                "jeans",
+                "r",
+                "rain",
+                "z",
+                "zebra"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b1380",
+          "b1381",
+          "b1382",
+          "b1383",
+          "b1384",
+          "b1385"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,748 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-072",
+  "code": "PHL-07-072",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 72,
+  "title": "A Comprehension Passage",
+  "theme": "Reading and Listening",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-072.png",
+    "alt": "Three gifts from the story, sweets, food and books, with the books ticked as the winning gift."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Listen for the main information in a story.",
+      "2. Retell a story using pictures.",
+      "3. Practise new words."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Listening for main ideas",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When you are listening to a text, it is important to listen carefully for the main information. You may not remember all of the details, but you need to be able to recall the main ideas."
+          },
+          {
+            "kind": "text",
+            "text": "Sometimes pictures can help you recall a story."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Context clues",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Also, when you read or listen to a story, you will find new words that you are unfamiliar with. Remember to use ‘context clues’ to help you determine the meaning of the new words."
+          },
+          {
+            "kind": "text",
+            "text": "Context clues are clues that help you figure out the meaning of a difficult or unusual word. You might find the clue in the same sentence as the new word, or you might find it in the sentence before or after."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The story: Part One",
+        "source": [
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "You are going to read more of the story, The Millionaire’s Heir. As you read the story, take note of the most important information in the story."
+          },
+          {
+            "kind": "text",
+            "text": "The Millionaire’s Heir: Part One"
+          },
+          {
+            "kind": "text",
+            "text": "There once lived a millionaire named Edward. He lived in a big house in the city with his three sons called Francis, Michael and Samuel. Francis was the eldest son, Michael the second son and Samuel the youngest."
+          },
+          {
+            "kind": "text",
+            "text": "One day the millionaire told his sons that he was getting old and could no longer travel the long distance to his home village. He said he wanted to send a gift to his home village. He said, ‘I want you to take a gift to my home village. The son who takes the best gift to the village will become my heir! The people in the village will choose the best gift.’"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Part One: the gifts",
+        "source": [
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Francis travelled for hours to reach the village with a car full of sweets for the village children. When he arrived in the village, all the children ran to receive the gift."
+          },
+          {
+            "kind": "text",
+            "text": "Michael travelled for hours to reach the village with a car full of delicious food. When he arrived, he invited the whole village to spend the day eating, singing and dancing."
+          },
+          {
+            "kind": "text",
+            "text": "Samuel travelled for hours to reach the village with a car full of books for the local school. When he arrived, he immediately found the village elder and gave the books to him. He said, ‘Please accept these books for the village school as a gift from my father.’"
+          },
+          {
+            "kind": "text",
+            "text": "Which gift do you think the village chose? Yes, Samuel’s gift. The millionaire praised his son for remembering to always respect elders. He decided that Samuel would be his heir. The other two brothers were angry. After a few years..."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 3)",
+        "source": [
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The following words are from the story. Use the words in the word bank to complete the sentences."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "millionaire",
+                "reach",
+                "elders"
+              ],
+              [
+                "respect",
+                "heir",
+                "praise"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Use the words in the word bank (millionaire, reach, elders, respect, heir, praise) to complete the sentence: My parents always ___________ me when I get good grades.",
+            "mode": "choice",
+            "answerKey": "praise",
+            "choices": [
+              {
+                "text": "praise",
+                "correct": true,
+                "feedback": "Yes. To praise is to express approval and admiration, which parents do for good grades."
+              },
+              {
+                "text": "reach",
+                "correct": false,
+                "feedback": "Good try. Reach means arrive (at). Good grades make parents say something kind."
+              },
+              {
+                "text": "heir",
+                "correct": false,
+                "feedback": "Good try. An heir is a person, not something you do. The blank needs an action word."
+              }
+            ],
+            "hint": "What do parents do when you get good grades? Look for the word in the bank that means to express approval and admiration.",
+            "solution": [
+              "Each word in the word bank is used once. Choose by meaning.",
+              "The blank comes after ‘My parents always’, so it needs an action word.",
+              "When you get good grades, parents express approval and admiration. That is what praise means.",
+              "So the answer is praise: ‘My parents always praise me when I get good grades.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Use the words in the word bank (millionaire, reach, elders, respect, heir, praise) to complete the sentence: My mother’s cousin lives in the biggest house I have ever seen. He must be a _________.",
+            "mode": "choice",
+            "answerKey": "millionaire",
+            "choices": [
+              {
+                "text": "millionaire",
+                "correct": true,
+                "feedback": "Yes. A millionaire is a very rich man/woman, and a very rich man can live in a very big house."
+              },
+              {
+                "text": "elders",
+                "correct": false,
+                "feedback": "Good try. ‘Elders’ is more than one person, but the sentence says ‘a’. And the clue is the big house."
+              },
+              {
+                "text": "praise",
+                "correct": false,
+                "feedback": "Good try. Praise is something you do, not a kind of person. The clue is the big house."
+              }
+            ],
+            "hint": "Use the context clue: the biggest house you have ever seen. What kind of person can pay for that?",
+            "solution": [
+              "Each word in the word bank is used once. Choose by meaning.",
+              "The context clue is ‘the biggest house I have ever seen’. Only a very rich person can have that.",
+              "A millionaire is a very rich man/woman. Edward in the story lived in a big house too.",
+              "So the answer is millionaire: ‘He must be a millionaire.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Use the words in the word bank (millionaire, reach, elders, respect, heir, praise) to complete the sentence: It took five hours for the bus to __________ its destination.",
+            "mode": "choice",
+            "answerKey": "reach",
+            "choices": [
+              {
+                "text": "reach",
+                "correct": true,
+                "feedback": "Yes. Reach means arrive (at): the bus took five hours to arrive at the place it was going."
+              },
+              {
+                "text": "respect",
+                "correct": false,
+                "feedback": "Good try. A bus cannot respect a place. The sentence is about arriving."
+              },
+              {
+                "text": "praise",
+                "correct": false,
+                "feedback": "Good try. A bus cannot praise a place. The sentence is about arriving."
+              }
+            ],
+            "hint": "A destination is the place you are going to. What does a bus do at the end of the trip? Look for the word that means arrive.",
+            "solution": [
+              "Each word in the word bank is used once. Choose by meaning.",
+              "A destination is the place a bus is going to. After five hours, the bus arrives there.",
+              "Reach means arrive (at). In the story, the brothers travelled for hours to reach the village.",
+              "So the answer is reach: ‘It took five hours for the bus to reach its destination.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (4 to 6)",
+        "source": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Use the words in the word bank (millionaire, reach, elders, respect, heir, praise) to complete the sentence: The ___________ of the village called a meeting to discuss the recent robberies.",
+            "mode": "choice",
+            "answerKey": "elders",
+            "choices": [
+              {
+                "text": "elders",
+                "correct": true,
+                "feedback": "Yes. The elders are the older people of the village, and they call meetings to discuss problems."
+              },
+              {
+                "text": "praise",
+                "correct": false,
+                "feedback": "Good try. Praise is something you do. The blank needs the people who called the meeting."
+              },
+              {
+                "text": "reach",
+                "correct": false,
+                "feedback": "Good try. Reach means arrive (at). The blank needs the people who called the meeting."
+              }
+            ],
+            "hint": "Who calls a meeting in a village? In Part One, Samuel gave his gift to one of these people.",
+            "solution": [
+              "Each word in the word bank is used once. Choose by meaning.",
+              "The blank comes after ‘The’ and is the people who called a meeting, so it needs people.",
+              "In a village, the older people with knowledge and experience lead meetings. In the story, Samuel found the village elder.",
+              "So the answer is elders: ‘The elders of the village called a meeting.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Use the words in the word bank (millionaire, reach, elders, respect, heir, praise) to complete the sentence: I tell my little sister that she needs to ___________ her teachers.",
+            "mode": "choice",
+            "answerKey": "respect",
+            "choices": [
+              {
+                "text": "respect",
+                "correct": true,
+                "feedback": "Yes. To respect your teachers is to consider and appreciate their knowledge, age and experience."
+              },
+              {
+                "text": "elders",
+                "correct": false,
+                "feedback": "Good try. Elders are people. The blank needs something she does."
+              },
+              {
+                "text": "heir",
+                "correct": false,
+                "feedback": "Good try. An heir is a person. The blank needs something she does."
+              }
+            ],
+            "hint": "The blank needs something your sister should do for her teachers. In Part One, Samuel did this for the village elder.",
+            "solution": [
+              "Each word in the word bank is used once. Choose by meaning.",
+              "‘She needs to …’ needs an action word: how she should treat her teachers.",
+              "To respect someone is to consider and appreciate their knowledge, age and experience. Samuel respected elders.",
+              "So the answer is respect: ‘she needs to respect her teachers.’"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Use the words in the word bank (millionaire, reach, elders, respect, heir, praise) to complete the sentence: I am the __________ to my father’s land.",
+            "mode": "choice",
+            "answerKey": "heir",
+            "choices": [
+              {
+                "text": "heir",
+                "correct": true,
+                "feedback": "Yes. An heir is a person who receives the property and money of another person who dies."
+              },
+              {
+                "text": "millionaire",
+                "correct": false,
+                "feedback": "Good try. A millionaire is a very rich person. The sentence is about who will receive the father’s land."
+              },
+              {
+                "text": "elders",
+                "correct": false,
+                "feedback": "Good try. ‘Elders’ is more than one person, but the sentence is about one person: ‘I’."
+              }
+            ],
+            "hint": "Land is property. Which word is a person who receives the property of someone who dies?",
+            "solution": [
+              "Each word in the word bank is used once. Choose by meaning.",
+              "Land is property. The sentence says who will receive the father’s land.",
+              "An heir is a person who receives the property and money of another person who dies. In the story, Samuel was Edward’s heir.",
+              "So the answer is heir: ‘I am the heir to my father’s land.’"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Read the ending to the story aloud. Pay attention to the most important information."
+          },
+          {
+            "kind": "text",
+            "text": "The Millionaire’s Heir: Part Two"
+          },
+          {
+            "kind": "text",
+            "text": "After a few years, the two angry brothers decided to plot against Samuel. They were upset that Samuel, who was the youngest, would be the heir to their father’s money. Samuel won because he respected his elders. But Michael and Francis were Samuel’s elders! Shouldn’t he respect them?"
+          },
+          {
+            "kind": "text",
+            "text": "Samuel, being wise, knew his brothers would try to find a way to take his money. He laughed to himself because when he received the money he split it three ways so that each of the brothers would have an equal amount. When the brothers came to rob Samuel one night, they found so much of his money gone."
+          },
+          {
+            "kind": "text",
+            "text": "They yelled at Samuel, ‘You have already wasted so much money? You fool!’ Once again, Samuel laughed and said, ‘Who is the fool? Your share of the money has been in your own houses all along! A real wise man knows that money means nothing without family.’"
+          },
+          {
+            "kind": "text",
+            "text": "Francis and Michael were so embarrassed and felt terrible about how they had treated Samuel. They promised to never let money come between them again."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Answer the following comprehension questions about part two of the story."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Answer the following comprehension questions about part two of the story: Why did Francis and Michael think that Samuel should respect them?",
+            "mode": "choice",
+            "answerKey": "They thought Samuel should respect them because they are his elders.",
+            "choices": [
+              {
+                "text": "because they are his elders",
+                "correct": true,
+                "feedback": "Yes. Samuel won because he respected his elders, and his brothers were older than him: they were his elders too."
+              },
+              {
+                "text": "because they are richer than him",
+                "correct": false,
+                "feedback": "Good try. Samuel was the heir, so he was the one with the money. Think about who is older."
+              },
+              {
+                "text": "because they gave better gifts",
+                "correct": false,
+                "feedback": "Good try. The village chose Samuel’s gift. Think about who is older."
+              }
+            ],
+            "hint": "Samuel was the youngest son. Read the first paragraph of Part Two: what were Michael and Francis to Samuel?",
+            "solution": [
+              "This question is about the first paragraph of Part Two.",
+              "Samuel won because he respected his elders. Elders are people older than you.",
+              "Samuel was the youngest son, so Michael and Francis were older than him. The story says, ‘Michael and Francis were Samuel’s elders!’",
+              "So they thought Samuel should respect them because they are his elders."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Answer the following comprehension questions about part two of the story: How did Samuel trick his brothers?",
+            "mode": "choice",
+            "answerKey": "Samuel tricked his brothers by hiding their share of the money in their houses.",
+            "choices": [
+              {
+                "text": "by hiding their share of the money in their houses",
+                "correct": true,
+                "feedback": "Yes. Samuel split the money three ways and put each brother’s share in his own house."
+              },
+              {
+                "text": "by wasting all of the money",
+                "correct": false,
+                "feedback": "Good try. The brothers thought he had wasted it, but Samuel said, ‘Who is the fool?’ Read what he told them."
+              },
+              {
+                "text": "by giving the money to the village school",
+                "correct": false,
+                "feedback": "Good try. Samuel gave books to the school in Part One. Read what he told his brothers about their share."
+              }
+            ],
+            "hint": "Read what Samuel says when his brothers call him a fool. Where had their share been all along?",
+            "solution": [
+              "This question is about the second paragraph of Part Two.",
+              "Samuel split the money three ways so that each brother would have an equal amount.",
+              "When his brothers came to rob him, the money was gone. Samuel said, ‘Your share of the money has been in your own houses all along!’",
+              "So Samuel tricked his brothers by hiding their share of the money in their houses."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Answer the following comprehension questions about part two of the story: What does a ‘real wise man’ know?",
+            "mode": "choice",
+            "answerKey": "A real wise man knows that money is nothing without family.",
+            "choices": [
+              {
+                "text": "money is nothing without family",
+                "correct": true,
+                "feedback": "Yes. Samuel says, ‘A real wise man knows that money means nothing without family.’"
+              },
+              {
+                "text": "money is the most important thing",
+                "correct": false,
+                "feedback": "Good try. That is how the angry brothers acted. Read Samuel’s last words."
+              },
+              {
+                "text": "the youngest son must be the heir",
+                "correct": false,
+                "feedback": "Good try. The story does not say that. Read Samuel’s last words."
+              }
+            ],
+            "hint": "Find the words ‘real wise man’ in Samuel’s speech. Read to the end of that sentence.",
+            "solution": [
+              "This is a factual question: the answer is in Samuel’s words.",
+              "At the end of his speech Samuel says, ‘A real wise man knows that money means nothing without family.’",
+              "So a real wise man knows that money is nothing without family."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Answer the following comprehension questions about part two of the story: What is the moral of the story?",
+            "mode": "self-check",
+            "answerKey": "The moral of the story is to not let money come between important relationships.",
+            "hint": "A moral is the lesson a story teaches. Read the last sentence of the story: what did the brothers promise?",
+            "solution": [
+              "A moral is the lesson that a story teaches us.",
+              "The brothers fought over money, but Samuel shared it and said that money means nothing without family.",
+              "At the end, the brothers promised to never let money come between them again.",
+              "Your words may be different. The answer key says: The moral of the story is to not let money come between important relationships."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-072 Activity 2 (reading the ending aloud) has no answer in the key: kept as a practice step with Part Two, which Activity 3 asks about, and no question block. The outcome ‘Retell a story using pictures’ has no pictures in the Word file.",
+      "PHL-07-072 overview: ‘or you mind find it in the sentence before or after’ should be ‘you might find it’. Corrected in Sensebod.",
+      "PHL-07-072 Part Two: ‘the two angry bothers’ should be ‘brothers’. Corrected in Sensebod.",
+      "PHL-07-072 Part Two: ‘felt terribly about how they had treated Samuel’ should be ‘felt terrible’. Corrected in Sensebod.",
+      "PHL-07-072 Activity 3 Q3: the key says ‘money is nothing without family’; the story says ‘money means nothing without family’. Same meaning; the key is kept."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-072",
+    "title": "A Comprehension Passage",
+    "theme": "Reading and Listening",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Listen for the main information in a story.",
+      "2. Retell a story using pictures.",
+      "3. Practise new words."
+    ],
+    "teachingAids": "1. Story ‘The Millionaire;s Heir’ at the end of the lesson plan.\n2. Sentences",
+    "preparation": "Write the sentences at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What can you remember about the story we read last lesson, The Millionaire’s Heir? Listen to pupils’ answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to continue studying the story.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b778",
+          "b779",
+          "b780"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Tell pupils they are going to listen to the story again.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to take notes about the most important information in the story while they are listening.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read the story slowly, clearly and with expression to make it interesting for pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to draw simple pictures in their exercise books to show the most important parts of the story. Remind pupils that they should draw the pictures in order. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b781",
+          "b782",
+          "b783",
+          "b784",
+          "b785"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tell pupils to use the pictures they drew to retell the story in their own words. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 1-2 pupils to use the pictures they drew to retell the story in their own words to the class.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b786",
+          "b787",
+          "b788",
+          "b789"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Let’s practise the new words from the story that we learnt yesterday. Ask: Do you remember what they were? (Answers: praise, reach, respect, millionaire, elders)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at the sentences on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Copy the sentences into your exercise books. Then fill in the gaps in the sentences with the new words.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Check answers as a class. (Answers: a. millionaire, b. reach, c. praise, d. elders, e. respect)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their own sentences using the new words.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to compare and share their sentences. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b790",
+          "b791",
+          "b792",
+          "b793",
+          "b794",
+          "b795",
+          "b796"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say the new words and clap on the stressed syllables:\n   millionaire   heir   reach   praise   respect   elders",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to repeat the words after you and clap on the stressed syllables.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[STORY: THE MILLIONAIRE’S HEIR]"
+          },
+          {
+            "kind": "do",
+            "text": "There once lived a millionaire named Edward. He lived in a big house in the city with his three sons called Francis, Michael and Samuel. Francis was the eldest son, Michael the second son and Samuel the youngest."
+          },
+          {
+            "kind": "do",
+            "text": "One day the millionaire told his sons that he was getting old and could no longer travel the long distance to his home village. He said he wanted to send a gift to his home village. He said, ‘I want you to take a gift to my home village. The son who takes the best gift to the village will become my heir! The people in the village will choose the best gift.’\n\nFrancis travelled for hours to reach the village with a car full of sweets for the village children. When he arrived in the village, all the children ran to receive the gift. Michael travelled for hours to reach the village with a car full of delicious food. When he arrived, he invited the whole village to spend the day eating, singing and dancing. Samuel travelled for hours to reach the village with a car full of books for the local school. When he arrived, he immediately found the village elder and gave the books to him. He said, ‘Please accept these books for the village school as a gift from my father.’"
+          },
+          {
+            "kind": "do",
+            "text": "Which gift do you think the village chose? Yes, Samuel’s gift. The millionaire praised his son for remembering to always respect elders. He decided that Samuel would be his heir. The other two brothers were angry. After a few years…"
+          },
+          {
+            "kind": "do",
+            "text": "[SENTENCES]"
+          },
+          {
+            "kind": "do",
+            "text": "He’s a very rich man. In fact he’s a __________.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What time will we _________ Freetown?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The teacher likes to __________ his pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "I can learn a lot from my ___________.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We must __________ everybody and be polite at all times.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b797",
+          "b798",
+          "b799",
+          "b800",
+          "b801",
+          "b802",
+          "b803",
+          "b804",
+          "b805",
+          "b806",
+          "b807",
+          "b808",
+          "b809"
+        ]
+      }
+    ]
+  }
+}

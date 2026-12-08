@@ -1,0 +1,813 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-065",
+  "code": "PHM-07-065",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 65,
+  "title": "Story Problems on Integers",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-065.png",
+    "alt": "A temperature scale marking 34°C and -12°C, with an arrow showing a difference of 46°C."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Solve story problems involving positive and negative integers.",
+      "2. Apply the correct order of operations (BODMAS) to problems involving positive and negative integers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What story problems are",
+        "source": [
+          "b883"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Story problems are maths problems that are expressed as stories."
+          },
+          {
+            "kind": "text",
+            "text": "Take your time to read story problems. Find the numbers, and decide which operation to use."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Key words to look for",
+        "source": [
+          "b883",
+          "b884",
+          "b885",
+          "b886",
+          "b887"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Here are some key words to look for in story problems. These will help you decide which operation to use:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "Addition words: sum, total, more than, all together",
+              "Subtraction words: difference, less than, left, owe",
+              "Multiplication words: times, each, total, all together",
+              "Division words: share, each"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Write units with answers",
+        "source": [
+          "b888"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Make sure to write your answer with units."
+          },
+          {
+            "kind": "text",
+            "text": "For example, in Solved Example 1, the unit is degrees Celsius (°C). This must be included with the answer."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Order of operations (BODMAS)",
+        "source": [
+          "b889"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember to carry out calculations using the correct order of operations (BODMAS)."
+          },
+          {
+            "kind": "text",
+            "text": "The letters BODMAS stand for: Bracket, Of, Division Multiplication, Addition and Subtraction."
+          },
+          {
+            "kind": "text",
+            "text": "When working problems which have more than one operation (of, $×$, +, −, ÷), we use BODMAS. The letters of the word (BODMAS) tell us the order in which we should work the operations in a math problem."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negative numbers in real life",
+        "source": [
+          "b890"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Lesson 56 describes real-life situations when we use negative numbers."
+          },
+          {
+            "kind": "text",
+            "text": "These are when money is borrowed, negative temperatures, and negative elevations. The same examples are used in this lesson."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b892",
+          "b893",
+          "b894",
+          "b895",
+          "b896",
+          "b897"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If it is 34°C in Freetown and -12°C in New York City, what is the temperature difference between the two cities?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "We are asked to find the difference between 2 temperatures, but one of them is negative. Remember that negative temperatures are very cold.",
+              "Remember that “difference” is a subtraction word, so we want to write a subtraction problem for this story: $34℃-(-12℃)$.",
+              "Solve the subtraction problem using the rule for subtracting negative numbers.",
+              "Remember that subtracting a negative is the same as addition: $-(-)→+$.",
+              "$34℃-(-12℃)=34℃+12℃=46℃$",
+              "The difference in temperature is $46℃$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b898",
+          "b899",
+          "b900",
+          "b901",
+          "b902"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Hawa started the day without money, but she earned Le 100,000.00 selling goods. However, she owes her sister Le 150,000.00. What is the balance of Hawa’s money?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that money owed is negative.",
+              "Subtract the money she owes from the amount that Hawa has:",
+              "$Le 100,000.00-Le 150,000.00=-Le 50,000.00$",
+              "Hawa owes her sister Le 50,000.00 more than she has.",
+              "Hawa is still in debt, and her balance is negative, $-Le 50,000.00$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b903",
+          "b904",
+          "b905",
+          "b906",
+          "b907",
+          "b908",
+          "b909"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A bird is flying high above the sea, at a height of 1,200 feet above sea level. A fish is swimming directly under the bird, at a depth of 300 feet below sea level. What is their difference in elevation?"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image31.png",
+            "alt": "A bird flying above the sea and a fish swimming directly below it under the sea"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Remember that height above sea level is positive, and the distance below sea level is negative. You can draw a picture to help.",
+              "The bird’s elevation from sea level is +1,200 ft, and the fish’s elevation from sea level is -300 ft.",
+              "Subtract to find their difference in elevation:",
+              "$1,200-(-300)=1,200+300=1,500$ ft."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b910",
+          "b911",
+          "b912",
+          "b913",
+          "b914"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Foday is making his budget for the week. He has Le 80,000.00. For each of the next 5 days, he will spend Le 15,000.00 on food and Le 5,000.00 on transportation. What will the balance of his money be?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "To find the balance, we need to subtract Le 15,000.00 and Le 5,000.00 for each of the 5 days.",
+              "In one day, he spends $(Le 15,000.00 + Le 5,000.00)$.",
+              "Multiply this by 5 to find how much he spends in 5 days.",
+              "Subtract the money he will spend from the money he has.",
+              "$Le 80,000.00-5×(Le 15,000.00 + Le 5,000.00)$ $=$ $Le 80,000.00-5×(Le 20,000.00)$",
+              "$=$ $Le 80,000.00-Le 100,000.00$",
+              "$=$ $-Le 20,000.00$",
+              "His balance will be $-Le 20,000.00$. He doesn’t have enough money for the week. He will need to earn or borrow money."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b916"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Abu has a cold storage where he sells fish and chicken. Inside the cold storage, the temperature is −8°C. The temperature outside is 30°C. What is the temperature difference?",
+            "mode": "choice",
+            "answerKey": "38°C",
+            "choices": [
+              {
+                "text": "38°C",
+                "correct": true,
+                "feedback": "Yes. “Difference” is a subtraction word. Subtracting a negative is the same as addition: $-(-)→+$."
+              },
+              {
+                "text": "22°C",
+                "correct": false,
+                "feedback": "Good try. The temperature inside is negative, −8°C. Subtracting a negative is the same as addition."
+              },
+              {
+                "text": "−38°C",
+                "correct": false,
+                "feedback": "Good try. A temperature difference is how far apart the two temperatures are, so take the colder one from the warmer one."
+              }
+            ],
+            "hint": "Write the cold temperature as a negative number. Then take it away from the warm temperature, and remember what $-(-)$ becomes.",
+            "solution": [
+              "A temperature below zero is a negative number. Inside is $-8$°C. Outside is 30°C.",
+              "The difference between two temperatures is the higher one minus the lower one.",
+              "So the difference is $30-(-8)$.",
+              "A minus sign followed by a minus sign becomes a plus sign: $30-(-8)=30+8$.",
+              "Add: $30+8=38$.",
+              "The temperature difference is 38°C. It is not 22°C: that comes from taking 8 away from 30."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b917"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Mustapha owed his sister Le 8,000.00. Today he earned Le 12,000.00. What is the balance of Mustapha’s money?",
+            "mode": "choice",
+            "answerKey": "Le 4,000.00",
+            "choices": [
+              {
+                "text": "Le 4,000.00",
+                "correct": true,
+                "feedback": "Yes. Money owed is negative. He earned more than he owed, so his balance is positive."
+              },
+              {
+                "text": "-Le 4,000.00",
+                "correct": false,
+                "feedback": "Good try. He earned more than he owed, so his balance is positive, not negative."
+              },
+              {
+                "text": "Le 20,000.00",
+                "correct": false,
+                "feedback": "Good try. Money owed is negative, so subtract it from what he earned instead of adding it."
+              }
+            ],
+            "hint": "Money you owe is a negative number. Put what he earned together with what he owes, and see if he has more or less than he owes.",
+            "solution": [
+              "Money owed is negative, so he has $-8,000$ leones. Money earned is positive: $+12,000$ leones.",
+              "His balance is what he earned plus what he owed: $12,000+(-8,000)$.",
+              "Adding a negative is the same as taking away: $12,000-8,000=4,000$.",
+              "He earned more than he owed, so the balance is positive.",
+              "His balance is Le 4,000.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b918"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Sia earned Le 80,000.00 today. However, she owes each of her 2 sisters Le 45,000.00. What is the balance of Sia’s money?",
+            "mode": "choice",
+            "answerKey": "– Le 10,000.00",
+            "choices": [
+              {
+                "text": "– Le 10,000.00",
+                "correct": true,
+                "feedback": "Yes. Money owed is negative. She owes each of her 2 sisters, so subtract both amounts from what she earned. Her balance is negative."
+              },
+              {
+                "text": "Le 35,000.00",
+                "correct": false,
+                "feedback": "Good try. She owes each of her 2 sisters, so she owes this amount two times. Multiply by 2 before you subtract."
+              },
+              {
+                "text": "Le 10,000.00",
+                "correct": false,
+                "feedback": "Good try. She owes more than she earned, so her balance is negative."
+              }
+            ],
+            "hint": "First find how much she owes in total: she owes the same amount to each sister. Then take that total from what she earned and check the sign.",
+            "solution": [
+              "Money owed is negative. Money earned is positive: Sia has $+80,000$ leones.",
+              "She owes Le 45,000.00 to each of 2 sisters, so she owes $2×45,000=90,000$ leones.",
+              "Her balance is $80,000-90,000$.",
+              "She owes more than she earned, so take the smaller from the bigger: $90,000-80,000=10,000$.",
+              "The bigger amount, 90,000, is money owed, so the balance is negative: $80,000-90,000=-10,000$.",
+              "Her balance is – Le 10,000.00. It is not Le 35,000.00: she owes 45,000 two times, not once."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b919"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "A gold miner is underground, 120 feet below sea level. His brother is working on a mountain, 300 feet above sea level. What is their difference in elevation?",
+            "mode": "choice",
+            "answerKey": "420 feet",
+            "choices": [
+              {
+                "text": "420 feet",
+                "correct": true,
+                "feedback": "Yes. Below sea level is negative. Subtracting a negative is the same as addition: $-(-)→+$."
+              },
+              {
+                "text": "180 feet",
+                "correct": false,
+                "feedback": "Good try. The miner is below sea level, so his elevation is -120 ft. Subtracting a negative is the same as addition."
+              },
+              {
+                "text": "-420 feet",
+                "correct": false,
+                "feedback": "Good try. A difference in elevation is a distance, so subtract the lower elevation from the higher one."
+              }
+            ],
+            "hint": "Below sea level is negative and above sea level is positive. Take the lower height from the higher height, and remember what $-(-)$ becomes.",
+            "solution": [
+              "Sea level is 0. Below sea level is negative, so the miner is at $-120$ feet. The brother is at $+300$ feet.",
+              "The difference in elevation is the higher one minus the lower one: $300-(-120)$.",
+              "A minus sign followed by a minus sign becomes a plus sign: $300-(-120)=300+120$.",
+              "Add: $300+120=420$.",
+              "The difference in elevation is 420 feet. It is not 180 feet: that takes 120 away instead of adding it."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-065: the source writes the degree sign, the minus in Practice 1 and the +, −, ÷ in the BODMAS sentence (b889) with Symbol-font characters (U+F0B0, U+F02D, U+F02B, U+F0B8) that a phone cannot show; they are written here as °, −, + and ÷.",
+      "PHM-07-065 Example 3: the source line b906 ends with a Symbol-font arrow (U+F0E0) pointing at the picture; it is left out."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-065",
+    "title": "Story Problems on Integers",
+    "theme": "Everyday Arithmetic",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Solve story problems involving positive and negative integers.",
+      "2. Apply the correct order of operation (BODMAS) to problems involving positive and negative integers."
+    ],
+    "teachingAids": "Story problems",
+    "preparation": "Write the story problems, in the Opening,\nIntroduction to the New Material, Guided Practice and Independent Practice on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these 2 story problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(they are simple addition and subtraction problems, without negative integers):"
+          },
+          {
+            "kind": "do",
+            "text": "James has 28 mangos. If Mary has 10 mangos more than James, how many mangoes does Mary have?",
+            "label": "(a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Tommy has 20 coins. If his brother has 4 fewer coins, how many coins does the brother have?",
+            "label": "(b)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What should we do in the first problem? (Answer: we should add).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we know to add? (Answer: because of the word ‘more)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are we to do in the second problem? (Answer: we subtract)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we know to subtract? (Answer: because of the word ‘fewer’)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to each solve a problem on the board. Ask all other pupils to solve the problems in their exercise books. (Answers: (a) $28+10=38$mangoes; (b) $20-4=16$ coins)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to solve story problems involving positive and negative integers.",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b981",
+          "b982",
+          "b983",
+          "b984",
+          "b985",
+          "b986",
+          "b987",
+          "b988",
+          "b989",
+          "b990",
+          "b991"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: To solve story problems with negative integers, we use the same process as we use for other numbers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The first step is to identify the operations needed (addition, subtraction, multiplication, or division), and write the numbers in a maths equation.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give words that tell them to add, and write them on the board.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example: Add: more, plus, total, additional)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give words that tell them to subtract, and write them on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example: Subtract: less, fewer, difference, remain, left, owe)"
+          },
+          {
+            "kind": "do",
+            "text": "Read this on the board:\nIf it is 32°C in Freetown and -5°C in London, what is the temperature difference between the two cities?",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the problem on the board.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are asked to find the difference between 2 temperatures, but one of them is negative. Remember that negative temperatures are very cold.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When you find a difference, what operation do you use? (Answer: subtraction)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $32℃-(-5℃)=$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem in their exercise books.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to explain the process they used, and solve the problem on the board: $32℃-(-5℃)=32℃+5℃=37℃$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a 37-degree difference between the two cities. Freetown is 37 degrees warmer than London.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read this problem on the board:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "David didn’t have money, but he earned 50,000 Leones. However, he owes 2 different people 35,000 Leones each and needs to pay them. What is the balance of Alex’s money?"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Does anyone have an idea of how we can write this question using numbers and operations?",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answer: Start with 50,000 and subtract 35,000 twice)",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We know how much money David has, which is 50,000. So to find the balance, we can subtract the amount he owes each person (35,000) times 2 (for the 2 people).",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $50,000-2×35,000=$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How will we solve this problem? (Answer: According to BODMAS, we should multiply before subtracting)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve the problem on the board: $50,000-2×35,000=50,000-70,000=-20,000$ Leones",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The balance of David’s money is $-20,000$ Leones. It’s a negative number, so it means he owes more money than he has. If he works again, he will still need to pay 20,000 Leones.",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b992",
+          "b993",
+          "b994",
+          "b995",
+          "b996",
+          "b997",
+          "b998",
+          "b999",
+          "b1000",
+          "b1001",
+          "b1002",
+          "b1003",
+          "b1004",
+          "b1005",
+          "b1006",
+          "b1007",
+          "b1008",
+          "b1009",
+          "b1010",
+          "b1011",
+          "b1012",
+          "b1013",
+          "b1014",
+          "b1015"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Abass has 100,000 Leones. He has 4 children. He went to the tailor and ordered each of his children a 35,000 Leone school uniform. What is the balance of his money?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to solve the problem on the board. (Answer: $100,000-4×35,000=100,000-140,000=-40,000$ Leones)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare your answers to the answers on the board.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The balance of Abass’ money is $-40,000$ Leones. This means that even when he gives the tailor all of his money, he will still owe the tailor 40,000 Leones.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1016",
+          "b1017",
+          "b1018",
+          "b1019",
+          "b1020",
+          "b1021",
+          "b1022"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read these problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A bird is flying 8m. above the sea and a fish is directly below the bird. If the fish is $-12$m. under the sea, what is the distance between the bird and fish?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "The air temperature is 28°C and a box of frozen fish is -3°C. What is the difference in temperature between the air and the frozen fish?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to discuss the problems with their neighbours, then solve the problems individually.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check pupils’ work and help where necessary. For example, if they have a difficult time understanding (a), you can help them visualize by drawing a diagram on the board. →",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2 pupils to solve a problem on the board 1 at a time. (Answer: (a) $8m-(-12m)=8m +12m=20 m$ (b) $28℃-(-3℃)=28℃+3℃=31℃$",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Compare the answers you got with the answers on the board.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1023",
+          "b1024",
+          "b1025",
+          "b1026",
+          "b1027",
+          "b1028",
+          "b1029",
+          "b1030"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: We can now use negative numbers to do calculations for many different types of situations.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: In what fields of study, or what careers, do you think it is useful to do calculations with negative numbers?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas. (Example answers: banking, making a business, meteorologist/studying weather, mining under the ground)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1031",
+          "b1032",
+          "b1033",
+          "b1034"
+        ]
+      }
+    ]
+  }
+}

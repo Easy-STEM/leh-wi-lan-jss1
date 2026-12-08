@@ -1,0 +1,1144 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-137",
+  "code": "PHL-07-137",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 137,
+  "title": "Present Continuous Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-137.png",
+    "alt": "I am becomes I'm and they are becomes they're, with the apostrophe in gold, above the sentence He's reading."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to write sentences using the present continuous tense."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Actions happening now",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use the **present continuous tense** to talk about actions that are happening now."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "What contractions are",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When we speak or write informally, we often use **contractions** with the present continuous tense."
+          },
+          {
+            "kind": "text",
+            "text": "Contractions are shortened versions of words. Contractions are when we put two words together and shorten them into one word."
+          },
+          {
+            "kind": "text",
+            "text": "We use contractions a lot when we are speaking."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Contractions",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the examples below:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "I am – I’m",
+              "you are – you’re",
+              "he is – he’s",
+              "she is – she’s",
+              "it is – it’s",
+              "we are – we’re",
+              "they are – they’re"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negative contractions",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We can also make contractions for negatives. Look at the examples below:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "I am not – I’m not",
+              "you are not – you aren’t",
+              "he is not – he isn’t",
+              "she is not – she isn’t",
+              "it is not – it isn’t",
+              "we are not – we aren’t",
+              "they are not – they aren’t"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 5)",
+        "source": [
+          "b22",
+          "b23",
+          "b24",
+          "b25",
+          "b26",
+          "b27"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: Jane _______ (work) in the garden.",
+            "mode": "choice",
+            "answerKey": "**Jane’s working** in the garden.",
+            "choices": [
+              {
+                "text": "**Jane’s working** in the garden.",
+                "correct": true,
+                "feedback": "Yes. ‘Jane is’ shortens to ‘Jane’s’, and work + ing = working."
+              },
+              {
+                "text": "**Jane working** in the garden.",
+                "correct": false,
+                "feedback": "Good try. You still need ‘is’, shortened to ’s: Jane’s."
+              },
+              {
+                "text": "**Jane’s work** in the garden.",
+                "correct": false,
+                "feedback": "Good try. The verb needs -ing: work + ing."
+              }
+            ],
+            "hint": "Jane is one person, like ‘she’. Look at how ‘she is’ is shortened in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "Jane is one person, like ‘she’, so she takes ‘is’. ‘Jane is’ becomes ‘Jane’s’.",
+              "‘work’ + ing = ‘working’.",
+              "So the answer is: **Jane’s working** in the garden."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: I ______ (read) Oliver Twist at the moment.",
+            "mode": "choice",
+            "answerKey": "**I’m reading** Oliver Twist at the moment.",
+            "choices": [
+              {
+                "text": "**I’m reading** Oliver Twist at the moment.",
+                "correct": true,
+                "feedback": "Yes. ‘I am’ shortens to ‘I’m’, and read + ing = reading."
+              },
+              {
+                "text": "**I’s reading** Oliver Twist at the moment.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘am’, so the contraction is I’m."
+              },
+              {
+                "text": "**I’m read** Oliver Twist at the moment.",
+                "correct": false,
+                "feedback": "Good try. The verb needs -ing: read + ing."
+              }
+            ],
+            "hint": "Which of am/is/are goes with ‘I’? Find its short form at the top of the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘I’ takes ‘am’. ‘I am’ becomes ‘I’m’.",
+              "‘read’ + ing = ‘reading’.",
+              "So the answer is: **I’m reading** Oliver Twist at the moment."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: He ______ (watch) the television.",
+            "mode": "choice",
+            "answerKey": "**He’s watching** the television.",
+            "choices": [
+              {
+                "text": "**He’s watching** the television.",
+                "correct": true,
+                "feedback": "Yes. ‘He is’ shortens to ‘he’s’, and watch + ing = watching."
+              },
+              {
+                "text": "**His watching** the television.",
+                "correct": false,
+                "feedback": "Good try. ‘His’ shows that something belongs to him. ‘He is’ shortens to ‘he’s’, with an apostrophe."
+              },
+              {
+                "text": "**He’re watching** the television.",
+                "correct": false,
+                "feedback": "Good try. With ‘he’ we use ‘is’, not ‘are’."
+              }
+            ],
+            "hint": "Find ‘he is’ in the list of contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘He’ takes ‘is’. ‘He is’ becomes ‘He’s’.",
+              "‘watch’ + ing = ‘watching’.",
+              "So the answer is: **He’s watching** the television."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: Who ______ (play) the radio?",
+            "mode": "choice",
+            "answerKey": "**Who’s playing** the radio?",
+            "choices": [
+              {
+                "text": "**Who’s playing** the radio?",
+                "correct": true,
+                "feedback": "Yes. ‘Who is’ shortens to ‘who’s’, and play + ing = playing."
+              },
+              {
+                "text": "**Whose playing** the radio?",
+                "correct": false,
+                "feedback": "Good try. ‘Whose’ asks who something belongs to. ‘Who is’ shortens to ‘who’s’."
+              },
+              {
+                "text": "**Who’re playing** the radio?",
+                "correct": false,
+                "feedback": "Good try. We are asking about one person, so ‘who is’ is shortened."
+              }
+            ],
+            "hint": "We ask ‘Who is…?’ about one person. Shorten ‘is’ the same way as in ‘he is’.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘Who’, asking about one person, takes ‘is’. ‘Who is’ becomes ‘Who’s’.",
+              "‘play’ + ing = ‘playing’.",
+              "So the answer is: **Who’s playing** the radio?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: Don’t make noise. The baby ______ (sleep).",
+            "mode": "choice",
+            "answerKey": "Don’t make noise. The **baby’s sleeping.**",
+            "choices": [
+              {
+                "text": "Don’t make noise. The **baby’s sleeping.**",
+                "correct": true,
+                "feedback": "Yes. ‘The baby is’ shortens to ‘the baby’s’, and sleep + ing = sleeping."
+              },
+              {
+                "text": "Don’t make noise. The **baby sleeping.**",
+                "correct": false,
+                "feedback": "Good try. You still need ‘is’, shortened to ’s: baby’s."
+              },
+              {
+                "text": "Don’t make noise. The **baby’s sleep.**",
+                "correct": false,
+                "feedback": "Good try. The verb needs -ing: sleep + ing."
+              }
+            ],
+            "hint": "The baby is one, like ‘it’. Look at how ‘it is’ is shortened in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "The baby is one, like ‘it’, so it takes ‘is’. ‘The baby is’ becomes ‘The baby’s’.",
+              "‘sleep’ + ing = ‘sleeping’.",
+              "So the answer is: Don’t make noise. The **baby’s sleeping.**"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (6 to 10)",
+        "source": [
+          "b28",
+          "b29",
+          "b30",
+          "b31",
+          "b32"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: I ______ (wait) in the park now.",
+            "mode": "choice",
+            "answerKey": "**I’m waiting** in the park now.",
+            "choices": [
+              {
+                "text": "**I’m waiting** in the park now.",
+                "correct": true,
+                "feedback": "Yes. ‘I am’ shortens to ‘I’m’, and wait + ing = waiting."
+              },
+              {
+                "text": "**Im waiting** in the park now.",
+                "correct": false,
+                "feedback": "Good try. A contraction needs an apostrophe where the letter is left out: I’m."
+              },
+              {
+                "text": "**I’m wait** in the park now.",
+                "correct": false,
+                "feedback": "Good try. The verb needs -ing: wait + ing."
+              }
+            ],
+            "hint": "Which of am/is/are goes with ‘I’? Remember the apostrophe in the short form.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘I’ takes ‘am’. ‘I am’ becomes ‘I’m’.",
+              "‘wait’ + ing = ‘waiting’.",
+              "So the answer is: **I’m waiting** in the park now."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: They ______ (cook) in the kitchen.",
+            "mode": "choice",
+            "answerKey": "**They’re cooking** in the kitchen.",
+            "choices": [
+              {
+                "text": "**They’re cooking** in the kitchen.",
+                "correct": true,
+                "feedback": "Yes. ‘They are’ shortens to ‘they’re’, and cook + ing = cooking."
+              },
+              {
+                "text": "**Their cooking** in the kitchen.",
+                "correct": false,
+                "feedback": "Good try. ‘Their’ shows that something belongs to them. ‘They are’ shortens to ‘they’re’."
+              },
+              {
+                "text": "**They’s cooking** in the kitchen.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ we use ‘are’, not ‘is’."
+              }
+            ],
+            "hint": "Find ‘they are’ in the list of contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘They’ takes ‘are’. ‘They are’ becomes ‘They’re’.",
+              "‘cook’ + ing = ‘cooking’.",
+              "So the answer is: **They’re cooking** in the kitchen."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: He ______ (make) bread at the moment.",
+            "mode": "choice",
+            "answerKey": "**He’s making** bread at the moment.",
+            "choices": [
+              {
+                "text": "**He’s making** bread at the moment.",
+                "correct": true,
+                "feedback": "Yes. ‘He is’ shortens to ‘he’s’, and ‘make’ drops its ‘e’: making."
+              },
+              {
+                "text": "**He’s makeing** bread at the moment.",
+                "correct": false,
+                "feedback": "Good try. ‘Make’ ends in ‘e’, so drop the ‘e’ before -ing: making."
+              },
+              {
+                "text": "**He’re making** bread at the moment.",
+                "correct": false,
+                "feedback": "Good try. With ‘he’ we use ‘is’, not ‘are’."
+              }
+            ],
+            "hint": "‘Make’ ends in ‘e’. What happens to that ‘e’ before you add -ing?",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘He’ takes ‘is’. ‘He is’ becomes ‘He’s’.",
+              "‘Make’ ends in ‘e’: drop the ‘e’ and add ‘ing’ = ‘making’.",
+              "So the answer is: **He’s making** bread at the moment."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q9",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: Mother ______ (knit) a sweater.",
+            "mode": "choice",
+            "answerKey": "**Mother’s knitting** a sweater.",
+            "choices": [
+              {
+                "text": "**Mother’s knitting** a sweater.",
+                "correct": true,
+                "feedback": "Yes. ‘Mother is’ shortens to ‘Mother’s’, and ‘knit’ doubles the ‘t’: knitting."
+              },
+              {
+                "text": "**Mother’s kniting** a sweater.",
+                "correct": false,
+                "feedback": "Good try. ‘Knit’ ends in one vowel and a consonant, so the ‘t’ is doubled: knitting."
+              },
+              {
+                "text": "**Mother knitting** a sweater.",
+                "correct": false,
+                "feedback": "Good try. You still need ‘is’, shortened to ’s: Mother’s."
+              }
+            ],
+            "hint": "Mother is one person, like ‘she’. ‘Knit’ is like ‘sit’ and ‘put’: check its last letter before -ing.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "Mother is one person, like ‘she’, so she takes ‘is’. ‘Mother is’ becomes ‘Mother’s’.",
+              "‘Knit’ is like ‘put’: the last letter is doubled, so knit + ing = ‘knitting’.",
+              "So the answer is: **Mother’s knitting** a sweater."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q10",
+            "prompt": "Fill in the blanks with the verb in brackets in the present continuous tense. Use appropriate contractions: They _____ (play) football.",
+            "mode": "choice",
+            "answerKey": "**They’re playing** football.",
+            "choices": [
+              {
+                "text": "**They’re playing** football.",
+                "correct": true,
+                "feedback": "Yes. ‘They are’ shortens to ‘they’re’, and play + ing = playing."
+              },
+              {
+                "text": "**Their playing** football.",
+                "correct": false,
+                "feedback": "Good try. ‘Their’ shows that something belongs to them. ‘They are’ shortens to ‘they’re’."
+              },
+              {
+                "text": "**They’s playing** football.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ we use ‘are’, not ‘is’."
+              }
+            ],
+            "hint": "Find ‘they are’ in the list of contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "‘They’ takes ‘are’. ‘They are’ becomes ‘They’re’.",
+              "‘play’ + ing = ‘playing’.",
+              "So the answer is: **They’re playing** football."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (1 to 5)",
+        "source": [
+          "b34",
+          "b35",
+          "b36",
+          "b37",
+          "b38",
+          "b39"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Change the following sentences into the negative present continuous tense. Use appropriate contractions."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: The girls are riding their bicycles.",
+            "mode": "choice",
+            "answerKey": "The girls **aren’t riding** their bicycles.",
+            "choices": [
+              {
+                "text": "The girls **aren’t riding** their bicycles.",
+                "correct": true,
+                "feedback": "Yes. ‘Are not’ shortens to ‘aren’t’."
+              },
+              {
+                "text": "The girls **isn’t riding** their bicycles.",
+                "correct": false,
+                "feedback": "Good try. ‘The girls’ are more than one, so it is ‘are not’: aren’t."
+              },
+              {
+                "text": "The girls **are’nt riding** their bicycles.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: aren’t."
+              }
+            ],
+            "hint": "Keep ‘are’ from the sentence, add ‘not’, then shorten the two words as in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘the girls’ (like ‘they’) we use ‘are’, so ‘are not’ becomes ‘aren’t’.",
+              "Keep the verb + ing: ‘riding’.",
+              "So the answer is: The girls **aren’t riding** their bicycles."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: He is taking out a book.",
+            "mode": "choice",
+            "answerKey": "He **isn’t taking** out a book.",
+            "choices": [
+              {
+                "text": "He **isn’t taking** out a book.",
+                "correct": true,
+                "feedback": "Yes. ‘He is not’ shortens to ‘he isn’t’."
+              },
+              {
+                "text": "He **aren’t taking** out a book.",
+                "correct": false,
+                "feedback": "Good try. With ‘he’ we use ‘is’, so it is ‘is not’: isn’t."
+              },
+              {
+                "text": "He **is’nt taking** out a book.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: isn’t."
+              }
+            ],
+            "hint": "Keep ‘is’ from the sentence, add ‘not’, then shorten the two words as in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘he’ we use ‘is’, so ‘is not’ becomes ‘isn’t’.",
+              "Keep the verb + ing: ‘taking’.",
+              "So the answer is: He **isn’t taking** out a book."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: The baby is crying.",
+            "mode": "choice",
+            "answerKey": "The baby **isn’t crying.**",
+            "choices": [
+              {
+                "text": "The baby **isn’t crying.**",
+                "correct": true,
+                "feedback": "Yes. ‘Is not’ shortens to ‘isn’t’, and the verb keeps -ing."
+              },
+              {
+                "text": "The baby **aren’t crying.**",
+                "correct": false,
+                "feedback": "Good try. The baby is one, like ‘it’, so it is ‘is not’: isn’t."
+              },
+              {
+                "text": "The baby **isn’t cry.**",
+                "correct": false,
+                "feedback": "Good try. Keep the -ing on the verb: crying."
+              }
+            ],
+            "hint": "Keep ‘is’ from the sentence, add ‘not’, then shorten the two words as in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘the baby’ (like ‘it’) we use ‘is’, so ‘is not’ becomes ‘isn’t’.",
+              "Keep the verb + ing: ‘crying’.",
+              "So the answer is: The baby **isn’t crying.**"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: You are listening to music.",
+            "mode": "choice",
+            "answerKey": "You **aren’t listening** to music.",
+            "choices": [
+              {
+                "text": "You **aren’t listening** to music.",
+                "correct": true,
+                "feedback": "Yes. ‘You are not’ shortens to ‘you aren’t’."
+              },
+              {
+                "text": "You **isn’t listening** to music.",
+                "correct": false,
+                "feedback": "Good try. With ‘you’ we use ‘are’, so it is ‘are not’: aren’t."
+              },
+              {
+                "text": "You **are’nt listening** to music.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: aren’t."
+              }
+            ],
+            "hint": "Find ‘you are not’ in the list of negative contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘you’ we use ‘are’, so ‘are not’ becomes ‘aren’t’.",
+              "Keep the verb + ing: ‘listening’.",
+              "So the answer is: You **aren’t listening** to music."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: The dog is running after the cat.",
+            "mode": "choice",
+            "answerKey": "The dog **isn’t running** after the cat.",
+            "choices": [
+              {
+                "text": "The dog **isn’t running** after the cat.",
+                "correct": true,
+                "feedback": "Yes. ‘Is not’ shortens to ‘isn’t’, and ‘running’ stays the same."
+              },
+              {
+                "text": "The dog **aren’t running** after the cat.",
+                "correct": false,
+                "feedback": "Good try. The dog is one, like ‘it’, so it is ‘is not’: isn’t."
+              },
+              {
+                "text": "The dog **isn’t runing** after the cat.",
+                "correct": false,
+                "feedback": "Good try. Keep the spelling of the verb: running has two n’s."
+              }
+            ],
+            "hint": "Keep ‘is’ from the sentence, add ‘not’, then shorten the two words as in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘the dog’ (like ‘it’) we use ‘is’, so ‘is not’ becomes ‘isn’t’.",
+              "Keep the verb + ing: ‘running’.",
+              "So the answer is: The dog **isn’t running** after the cat."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2 (6 to 10)",
+        "source": [
+          "b40",
+          "b41",
+          "b42",
+          "b43",
+          "b44"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: I am washing my hair.",
+            "mode": "choice",
+            "answerKey": "**I’m not washing** my hair.",
+            "choices": [
+              {
+                "text": "**I’m not washing** my hair.",
+                "correct": true,
+                "feedback": "Yes. ‘I am not’ shortens to ‘I’m not’."
+              },
+              {
+                "text": "I **amn’t washing** my hair.",
+                "correct": false,
+                "feedback": "Good try. ‘Am not’ has no short form. The list shows I am not – I’m not."
+              },
+              {
+                "text": "I **isn’t washing** my hair.",
+                "correct": false,
+                "feedback": "Good try. With ‘I’ we use ‘am’, never ‘is’."
+              }
+            ],
+            "hint": "‘I am not’ is different from the others. Look at the first line of the list of negative contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘I’ we use ‘am’. ‘Am not’ is not shortened; instead ‘I am’ becomes ‘I’m’, so ‘I am not’ becomes ‘I’m not’.",
+              "Keep the verb + ing: ‘washing’.",
+              "So the answer is: **I’m not washing** my hair."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: She is sitting on the chair.",
+            "mode": "choice",
+            "answerKey": "She **isn’t sitting** on the chair.",
+            "choices": [
+              {
+                "text": "She **isn’t sitting** on the chair.",
+                "correct": true,
+                "feedback": "Yes. ‘She is not’ shortens to ‘she isn’t’."
+              },
+              {
+                "text": "She **aren’t sitting** on the chair.",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ we use ‘is’, so it is ‘is not’: isn’t."
+              },
+              {
+                "text": "She **isn’t siting** on the chair.",
+                "correct": false,
+                "feedback": "Good try. Keep the spelling of the verb: sitting has two t’s."
+              }
+            ],
+            "hint": "Find ‘she is not’ in the list of negative contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘she’ we use ‘is’, so ‘is not’ becomes ‘isn’t’.",
+              "Keep the verb + ing: ‘sitting’.",
+              "So the answer is: She **isn’t sitting** on the chair."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q8",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: My mother is preparing lunch now.",
+            "mode": "choice",
+            "answerKey": "My mother **isn’t preparing** lunch now.",
+            "choices": [
+              {
+                "text": "My mother **isn’t preparing** lunch now.",
+                "correct": true,
+                "feedback": "Yes. ‘Is not’ shortens to ‘isn’t’, and the verb keeps -ing."
+              },
+              {
+                "text": "My mother **aren’t preparing** lunch now.",
+                "correct": false,
+                "feedback": "Good try. My mother is one person, like ‘she’, so it is ‘is not’: isn’t."
+              },
+              {
+                "text": "My mother **isn’t prepare** lunch now.",
+                "correct": false,
+                "feedback": "Good try. Keep the -ing on the verb: preparing."
+              }
+            ],
+            "hint": "Keep ‘is’ from the sentence, add ‘not’, then shorten the two words as in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘my mother’ (like ‘she’) we use ‘is’, so ‘is not’ becomes ‘isn’t’.",
+              "Keep the verb + ing: ‘preparing’.",
+              "So the answer is: My mother **isn’t preparing** lunch now."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q9",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: We are carrying buckets.",
+            "mode": "choice",
+            "answerKey": "We **aren’t carrying** buckets.",
+            "choices": [
+              {
+                "text": "We **aren’t carrying** buckets.",
+                "correct": true,
+                "feedback": "Yes. ‘We are not’ shortens to ‘we aren’t’."
+              },
+              {
+                "text": "We **isn’t carrying** buckets.",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ we use ‘are’, so it is ‘are not’: aren’t."
+              },
+              {
+                "text": "We **are’nt carrying** buckets.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: aren’t."
+              }
+            ],
+            "hint": "Find ‘we are not’ in the list of negative contractions.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘we’ we use ‘are’, so ‘are not’ becomes ‘aren’t’.",
+              "Keep the verb + ing: ‘carrying’.",
+              "So the answer is: We **aren’t carrying** buckets."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q10",
+            "prompt": "Change the following sentences into the negative present continuous tense. Use appropriate contractions: The teacher is opening the window.",
+            "mode": "choice",
+            "answerKey": "The teacher **isn’t opening** the window.",
+            "choices": [
+              {
+                "text": "The teacher **isn’t opening** the window.",
+                "correct": true,
+                "feedback": "Yes. ‘Is not’ shortens to ‘isn’t’."
+              },
+              {
+                "text": "The teacher **aren’t opening** the window.",
+                "correct": false,
+                "feedback": "Good try. The teacher is one person, so it is ‘is not’: isn’t."
+              },
+              {
+                "text": "The teacher **is’nt opening** the window.",
+                "correct": false,
+                "feedback": "Good try. The apostrophe takes the place of the missing ‘o’: isn’t."
+              }
+            ],
+            "hint": "Keep ‘is’ from the sentence, add ‘not’, then shorten the two words as in the list.",
+            "solution": [
+              "The present continuous tense is am/is/are + verb + ing. It tells us about actions that are happening now.",
+              "For a negative, add ‘not’ after am/is/are. A contraction puts two words together and shortens them into one word, with an apostrophe (’) where letters are left out.",
+              "With ‘the teacher’ (like ‘he’ or ‘she’) we use ‘is’, so ‘is not’ becomes ‘isn’t’.",
+              "Keep the verb + ing: ‘opening’.",
+              "So the answer is: The teacher **isn’t opening** the window."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-137 Activity 1: the answer key uses contractions with names and nouns (Jane’s, Who’s, baby’s, Mother’s) that the overview list does not show (it lists pronouns only). The solutions explain them by comparing with ‘she’s’ and ‘it’s’."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-137",
+    "title": "Present Continuous Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to write sentences using the present continuous tense."
+    ],
+    "teachingAids": "Tables in the lesson plan",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you all to watch me and ask me what I’m doing. (Pretend to run) (Answer: Are you running?)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Repeat with other actions.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we practised the present continuous tense. Today we are going to do more writing using the present continuous tense.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1289",
+          "b1290",
+          "b1291",
+          "b1292"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want a pupil to come to the front of the class and pretend to do something. We will ask you questions to find out what you are doing.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to come to the front of the class and mime different actions. Encourage the others to guess and make sure they use the correct grammar. (Are you… ing? No, I am not. Yes, I am.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Repeat for 3-5 pupils.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to look at contractions. Contractions are when we put two words together and shorten them into one word. We use contractions when we use the present continuous tense. We also use contractions a lot when we are speaking.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at this sentence. Write on the board ‘I am running’.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can I put ‘I’ and ‘am’ together to make one word? (Answer: I’m)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How can I put you and are together to make one word? (Answer: you’re)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s do the same for he, she, it, we, they. (Answers: he’s, she’s, it’s, we’re, they’re)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Usually we use the short form when we are speaking and writing informally.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the table on the board.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "I am",
+                "I’m"
+              ],
+              [
+                "you are",
+                "you’re"
+              ],
+              [
+                "he is",
+                "he’s"
+              ],
+              [
+                "she is",
+                "she’s"
+              ],
+              [
+                "it is",
+                "it’s"
+              ],
+              [
+                "we are",
+                "we’re"
+              ],
+              [
+                "they are",
+                "they’re"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "As a class, practise making positive sentences is the present continuous tense using the short form. For example, ‘I’m writing on the board’.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s see how to write the short form with negatives. Write the table on the board.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "I am not",
+                "I’m not"
+              ],
+              [
+                "you are not",
+                "you aren’t"
+              ],
+              [
+                "he is not",
+                "he isn’t"
+              ],
+              [
+                "she is not",
+                "she isn’t"
+              ],
+              [
+                "it is not",
+                "it isn’t"
+              ],
+              [
+                "we are not",
+                "we aren’t"
+              ],
+              [
+                "they are not",
+                "they aren’t"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "As a class, practise making negative sentences in the present continuous tense using the short form. For example, ‘We aren’t studying science today’.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We can use the short form to make positive and negative sentences, but we can’t use the short form to make questions.",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1293",
+          "b1294",
+          "b1295",
+          "b1296",
+          "b1297",
+          "b1298",
+          "b1299",
+          "b1300",
+          "b1301",
+          "b1302",
+          "b1303",
+          "b1304",
+          "b1305",
+          "b1306",
+          "b1307",
+          "b1308",
+          "b1309"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to practise asking and answering questions in the present continuous tense. Remind pupils to use the short form when they answer questions. For example, Pupil A says, “Are you reading about Shakespeare?” and Pupil B answers, “Yes, I’m reading about Shakespeare” or “No, I’m not reading about Shakespeare”.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After 5 minutes, ask pupils to write positive and negative sentences in the present continuous tense about what they discussed with their partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to check pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a few pupils to share a sentence with the class.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1310",
+          "b1311",
+          "b1312",
+          "b1313",
+          "b1314",
+          "b1315"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I want you to imagine we all have a very good friend called John. He is on holiday now in a very nice place by the sea. Try to think about what he’s doing. Think about what he isn’t doing because he is not at school. Think about what his family is doing on their holiday now. Think about what they aren’t doing because they aren’t working this week.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write a paragraph about John and his holiday using the present continuous tense. Remind pupils to write carefully and think about their spelling. They can use the short forms on the board because what they are writing is not formal.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to check pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Ask pupils to exchange exercise books and read each other’s paragraphs. Tell them to share and compare their work.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1316",
+          "b1317",
+          "b1318",
+          "b1319",
+          "b1320"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite a few pupils to read their paragraph about John and his family. Make sure pupils use the present continuous tense correctly.",
+            "label": "1.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1321",
+          "b1322"
+        ]
+      }
+    ]
+  }
+}

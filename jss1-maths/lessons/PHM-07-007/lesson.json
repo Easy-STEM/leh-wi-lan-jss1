@@ -1,0 +1,906 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-007",
+  "code": "PHM-07-007",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 7,
+  "title": "Lowest Common Multiples (LCM)",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-007.png",
+    "alt": "Two number lines: jumps of +3 land on 3, 6, 9, 12 and jumps of +4 land on 4, 8, 12, meeting first at the LCM, 12."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to identify the lowest common multiples of given numbers."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the LCM is",
+        "source": [
+          "b275"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The lowest common multiple (LCM) of two (or more) numbers is the smallest number that is a common multiple of the numbers."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Small and large numbers",
+        "source": [
+          "b276"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "It is very easy to find the LCM of small numbers like 2 and 3. We can simply list the multiples until we find the first one."
+          },
+          {
+            "kind": "text",
+            "text": "To find the LCM of larger numbers, we use the factor tree."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Factor tree method steps",
+        "source": [
+          "b277",
+          "b278",
+          "b279",
+          "b280"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Follow these steps to use the factor tree method to find the LCM of numbers:"
+          },
+          {
+            "kind": "list",
+            "ordered": true,
+            "items": [
+              "Find the prime factorisation of each number using a factor tree (as in lesson M-07-005). Continue factoring until each branch ends.",
+              "Identify and list all of the prime factors from both factor trees. List each prime factor the maximum number of times it appears in one tree.",
+              "Multiply the numbers in your list."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b282",
+          "b283",
+          "b284",
+          "b285",
+          "b286",
+          "b287",
+          "b288",
+          "b289",
+          "b290",
+          "b291",
+          "b292"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the lowest common multiple (LCM) of the following numbers: a. 3 and 4, b. 2 and 5"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. For small numbers, we can find the LCM by simply listing the multiples and identifying the first (lowest) one.",
+            "lines": [
+              "a. Multiples of 3:  3, 6, 9, ⑫",
+              "Multiples of 4:  4, 8, ⑫",
+              "LCM: 12",
+              "b. Multiples of 2:  2, 4, 6, 8, ⑩",
+              "Multiples of 5:  5, ⑩",
+              "LCM: 10"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b293",
+          "b294",
+          "b295",
+          "b296",
+          "b297",
+          "b298",
+          "b299",
+          "b300",
+          "b301",
+          "b302",
+          "b303"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the lowest common multiple (LCM) of 12 and 20."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. For larger numbers such as these, solve using a factor tree. Follow the steps given in the overview."
+          },
+          {
+            "kind": "text",
+            "text": "Step 1. Factor each number:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image7.png",
+            "alt": "Factor trees for 12 and 20"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Identify the prime factors for both numbers.",
+            "lines": [
+              "12: 2, 2, 3",
+              "20: 2, 2, 5",
+              "The maximum number of times the prime factor 2 occurs is two. This is for 12 and 20.",
+              "The prime factors 3 and 5 only occur once. We will list these together: 2, 2, 3, 5",
+              "Step 3. Multiply the prime factors to find the LCM: $2×2×3×5=60$",
+              "The LCM of 12 and 20 is 60."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b304",
+          "b305",
+          "b306",
+          "b307",
+          "b308",
+          "b309",
+          "b310",
+          "b311",
+          "b312",
+          "b313"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the LCM of 15 and 18."
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Step 1. Factor each number:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image8.png",
+            "alt": "Factor trees for 15 and 18"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Identify the prime factors for both numbers.",
+            "lines": [
+              "15:  3, 5",
+              "18:  2, 3, 3",
+              "The maximum number of times the prime factor 3 occurs is two. It should be listed twice.",
+              "The prime factors 2 and 5 only occur once. We will list these together: 2, 3, 3, 5",
+              "Step 3. Multiply the prime factors to find the LCM: $2×3×3×5=90$",
+              "The LCM of 15 and 18 is 90."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b314",
+          "b315",
+          "b316",
+          "b317",
+          "b318",
+          "b319",
+          "b320",
+          "b321",
+          "b322",
+          "b323",
+          "b324"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the LCM of 10, 12, and 15"
+          },
+          {
+            "kind": "text",
+            "text": "Solution. Step 1. Factor each number:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image9.png",
+            "alt": "Factor trees for 10, 12 and 15"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Step 2. Identify the prime factors of each number:",
+            "lines": [
+              "10: 2, 5",
+              "12: 2, 2, 3",
+              "15: 3, 5",
+              "The maximum number of times the prime factor 2 occurs is two. It should be listed twice.",
+              "The prime factors 3 and 5 only occur once. We will list these together: 2, 2, 3, 5",
+              "Step 3. Multiply to find the LCM of 10, 12 and 15:  $2×2 ×3× 5 =60$",
+              "The LCM of 10, 12 and 15 is 60."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b326",
+          "b327",
+          "b328"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the LCM of the following numbers:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Find the LCM of 2 and 4.",
+            "mode": "choice",
+            "answerKey": "4",
+            "choices": [
+              {
+                "text": "4",
+                "correct": true,
+                "feedback": "Yes. Multiples of 2: 2, 4. Multiples of 4: 4. The first common multiple is 4."
+              },
+              {
+                "text": "8",
+                "correct": false,
+                "feedback": "Good try. 8 is a common multiple, but it is not the lowest. List the multiples of both numbers and find the first one that is the same."
+              },
+              {
+                "text": "2",
+                "correct": false,
+                "feedback": "Good try. 2 is a factor of both, not a multiple of 4. The LCM cannot be less than the bigger number."
+              }
+            ],
+            "hint": "Start with the bigger number. If the smaller number divides into it with no remainder, the bigger number is already a common multiple.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "A multiple of a number is what you get when you multiply it by 1, 2, 3 and so on.",
+              "Multiples of 2: $2, 4, 6, 8$.",
+              "Multiples of 4: $4, 8, 12$.",
+              "The smallest number in both lists is 4. 8 is in both lists too, but it is not the lowest.",
+              "The LCM of 2 and 4 is 4."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Find the LCM of 3 and 6.",
+            "mode": "choice",
+            "answerKey": "6",
+            "choices": [
+              {
+                "text": "6",
+                "correct": true,
+                "feedback": "Yes. Multiples of 3: 3, 6. Multiples of 6: 6. The first common multiple is 6."
+              },
+              {
+                "text": "18",
+                "correct": false,
+                "feedback": "Good try. 18 is 3 and 6 multiplied together. It is a common multiple, but not the lowest one."
+              },
+              {
+                "text": "3",
+                "correct": false,
+                "feedback": "Good try. 3 is a factor of 6, not a multiple of it. The LCM cannot be less than the bigger number."
+              }
+            ],
+            "hint": "Check if the smaller number divides into the bigger number with no remainder. If it does, the LCM is easy to find.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "A multiple of a number is what you get when you multiply it by 1, 2, 3 and so on.",
+              "Multiples of 3: $3, 6, 9, 12, 15, 18$.",
+              "Multiples of 6: $6, 12, 18$.",
+              "The smallest number in both lists is 6, because $3×2=6$. 18 is a common multiple, but it is not the lowest.",
+              "The LCM of 3 and 6 is 6."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b329",
+          "b330",
+          "b331",
+          "b332"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the LCM of the following numbers using a factor tree:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Find the LCM of 6 and 24 using a factor tree.",
+            "mode": "choice",
+            "answerKey": "24",
+            "choices": [
+              {
+                "text": "24",
+                "correct": true,
+                "feedback": "Yes. 6: 2, 3 and 24: 2, 2, 2, 3. List each prime factor the maximum number of times: 2, 2, 2, 3. Multiply: $2×2×2×3=24$."
+              },
+              {
+                "text": "144",
+                "correct": false,
+                "feedback": "Good try. 144 is 6 and 24 multiplied together. List each prime factor only the maximum number of times it appears in one tree."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. 6 is the HCF, not the LCM. The LCM cannot be less than the bigger number."
+              }
+            ],
+            "hint": "Break 24 into primes by halving: 24, then 12, then 6, then 3. Then compare with the primes of 6.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "Factor tree rule: break each number into prime factors. List each prime the most times it appears in any one tree, then multiply.",
+              "Tree for 6: $6=2×3$. Prime factors: 2, 3.",
+              "Tree for 24: $24=2×12$, $12=2×6$, $6=2×3$. Prime factors: 2, 2, 2, 3.",
+              "2 appears at most 3 times (in 24). 3 appears at most once. List: 2, 2, 2, 3.",
+              "Multiply: $2×2×2×3=24$.",
+              "The LCM of 6 and 24 is 24."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Find the LCM of 15 and 20 using a factor tree.",
+            "mode": "choice",
+            "answerKey": "60",
+            "choices": [
+              {
+                "text": "60",
+                "correct": true,
+                "feedback": "Yes. 15: 3, 5 and 20: 2, 2, 5. List each prime factor the maximum number of times: 2, 2, 3, 5. Multiply: $2×2×3×5=60$."
+              },
+              {
+                "text": "300",
+                "correct": false,
+                "feedback": "Good try. 300 is 15 and 20 multiplied together. The prime factor 5 should be listed only once."
+              },
+              {
+                "text": "30",
+                "correct": false,
+                "feedback": "Good try. You may have listed 2 only once. It appears twice in the tree for 20."
+              }
+            ],
+            "hint": "Make a tree for each number. 5 is in both trees, but list it only once, because it appears only once in each tree.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "Factor tree rule: break each number into prime factors. List each prime the most times it appears in any one tree, then multiply.",
+              "Tree for 15: $15=3×5$. Prime factors: 3, 5.",
+              "Tree for 20: $20=2×10$, $10=2×5$. Prime factors: 2, 2, 5.",
+              "2 appears at most twice. 3 appears at most once. 5 appears at most once. List: 2, 2, 3, 5.",
+              "Multiply: $2×2×3×5=60$.",
+              "Check: $15×4=60$ and $20×3=60$.",
+              "The LCM of 15 and 20 is 60."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Find the LCM of 18 and 12 using a factor tree.",
+            "mode": "choice",
+            "answerKey": "36",
+            "choices": [
+              {
+                "text": "36",
+                "correct": true,
+                "feedback": "Yes. 18: 2, 3, 3 and 12: 2, 2, 3. List each prime factor the maximum number of times: 2, 2, 3, 3. Multiply: $2×2×3×3=36$."
+              },
+              {
+                "text": "216",
+                "correct": false,
+                "feedback": "Good try. 216 is 18 and 12 multiplied together. List each prime factor only the maximum number of times it appears in one tree."
+              },
+              {
+                "text": "6",
+                "correct": false,
+                "feedback": "Good try. 6 is the HCF, not the LCM. The LCM cannot be less than the bigger number."
+              }
+            ],
+            "hint": "Make a tree for 18 and for 12. Count how many 2s and how many 3s each tree has, and keep the bigger count for each prime.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "Factor tree rule: break each number into prime factors. List each prime the most times it appears in any one tree, then multiply.",
+              "Tree for 18: $18=2×9$, $9=3×3$. Prime factors: 2, 3, 3.",
+              "Tree for 12: $12=2×6$, $6=2×3$. Prime factors: 2, 2, 3.",
+              "2 appears at most twice (in 12). 3 appears at most twice (in 18). List: 2, 2, 3, 3.",
+              "Multiply: $2×2×3×3=36$.",
+              "Check: $18×2=36$ and $12×3=36$.",
+              "The LCM of 18 and 12 is 36."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b333"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find the LCM of 6, 8, and 10.",
+            "mode": "choice",
+            "answerKey": "120",
+            "choices": [
+              {
+                "text": "120",
+                "correct": true,
+                "feedback": "Yes. 6: 2, 3; 8: 2, 2, 2; 10: 2, 5. List 2, 2, 2, 3, 5 and multiply: $2×2×2×3×5=120$."
+              },
+              {
+                "text": "480",
+                "correct": false,
+                "feedback": "Good try. 480 is all three numbers multiplied together. List each prime factor only the maximum number of times it appears in one tree."
+              },
+              {
+                "text": "60",
+                "correct": false,
+                "feedback": "Good try. You may have listed 2 only twice. It appears three times in the tree for 8."
+              }
+            ],
+            "hint": "Make a factor tree for each of the three numbers. Remember that 8 has three 2s in its tree.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "Factor tree rule: break each number into prime factors. List each prime the most times it appears in any one tree, then multiply.",
+              "Trees: $6=2×3$, $8=2×2×2$, $10=2×5$.",
+              "2 appears at most 3 times (in 8). 3 appears at most once. 5 appears at most once. List: 2, 2, 2, 3, 5.",
+              "Multiply step by step: $2×2×2=8$, then $8×3=24$, then $24×5=120$.",
+              "Check: $6×20=120$, $8×15=120$ and $10×12=120$.",
+              "The LCM of 6, 8 and 10 is 120."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b334"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find the LCM of 4, 5, 6, and 9.",
+            "mode": "choice",
+            "answerKey": "180",
+            "choices": [
+              {
+                "text": "180",
+                "correct": true,
+                "feedback": "Yes. 4: 2, 2; 5: 5; 6: 2, 3; 9: 3, 3. List 2, 2, 3, 3, 5 and multiply: $2×2×3×3×5=180$."
+              },
+              {
+                "text": "1080",
+                "correct": false,
+                "feedback": "Good try. 1080 is all four numbers multiplied together. List each prime factor only the maximum number of times it appears in one tree."
+              },
+              {
+                "text": "60",
+                "correct": false,
+                "feedback": "Good try. You may have listed 3 only once. It appears twice in the tree for 9."
+              }
+            ],
+            "hint": "Make a factor tree for each number. 4 has two 2s and 9 has two 3s. 5 is already prime.",
+            "solution": [
+              "LCM means lowest common multiple: the smallest number that is a multiple of all the numbers.",
+              "Factor tree rule: break each number into prime factors. List each prime the most times it appears in any one tree, then multiply.",
+              "Trees: $4=2×2$, $5$ is prime, $6=2×3$, $9=3×3$.",
+              "2 appears at most twice (in 4). 3 appears at most twice (in 9). 5 appears once. List: 2, 2, 3, 3, 5.",
+              "Multiply step by step: $2×2=4$, then $4×3=12$, then $12×3=36$, then $36×5=180$.",
+              "Check: $4×45=180$, $5×36=180$, $6×30=180$ and $9×20=180$.",
+              "The LCM of 4, 5, 6 and 9 is 180."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-007",
+    "title": "Lowest Common Multiple (LCM)",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to identify the lowest common multiple (LCM) of given numbers."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the questions in the opening on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write two questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What are the factors of 20?",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What are the first five multiples of 5?",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to call out the answers verbally.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write down their answers and clear any misconceptions. (Answers: a. 20: 2, 4, 5, 10, 20 b. 5, 10, 15, 20, 25)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to identify lowest common multiples (LCM) of given numbers.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b320",
+          "b321",
+          "b322",
+          "b323",
+          "b324",
+          "b325",
+          "b326"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 11,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the lowest common multiple (LCM) of 12 and 20"
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to use prime factorisation method in finding the LCM of 12 and 20",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the prime factors of 12 and 20 and to write the answers in their exercise books as you write on the board:",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "12: 2, 2, 3"
+          },
+          {
+            "kind": "do",
+            "text": "20: 2, 2, 5"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The maximum number of times the prime factor 2 occurs is two. This is for 12 and 20.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The prime factors 3 and 5 only occur once. We will list these together.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "List these prime factors on the board:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "2, 2, 3, 5"
+          },
+          {
+            "kind": "say",
+            "text": "Say: the product of these prime factors is the LCM.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: 2×2×3×5 = 60",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another problem on the blackboard: Find the LCM of 8 and 3",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to use the same procedure steps 3 and 4 above to write out the factors:",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "8: 2, 2, 2"
+          },
+          {
+            "kind": "do",
+            "text": "32: 2, 2, 2, 2, 2"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Three of the 2’s occur in both lists of factors. We will not take duplicate factors from 8 and 32. The prime factors we will look at are five 2’s.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The product of the prime factors is the LCM.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board:  2×2×2×2×2 = 32",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: the LCM of 8 and 32 is 32",
+            "label": "14.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b327",
+          "b328",
+          "b329",
+          "b330",
+          "b331",
+          "b332",
+          "b333",
+          "b334",
+          "b335",
+          "b336",
+          "b337",
+          "b338",
+          "b339",
+          "b340",
+          "b341",
+          "b342",
+          "b343",
+          "b344",
+          "b345",
+          "b346",
+          "b347"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 6,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write a problem on the board: Find the LCM of 20 and 30.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and check pupils’ work while they work and clear any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to write the correct answer on the board:",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "20: 2×2×5"
+          },
+          {
+            "kind": "do",
+            "text": "30: 2×3×5"
+          },
+          {
+            "kind": "do",
+            "text": "LCM = 2×2×3×5 = 60"
+          }
+        ],
+        "source": [
+          "b348",
+          "b349",
+          "b350",
+          "b351",
+          "b352",
+          "b353",
+          "b354",
+          "b355"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the two problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the LCM of 4 and 12",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Find the LCM of 10 and 25",
+            "label": "b.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problems individually in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Go round and check pupils while they solve the problems. Check for misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to exchange exercise books with their seatmates and check their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Answers:"
+          },
+          {
+            "kind": "do",
+            "text": "4: 2×2                              b.  10: 2×5",
+            "label": "a.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "12: 2×2×3                            25: 5×5"
+          },
+          {
+            "kind": "do",
+            "text": "LCM = 2×2×3 = 12                          LCM = 2×5×5 = 50"
+          }
+        ],
+        "source": [
+          "b356",
+          "b357",
+          "b358",
+          "b359",
+          "b360",
+          "b361",
+          "b362",
+          "b363",
+          "b364",
+          "b365",
+          "b366"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give pupils an exit ticket.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a problem on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Fill in the blank spaces on the diagram below and find the LCM of the numbers."
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write out their names and answers on a piece of paper.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to hand in the papers. (Answer:  45: 3×3×5,  50: 2×5×5, LCM = 2×3×3×5 = 90)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b367",
+          "b368",
+          "b369",
+          "b370",
+          "b371",
+          "b372"
+        ]
+      }
+    ]
+  }
+}

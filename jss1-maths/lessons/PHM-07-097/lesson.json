@@ -1,0 +1,831 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-097",
+  "code": "PHM-07-097",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 2,
+  "number": 97,
+  "title": "Complementary Angles",
+  "theme": "Geometry",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-097.png",
+    "alt": "A right angle split into an angle of 40 degrees and an unknown angle x, worked out as x = 90 - 40 = 50 degrees."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to find an unknown angle given two complementary angles."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Recall complementary angles",
+        "source": [
+          "b2200"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that complementary angles add up to 90, and supplementary angles add up to 180."
+          },
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve problems on complementary angles."
+          },
+          {
+            "kind": "text",
+            "text": "For complementary angles, we can solve for an unknown angle by subtracting the known angle from 90 degrees."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "The complement of an angle",
+        "source": [
+          "b2201"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If you are asked to find the complement of an angle, you want to find the angle that you can add to it to make 90."
+          },
+          {
+            "kind": "text",
+            "text": "For example, 60 is the complement of 30. This is because $60°+30°=90°$."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b2203",
+          "b2204",
+          "b2205",
+          "b2206",
+          "b2207",
+          "b2208",
+          "b2209"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the value of $x$ in the diagram below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image186.png",
+            "alt": "A right angle split into angle x and an angle of 40°"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. We know that $x+40°=90°$ because these are complementary angles. To find the unknown angle $x$, subtract the known angle from $90°$.",
+            "lines": [
+              "$x=90°-40°$",
+              "$x=50°$",
+              "You can always check your answers by adding: $50°+40°=90°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b2210",
+          "b2211",
+          "b2212",
+          "b2213",
+          "b2214",
+          "b2215",
+          "b2216",
+          "b2217",
+          "b2218",
+          "b2219",
+          "b2220",
+          "b2221"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the complement of each of the following angles:"
+          },
+          {
+            "kind": "text",
+            "text": "a. $42°$      b. $60°$      c. $75°$      d. $25°$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Subtract from $90°$ to find the complement of each angle:",
+            "lines": [
+              "a. $90-42=48°$",
+              "$48°$ is the complement of $42°$",
+              "b. $90-60=30°$",
+              "$30°$ is the complement of $60°$",
+              "c. $90-75=15°$",
+              "$15°$ is the complement of $75°$",
+              "d. $90-25=65°$",
+              "$65°$ is the complement of $25°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b2222",
+          "b2223",
+          "b2224",
+          "b2225"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If $p$ and $35°$ are complementary angles, find the value of $p$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Subtract $35°$ from $90°$ to find the value of complementary angle $p$:",
+            "lines": [
+              "$p=90-35=55°$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b2227",
+          "b2228"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find the values of the unknown angles in the diagrams below:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image187.png",
+            "alt": "A right angle split into angle y and an angle of 41°",
+            "caption": "a."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "a. Find the value of the unknown angle in the diagram.",
+            "mode": "choice",
+            "answerKey": "$y= 49°$",
+            "hint": "The square corner mark means the whole angle is $90°$. Take the known angle away from $90°$. Check: your answer plus the known angle should give $90°$.",
+            "solution": [
+              "The square corner in the diagram means a right angle, which is $90°$.",
+              "The right angle is split into $y$ and $41°$, so $y+41°=90°$.",
+              "To find the unknown angle, take $41°$ away from $90°$.",
+              "$90°-41°=49°$.",
+              "Answer: $y=49°$."
+            ],
+            "choices": [
+              {
+                "text": "$y= 49°$",
+                "correct": true,
+                "feedback": "Yes. These are complementary angles, so subtract the known angle from 90 degrees."
+              },
+              {
+                "text": "$y= 139°$",
+                "correct": false,
+                "feedback": "Good try. You subtracted from 180, but the angles make a right angle. Subtract the known angle from 90 degrees."
+              }
+            ]
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t2/image188.png",
+            "alt": "A right angle split into angle z and an angle of 53°",
+            "caption": "b."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "b. Find the value of the unknown angle in the diagram.",
+            "mode": "choice",
+            "answerKey": "$z= 37°$",
+            "hint": "The square corner mark means the whole angle is $90°$. Take the known angle away from $90°$. Check: your answer plus the known angle should give $90°$.",
+            "solution": [
+              "The square corner in the diagram means a right angle, which is $90°$.",
+              "The right angle is split into $z$ and $53°$, so $z+53°=90°$.",
+              "To find the unknown angle, take $53°$ away from $90°$.",
+              "$90°-53°=37°$.",
+              "Answer: $z=37°$."
+            ],
+            "choices": [
+              {
+                "text": "$z= 127°$",
+                "correct": false,
+                "feedback": "Good try. You subtracted from 180, but the angles make a right angle. Subtract the known angle from 90 degrees."
+              },
+              {
+                "text": "$z= 37°$",
+                "correct": true,
+                "feedback": "Yes. These are complementary angles, so subtract the known angle from 90 degrees."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b2229",
+          "b2230"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Give the complement of the following angles:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Give the complement of $34°$.",
+            "mode": "choice",
+            "answerKey": "$56°$",
+            "hint": "The complement is what you add to the angle to make $90°$. Count up from the angle to $90°$, or subtract it from $90°$.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "So the unknown angle and $34°$ together make $90°$.",
+              "To find the unknown angle, take $34°$ away from $90°$.",
+              "$90°-34°=56°$.",
+              "Answer: $56°$."
+            ],
+            "choices": [
+              {
+                "text": "$56°$",
+                "correct": true,
+                "feedback": "Yes. Subtract from $90°$: $90-34=56°$."
+              },
+              {
+                "text": "$146°$",
+                "correct": false,
+                "feedback": "Good try. That is $180-34$, the supplement. The complement is found by subtracting from 90."
+              },
+              {
+                "text": "$66°$",
+                "correct": false,
+                "feedback": "Good try. Check your subtraction again: subtract 34 from 90 carefully."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Give the complement of $37°$.",
+            "mode": "choice",
+            "answerKey": "$53°$",
+            "hint": "The complement is what you add to the angle to make $90°$. Count up from the angle to $90°$, or subtract it from $90°$.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "So the unknown angle and $37°$ together make $90°$.",
+              "To find the unknown angle, take $37°$ away from $90°$.",
+              "$90°-37°=53°$.",
+              "Answer: $53°$."
+            ],
+            "choices": [
+              {
+                "text": "$143°$",
+                "correct": false,
+                "feedback": "Good try. That is $180-37$, the supplement. The complement is found by subtracting from 90."
+              },
+              {
+                "text": "$53°$",
+                "correct": true,
+                "feedback": "Yes. Subtract from $90°$: $90-37=53°$."
+              },
+              {
+                "text": "$63°$",
+                "correct": false,
+                "feedback": "Good try. Check your subtraction again: subtract 37 from 90 carefully."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Give the complement of $30°$.",
+            "mode": "choice",
+            "answerKey": "$60°$",
+            "hint": "The complement is what you add to the angle to make $90°$. Count up in tens from the angle to $90°$.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "So the unknown angle and $30°$ together make $90°$.",
+              "To find the unknown angle, take $30°$ away from $90°$.",
+              "$90°-30°=60°$.",
+              "Answer: $60°$."
+            ],
+            "choices": [
+              {
+                "text": "$60°$",
+                "correct": true,
+                "feedback": "Yes. Subtract from $90°$: $90-30=60°$."
+              },
+              {
+                "text": "$150°$",
+                "correct": false,
+                "feedback": "Good try. That is $180-30$, the supplement. The complement is found by subtracting from 90."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2d",
+            "prompt": "Give the complement of $70°$.",
+            "mode": "choice",
+            "answerKey": "$20°$",
+            "hint": "The complement is what you add to the angle to make $90°$. Count up in tens from the angle to $90°$.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "So the unknown angle and $70°$ together make $90°$.",
+              "To find the unknown angle, take $70°$ away from $90°$.",
+              "$90°-70°=20°$.",
+              "Answer: $20°$."
+            ],
+            "choices": [
+              {
+                "text": "$110°$",
+                "correct": false,
+                "feedback": "Good try. That is $180-70$, the supplement. The complement is found by subtracting from 90."
+              },
+              {
+                "text": "$20°$",
+                "correct": true,
+                "feedback": "Yes. Subtract from $90°$: $90-70=20°$."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b2231"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "If $a$ and $82°$ are complementary angles, find the value of $a$.",
+            "mode": "choice",
+            "answerKey": "$a=8°$",
+            "hint": "Complementary angles add up to $90°$. Subtract the known angle from $90°$, then check that your answer plus it gives $90°$.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "So the unknown angle and $82°$ together make $90°$.",
+              "To find the unknown angle, take $82°$ away from $90°$.",
+              "$90°-82°=8°$.",
+              "Answer: $a=8°$."
+            ],
+            "choices": [
+              {
+                "text": "$a=8°$",
+                "correct": true,
+                "feedback": "Yes. Subtract $82°$ from $90°$: $90-82=8°$."
+              },
+              {
+                "text": "$a=98°$",
+                "correct": false,
+                "feedback": "Good try. That is $180-82$. Complementary angles add up to 90, so subtract from 90."
+              },
+              {
+                "text": "$a=18°$",
+                "correct": false,
+                "feedback": "Good try. Check your subtraction: subtract 82 from 90 carefully."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b2232"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "If $m$ and $59°$ are complementary angles, find the value of $m$.",
+            "mode": "choice",
+            "answerKey": "$m =31°$",
+            "hint": "Complementary angles add up to $90°$. Subtract the known angle from $90°$. Try $90-60$ first, then add 1 back.",
+            "solution": [
+              "Complementary angles are two angles that add up to $90°$, a right angle.",
+              "So the unknown angle and $59°$ together make $90°$.",
+              "To find the unknown angle, take $59°$ away from $90°$.",
+              "$90°-59°=31°$.",
+              "Answer: $m=31°$."
+            ],
+            "choices": [
+              {
+                "text": "$m=121°$",
+                "correct": false,
+                "feedback": "Good try. That is $180-59$. Complementary angles add up to 90, so subtract from 90."
+              },
+              {
+                "text": "$m =31°$",
+                "correct": true,
+                "feedback": "Yes. Subtract $59°$ from $90°$: $90-59=31°$."
+              },
+              {
+                "text": "$m=41°$",
+                "correct": false,
+                "feedback": "Good try. Check your subtraction: subtract 59 from 90 carefully."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-097",
+    "title": "Complementary Angles",
+    "theme": "Geometry",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to find an unknown angle given two complementary angles."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the first pupil activity, in the Opening, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 4,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Classify the following set of angles as complementary angles or supplementary angles"
+          },
+          {
+            "kind": "do",
+            "text": "(i.) $15°+ 65°$      (ii.)  $30°+60°$     (iii.) $90 °+90°$"
+          },
+          {
+            "kind": "say",
+            "text": "Say: think about the problem for a moment, then turn and talk about it with your neighbour.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss for a minute.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to stand and say whether a set of angles is complementary or supplementary. (Answers: i. Complementary ii. Complementary iii. Supplementary)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember that complementary angles add up to 90, and supplementary angles add up to 180.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we will learn how to find an unknown angle, given two complementary angles.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2700",
+          "b2701",
+          "b2702",
+          "b2703",
+          "b2704",
+          "b2705",
+          "b2706",
+          "b2707",
+          "b2708"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the value of the unknown angles in the diagrams below:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(ii)",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: From our last lesson, we discussed that complementary angles add up to 900",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What did you notice about the diagrams on the board?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and share ideas. (Example answer: The sum of the angles will be 90 because they’re complementary).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: These are complementary angles, so the angles in each diagram add up to 90 degrees. We can use this information to find the missing angles in these diagrams.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at diagram (i).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can anyone give me an addition problem based on this diagram? (Answer: $a+45°=90°$)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $a+45°=90°$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve for the missing angle in their exercise books.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the answer. (Answer: $a=45°$)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $90°-45°=45°$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For complementary angles, we can solve for a missing angle by subtracting the known angle from 90 degrees.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at diagram ii.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we will find the missing angle $y$? (Answer: subtract the known angle, 48°, from 90°)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve for the missing angles in their exercise books.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to give the answer. (Answer: $y=42°$)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $90°-48°=42°$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write a word problem on the board: If $x$ and 60° are complementary angles, find the value of $x$.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What are the complementary angles in the problem on the board? (Answer: $x$ and 60°)",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the sum of $x$ and 60°? (Answer: 90°)",
+            "label": "20.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: $x+60°=90°$",
+            "label": "21.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve for $x$ in their exercise books, and ask one pupil to write the solution on the board. (Answer: $90°-60°=30°$)",
+            "label": "22.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2709",
+          "b2710",
+          "b2711",
+          "b2712",
+          "b2713",
+          "b2714",
+          "b2715",
+          "b2716",
+          "b2717",
+          "b2718",
+          "b2719",
+          "b2720",
+          "b2721",
+          "b2722",
+          "b2723",
+          "b2724",
+          "b2725",
+          "b2726",
+          "b2727",
+          "b2728",
+          "b2729",
+          "b2730",
+          "b2731",
+          "b2732"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write on the board: Find the value of $a$ in the diagram below:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding of the concept and to clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pair to come to the board and give their solution. (Answer: $a+72°=90° a=90°-72°=18°$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2733",
+          "b2734",
+          "b2735",
+          "b2736",
+          "b2737"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write 3 problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "If $m$ and 54° are complementary angles, find the value of angle $m$.",
+            "label": "i.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If $y$ and 7° are complementary angles, find the value of angle $y$.",
+            "label": "ii.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Find the missing angle in the diagram:",
+            "label": "iii.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check for understanding and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 pupils to come to the board to write the answers as they finish working. Ask pupils to compare their answers with those on the board. (Answers: i. $m=46°$ ii. $=83°$ $a=61°$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2738",
+          "b2739",
+          "b2740",
+          "b2741",
+          "b2742",
+          "b2743",
+          "b2744",
+          "b2745"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: What is the complement of 25 degrees?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Please write the answer in your exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to briefly check pupils’ answers and make sure they understood the topic.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to stand to give their answer and explain. (Answer: the complement is 65 degrees, because when we subtract 25 from 90 we get 65)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2746",
+          "b2747",
+          "b2748",
+          "b2749",
+          "b2750"
+        ]
+      }
+    ]
+  }
+}

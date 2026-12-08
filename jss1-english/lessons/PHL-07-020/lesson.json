@@ -1,0 +1,828 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-020",
+  "code": "PHL-07-020",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 20,
+  "title": "Pronunciation",
+  "theme": "Listening and Speaking",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-020.png",
+    "alt": "The five vowels a, e, i, o, u, and the words sit and seat with a short bar and a long bar for short and long vowel sounds."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify and produce vowel sounds.",
+      "2. Differentiate between different vowel sounds."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Vowels and vowel sounds",
+        "source": [
+          "b3",
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The English alphabet contains two different types of letters: vowels and consonants."
+          },
+          {
+            "kind": "text",
+            "text": "There are five **vowels** in the English alphabet. They are a, e, i, o, u."
+          },
+          {
+            "kind": "text",
+            "text": "A **vowel sound** is the sound that a vowel makes. We make vowel sounds with our teeth and lips open. There are 20 different vowel sounds."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Short and long sounds",
+        "source": [
+          "b5",
+          "b6",
+          "b7",
+          "b8",
+          "b9",
+          "b10"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Below are some examples of different vowel sounds:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "it – short vowel sound",
+              "at – short vowel sound",
+              "eat – long vowel sound",
+              "eight – long vowel sound",
+              "hair – two short vowel sounds together"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b13",
+          "b14"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Practise saying the following words aloud. Notice the differences between the sounds."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Short vowel sound",
+                "Long vowel sound",
+                "Two short vowel sounds"
+              ],
+              [
+                "sit",
+                "seat",
+                "bear"
+              ],
+              [
+                "lip",
+                "leap",
+                "chair"
+              ],
+              [
+                "fat",
+                "cake",
+                "near"
+              ],
+              [
+                "bit",
+                "keep",
+                "join"
+              ],
+              [
+                "pan",
+                "bike",
+                "fair"
+              ],
+              [
+                "six",
+                "cute",
+                "wear"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b16",
+          "b17",
+          "b18"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Say the words aloud from the word bank. Then put each word in the correct column."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "paper",
+                "cap",
+                "sad",
+                "bake",
+                "great",
+                "hear"
+              ],
+              [
+                "weigh",
+                "pray",
+                "him",
+                "ear",
+                "pain",
+                "pop"
+              ]
+            ]
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Short vowel sound",
+                "Long vowel sound",
+                "Two short vowel sounds"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): paper",
+            "mode": "choice",
+            "answerKey": "Long vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": false,
+                "feedback": "Good try. A short vowel sound is quick, as in ‘it’ and ‘at’. Say the word again slowly."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘paper’: the ‘a’ sounds like the ‘a’ in ‘cake’ and the ‘ei’ in ‘eight’."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘paper’: the ‘a’ sounds like the ‘a’ in ‘cake’ and the ‘ei’ in ‘eight’.",
+              "So ‘paper’ goes under Long vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): cap",
+            "mode": "choice",
+            "answerKey": "Short vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘cap’: the ‘a’ is quick, like the ‘a’ in ‘at’, ‘fat’ and ‘pan’."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": false,
+                "feedback": "Good try. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Say the word again slowly."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘cap’: the ‘a’ is quick, like the ‘a’ in ‘at’, ‘fat’ and ‘pan’.",
+              "So ‘cap’ goes under Short vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): sad",
+            "mode": "choice",
+            "answerKey": "Short vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘sad’: the ‘a’ is quick, like the ‘a’ in ‘at’ and ‘fat’."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": false,
+                "feedback": "Good try. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Say the word again slowly."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘sad’: the ‘a’ is quick, like the ‘a’ in ‘at’ and ‘fat’.",
+              "So ‘sad’ goes under Short vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): bake",
+            "mode": "choice",
+            "answerKey": "Long vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": false,
+                "feedback": "Good try. A short vowel sound is quick, as in ‘it’ and ‘at’. Say the word again slowly."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘bake’: it rhymes with ‘cake’, and its ‘a’ sounds like the ‘ei’ in ‘eight’."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘bake’: it rhymes with ‘cake’, and its ‘a’ sounds like the ‘ei’ in ‘eight’.",
+              "So ‘bake’ goes under Long vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): great",
+            "mode": "self-check",
+            "answerKey": "Two short vowel sounds",
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘great’: its vowel sound is the same as in ‘eight’, ‘cake’, ‘pray’ and ‘pain’.",
+              "The lesson calls the sound in ‘eight’ a long vowel sound, and ‘cake’, ‘pray’ and ‘pain’ have long vowel sounds too.",
+              "So ‘great’ goes under Long vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q6",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): hear",
+            "mode": "choice",
+            "answerKey": "Two short vowel sounds",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": false,
+                "feedback": "Good try. A short vowel sound is quick, as in ‘it’ and ‘at’. Say the word again slowly."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": false,
+                "feedback": "Good try. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Say the word again slowly."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": true,
+                "feedback": "Yes. Say ‘hear’: it sounds like ‘near’. Its vowel sound slides from one short sound to another."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘hear’: it sounds like ‘near’. Its vowel sound slides from one short sound to another.",
+              "So ‘hear’ goes under Two short vowel sounds."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q7",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): weigh",
+            "mode": "self-check",
+            "answerKey": "Two short vowel sounds",
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘weigh’: its vowel sound is the same as in ‘eight’, ‘cake’, ‘pray’ and ‘pain’.",
+              "The lesson calls the sound in ‘eight’ a long vowel sound, and ‘cake’, ‘pray’ and ‘pain’ have long vowel sounds too.",
+              "So ‘weigh’ goes under Long vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q8",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): pray",
+            "mode": "choice",
+            "answerKey": "Long vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": false,
+                "feedback": "Good try. A short vowel sound is quick, as in ‘it’ and ‘at’. Say the word again slowly."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘pray’: its vowel sound is the same as the ‘ei’ in ‘eight’ and the ‘a’ in ‘cake’."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘pray’: its vowel sound is the same as the ‘ei’ in ‘eight’ and the ‘a’ in ‘cake’.",
+              "So ‘pray’ goes under Long vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q9",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): him",
+            "mode": "choice",
+            "answerKey": "Short vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘him’: the ‘i’ is quick, like the ‘i’ in ‘it’, ‘sit’ and ‘lip’."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": false,
+                "feedback": "Good try. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Say the word again slowly."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘him’: the ‘i’ is quick, like the ‘i’ in ‘it’, ‘sit’ and ‘lip’.",
+              "So ‘him’ goes under Short vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q10",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): ear",
+            "mode": "choice",
+            "answerKey": "Two short vowel sounds",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": false,
+                "feedback": "Good try. A short vowel sound is quick, as in ‘it’ and ‘at’. Say the word again slowly."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": false,
+                "feedback": "Good try. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Say the word again slowly."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": true,
+                "feedback": "Yes. Say ‘ear’: it sounds like the end of ‘near’. Its vowel sound slides from one short sound to another."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘ear’: it sounds like the end of ‘near’. Its vowel sound slides from one short sound to another.",
+              "So ‘ear’ goes under Two short vowel sounds."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q11",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): pain",
+            "mode": "choice",
+            "answerKey": "Long vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": false,
+                "feedback": "Good try. A short vowel sound is quick, as in ‘it’ and ‘at’. Say the word again slowly."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘pain’: its vowel sound is the same as the ‘ei’ in ‘eight’ and the ‘a’ in ‘cake’."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘pain’: its vowel sound is the same as the ‘ei’ in ‘eight’ and the ‘a’ in ‘cake’.",
+              "So ‘pain’ goes under Long vowel sound."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q12",
+            "prompt": "Say the words aloud from the word bank. Then put each word in the correct column (Short vowel sound, Long vowel sound, Two short vowel sounds): pop",
+            "mode": "choice",
+            "answerKey": "Short vowel sound",
+            "choices": [
+              {
+                "text": "Short vowel sound",
+                "correct": true,
+                "feedback": "Yes. Say ‘pop’: the ‘o’ is quick and short, like the vowels in ‘it’ and ‘at’."
+              },
+              {
+                "text": "Long vowel sound",
+                "correct": false,
+                "feedback": "Good try. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Say the word again slowly."
+              },
+              {
+                "text": "Two short vowel sounds",
+                "correct": false,
+                "feedback": "Good try. Two short vowel sounds slide together, as in ‘hair’ and ‘near’. Say the word again slowly."
+              }
+            ],
+            "hint": "Say the word slowly. Compare it with the example words in the lesson: ‘it’ and ‘at’, ‘eat’ and ‘eight’, ‘hair’.",
+            "solution": [
+              "A short vowel sound is quick, as in ‘it’ and ‘at’. A long vowel sound is longer, as in ‘eat’ and ‘eight’. Two short vowel sounds come together, as in ‘hair’.",
+              "Say ‘pop’: the ‘o’ is quick and short, like the vowels in ‘it’ and ‘at’.",
+              "So ‘pop’ goes under Short vowel sound."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-020 Activity 1 is saying words aloud: the answer key has nothing for it, so it is a practice step without a question (RULES.md, English lessons).",
+      "PHL-07-020 Activity 2: the word bank is sorted one word at a time (12 questions).",
+      "PHL-07-020 Activity 2 answer key: the handbook puts ‘great’ and ‘weigh’ under ‘Two short vowel sounds’; they should be under ‘Long vowel sound’, because they have the same vowel sound as ‘eight’ (overview: long vowel sound), ‘cake’ (Activity 1: long) and ‘pray’, ‘pain’, ‘bake’ (key: long). Corrected in Sensebod (jss1-english.corrections.json); Q5 and Q7 are self-check and their solutions give the corrected column."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-020",
+    "title": "Pronunciation",
+    "theme": "Listening and Speaking",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify and produce vowel sounds.",
+      "2. Differentiate between different vowel sounds."
+    ],
+    "teachingAids": "Vowel table",
+    "preparation": "Write the Vowel table at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to say (or sing) the alphabet together.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The alphabet contains two different types of letters, vowels and consonants.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn about vowel sounds.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b815",
+          "b816",
+          "b817",
+          "b818"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the word ‘vowels’ on the board. Ask: Can anybody write the letters of the vowels on the board under ‘vowels’?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite a pupil who knows the answer to write them on the board. If pupils do not know the answer write ‘a, e, i, o, u’ on the board. Explain that we call these letters ‘vowels’.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many vowels are there? (Answer: 5)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Yes, there are 5 letters that are vowels.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: What is a vowel sound? Listen to pupils’ answers. Say: A vowel sound is the sound that a vowel makes. We make vowel sounds with our teeth and lips open.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do you know how many vowel sounds there are? Invite pupils to guess. Say: In British English, which we use in Sierra Leone, there are 20 different vowel sounds.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘it’ and ‘at’ on the board. Ask pupils to read and say the words.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: /i/ (the sound not the letter) is the vowel sound in ‘it’. Ask pupils what the vowel sound is in ‘at’. (Answer: /a/) Pupils listen and repeat.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘eat’ and ‘ate’ on the board.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The vowel sound in ‘eat’ is like ‘ee’. Ask pupils what the vowel sound is in ‘eight’. (Answer: /ei/ as in eight, may, say)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: it, eat, at, eight.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write ‘hair’ on the board. Say: The vowel sound in ‘hair’ sounds like two short vowel sounds together. You can hear the change in sound. Say: hair.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In English, there are three types of vowel sounds - short vowel sounds (it, at), long vowel sounds (eat, eight) and sounds which sound like two short vowel sounds together (hair).",
+            "label": "13.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b819",
+          "b820",
+          "b821",
+          "b822",
+          "b823",
+          "b824",
+          "b825",
+          "b826",
+          "b827",
+          "b828",
+          "b829",
+          "b830",
+          "b831",
+          "b832"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the table on the board. Ask the pupils to copy the table in their books.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Short vowel sound",
+                "Long vowel sound",
+                "Two short vowel sounds"
+              ]
+            ]
+          },
+          {
+            "kind": "say",
+            "text": "Say: I will say some words. Listen carefully to each word. Is it a very short vowel sound, a long vowel sound or two short vowel sounds together (you can hear the change in sound)?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say the words one at a time. Say the words slowly and clearly: sit, seat, lip, leap, bear, fat, bit, chair.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the words on the board and say the words again. Pause after each word and then read the next word.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the words in the correct column of the table as they listen. Say the words a few more times slowly and clearly. Pause after each word and then read the next word.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and check their answers.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you the words with the short vowel sound. (Answer: sit, lip, fat, bit)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you the words with the long vowel sound. (Answer: seat, leap)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you the words with two short sounds together. (Answer: bear, chair)",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b833",
+          "b834",
+          "b835",
+          "b836",
+          "b837",
+          "b838",
+          "b839",
+          "b840",
+          "b841",
+          "b842",
+          "b843"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these words on the board: egg, bed, sheep, with, sleep, two, fair, wear, cat, fit, feet.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and practise saying the words.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a couple of minutes, ask pupils to write the words in the correct column of the table.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you the words with the short vowel sound. (Answer: cat, with, egg, bed, fit)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you the words with the long vowel sound. (Answer: sheep, sleep, feet)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to tell you the words with 2 short sounds together. (Answer: fair, wear)",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b844",
+          "b845",
+          "b846",
+          "b847",
+          "b848",
+          "b849",
+          "b850"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Practise saying the words in the table as a class. Review the short vowel sound, long vowel sound and two short vowel sound words one at a time.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to identify other words that have the short vowel sound, long vowel sound and two short vowel sound words.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Short vowel sound",
+                "Long vowel sound",
+                "Two short vowel sounds"
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b851",
+          "b852",
+          "b853",
+          "b854",
+          "b855"
+        ]
+      }
+    ]
+  }
+}

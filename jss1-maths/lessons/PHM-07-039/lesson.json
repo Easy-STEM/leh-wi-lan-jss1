@@ -1,0 +1,860 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-039",
+  "code": "PHM-07-039",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 39,
+  "title": "Identify the Percentage of a Given Quantity",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-039.png",
+    "alt": "A bar for 500 cut into 20 equal parts with 3 parts shaded, showing 15% of 500 = 75."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to calculate a given percentage of a given quantity."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Percent as a fraction",
+        "source": [
+          "b1553"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Remember that we can write percent as fraction over 100."
+          },
+          {
+            "kind": "text",
+            "text": "For example, 30% $=\\frac{30}{100}$, and 25% $=\\frac{25}{100}$."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Percentage of a quantity",
+        "source": [
+          "b1554"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To find the percentage of a given quantity, express the percentage as a fraction and then multiply the fraction by the given quantity."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1556",
+          "b1557",
+          "b1558",
+          "b1559"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Calculate 15% of 500."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Express 15% as a fraction: $\\frac{15}{100}$",
+              "Step 2. Find 15% of 500: $\\frac{15}{100}×\\frac{500}{1}=\\frac{7500}{100}=75$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1560",
+          "b1561",
+          "b1562",
+          "b1563",
+          "b1564"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Calculate 65% of Le 50,000.00."
+          },
+          {
+            "kind": "tip",
+            "text": "When there are units in a problem (for example, Leones) make sure you include the units with your answer."
+          },
+          {
+            "kind": "text",
+            "text": "Note that money sometimes includes 2 extra zeros. These are for showing cents. If the two zeros are given in the problem, give them in the answer too."
+          },
+          {
+            "kind": "text",
+            "text": "In this problem, Le 50,000.00 = 50,000. These amounts are the same."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Express 65% as a fraction: $\\frac{65}{100}$",
+              "Step 2. Find 65% of Le 50,000.00: $\\frac{65}{100}×\\frac{50,000}{1}=\\frac{65×500}{1}=$ Le 32,500.00"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b1565",
+          "b1566",
+          "b1567",
+          "b1568"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Find 20% of 90 mangoes."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Express 20% as a fraction: $20\\%=\\frac{20}{100}$",
+              "Step 2. Multiply the fraction by 90: $\\frac{20}{100}×90$  $=\\frac{1}{5}×90=18$ mangoes"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b1569",
+          "b1570",
+          "b1571",
+          "b1572"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Musu gave 30% of her 50 oranges to her sister. How many oranges did she give away?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Step 1. Express the percent as a fraction: $30\\%=\\frac{30}{100}$",
+              "Step 2. Multiply the fraction by 50: $\\frac{30}{100}×50$  $=\\frac{3}{10}×50=3×5=15$ oranges"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 5",
+        "source": [
+          "b1573",
+          "b1574",
+          "b1575",
+          "b1576"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Joe is given $Le 15,000.00$ as lunch and transport to and from school every day. If he spends 40% of this amount as transport to and from school, how much is left for lunch?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "We must first find how much he spends on transportation. Then, subtract that amount from 15,000 to find the amount left for lunch.",
+              "Money spent on transportation $=\\frac{40}{100}×15,000=Le 6,000.00$",
+              "Money left for lunch $=Le 15,000-Le 6,000=Le 9,000.00$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 6",
+        "source": [
+          "b1577",
+          "b1578",
+          "b1579",
+          "b1580",
+          "b1581"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In a school with a pupil population of 900, 55% are girls. How many boys are there in the school?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. We first find the number of girls. Then we subtract our answer from the total population.",
+            "lines": [
+              "Step 1. Number of girls$=\\frac{55}{100}×900=55×9=495$ girls",
+              "Step 2. Number of boys:$=900-495=405$ boys"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1583"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "Find 60% of 800.",
+            "mode": "choice",
+            "answerKey": "480",
+            "choices": [
+              {
+                "text": "480",
+                "correct": true,
+                "feedback": "Yes. Express 60% as a fraction, $\\frac{60}{100}$, then multiply it by 800."
+              },
+              {
+                "text": "48,000",
+                "correct": false,
+                "feedback": "Good try. You multiplied 60 by 800 but forgot to divide by 100. Write 60% as $\\frac{60}{100}$ first."
+              },
+              {
+                "text": "320",
+                "correct": false,
+                "feedback": "Good try. That is 40% of 800, the part left over. The question asks for 60%."
+              }
+            ],
+            "hint": "'Of' means multiply. Write the percentage as a fraction over 100. It is easier to divide the number by 100 first, then multiply.",
+            "solution": [
+              "Percent means 'out of 100', so 60% is $\\frac{60}{100}$.",
+              "In maths, 'of' means multiply. So 60% of 800 is $\\frac{60}{100}$ times 800.",
+              "Divide 800 by 100 first: $800÷100=8$. This is 1% of 800.",
+              "Multiply by 60: $60\\times8=480$.",
+              "So 60% of 800 is 480."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1584"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Find 5% of 1,000.",
+            "mode": "choice",
+            "answerKey": "50",
+            "choices": [
+              {
+                "text": "50",
+                "correct": true,
+                "feedback": "Yes. Express 5% as a fraction, $\\frac{5}{100}$, then multiply it by 1,000."
+              },
+              {
+                "text": "5,000",
+                "correct": false,
+                "feedback": "Good try. You multiplied 5 by 1,000 but forgot to divide by 100. Write 5% as $\\frac{5}{100}$ first."
+              },
+              {
+                "text": "200",
+                "correct": false,
+                "feedback": "Good try. That is 1,000 divided by 5. Express 5% as the fraction $\\frac{5}{100}$, then multiply by 1,000."
+              }
+            ],
+            "hint": "'Of' means multiply. First find 1% by dividing by 100, then multiply by the percentage.",
+            "solution": [
+              "Percent means 'out of 100', so 5% is $\\frac{5}{100}$.",
+              "In maths, 'of' means multiply. So 5% of 1,000 is $\\frac{5}{100}$ times 1,000.",
+              "Divide 1,000 by 100 first: $1000÷100=10$. This is 1% of 1,000.",
+              "Multiply by 5: $5\\times10=50$.",
+              "So 5% of 1,000 is 50."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1585"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Find 2% of Le 48,000.00.",
+            "mode": "choice",
+            "answerKey": "Le 960.00",
+            "choices": [
+              {
+                "text": "Le 960.00",
+                "correct": true,
+                "feedback": "Yes. Express 2% as a fraction, $\\frac{2}{100}$, then multiply it by Le 48,000.00. Remember to include the units."
+              },
+              {
+                "text": "Le 96,000.00",
+                "correct": false,
+                "feedback": "Good try. You multiplied by 2 but forgot to divide by 100. Write 2% as $\\frac{2}{100}$ first."
+              },
+              {
+                "text": "Le 9,600.00",
+                "correct": false,
+                "feedback": "Good try. Check the zeros. Divide by 100, not by 10."
+              }
+            ],
+            "hint": "'Of' means multiply. Find 1% of the money by dividing it by 100, then multiply by the percentage. Keep the Le in your answer.",
+            "solution": [
+              "Percent means 'out of 100', so 2% is $\\frac{2}{100}$.",
+              "In maths, 'of' means multiply. So 2% of Le 48,000.00 is $\\frac{2}{100}$ times 48,000.",
+              "Divide by 100 first: $48000÷100=480$. So 1% is Le 480.00.",
+              "Multiply by 2: $2\\times480=960$.",
+              "So 2% of Le 48,000.00 is Le 960.00."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b1586"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Find 35% of 120 mangoes.",
+            "mode": "choice",
+            "answerKey": "42 mangoes",
+            "choices": [
+              {
+                "text": "42 mangoes",
+                "correct": true,
+                "feedback": "Yes. Express 35% as a fraction, $\\frac{35}{100}$, then multiply it by 120."
+              },
+              {
+                "text": "78 mangoes",
+                "correct": false,
+                "feedback": "Good try. That is 65% of 120, the part left over. The question asks for 35%."
+              },
+              {
+                "text": "4,200 mangoes",
+                "correct": false,
+                "feedback": "Good try. You multiplied 35 by 120 but forgot to divide by 100."
+              }
+            ],
+            "hint": "Try a shortcut: find 10% by dividing by 10. Then build 35% from 10% + 10% + 10% + 5%. Remember 5% is half of 10%.",
+            "solution": [
+              "Percent means 'out of 100', so 35% is $\\frac{35}{100}$.",
+              "In maths, 'of' means multiply. So 35% of 120 is $\\frac{35}{100}$ times 120.",
+              "Multiply the top numbers: $35\\times120=4200$.",
+              "Divide by 100: $4200÷100=42$.",
+              "Check with the shortcut: 10% of 120 is 12, so 30% is $12\\times3=36$ and 5% is 6. Then $36+6=42$.",
+              "So 35% of 120 mangoes is 42 mangoes."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b1587"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Fatu bought a bag containing 150 oranges, but 10% were rotten. How many were rotten?",
+            "mode": "choice",
+            "answerKey": "15 oranges",
+            "choices": [
+              {
+                "text": "15 oranges",
+                "correct": true,
+                "feedback": "Yes. Express 10% as a fraction, $\\frac{10}{100}$, then multiply it by 150."
+              },
+              {
+                "text": "135 oranges",
+                "correct": false,
+                "feedback": "Good try. That is the number of good oranges. The question asks how many were rotten."
+              },
+              {
+                "text": "1,500 oranges",
+                "correct": false,
+                "feedback": "Good try. You multiplied 10 by 150 but forgot to divide by 100."
+              }
+            ],
+            "hint": "10% is the same as $\\frac{1}{10}$. So you can find 10% of a number by dividing it by 10.",
+            "solution": [
+              "The rotten oranges are 10% of 150 oranges.",
+              "Percent means 'out of 100', so 10% is $\\frac{10}{100}$.",
+              "In maths, 'of' means multiply: $10\\times150=1500$.",
+              "Divide by 100: $1500÷100=15$.",
+              "So 15 oranges were rotten."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b1588"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "A village has a population of 1,500 people. If 28% of the population are children, then how many children are there?",
+            "mode": "choice",
+            "answerKey": "420 children",
+            "choices": [
+              {
+                "text": "420 children",
+                "correct": true,
+                "feedback": "Yes. Express 28% as a fraction, $\\frac{28}{100}$, then multiply it by 1,500."
+              },
+              {
+                "text": "1,080 children",
+                "correct": false,
+                "feedback": "Good try. That is the number of people who are not children. The question asks how many children there are."
+              },
+              {
+                "text": "4,200 children",
+                "correct": false,
+                "feedback": "Good try. There cannot be more children than people in the village. Check that you divided by 100."
+              }
+            ],
+            "hint": "'Of' means multiply. Divide the population by 100 to find 1%, then multiply by the percentage.",
+            "solution": [
+              "The children are 28% of 1,500 people.",
+              "Percent means 'out of 100', so 28% is $\\frac{28}{100}$.",
+              "Divide 1,500 by 100 first: $1500÷100=15$. So 1% of the people is 15 people.",
+              "Multiply by 28: $28\\times15=420$.",
+              "So there are 420 children."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b1589"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "A newspaper vendor has 500 newspapers to sell. He sold 25% of them. How many did he sell?",
+            "mode": "choice",
+            "answerKey": "125 newspapers",
+            "choices": [
+              {
+                "text": "125 newspapers",
+                "correct": true,
+                "feedback": "Yes. Express 25% as a fraction, $\\frac{25}{100}$, then multiply it by 500."
+              },
+              {
+                "text": "375 newspapers",
+                "correct": false,
+                "feedback": "Good try. That is the number he did not sell. The question asks how many he sold."
+              },
+              {
+                "text": "20 newspapers",
+                "correct": false,
+                "feedback": "Good try. That is 500 divided by 25. Express 25% as the fraction $\\frac{25}{100}$, then multiply by 500."
+              }
+            ],
+            "hint": "25% is the same as $\\frac{1}{4}$, a quarter. So you can share the newspapers into 4 equal parts.",
+            "solution": [
+              "He sold 25% of 500 newspapers.",
+              "Percent means 'out of 100', so 25% is $\\frac{25}{100}$.",
+              "Divide 500 by 100 first: $500÷100=5$. So 1% is 5 newspapers.",
+              "Multiply by 25: $25\\times5=125$.",
+              "Check: a quarter of 500 is $500÷4=125$.",
+              "So he sold 125 newspapers."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 8",
+        "source": [
+          "b1590"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 8",
+            "prompt": "Magret was given Le 200,000.00 to buy shoes and a bag. She spent 40% to buy shoes, how much was left with her to buy the bag?",
+            "mode": "choice",
+            "answerKey": "Le120,000.00",
+            "choices": [
+              {
+                "text": "Le 120,000.00",
+                "correct": true,
+                "feedback": "Yes. First find 40% of Le 200,000.00, the money spent on shoes. Then subtract that amount from Le 200,000.00."
+              },
+              {
+                "text": "Le 80,000.00",
+                "correct": false,
+                "feedback": "Good try. That is the money she spent on shoes. Subtract it from Le 200,000.00 to find what is left for the bag."
+              },
+              {
+                "text": "Le 199,960.00",
+                "correct": false,
+                "feedback": "Good try. You subtracted 40 Leones. First find 40% of Le 200,000.00, then subtract that amount."
+              }
+            ],
+            "hint": "This has two parts. First find how much the shoes cost, then take it away from all the money. Or: find what percentage is left for the bag, then find that percentage of the money.",
+            "solution": [
+              "She spent 40% of Le 200,000.00 on shoes. First find that amount.",
+              "Percent means 'out of 100', so 40% is $\\frac{40}{100}$. 'Of' means multiply.",
+              "Divide by 100 first: $200000÷100=2000$. So 1% is Le 2,000.00.",
+              "Multiply by 40: $40\\times2000=80000$. The shoes cost Le 80,000.00.",
+              "Take the shoes away from all the money: $200000-80000=120000$.",
+              "Check: she has $100-40=60$ percent left, and $60\\times2000=120000$.",
+              "So she had Le 120,000.00 left to buy the bag."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-039",
+    "title": "Identify the Percentage of a Given Quantity",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to calculate a given percentage of a given quantity."
+    ],
+    "teachingAids": "None",
+    "preparation": "Write the following question on the board:\nExpress 18% (i) as a fraction in its simplest form (ii) as a decimal.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the problem on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Select pupils one at a time to come to the board to work through the calculation.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class if they agree with the answers. Correct any errors.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: i. 18% as a fraction $=\\frac{18}{100}=\\frac{9}{50}$ (simplest form) ii.  18% as decimal $=$ 0.18.)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The topic for today is how to calculate a given percentage of a given quantity.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1839",
+          "b1840",
+          "b1841",
+          "b1842",
+          "b1843",
+          "b1844"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following questions on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate 15% of 500",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Le 30,000 was shared between Abu and Bob. If Bob received 55%, what was Bob’s share in Leones?",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to first look at i.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do we express 15% as a fraction? (Answer: $\\frac{15}{100}$)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to call out the given quantity in the question (Answer: 500).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Show on the board how to calculate the required percentage.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "15% of 500 $=\\frac{15}{100}×\\frac{500}{1}=\\frac{7500}{100}=$ 75"
+          },
+          {
+            "kind": "say",
+            "text": "Say: We first change the percentage to a fraction, and then multiply it by the given quantity. We often need to simplify the answer.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to explain the calculation required for the story problem in ii. (Answer: 55% of Le30, 000).",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to come to the board and work through the calculation. Assist as needed. Ask the other pupils in the class to complete the problem in their exercise books.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss and correct any errors. (Answer: 55% of Le 30, 000 $=\\frac{55}{100}×\\frac{30000}{1} =55×300=16,500$ Bob’s share = Le 16,500).",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1845",
+          "b1846",
+          "b1847",
+          "b1848",
+          "b1849",
+          "b1850",
+          "b1851",
+          "b1852",
+          "b1853",
+          "b1854",
+          "b1855",
+          "b1856",
+          "b1857"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to get into pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the question on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "25% of 60 acres of land was given to Beindu. Calculate the amount of land that was given to   Beindu."
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 2-3 minutes to discuss and answer the question.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check answers and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Select one pupil from each part of the room - back, middle, and front - to present answers on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Discuss any differences between the calculations or answers.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: $\\frac{25}{100} of \\frac{60}{1}=\\frac{1}{4}×\\frac{60}{1}=\\frac{60}{4}=$ 15 acres)"
+          }
+        ],
+        "source": [
+          "b1858",
+          "b1859",
+          "b1860",
+          "b1861",
+          "b1862",
+          "b1863",
+          "b1864",
+          "b1865",
+          "b1866"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the questions below on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Calculate 22% of Le 60,000.",
+            "label": "i.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Alpha was given 42% of Le 150, 000. Calculate the amount given to Alpha.",
+            "label": "ii.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils to answer the questions independently in their exercise books.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check answers and clear misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask volunteers to come to the board to present their answers.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the class if they agree with the answers. Discuss and correct any errors.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answers: i.  22% of Le 60,000 $=\\frac{22}{100}×\\frac{60,000}{1} =$ Le 13,200;\nii.  42% of Le 150,000 $=\\frac{42}{100}×\\frac{150,000}{1}=$ Le 63,000)"
+          }
+        ],
+        "source": [
+          "b1867",
+          "b1868",
+          "b1869",
+          "b1870",
+          "b1871",
+          "b1872",
+          "b1873",
+          "b1874",
+          "b1875"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask the questions below for pupils to give verbal answers.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 50% as a fraction? (Answer: $\\frac{50}{100}$ or $\\frac{1}{2}$).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is $\\frac{1}{2}$ of 20? (Answer: 10).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is 50% of 20? (Answer: 10).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the next lesson we will be calculating one quantity as a percentage of another.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1876",
+          "b1877",
+          "b1878",
+          "b1879",
+          "b1880",
+          "b1881"
+        ]
+      }
+    ]
+  }
+}

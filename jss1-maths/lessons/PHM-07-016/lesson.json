@@ -1,0 +1,904 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-016",
+  "code": "PHM-07-016",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 16,
+  "title": "Adding Fractions with the Same Denominator",
+  "theme": "Numbers and Numeration",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-016.png",
+    "alt": "Bars cut into fifths show 2/5 plus 1/5 equals 3/5: two blue parts and one green part make three parts."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to add fractions with the same denominator."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Like fractions",
+        "source": [
+          "b610"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Fractions that have the same denominator are called like fractions."
+          },
+          {
+            "kind": "text",
+            "text": "For example, $\\frac{2}{5}$ and $\\frac{1}{5}$ are like fractions."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Adding like fractions",
+        "source": [
+          "b611"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Like fractions can be added by adding the numerators. Use the same denominator in the answer."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$\\frac{2}{5}+\\frac{1}{5}=\\frac{2+1}{5}=\\frac{3}{5}$."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "All of the fractions have the same denominator."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Adding with pictures",
+        "source": [
+          "b611",
+          "b612"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To see why this is true, consider the addition problem with pictures:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image30.png",
+            "alt": "A shape in 5 equal parts with 2 parts shaded",
+            "caption": "$\\frac{2}{5}$"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image34.png",
+            "alt": "A shape in 5 equal parts with 1 part shaded",
+            "caption": "plus $\\frac{1}{5}$"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image35.png",
+            "alt": "A shape in 5 equal parts with 3 parts shaded",
+            "caption": "equals $\\frac{3}{5}$"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Improper fractions",
+        "source": [
+          "b613"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Improper and Mixed Fractions"
+          },
+          {
+            "kind": "text",
+            "text": "In some cases, you may add fractions and find that the answer is an improper fraction. In an improper fraction, the numerator is equal to or larger than the denominator."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$\\frac{4}{5} + \\frac{3}{5} = \\frac{4+3}{5} = \\frac{7}{5}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Changing to a mixed fraction",
+        "source": [
+          "b613"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "When your answer is an improper fraction, you must change it to a mixed fraction. A mixed fraction has a whole number part and a fraction part."
+          },
+          {
+            "kind": "text",
+            "text": "An improper fraction can be simplified to get a mixed fraction by dividing the numerator by the denominator."
+          },
+          {
+            "kind": "reveal",
+            "intro": "To simplify $\\frac{7}{5}$, divide:",
+            "lines": [
+              "$7÷5=1$ remainder$2$.",
+              "The mixed fraction is $1\\frac{2}{5}$."
+            ]
+          },
+          {
+            "kind": "text",
+            "text": "We can show $\\frac{7}{5}=1\\frac{2}{5}$ with a picture:"
+          },
+          {
+            "kind": "picture",
+            "src": "pupil-t1/image36.png",
+            "alt": "Two circles each cut into 5 equal parts: the first fully shaded, the second with 2 parts shaded"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Mixed to improper",
+        "source": [
+          "b613"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "Note that to change a mixed fraction to an improper fraction, multiply the whole number part by the denominator, and add the numerator. Write this in the numerator of the result."
+          },
+          {
+            "kind": "reveal",
+            "intro": "For example:",
+            "lines": [
+              "$1\\frac{2}{5}=\\frac{1×5+2}{5}=\\frac{7}{5}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b615",
+          "b616",
+          "b617",
+          "b618"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the fractions: $\\frac{1}{7}+\\frac{2}{7}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the numerators:",
+            "lines": [
+              "$\\frac{1}{7}+\\frac{2}{7}= \\frac{1+2}{7}=\\frac{3}{7}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b619",
+          "b620",
+          "b621",
+          "b622"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the fractions: $\\frac{2}{3}+\\frac{1}{3}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the numerators of the fractions.",
+            "lines": [
+              "Note that the answer is  $\\frac{3}{3}$.",
+              "Any fraction with the same number in the numerator and denominator is equal to 1.",
+              "$\\frac{2}{3}+\\frac{1}{3}=\\frac{2+1}{3}=\\frac{3}{3}=1$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b623",
+          "b624",
+          "b625",
+          "b626"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the fractions: $\\frac{3}{4}+\\frac{2}{4}$"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. Add the numerators of the fractions.",
+            "lines": [
+              "Note that the answer is an improper fraction. Convert it to a mixed fraction.",
+              "$\\frac{3}{4}+\\frac{2}{4}=\\frac{3+2}{4}=\\frac{5}{4}=1\\frac{1}{4}$"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b627",
+          "b628",
+          "b629",
+          "b630"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Foday and Sia shared a pawpaw. Foday ate $\\frac{2}{9}$ of the pawpaw, and Sia ate $\\frac{5}{9}$ of the pawpaw. How much of the pawpaw did they eat all together?"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. In this story problem, the words all together tell us to add. Add the fractions in the story to find the total amount of the pawpaw they ate:",
+            "lines": [
+              "$\\frac{2}{9}+\\frac{5}{9}= \\frac{2+5}{9}=\\frac{7}{9}$ of the pawpaw"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b632"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the fractions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "Add the fractions: $\\frac{1}{4}+\\frac{2}{4}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{4}$",
+            "hint": "The parts are the same size because the denominators match. Add only the top numbers, and keep the bottom number as it is.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 4. They are quarters, so the parts are the same size.",
+              "Rule: to add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $1+2=3$.",
+              "Do not add the denominators. The parts are still quarters, so $\\frac{3}{8}$ is wrong.",
+              "Keep the denominator 4. The answer is $\\frac{3}{4}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": true,
+                "feedback": "Yes. Add the numerators and use the same denominator: $\\frac{1+2}{4}=\\frac{3}{4}$."
+              },
+              {
+                "text": "$\\frac{3}{8}$",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{2}{4}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the numerators. Like fractions are added by adding the numerators."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "Add the fractions: $\\frac{1}{15}+\\frac{3}{15}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{4}{15}$",
+            "hint": "The parts are the same size because the denominators match. Add only the top numbers, and keep the bottom number as it is.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 15, so the parts are the same size.",
+              "Rule: to add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $1+3=4$.",
+              "Do not add the denominators. That would give $\\frac{4}{30}$, which is wrong.",
+              "Keep the denominator 15. The answer is $\\frac{4}{15}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{4}{15}$",
+                "correct": true,
+                "feedback": "Yes. Add the numerators and use the same denominator: $\\frac{1+3}{15}=\\frac{4}{15}$."
+              },
+              {
+                "text": "$\\frac{4}{30}$",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{3}{15}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the numerators. Like fractions are added by adding the numerators."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "Add the fractions: $\\frac{4}{8}+\\frac{1}{8}$",
+            "mode": "choice",
+            "answerKey": "$\\frac{5}{8}$",
+            "hint": "The parts are the same size because the denominators match. Add only the top numbers, and keep the bottom number as it is. Then check if the answer can be simplified.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 8, so they are eighths.",
+              "Rule: to add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $4+1=5$.",
+              "Keep the denominator 8. This gives $\\frac{5}{8}$.",
+              "5 and 8 have no common factor except 1, so it cannot be simplified. The answer is $\\frac{5}{8}$."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{5}{8}$",
+                "correct": true,
+                "feedback": "Yes. Add the numerators and use the same denominator: $\\frac{4+1}{8}=\\frac{5}{8}$."
+              },
+              {
+                "text": "$\\frac{5}{16}$",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{4}{8}$",
+                "correct": false,
+                "feedback": "Good try. You multiplied the numerators. Like fractions are added by adding the numerators."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b633"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add the fractions:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "Add the fractions: $\\frac{3}{7}+\\frac{4}{7}$",
+            "mode": "choice",
+            "answerKey": "1",
+            "hint": "Add the top numbers and keep the bottom number. Then look at your fraction: what is it worth when the top and bottom numbers are the same?",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 7, so they are sevenths.",
+              "Rule: to add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $3+4=7$. This gives $\\frac{7}{7}$.",
+              "$\\frac{7}{7}$ means 7 parts out of 7 equal parts. That is the whole thing.",
+              "A fraction with the same number on top and bottom is equal to 1. The answer is 1."
+            ],
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. $\\frac{3+4}{7}=\\frac{7}{7}$. Any fraction with the same number in the numerator and denominator is equal to 1."
+              },
+              {
+                "text": "$\\frac{7}{14}$",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "7",
+                "correct": false,
+                "feedback": "Good try. You added the numerators but left out the denominator. Use the same denominator in the answer."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "Add the fractions: $\\frac{4}{5}+\\frac{4}{5}$",
+            "mode": "choice",
+            "answerKey": "$1\\frac{3}{5}$",
+            "hint": "Add the top numbers and keep the bottom number. If the top number becomes bigger than the bottom number, divide top by bottom to make a mixed fraction.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 5, so they are fifths.",
+              "Rule: to add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $4+4=8$. This gives $\\frac{8}{5}$.",
+              "$\\frac{8}{5}$ is an improper fraction, because the numerator is bigger than the denominator. Change it to a mixed fraction.",
+              "Divide 8 by 5. 5 goes into 8 one time: $5\\times1=5$. The remainder is $8-5=3$.",
+              "The whole number is 1. The remainder 3 goes on top, and the denominator stays 5.",
+              "The answer is $1\\frac{3}{5}$."
+            ],
+            "choices": [
+              {
+                "text": "$1\\frac{3}{5}$",
+                "correct": true,
+                "feedback": "Yes. $\\frac{4+4}{5}=\\frac{8}{5}$, an improper fraction. Divide the numerator by the denominator: 8 divided by 5 is 1 remainder 3, so the mixed fraction is $1\\frac{3}{5}$."
+              },
+              {
+                "text": "$\\frac{8}{10}$",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$1\\frac{4}{5}$",
+                "correct": false,
+                "feedback": "Good try. Check the remainder: 8 divided by 5 is 1 remainder 3, so the fraction part is three fifths."
+              }
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "Add the fractions: $\\frac{5}{8}+\\frac{4}{8}$",
+            "mode": "choice",
+            "answerKey": "$1\\frac{1}{8}$",
+            "hint": "Add the top numbers and keep the bottom number. If the top number becomes bigger than the bottom number, divide top by bottom to make a mixed fraction.",
+            "solution": [
+              "A fraction has a numerator (the top number) and a denominator (the bottom number). The denominator tells how many equal parts make one whole.",
+              "Both fractions have denominator 8, so they are eighths.",
+              "Rule: to add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $5+4=9$. This gives $\\frac{9}{8}$.",
+              "$\\frac{9}{8}$ is an improper fraction, because the numerator is bigger than the denominator. Change it to a mixed fraction.",
+              "Divide 9 by 8. 8 goes into 9 one time: $8\\times1=8$. The remainder is $9-8=1$.",
+              "The whole number is 1. The remainder goes on top, and the denominator stays 8.",
+              "The answer is $1\\frac{1}{8}$."
+            ],
+            "choices": [
+              {
+                "text": "$1\\frac{1}{8}$",
+                "correct": true,
+                "feedback": "Yes. $\\frac{5+4}{8}=\\frac{9}{8}$, an improper fraction. Divide the numerator by the denominator: 9 divided by 8 is 1 remainder 1, so the mixed fraction is $1\\frac{1}{8}$."
+              },
+              {
+                "text": "$\\frac{9}{16}$",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$1\\frac{9}{8}$",
+                "correct": false,
+                "feedback": "Good try. Divide the numerator by the denominator: 9 divided by 8 is 1 remainder 1. The remainder goes in the fraction part."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b634"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Hawa is reading a book. She read $\\frac{1}{5}$ of the book yesterday, and $\\frac{2}{5}$ of the book today. How much has she read all together?",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{5}$ of the book",
+            "hint": "The words all together tell you to add. The two fractions have the same denominator, so add only the top numbers.",
+            "solution": [
+              "The words all together mean we add the two parts she read.",
+              "Write the sum: $\\frac{1}{5}+\\frac{2}{5}$.",
+              "Both fractions have denominator 5, so they are fifths. To add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $1+2=3$.",
+              "Keep the denominator 5. This gives $\\frac{3}{5}$.",
+              "Hawa has read $\\frac{3}{5}$ of the book."
+            ],
+            "choices": [
+              {
+                "text": "$\\frac{3}{5}$ of the book",
+                "correct": true,
+                "feedback": "Yes. The words all together tell us to add: $\\frac{1}{5}+\\frac{2}{5}=\\frac{1+2}{5}=\\frac{3}{5}$."
+              },
+              {
+                "text": "$\\frac{3}{10}$ of the book",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{1}{5}$ of the book",
+                "correct": false,
+                "feedback": "Good try. You may have subtracted. The words all together tell us to add."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b635"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Mustapha and David shared a bowl of rice. Mustapha ate $\\frac{5}{8}$ of the bowl, and David ate $\\frac{3}{8}$ of the bowl. How much did they eat all together?",
+            "mode": "choice",
+            "answerKey": "1 bowl of rice",
+            "hint": "The words all together tell you to add. Add the top numbers, keep the bottom number, and then think about what your fraction means.",
+            "solution": [
+              "The words all together mean we add the two parts they ate.",
+              "Write the sum: $\\frac{5}{8}+\\frac{3}{8}$.",
+              "Both fractions have denominator 8, so they are eighths. To add fractions with the same denominator, add the numerators and keep the same denominator.",
+              "Add the numerators: $5+3=8$. This gives $\\frac{8}{8}$.",
+              "$\\frac{8}{8}$ means 8 parts out of 8 equal parts. That is the whole bowl, so it is equal to 1.",
+              "They ate 1 bowl of rice all together."
+            ],
+            "choices": [
+              {
+                "text": "1 bowl of rice",
+                "correct": true,
+                "feedback": "Yes. Add: $\\frac{5+3}{8}=\\frac{8}{8}$. Any fraction with the same number in the numerator and denominator is equal to 1."
+              },
+              {
+                "text": "$\\frac{8}{16}$ of the bowl",
+                "correct": false,
+                "feedback": "Good try. You added the denominators too. Add only the numerators, and use the same denominator in the answer."
+              },
+              {
+                "text": "$\\frac{2}{8}$ of the bowl",
+                "correct": false,
+                "feedback": "Good try. You may have subtracted. The words all together tell us to add."
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHM-07-016 Overview: the \"Improper and Mixed Fractions\" box is one table cell in the source; it is split over three learn steps. In the source the picture (image36) sits before \"An improper fraction can be simplified...\", but the text \"We can show 7/5 = 1 2/5 with a picture:\" introduces it, so it is shown after that sentence.",
+      "PHM-07-015/016 pictures pupil-t1/image30, 34, 35, 36: the circles cut into fifths have unequal slices (one shaded slice is visibly bigger), which is wrong for a fractions picture. Sensebod shows five equal slices with the same slices shaded.",
+      "PHM-07-016 Learn: the handbook says an improper fraction has a numerator larger than the denominator; it should be \"equal to or larger than\" (7/7 and 8/8 in this lesson's practice are improper too). Corrected in Sensebod."
+    ]
+  },
+  "teacher": {
+    "code": "M-07-016",
+    "title": "Adding Fractions with the Same Denominator",
+    "theme": "Numbers and Numeration",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to add fractions with the same denominator."
+    ],
+    "teachingAids": "None",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to come to the board and write a fraction.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to say the types of fraction that has been written on the board (e.g. proper fraction, improper fraction or mixed fraction).",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give reasons for their answers (e.g. the numerator is smaller or bigger than the denominator, or fraction is mixed with a whole number.).",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: In the last lesson, you learned how to compare and order fractions with different denominators.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, you will learn how to add fractions with the same denominator.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b728",
+          "b729",
+          "b730",
+          "b731",
+          "b732",
+          "b733"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write an addition problem on the board: $\\frac{4}{13}+ \\frac{2}{13}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to observe the problems carefully. Guide them to note the same denominator but different numerators.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How do you think we can add these fractions?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When the fractions have the same denominator, we add the numerators and write the sum all over the same denominator.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: for $\\frac{4}{13}+ \\frac{2}{13},$add the numerators and keep the same denominator:",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve it on the board: $\\frac{4}{13}+ \\frac{2}{13} = \\frac{4+2}{13}=\\frac{6}{13}$",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A fraction in which the denominator is bigger than numerator is a proper fraction.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two more examples on the board:  (i)   $\\frac{9}{15} + \\frac{6}{15}$  (ii) $\\frac{4}{5} + \\frac{3}{5}$",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask for pupils to volunteer to explain how to solve (i). (Answer: Add the numerators (9+6), and keep the denominator (15))",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the solution to (i) on the board: $\\frac{9}{15} + \\frac{6}{15} = \\frac{9+6}{15} =\\frac{15}{15} =1$",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Look at the last part, $\\frac{15}{15} =1$. When the numerator and the denominator are the same, the fraction equals 1 whole.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Solve (ii) on the board: $\\frac{4}{5} + \\frac{3}{5} = \\frac{4+3}{5} = \\frac{7}{5}$",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils what they notice about the answer above. Allow them to share their ideas (For example: the denominator is smaller than the numerator).",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When the denominator is smaller than the numerator, the fraction is called an improper fraction.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: An Improper fraction can be simplified to get a mixed fraction by dividing the numerator by the denominator. Therefore, $\\frac{7}{5}$ can be simplified by dividing 7 by 5, 5 goes into 7 one time, and there is a remainder of 2. The mixed fraction is $1\\frac{2}{5}$",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this with solution on the board: $\\frac{4}{5} + \\frac{3}{5} = \\frac{4+3}{5} = \\frac{7}{5}=1\\frac{2}{5}$",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: A mixed Fraction has a whole number ‘mixed up’ or written together with a fraction.",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Answers to addition problems in fractions are often improper fractions, and we must convert them to mixed fractions.",
+            "label": "19.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b734",
+          "b735",
+          "b736",
+          "b737",
+          "b738",
+          "b739",
+          "b740",
+          "b741",
+          "b742",
+          "b743",
+          "b744",
+          "b745",
+          "b746",
+          "b747",
+          "b748",
+          "b749",
+          "b750",
+          "b751",
+          "b752",
+          "b753"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write two problems on the board: (i)  $\\frac{7}{8} + \\frac{2}{8}$  (ii)$\\frac{7}{13} + \\frac{3}{13}$",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask each pair to solve the problems in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils as they work. Check for understanding and clear misconceptions.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call two pupils, a boy and a girl, to present their answers.  (Answers:    (i)   $\\frac{7}{8} + \\frac{2}{8} = \\frac{7+2}{8} = \\frac{9}{8} =1 \\frac{1}{8}$           (ii)       $\\frac{7}{13} + \\frac{3}{13} = \\frac{7 +3}{13} = \\frac{10}{13})$",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b754",
+          "b755",
+          "b756",
+          "b757",
+          "b758",
+          "b759"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the following problems on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "$\\frac{2}{7} + \\frac{5}{7}$           (ii)    $\\frac{2}{9} + \\frac{2}{9}$\n(iii) My mother gave me $\\frac{3}{8}$ of a pawpaw, and my father gave me $\\frac{2}{8}$ of a pawpaw. How much pawpaw do I have in total?",
+            "label": "(i)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently to solve the problems.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around to check pupils as they work. Clear any misconceptions. For example, in (iii) make sure they can give the addition problem: $\\frac{3}{8}+ \\frac{2}{8}$.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Call on pupils randomly to write their answers on the board. (Answers:      (i)    $\\frac{2}{7} + \\frac{5}{7} = \\frac{2+5}{7} = \\frac{7}{7} =1$           (ii)    $\\frac{2}{9}+ \\frac{2}{9} = \\frac{2+2}{9} = \\frac{4}{9}$          (iii) $\\frac{3}{8}+ \\frac{2}{8}=\\frac{3+2}{8}=\\frac{5}{8}$)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b760",
+          "b761",
+          "b762",
+          "b763",
+          "b764",
+          "b765"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this problem on the board:     $\\frac{1}{3}+\\frac{2}{3}$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Solve this problem quickly. Put your hand up to tell the answer when you are finished.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask one pupil to give the answer and explain. (Answer: $\\frac{1}{3}+\\frac{2}{3}=\\frac{1+2}{3}=\\frac{3}{3}=1$)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b766",
+          "b767",
+          "b768",
+          "b769"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1046 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-118",
+  "code": "PHL-07-118",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 118,
+  "title": "Question Tags",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-118.png",
+    "alt": "A positive statement, The sea is blue, followed by the negative question tag isn’t it? in red."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of this lesson, you will be able to:",
+      "1. Identify question tags.",
+      "2. Use question tags in positive questions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What question tags are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Question tags** are short questions that are put on the end of sentences. They change a statement into a question."
+          },
+          {
+            "kind": "text",
+            "text": "They are very common in spoken English."
+          },
+          {
+            "kind": "text",
+            "text": "We use question tags when we think a statement is true or correct but we want to check with someone else."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of question tags",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Coffee is better than tea, isn’t it?",
+              "India has more people than Ghana, doesn’t it?",
+              "The capital of Sierra Leone is Freetown, isn’t it?",
+              "Musa is older than Sarah, isn’t he?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Positive statement, negative tag",
+        "source": [
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are two parts: the statement and the question tag."
+          },
+          {
+            "kind": "text",
+            "text": "When the statement is positive, the question tag is negative."
+          },
+          {
+            "kind": "text",
+            "text": "Negative question tags are written as a contraction. It is not common to say, ‘Coffee is better than tea, is it not?’"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "More examples",
+        "source": [
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the examples below:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive statement",
+                "Negative tag"
+              ],
+              [
+                "The sea is blue,",
+                "isn’t it?"
+              ],
+              [
+                "You ate all the cake,",
+                "didn’t you?"
+              ],
+              [
+                "They are going to art class,",
+                "aren’t they?"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1, part 1",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add negative question tags to complete the sentences."
+          },
+          {
+            "kind": "text",
+            "text": "Example: She is clever, _______? Answer: She is clever, **isn’t she**?"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Add negative question tags to complete the sentences: He’s rich, _______?",
+            "mode": "choice",
+            "answerKey": "He’s rich, **isn’t he**?",
+            "choices": [
+              {
+                "text": "is he",
+                "correct": false,
+                "feedback": "Good try. The statement is positive, so the tag must be negative: it needs ‘n’t’."
+              },
+              {
+                "text": "isn’t he",
+                "correct": true,
+                "feedback": "Yes. He’s rich, isn’t he? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "doesn’t he",
+                "correct": false,
+                "feedback": "Good try. ‘He’s’ is short for ‘He is’, so the tag uses the verb ‘is’, not ‘does’."
+              }
+            ],
+            "hint": "‘He’s’ is short for two words. Use the verb from those two words in your tag.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘He’s’ is short for ‘He is’. The verb is ‘is’.",
+              "Make ‘is’ negative: ‘isn’t’. The subject ‘He’ stays ‘he’.",
+              "So the tag is ‘isn’t he’: He’s rich, isn’t he?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Add negative question tags to complete the sentences: These are your glasses, _______?",
+            "mode": "choice",
+            "answerKey": "These are your glasses, **aren’t they**?",
+            "choices": [
+              {
+                "text": "isn’t it",
+                "correct": false,
+                "feedback": "Good try. ‘Glasses’ and ‘these’ are more than one thing, so the tag needs a plural verb and pronoun."
+              },
+              {
+                "text": "aren’t these",
+                "correct": false,
+                "feedback": "Good try. A question tag uses a pronoun such as he, she, it or they, not ‘these’."
+              },
+              {
+                "text": "aren’t they",
+                "correct": true,
+                "feedback": "Yes. These are your glasses, aren’t they? The statement is positive, so the tag is negative."
+              }
+            ],
+            "hint": "Is ‘these’ one thing or more than one? Use the matching pronoun (he, she, it or they) in your tag.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "The verb in the statement is ‘are’. Make it negative: ‘aren’t’.",
+              "‘These’ (glasses) is more than one thing, so the pronoun is ‘they’.",
+              "So the tag is ‘aren’t they’: These are your glasses, aren’t they?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Add negative question tags to complete the sentences: You live in Kenema, _______?",
+            "mode": "choice",
+            "answerKey": "You live in Kenema, **don’t you**?",
+            "choices": [
+              {
+                "text": "don’t you",
+                "correct": true,
+                "feedback": "Yes. You live in Kenema, don’t you? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "aren’t you",
+                "correct": false,
+                "feedback": "Good try. The statement has no ‘are’. ‘Live’ is an action verb, so the tag uses ‘do’."
+              },
+              {
+                "text": "doesn’t you",
+                "correct": false,
+                "feedback": "Good try. We say ‘you do’, not ‘you does’, so the tag uses ‘do’."
+              }
+            ],
+            "hint": "There is no ‘is’ or ‘are’ here. For an action verb like ‘live’, the tag uses a form of ‘do’. Which form goes with ‘you’?",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘Live’ is an action verb with no helping verb, so the tag uses ‘do’, like ‘You ate all the cake, didn’t you?’ uses ‘did’.",
+              "It is present and we say ‘you do’. Negative: ‘don’t’. The pronoun stays ‘you’.",
+              "So the tag is ‘don’t you’: You live in Kenema, don’t you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Add negative question tags to complete the sentences: It’s a lovely day, _______?",
+            "mode": "choice",
+            "answerKey": "It’s a lovely day, **isn’t it**?",
+            "choices": [
+              {
+                "text": "is it",
+                "correct": false,
+                "feedback": "Good try. The statement is positive, so the tag must be negative: it needs ‘n’t’."
+              },
+              {
+                "text": "isn’t it",
+                "correct": true,
+                "feedback": "Yes. It’s a lovely day, isn’t it? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "doesn’t it",
+                "correct": false,
+                "feedback": "Good try. ‘It’s’ is short for ‘It is’, so the tag uses ‘is’, not ‘does’."
+              }
+            ],
+            "hint": "‘It’s’ is short for two words. Use the verb from those two words, made negative.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘It’s’ is short for ‘It is’. The verb is ‘is’.",
+              "Make ‘is’ negative: ‘isn’t’. The subject ‘it’ stays ‘it’.",
+              "So the tag is ‘isn’t it’: It’s a lovely day, isn’t it?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Add negative question tags to complete the sentences: I’m late, _______?",
+            "mode": "choice",
+            "answerKey": "I’m late, **aren’t I**?",
+            "choices": [
+              {
+                "text": "isn’t I",
+                "correct": false,
+                "feedback": "Good try. We never say ‘I is’, so ‘isn’t I’ is not right. ‘I am’ has a special negative tag."
+              },
+              {
+                "text": "am I",
+                "correct": false,
+                "feedback": "Good try. The statement is positive, so the tag must be negative: it needs ‘n’t’."
+              },
+              {
+                "text": "aren’t I",
+                "correct": true,
+                "feedback": "Yes. I’m late, aren’t I? The statement is positive, so the tag is negative."
+              }
+            ],
+            "hint": "‘I’m’ is short for ‘I am’. English has no short form ‘amn’t’, so the tag borrows the negative of a different form of ‘be’.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘I’m’ is short for ‘I am’. The verb is ‘am’.",
+              "There is no word ‘amn’t’. For ‘I am’, the negative tag uses ‘aren’t’ with ‘I’.",
+              "So the tag is ‘aren’t I’: I’m late, aren’t I?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Add negative question tags to complete the sentences: You play netball, _______?",
+            "mode": "choice",
+            "answerKey": "You play netball, **don’t you**?",
+            "choices": [
+              {
+                "text": "don’t you",
+                "correct": true,
+                "feedback": "Yes. You play netball, don’t you? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "aren’t you",
+                "correct": false,
+                "feedback": "Good try. The statement has no ‘are’. ‘Play’ is an action verb, so the tag uses ‘do’."
+              },
+              {
+                "text": "didn’t you",
+                "correct": false,
+                "feedback": "Good try. ‘You play’ is about now (present), so use ‘do’, not ‘did’."
+              }
+            ],
+            "hint": "‘Play’ is an action verb in the present. Which form of ‘do’ goes with ‘you’? Make it negative.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘Play’ is an action verb with no helping verb, so the tag uses ‘do’.",
+              "It is present and we say ‘you do’. Negative: ‘don’t’. The pronoun stays ‘you’.",
+              "So the tag is ‘don’t you’: You play netball, don’t you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Add negative question tags to complete the sentences: They walk to school, _______?",
+            "mode": "choice",
+            "answerKey": "They walk to school, **don’t** they?",
+            "choices": [
+              {
+                "text": "doesn’t they",
+                "correct": false,
+                "feedback": "Good try. We say ‘they do’, not ‘they does’."
+              },
+              {
+                "text": "don’t they",
+                "correct": true,
+                "feedback": "Yes. They walk to school, don’t they? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "aren’t they",
+                "correct": false,
+                "feedback": "Good try. The statement has no ‘are’. ‘Walk’ is an action verb, so the tag uses ‘do’."
+              }
+            ],
+            "hint": "‘Walk’ is an action verb in the present. Which form of ‘do’ goes with ‘they’? Make it negative.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘Walk’ is an action verb with no helping verb, so the tag uses ‘do’.",
+              "It is present and we say ‘they do’. Negative: ‘don’t’. The pronoun stays ‘they’.",
+              "So the tag is ‘don’t they’: They walk to school, don’t they?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Add negative question tags to complete the sentences: Michael likes sugar, _______?",
+            "mode": "choice",
+            "answerKey": "Michael likes sugar, **doesn’t he**?",
+            "choices": [
+              {
+                "text": "don’t he",
+                "correct": false,
+                "feedback": "Good try. ‘Likes’ ends in ‘s’ (he likes), so the tag uses ‘does’, not ‘do’."
+              },
+              {
+                "text": "isn’t he",
+                "correct": false,
+                "feedback": "Good try. The statement has no ‘is’. ‘Likes’ is an action verb, so the tag uses a form of ‘do’."
+              },
+              {
+                "text": "doesn’t he",
+                "correct": true,
+                "feedback": "Yes. Michael likes sugar, doesn’t he? The statement is positive, so the tag is negative."
+              }
+            ],
+            "hint": "‘Likes’ ends in ‘s’. Which form of ‘do’ goes with ‘he’? Then use a pronoun in place of the name.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘Likes’ is an action verb with no helping verb, so the tag uses ‘do’.",
+              "‘Likes’ ends in ‘s’, so it is ‘does’. Negative: ‘doesn’t’.",
+              "Michael is a man, so the pronoun is ‘he’.",
+              "So the tag is ‘doesn’t he’: Michael likes sugar, doesn’t he?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1, part 2",
+        "source": [
+          "b14",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add negative question tags to complete the sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q9",
+            "prompt": "Add negative question tags to complete the sentences: Those flowers are beautiful, _______?",
+            "mode": "choice",
+            "answerKey": "Those flowers are beautiful, **aren’t they**?",
+            "choices": [
+              {
+                "text": "aren’t they",
+                "correct": true,
+                "feedback": "Yes. Those flowers are beautiful, aren’t they? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "isn’t it",
+                "correct": false,
+                "feedback": "Good try. ‘Flowers’ are more than one thing, so the tag needs ‘aren’t’ and ‘they’."
+              },
+              {
+                "text": "aren’t those",
+                "correct": false,
+                "feedback": "Good try. A question tag uses a pronoun such as he, she, it or they, not ‘those’."
+              }
+            ],
+            "hint": "Is ‘Those flowers’ one thing or more than one? Use the matching pronoun (he, she, it or they).",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "The verb in the statement is ‘are’. Make it negative: ‘aren’t’.",
+              "‘Those flowers’ is more than one thing, so the pronoun is ‘they’.",
+              "So the tag is ‘aren’t they’: Those flowers are beautiful, aren’t they?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q10",
+            "prompt": "Add negative question tags to complete the sentences: Gifty is from Kailahun, _______?",
+            "mode": "choice",
+            "answerKey": "Gifty is from Kailahun, **isn’t she**?",
+            "choices": [
+              {
+                "text": "isn’t he",
+                "correct": false,
+                "feedback": "Good try. Gifty is a girl’s name, so the pronoun is ‘she’."
+              },
+              {
+                "text": "isn’t she",
+                "correct": true,
+                "feedback": "Yes. Gifty is from Kailahun, isn’t she? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "doesn’t she",
+                "correct": false,
+                "feedback": "Good try. The verb in the statement is ‘is’, so the tag uses ‘is’, not ‘does’."
+              }
+            ],
+            "hint": "Find the verb and make it negative. Then use the pronoun for Gifty, a girl.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "The verb in the statement is ‘is’. Make it negative: ‘isn’t’.",
+              "Gifty is a girl, so the pronoun is ‘she’.",
+              "So the tag is ‘isn’t she’: Gifty is from Kailahun, isn’t she?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q11",
+            "prompt": "Add negative question tags to complete the sentences: He sometimes reads the newspaper, _______?",
+            "mode": "choice",
+            "answerKey": "He sometimes reads the newspaper, **doesn’t he**?",
+            "choices": [
+              {
+                "text": "don’t he",
+                "correct": false,
+                "feedback": "Good try. ‘Reads’ ends in ‘s’ (he reads), so the tag uses ‘does’, not ‘do’."
+              },
+              {
+                "text": "isn’t he",
+                "correct": false,
+                "feedback": "Good try. The statement has no ‘is’. ‘Reads’ is an action verb, so the tag uses a form of ‘do’."
+              },
+              {
+                "text": "doesn’t he",
+                "correct": true,
+                "feedback": "Yes. He sometimes reads the newspaper, doesn’t he? The statement is positive, so the tag is negative."
+              }
+            ],
+            "hint": "‘Reads’ is an action verb ending in ‘s’. Which form of ‘do’ goes with ‘he’? Make it negative.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘Reads’ is an action verb with no helping verb, so the tag uses ‘do’. (‘Sometimes’ does not change the tag.)",
+              "‘Reads’ ends in ‘s’, so it is ‘does’. Negative: ‘doesn’t’. The pronoun stays ‘he’.",
+              "So the tag is ‘doesn’t he’: He sometimes reads the newspaper, doesn’t he?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q12",
+            "prompt": "Add negative question tags to complete the sentences: You are Sierra Leonean, _______?",
+            "mode": "choice",
+            "answerKey": "You are Sierra Leonean, **aren’t you**?",
+            "choices": [
+              {
+                "text": "aren’t you",
+                "correct": true,
+                "feedback": "Yes. You are Sierra Leonean, aren’t you? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "are you",
+                "correct": false,
+                "feedback": "Good try. The statement is positive, so the tag must be negative: it needs ‘n’t’."
+              },
+              {
+                "text": "don’t you",
+                "correct": false,
+                "feedback": "Good try. The verb in the statement is ‘are’, so the tag uses ‘are’, not ‘do’."
+              }
+            ],
+            "hint": "Find the verb in the statement and make it negative. The pronoun stays the same.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "The verb in the statement is ‘are’. Make it negative: ‘aren’t’.",
+              "The subject is ‘You’, so the pronoun is ‘you’.",
+              "So the tag is ‘aren’t you’: You are Sierra Leonean, aren’t you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q13",
+            "prompt": "Add negative question tags to complete the sentences: They had a nice weekend, _______?",
+            "mode": "choice",
+            "answerKey": "They had a nice weekend, **didn’t they**?",
+            "choices": [
+              {
+                "text": "don’t they",
+                "correct": false,
+                "feedback": "Good try. ‘Had’ is in the past, so the tag must be in the past too: ‘did’, not ‘do’."
+              },
+              {
+                "text": "didn’t they",
+                "correct": true,
+                "feedback": "Yes. They had a nice weekend, didn’t they? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "did they",
+                "correct": false,
+                "feedback": "Good try. The statement is positive, so the tag must be negative: it needs ‘n’t’."
+              }
+            ],
+            "hint": "‘Had’ tells you this happened in the past. Use the past form of ‘do’, made negative.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "Here ‘had’ is the main verb (they had a weekend), so the tag uses ‘do’.",
+              "‘Had’ is in the past, so it is ‘did’. Negative: ‘didn’t’. The pronoun stays ‘they’.",
+              "So the tag is ‘didn’t they’: They had a nice weekend, didn’t they?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q14",
+            "prompt": "Add negative question tags to complete the sentences: Bockarie used the pencil, _______?",
+            "mode": "choice",
+            "answerKey": "Bockarie used the pencil, **didn’t he**?",
+            "choices": [
+              {
+                "text": "doesn’t he",
+                "correct": false,
+                "feedback": "Good try. ‘Used’ is in the past, so the tag must be in the past too: ‘did’, not ‘does’."
+              },
+              {
+                "text": "did he",
+                "correct": false,
+                "feedback": "Good try. The statement is positive, so the tag must be negative: it needs ‘n’t’."
+              },
+              {
+                "text": "didn’t he",
+                "correct": true,
+                "feedback": "Yes. Bockarie used the pencil, didn’t he? The statement is positive, so the tag is negative."
+              }
+            ],
+            "hint": "‘Used’ ends in ‘ed’, so it is in the past. Use the past form of ‘do’, made negative, then a pronoun for Bockarie.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "‘Used’ is an action verb with no helping verb, so the tag uses ‘do’.",
+              "‘Used’ is in the past, so it is ‘did’. Negative: ‘didn’t’.",
+              "Bockarie is a man, so the pronoun is ‘he’.",
+              "So the tag is ‘didn’t he’: Bockarie used the pencil, didn’t he?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q15",
+            "prompt": "Add negative question tags to complete the sentences: Mary has answered the teacher’s questions, _______?",
+            "mode": "choice",
+            "answerKey": "Mary has answered the teacher’s questions, **hasn’t she**?",
+            "choices": [
+              {
+                "text": "hasn’t she",
+                "correct": true,
+                "feedback": "Yes. Mary has answered the teacher’s questions, hasn’t she? The statement is positive, so the tag is negative."
+              },
+              {
+                "text": "didn’t she",
+                "correct": false,
+                "feedback": "Good try. The statement has the helping verb ‘has’, so the tag uses ‘has’, not ‘did’."
+              },
+              {
+                "text": "hasn’t he",
+                "correct": false,
+                "feedback": "Good try. Mary is a girl’s name, so the pronoun is ‘she’."
+              }
+            ],
+            "hint": "The statement has a helping verb before ‘answered’. Use that helping verb in your tag, made negative.",
+            "solution": [
+              "When the statement is positive, the question tag is negative. Negative question tags are written as a contraction (isn’t, aren’t, don’t …).",
+              "The helping verb in the statement is ‘has’ (has answered). Make it negative: ‘hasn’t’.",
+              "Mary is a girl, so the pronoun is ‘she’.",
+              "So the tag is ‘hasn’t she’: Mary has answered the teacher’s questions, hasn’t she?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b32"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write 10 of your own sentences using negative question tags.",
+            "mode": "self-check",
+            "answerKey": "1. She is Kenyan, isn’t she?\n2. They live in London, don’t they?\n3. We are working tomorrow, aren’t we?\n4. It was cold yesterday, wasn’t it?\n5. He went to the party last night, didn’t he?\n6. They have been to Ghana, haven’t they?\n7. She has been studying a lot recently, hasn’t she?\n8. She will come at six, won’t she?\n9. They will be arriving soon, won’t they?\n10. You speak French, don’t you?",
+            "hint": "Start with a true positive statement about your family, school or town. Then find its verb and turn it into a short negative tag.",
+            "solution": [
+              "A question tag is a short question at the end of a statement. When the statement is positive, the tag is negative and written as a contraction.",
+              "Write a positive statement, for example about where someone lives.",
+              "Find its verb. If it is ‘is’, ‘are’, ‘has’ or ‘will’, use that verb in the tag. For an action verb like ‘live’, use ‘do’, ‘does’ or ‘did’.",
+              "Make the verb negative (isn’t, aren’t, don’t, didn’t …) and add the pronoun for the subject.",
+              "Do this ten times. Your sentences will be different. The key’s examples include: She is Kenyan, isn’t she? You speak French, don’t you?"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-118 Activity 1 Q7: the key bolds only ‘don’t’ in ‘**don’t** they’; it should bold the whole tag, as the other answers do. Kept as printed: learners choose the whole tag ‘don’t they’.",
+      "PHL-07-118: the lesson does not say that action verbs take ‘do/does/did’ in the tag (only its examples show it); the solutions explain it.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-118",
+    "title": "Question Tags",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Identify question tags.",
+      "2. Use question tags in positive questions."
+    ],
+    "teachingAids": "1. Table at the end of the lesson plan\n2. Questions at the end of the lesson plan",
+    "preparation": "1. Write the table at the end of the lesson plan on the board.\n2. Write the questions at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: Which words can you use to ask questions? (Answers: who, when, what, why, where, how)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Sometimes you ask a question when you really do not know the answer. For example ‘What is the biggest country in Africa?’ or ‘What time does the train leave for Kabala?’",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Other times we ask questions to check if what we think about something is correct. For example, ‘Algeria is the biggest country in Africa, isn’t it?’ or ‘The train leaves for Kabala at 10 o’clock, doesn’t it?’",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to learn more about this kind of question today.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b527",
+          "b528",
+          "b529",
+          "b530",
+          "b531"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 15,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: When we ask a question to confirm if we are correct about something we use question tags.  Question tags go at the end of a statement to confirm if what we think is right.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "draw",
+            "text": "Draw a picture of a footballer on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is one of the most famous footballers in the world. It is David Beckham. Have you heard of him? Do you know anything about him? Listen to pupils’ answers.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the following questions and write only the answers on the board. It does not matter if the answers are right or wrong.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Where was he born? (Example answer: England)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which football team did he play for? (Example answer: Manchester United)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Has he been to Sierra Leone? (Example answer: yes)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How many children does he have? (Example answer: 4)",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We want to check if what we think about David Beckham is right. If we do not know the answer then we would ask ‘Where was he born?’ but we think we know the answer so instead we can ask, ‘He was born in England, wasn’t he?’",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do we think we know the answer? (Answer: yes) Are we just checking if we are right? (Answer: yes)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the question on the board and underline the question tag. (Answer: He was born in England, wasn’t he?)",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: He was born in England, wasn’t he?",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Repeat with the other questions:",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He played for Manchester United, didn’t he?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He has been to Sierra Leone, hasn’t he?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He has 4 children, hasn’t he?",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the table on the board (found at the end of the lesson plan).",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When we have a positive statement we use a negative question tag.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to copy the sentences and the table in their exercise books.",
+            "label": "16.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b532",
+          "b533",
+          "b534",
+          "b535",
+          "b536",
+          "b537",
+          "b538",
+          "b539",
+          "b540",
+          "b541",
+          "b542",
+          "b543",
+          "b544",
+          "b545",
+          "b546",
+          "b547",
+          "b548",
+          "b549",
+          "b550",
+          "b551"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Look at the questions on the board (found at the end of the lesson plan). I want you to add the correct question tag. Remember the question tag should be negative because the statements are positive. Let’s do the first two together.",
+            "label": "1.",
+            "level": 3
+          },
+          {
+            "kind": "say",
+            "text": "Say: I have some questions for you about Sierra Leone. There are some things that I think, but I want you to make sure I am right.",
+            "label": "2.",
+            "level": 3
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the following questions:",
+            "label": "3.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "The capital of Sierra Leone is Freetown, ____? (Answer: isn’t it)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sierra Leone shares a border with Liberia, ____? (Answer: doesn’t it)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to complete the other questions. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 3
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to help you write the correct question tags on the board.",
+            "label": "5.",
+            "level": 3
+          }
+        ],
+        "source": [
+          "b552",
+          "b553",
+          "b554",
+          "b555",
+          "b556",
+          "b557",
+          "b558",
+          "b559"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write their own questions using question tags. For example, ‘You were born in this town, weren’t you?’",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils 5 minutes to write their questions. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Tell pupils to ask their partner the questions and answer the questions their partner has written.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite 2-3 pupils to ask and answer a question for the whole class.",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b560",
+          "b561",
+          "b562",
+          "b563",
+          "b564"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use question tags? (Answer: if we think we might know the answer)",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Do we use question tags when we have no idea about the answer? (Answer: no)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now we know another way of asking questions. Next lesson we will learn more about question tags.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive statement\nis/was\nhas/had\nverb",
+                "Negative question tag\nisn’t/wasn’t\nhasn’t/hadn’t\ndon’t/doesn’t/didn’t"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "[QUESTIONS]"
+          },
+          {
+            "kind": "do",
+            "text": "The capital of Sierra Leone is Freetown, ____? (Answer: isn’t it)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Sierra Leone shares a border with Liberia, ____? (Answer: doesn’t it)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "William Shakespeare was from England, ____? (Answer: wasn’t he)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Elephants are an endangered species, ____? (Answer: aren’t they)",
+            "label": "•",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The Nile is the longest river in the world, ____? (Answer: isn’t it)",
+            "label": "•",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b565",
+          "b566",
+          "b567",
+          "b568",
+          "b569",
+          "b570",
+          "b571",
+          "b572",
+          "b573",
+          "b574",
+          "b575",
+          "b576"
+        ]
+      }
+    ]
+  }
+}

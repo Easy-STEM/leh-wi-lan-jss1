@@ -1,0 +1,1001 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-119",
+  "code": "PHL-07-119",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 119,
+  "title": "Question Tags (Continuation)",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-119.png",
+    "alt": "A negative statement, You aren’t coming, followed by the positive question tag are you? in green."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to use question tags in negative questions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What question tags do",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Question tags** change a statement into a question."
+          },
+          {
+            "kind": "text",
+            "text": "We use question tags to ask for confirmation. They mean something like: ‘Is that right?’ or ‘Do you agree?’"
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Examples of question tags",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7",
+          "b8"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "It isn’t raining, is it?",
+              "He doesn’t have a sister, does he?",
+              "They will not be late, will they?",
+              "Alfred was not there, was he?"
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negative statement, positive tag",
+        "source": [
+          "b9"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "There are two parts: the statement and the question tag."
+          },
+          {
+            "kind": "text",
+            "text": "When the statement is negative the question tag is positive."
+          },
+          {
+            "kind": "text",
+            "text": "Negative statements can be written as contractions or not."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "More examples",
+        "source": [
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Look at the examples below:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Negative statement",
+                "Positive tag"
+              ],
+              [
+                "You are not going fishing,",
+                "are you?"
+              ],
+              [
+                "They do not like football,",
+                "do they?"
+              ],
+              [
+                "You aren’t coming,",
+                "are you?"
+              ],
+              [
+                "I didn’t fail the exam,",
+                "did I?"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1, part 1",
+        "source": [
+          "b14",
+          "b15",
+          "b16",
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22",
+          "b23"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add positive question tags to complete the sentences."
+          },
+          {
+            "kind": "text",
+            "text": "Example: She was not home, ___? Answer: She was not home, **was she**?"
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Add positive question tags to complete the sentences: We are not late, _________?",
+            "mode": "choice",
+            "answerKey": "We are not late, **are we?**",
+            "choices": [
+              {
+                "text": "aren’t we",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "are we",
+                "correct": true,
+                "feedback": "Yes. We are not late, are we? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "are they",
+                "correct": false,
+                "feedback": "Good try. The subject is ‘We’, so the tag keeps ‘we’."
+              }
+            ],
+            "hint": "Find the verb just before ‘not’. Use that verb, without ‘not’, and keep the same subject.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "The statement is negative: ‘are not’. The verb is ‘are’.",
+              "The positive tag uses ‘are’. The subject ‘We’ stays ‘we’.",
+              "So the tag is ‘are we’: We are not late, are we?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Add positive question tags to complete the sentences: The bus isn’t coming, _________?",
+            "mode": "choice",
+            "answerKey": "The bus isn’t coming, **is it?**",
+            "choices": [
+              {
+                "text": "isn’t it",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "does it",
+                "correct": false,
+                "feedback": "Good try. ‘Isn’t’ is short for ‘is not’, so the tag uses ‘is’, not ‘does’."
+              },
+              {
+                "text": "is it",
+                "correct": true,
+                "feedback": "Yes. The bus isn’t coming, is it? The statement is negative, so the tag is positive."
+              }
+            ],
+            "hint": "‘Isn’t’ is short for two words. Use the verb from it without ‘not’, then a pronoun for ‘The bus’.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Isn’t’ is short for ‘is not’, so the statement is negative. The verb is ‘is’.",
+              "The positive tag uses ‘is’. ‘The bus’ is a thing, so the pronoun is ‘it’.",
+              "So the tag is ‘is it’: The bus isn’t coming, is it?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Add positive question tags to complete the sentences: They didn’t go out last Sunday, _________?",
+            "mode": "choice",
+            "answerKey": "They didn’t go out last Sunday, **did they?**",
+            "choices": [
+              {
+                "text": "did they",
+                "correct": true,
+                "feedback": "Yes. They didn’t go out last Sunday, did they? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "didn’t they",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "do they",
+                "correct": false,
+                "feedback": "Good try. ‘Last Sunday’ is in the past, so the tag keeps the past form ‘did’."
+              }
+            ],
+            "hint": "‘Didn’t’ is short for ‘did not’. Use the helping verb from it, without ‘not’.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Didn’t’ is short for ‘did not’, so the statement is negative. The helping verb is ‘did’.",
+              "The positive tag uses ‘did’. The subject ‘They’ stays ‘they’.",
+              "So the tag is ‘did they’: They didn’t go out last Sunday, did they?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Add positive question tags to complete the sentences: You were not sleeping, _________?",
+            "mode": "choice",
+            "answerKey": "You were not sleeping, **were you?**",
+            "choices": [
+              {
+                "text": "weren’t you",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "were you",
+                "correct": true,
+                "feedback": "Yes. You were not sleeping, were you? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "was you",
+                "correct": false,
+                "feedback": "Good try. We say ‘you were’, not ‘you was’, so the tag uses ‘were’."
+              }
+            ],
+            "hint": "Find the verb just before ‘not’. Use that verb, without ‘not’, and keep the same subject.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "The statement is negative: ‘were not’. The verb is ‘were’.",
+              "The positive tag uses ‘were’. The subject ‘You’ stays ‘you’.",
+              "So the tag is ‘were you’: You were not sleeping, were you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Add positive question tags to complete the sentences: She has not eaten all the cake, _________?",
+            "mode": "choice",
+            "answerKey": "She has not eaten all the cake, **has she?**",
+            "choices": [
+              {
+                "text": "hasn’t she",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "did she",
+                "correct": false,
+                "feedback": "Good try. The helping verb in the statement is ‘has’, so the tag uses ‘has’, not ‘did’."
+              },
+              {
+                "text": "has she",
+                "correct": true,
+                "feedback": "Yes. She has not eaten all the cake, has she? The statement is negative, so the tag is positive."
+              }
+            ],
+            "hint": "Find the helping verb just before ‘not’. Use it, without ‘not’, and keep the same subject.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "The statement is negative: ‘has not eaten’. The helping verb is ‘has’.",
+              "The positive tag uses ‘has’. The subject ‘She’ stays ‘she’.",
+              "So the tag is ‘has she’: She has not eaten all the cake, has she?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Add positive question tags to complete the sentences: Brima hasn’t been running in this weather, _________?",
+            "mode": "choice",
+            "answerKey": "Brima hasn’t been running in this weather, **has he?**",
+            "choices": [
+              {
+                "text": "has he",
+                "correct": true,
+                "feedback": "Yes. Brima hasn’t been running in this weather, has he? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "hasn’t he",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "has she",
+                "correct": false,
+                "feedback": "Good try. Brima is a boy’s name, so the pronoun is ‘he’."
+              }
+            ],
+            "hint": "‘Hasn’t’ is short for ‘has not’. Use the helping verb from it, then the pronoun for Brima, a boy.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Hasn’t’ is short for ‘has not’, so the statement is negative. The helping verb is ‘has’.",
+              "The positive tag uses ‘has’. Brima is a boy, so the pronoun is ‘he’.",
+              "So the tag is ‘has he’: Brima hasn’t been running in this weather, has he?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Add positive question tags to complete the sentences: They won’t be late, _________?",
+            "mode": "choice",
+            "answerKey": "They won’t be late, **will they?**",
+            "choices": [
+              {
+                "text": "won’t they",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "will they",
+                "correct": true,
+                "feedback": "Yes. They won’t be late, will they? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "are they",
+                "correct": false,
+                "feedback": "Good try. ‘Won’t’ is short for ‘will not’, so the tag uses ‘will’, not ‘are’."
+              }
+            ],
+            "hint": "‘Won’t’ is a short form of two words. Which helping verb is inside it? Use that verb, without ‘not’.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Won’t’ is short for ‘will not’, so the statement is negative. The helping verb is ‘will’.",
+              "The positive tag uses ‘will’. The subject ‘They’ stays ‘they’.",
+              "So the tag is ‘will they’: They won’t be late, will they?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q8",
+            "prompt": "Add positive question tags to complete the sentences: He will not be studying tonight, _________?",
+            "mode": "choice",
+            "answerKey": "He will not be studying tonight, **will he?**",
+            "choices": [
+              {
+                "text": "won’t he",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "is he",
+                "correct": false,
+                "feedback": "Good try. The first helping verb in ‘will not be studying’ is ‘will’, so the tag uses ‘will’."
+              },
+              {
+                "text": "will he",
+                "correct": true,
+                "feedback": "Yes. He will not be studying tonight, will he? The statement is negative, so the tag is positive."
+              }
+            ],
+            "hint": "Find the first helping verb, just before ‘not’. Use it, without ‘not’, and keep the same subject.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "The statement is negative: ‘will not be studying’. The first helping verb is ‘will’.",
+              "The positive tag uses ‘will’. The subject ‘He’ stays ‘he’.",
+              "So the tag is ‘will he’: He will not be studying tonight, will he?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1, part 2",
+        "source": [
+          "b14",
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29",
+          "b30"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Add positive question tags to complete the sentences."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q9",
+            "prompt": "Add positive question tags to complete the sentences: She cannot speak French, _________?",
+            "mode": "choice",
+            "answerKey": "She cannot speak French, **can she?**",
+            "choices": [
+              {
+                "text": "can she",
+                "correct": true,
+                "feedback": "Yes. She cannot speak French, can she? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "can’t she",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "does she",
+                "correct": false,
+                "feedback": "Good try. ‘Cannot’ is ‘can not’, so the tag uses ‘can’, not ‘does’."
+              }
+            ],
+            "hint": "‘Cannot’ is one word made of two: a helping verb and ‘not’. Use the helping verb in your tag.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Cannot’ means ‘can not’, so the statement is negative. The helping verb is ‘can’.",
+              "The positive tag uses ‘can’. The subject ‘She’ stays ‘she’.",
+              "So the tag is ‘can she’: She cannot speak French, can she?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q10",
+            "prompt": "Add positive question tags to complete the sentences: You aren’t a teacher, _________?",
+            "mode": "choice",
+            "answerKey": "You aren’t a teacher, **are you?**",
+            "choices": [
+              {
+                "text": "aren’t you",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "are you",
+                "correct": true,
+                "feedback": "Yes. You aren’t a teacher, are you? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "do you",
+                "correct": false,
+                "feedback": "Good try. ‘Aren’t’ is short for ‘are not’, so the tag uses ‘are’, not ‘do’."
+              }
+            ],
+            "hint": "‘Aren’t’ is short for two words. Use the verb from it without ‘not’, and keep the same subject.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Aren’t’ is short for ‘are not’, so the statement is negative. The verb is ‘are’.",
+              "The positive tag uses ‘are’. The subject ‘You’ stays ‘you’.",
+              "So the tag is ‘are you’: You aren’t a teacher, are you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q11",
+            "prompt": "Add positive question tags to complete the sentences: He wasn’t relaxed, _________?",
+            "mode": "choice",
+            "answerKey": "He wasn’t relaxed, **was he?**",
+            "choices": [
+              {
+                "text": "wasn’t he",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "is he",
+                "correct": false,
+                "feedback": "Good try. ‘Wasn’t’ is in the past, so the tag keeps the past form ‘was’."
+              },
+              {
+                "text": "was he",
+                "correct": true,
+                "feedback": "Yes. He wasn’t relaxed, was he? The statement is negative, so the tag is positive."
+              }
+            ],
+            "hint": "‘Wasn’t’ is short for two words. Use the verb from it without ‘not’; keep it in the past.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Wasn’t’ is short for ‘was not’, so the statement is negative. The verb is ‘was’.",
+              "The positive tag uses ‘was’. The subject ‘He’ stays ‘he’.",
+              "So the tag is ‘was he’: He wasn’t relaxed, was he?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q12",
+            "prompt": "Add positive question tags to complete the sentences: You didn’t study for the test, _________?",
+            "mode": "choice",
+            "answerKey": "You didn’t study for the test, **did you?**",
+            "choices": [
+              {
+                "text": "did you",
+                "correct": true,
+                "feedback": "Yes. You didn’t study for the test, did you? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "didn’t you",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "do you",
+                "correct": false,
+                "feedback": "Good try. ‘Didn’t’ is in the past, so the tag keeps the past form ‘did’."
+              }
+            ],
+            "hint": "‘Didn’t’ is short for ‘did not’. Use the helping verb from it, without ‘not’.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Didn’t’ is short for ‘did not’, so the statement is negative. The helping verb is ‘did’.",
+              "The positive tag uses ‘did’. The subject ‘You’ stays ‘you’.",
+              "So the tag is ‘did you’: You didn’t study for the test, did you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q13",
+            "prompt": "Add positive question tags to complete the sentences: You can’t drive a car, _________?",
+            "mode": "choice",
+            "answerKey": "You can’t drive a car, **can you?**",
+            "choices": [
+              {
+                "text": "can’t you",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "can you",
+                "correct": true,
+                "feedback": "Yes. You can’t drive a car, can you? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "do you",
+                "correct": false,
+                "feedback": "Good try. ‘Can’t’ is short for ‘cannot’, so the tag uses ‘can’, not ‘do’."
+              }
+            ],
+            "hint": "‘Can’t’ is short for ‘cannot’. Use the helping verb from it, without ‘not’.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Can’t’ is short for ‘cannot’ (can not), so the statement is negative. The helping verb is ‘can’.",
+              "The positive tag uses ‘can’. The subject ‘You’ stays ‘you’.",
+              "So the tag is ‘can you’: You can’t drive a car, can you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q14",
+            "prompt": "Add positive question tags to complete the sentences: You wouldn’t stop me, _________?",
+            "mode": "choice",
+            "answerKey": "You wouldn’t stop me, **would you?**",
+            "choices": [
+              {
+                "text": "wouldn’t you",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "will you",
+                "correct": false,
+                "feedback": "Good try. The helping verb in ‘wouldn’t’ is ‘would’, so the tag uses ‘would’, not ‘will’."
+              },
+              {
+                "text": "would you",
+                "correct": true,
+                "feedback": "Yes. You wouldn’t stop me, would you? The statement is negative, so the tag is positive."
+              }
+            ],
+            "hint": "‘Wouldn’t’ is short for two words. Use the helping verb from it, without ‘not’.",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Wouldn’t’ is short for ‘would not’, so the statement is negative. The helping verb is ‘would’.",
+              "The positive tag uses ‘would’. The subject ‘You’ stays ‘you’.",
+              "So the tag is ‘would you’: You wouldn’t stop me, would you?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q15",
+            "prompt": "Add positive question tags to complete the sentences: This isn’t your pen, _________?",
+            "mode": "choice",
+            "answerKey": "This isn’t your pen, **is it**?",
+            "choices": [
+              {
+                "text": "is it",
+                "correct": true,
+                "feedback": "Yes. This isn’t your pen, is it? The statement is negative, so the tag is positive."
+              },
+              {
+                "text": "isn’t it",
+                "correct": false,
+                "feedback": "Good try. The statement is negative (it has ‘not’ or ‘n’t’), so the tag must be positive, with no ‘n’t’."
+              },
+              {
+                "text": "is this",
+                "correct": false,
+                "feedback": "Good try. A question tag uses a pronoun such as he, she, it or they, not ‘this’."
+              }
+            ],
+            "hint": "‘Isn’t’ is short for two words. Use the verb from it without ‘not’, then a pronoun for ‘This’ (one thing).",
+            "solution": [
+              "There are two parts: the statement and the question tag. When the statement is negative the question tag is positive.",
+              "‘Isn’t’ is short for ‘is not’, so the statement is negative. The verb is ‘is’.",
+              "The positive tag uses ‘is’. ‘This’ (the pen) is one thing, so the pronoun is ‘it’.",
+              "So the tag is ‘is it’: This isn’t your pen, is it?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b32"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 2",
+            "prompt": "Write 10 of your own sentences using positive question tags.",
+            "mode": "self-check",
+            "answerKey": "1. You don’t want this book, **do you**?\n2. This food isn’t very nice, **is it**?\n3. You don’t like shopping, **do you**?\n4. She does not eat fish, **does she**?\n5. It isn’t a very nice day, **is it**?\n6. You have seen this movie before, **haven’t you**?\n7. You went to church, **didn’t you**?\n8. He went for prayers, **didn’t he**?\n9. Freetown is the capital of Sierra Leone, **isn’t it**?\n10. The bus stops here, **doesn’t it**?",
+            "hint": "Start with a true statement that has ‘not’ or ‘n’t’ in it. Then take its helping verb, leave out ‘not’, and add the pronoun.",
+            "solution": [
+              "A question tag is a short question at the end of a statement. When the statement is negative the question tag is positive.",
+              "Write a negative statement, for example: something a friend does not like.",
+              "Find its helping verb (is, are, was, has, will, can, do, does, did …). For a contraction, ‘isn’t’ is ‘is not’, ‘don’t’ is ‘do not’.",
+              "Write that helping verb without ‘not’ and add the pronoun for the subject.",
+              "Do this ten times. Your sentences will be different. The key’s examples include: You don’t want this book, do you? This food isn’t very nice, is it?"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-119 Activity 2: the key’s example sentences 6 to 10 (e.g. ‘You went to church, didn’t you?’) are positive statements with negative tags, which is wrong for a task about positive question tags; they should be negative statements with positive tags (e.g. ‘You didn’t go to church, did you?’). Corrected in Sensebod.",
+      "PHL-07-119 Activity 1: the key bolds the question mark in Q1 to Q14 (‘**are we?**’) but not in Q15 (‘**is it**?’). Kept as printed.",
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-119",
+    "title": "Question Tags (Continuation)",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to use question tags in negative questions."
+    ],
+    "teachingAids": "Table at the end of the lesson plan",
+    "preparation": "None",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask: You remember what we did last lesson, don’t you?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Last lesson we learned about question tags in positive questions. We use question tags when we think we know the answer to something and are checking if we are right. Today we are going to learn about question tags in negative questions.",
+            "label": "2.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b578",
+          "b579",
+          "b580"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "draw",
+            "text": "Draw two people on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: This is Mamie and this is Mity.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Mity is going to visit her Uncle Obi in Pepel. Mamie is asking about him. She remembers some things Mity has told her about Uncle Obi and wants to check her information.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Here is what she thinks she knows. (Write the sentences on the board)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He isn’t rich.",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He doesn’t have a car.",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He hasn’t lived in Pepel long.",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He didn’t send Mity a birthday present.",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "say",
+            "text": "Say: These sentences are negative. The verb is negative. For example, isn’t, doesn’t, hasn’t.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Remember when we have positive statements the question tag is negative. For example, ‘He drives a taxi, doesn’t he?’ So when the statement or sentence is negative then the question tag must be positive. For example, ‘She isn’t from Koidu, is she?’",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board and ask pupils to help you add the question tags.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the questions on the board and underline the question tags.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say the completed questions out loud and ask pupils to repeat them:",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He isn’t rich, is he? (Yes, he is. No, he isn’t.)",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He doesn’t have a car, does he? (Yes, he does. No, he doesn’t.)",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He hasn’t lived in Pepel long, has he? (Yes, he has. No, he hasn’t.)",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "He didn’t send you a birthday present, did he? (Yes, he did. No, he didn’t.)",
+            "label": "d)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask the pupils for the answers.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is something strange about these answers. When you agree with someone you normally say yes. When you disagree with someone you normally say no. But here it is the opposite because the sentences are negative. For example, ‘He isn’t rich, is he?’ If I want to agree I answer, ‘No, he isn’t.’",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b581",
+          "b582",
+          "b583",
+          "b584",
+          "b585",
+          "b586",
+          "b587",
+          "b588",
+          "b589",
+          "b590",
+          "b591",
+          "b592",
+          "b593",
+          "b594",
+          "b595",
+          "b596",
+          "b597",
+          "b598",
+          "b599",
+          "b600"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the first column of the table at the end of the lesson plan on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s make these sentences into questions by adding a question tag. I will show you how to do the first one.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: She doesn’t like ice cream, does she?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs to make the rest of the sentences into questions by adding a question tag.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to share their answers. Write the answers in the second column (see the table at the end of the lesson plan).",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Put ticks beside the first two questions (✓) and crosses (✗) beside the last two questions.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to answer the questions with yes or no, depending on whether there is a (✓) or a  (✗).",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite pupils to give you the answers. Write them in the third column.",
+            "label": "9.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b601",
+          "b602",
+          "b603",
+          "b604",
+          "b605",
+          "b606",
+          "b607",
+          "b608",
+          "b609",
+          "b610"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: You are going to write questions to interview a famous person. First, decide who you want to interview. It can be anyone you like.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Write as many questions as you can. Use question tags to because you are checking information you think you know. You can use positive question tags like we did in the last lesson, or negative question tags like we did today. For example, ‘You studied music at university, didn’t you?’ or ‘You didn’t learn how to swim until you were a teenager, did you?’",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to write. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Tell your partner who your famous person is and they will pretend to be that person. Then I want you to ask them your questions. They will make up an answer.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Give pupils time to ask and answer their questions. Move around the classroom to make sure pupils understand and are doing the task.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b611",
+          "b612",
+          "b613",
+          "b614",
+          "b615",
+          "b616",
+          "b617"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Invite 2 pairs of pupils to stand up and interview their partners for the whole class.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TABLE]"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "She doesn’t like ice cream.\nThey don’t live in this town.\nHe hasn’t seen the new film.\nYou didn’t arrive on time.",
+                "She doesn’t like ice cream, does she? ✓\nThey don’t live in this town, do they? ✓\nHe hasn’t seen the new film, has he? ✗\nYou didn’t arrive on time, did you? ✗",
+                "Yes, she does.\nYes, they do.\nNo, he hasn’t.\nNo, I didn’t."
+              ]
+            ]
+          }
+        ],
+        "source": [
+          "b618",
+          "b619",
+          "b620",
+          "b621"
+        ]
+      }
+    ]
+  }
+}

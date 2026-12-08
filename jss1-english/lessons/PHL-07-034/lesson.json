@@ -1,0 +1,878 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-034",
+  "code": "PHL-07-034",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 34,
+  "title": "Literary Terms",
+  "theme": "Reading",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-034.png",
+    "alt": "A smiling sun above the sentence Your smile is as bright as the sun, with as and as marked and the label simile."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Explain the meaning of literary terms.",
+      "2. Identify similes, metaphors and personification in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What literary terms are",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "We use **literary terms** to discuss poetry, stories and other literature."
+          },
+          {
+            "kind": "text",
+            "text": "They are different techniques and devices that are used by the writer to help create an image in the reader’s mind."
+          },
+          {
+            "kind": "text",
+            "text": "Similes, metaphors and personification are all examples of literary terms."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Similes",
+        "source": [
+          "b4",
+          "b5",
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **simile** makes a comparison by saying one thing is like another."
+          },
+          {
+            "kind": "text",
+            "text": "You can usually identify a simile because it uses the word ‘like’ or ‘as’ to compare things in a sentence."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "The old man’s hair is as white **as** snow.",
+              "My love is **like** a red rose."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Metaphors",
+        "source": [
+          "b8",
+          "b9",
+          "b10",
+          "b11"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A **metaphor** also makes a comparison, but it does not use the word ‘like’ or ‘as’. A metaphor says that one thing is the same as another."
+          },
+          {
+            "kind": "text",
+            "text": "You have to find out what the connection is between what is being compared."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "Love is a garden.",
+              "The classroom was a zoo."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Personification",
+        "source": [
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "**Personification** is a type of metaphor. It gives a human quality to something that is not human."
+          },
+          {
+            "kind": "text",
+            "text": "Examples:"
+          },
+          {
+            "kind": "list",
+            "items": [
+              "My love for you dances and sings.",
+              "The hat sat angrily on his head."
+            ],
+            "ordered": false
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (1 to 4)",
+        "source": [
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Identify whether the following sentences are examples of similes, metaphors or personification."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: Your smile is as bright as the sun.",
+            "mode": "choice",
+            "answerKey": "simile",
+            "choices": [
+              {
+                "text": "simile",
+                "correct": true,
+                "feedback": "Yes. It compares your smile to the sun using ‘as bright as’."
+              },
+              {
+                "text": "metaphor",
+                "correct": false,
+                "feedback": "Good try. A metaphor says one thing is another thing. Look again at what the sentence does."
+              },
+              {
+                "text": "personification",
+                "correct": false,
+                "feedback": "Good try. Personification gives a human quality to something that is not human. Is that happening here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "A simile makes a comparison by saying one thing is like another. It usually uses the word ‘like’ or ‘as’.",
+              "It compares your smile to the sun using ‘as bright as’.",
+              "So the sentence is a simile."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: Your smile is the sun on a grey day.",
+            "mode": "choice",
+            "answerKey": "metaphor",
+            "choices": [
+              {
+                "text": "metaphor",
+                "correct": true,
+                "feedback": "Yes. It says your smile is the sun, with no ‘like’ or ‘as’."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. A simile uses ‘like’ or ‘as’ to compare. Is there ‘like’ or ‘as’ comparing two things here?"
+              },
+              {
+                "text": "personification",
+                "correct": false,
+                "feedback": "Good try. Personification gives a human quality to something that is not human. Is that happening here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "A metaphor also makes a comparison, but it does not use ‘like’ or ‘as’. It says one thing is the same as another.",
+              "It says your smile is the sun, with no ‘like’ or ‘as’.",
+              "So the sentence is a metaphor."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: I think the sun is trying to kill me.",
+            "mode": "choice",
+            "answerKey": "personification",
+            "choices": [
+              {
+                "text": "personification",
+                "correct": true,
+                "feedback": "Yes. The sun is not human, but here it is ‘trying’ to do something, like a person."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. A simile uses ‘like’ or ‘as’ to compare. Is there ‘like’ or ‘as’ comparing two things here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "Personification is a type of metaphor. It gives a human quality to something that is not human.",
+              "The sun is not human, but here it is ‘trying’ to do something, like a person.",
+              "So the sentence is personification."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: The bird sang happily on its branch.",
+            "mode": "choice",
+            "answerKey": "personification",
+            "choices": [
+              {
+                "text": "personification",
+                "correct": true,
+                "feedback": "Yes. A bird is not human, but here it sings ‘happily’, a human feeling."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. A simile uses ‘like’ or ‘as’ to compare. Is there ‘like’ or ‘as’ comparing two things here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "Personification is a type of metaphor. It gives a human quality to something that is not human.",
+              "A bird is not human, but here it sings ‘happily’, a human feeling.",
+              "So the sentence is personification."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1 (5 to 7)",
+        "source": [
+          "b23",
+          "b24",
+          "b25"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: The bird flew like the wind.",
+            "mode": "choice",
+            "answerKey": "simile",
+            "choices": [
+              {
+                "text": "simile",
+                "correct": true,
+                "feedback": "Yes. It compares how the bird flew to the wind using ‘like’."
+              },
+              {
+                "text": "metaphor",
+                "correct": false,
+                "feedback": "Good try. A metaphor says one thing is another thing. Look again at what the sentence does."
+              },
+              {
+                "text": "personification",
+                "correct": false,
+                "feedback": "Good try. Personification gives a human quality to something that is not human. Is that happening here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "A simile makes a comparison by saying one thing is like another. It usually uses the word ‘like’ or ‘as’.",
+              "It compares how the bird flew to the wind using ‘like’.",
+              "So the sentence is a simile."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q6",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: The feather was dancing on the wind.",
+            "mode": "choice",
+            "answerKey": "personification",
+            "choices": [
+              {
+                "text": "personification",
+                "correct": true,
+                "feedback": "Yes. A feather is not human, but here it is ‘dancing’, like a person."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. A simile uses ‘like’ or ‘as’ to compare. Is there ‘like’ or ‘as’ comparing two things here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "Personification is a type of metaphor. It gives a human quality to something that is not human.",
+              "A feather is not human, but here it is ‘dancing’, like a person.",
+              "So the sentence is personification."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q7",
+            "prompt": "Identify whether the following sentences are examples of similes, metaphors or personification: Jonathan is a giant on the football pitch.",
+            "mode": "choice",
+            "answerKey": "metaphor",
+            "choices": [
+              {
+                "text": "metaphor",
+                "correct": true,
+                "feedback": "Yes. It says Jonathan is a giant, with no ‘like’ or ‘as’."
+              },
+              {
+                "text": "simile",
+                "correct": false,
+                "feedback": "Good try. A simile uses ‘like’ or ‘as’ to compare. Is there ‘like’ or ‘as’ comparing two things here?"
+              },
+              {
+                "text": "personification",
+                "correct": false,
+                "feedback": "Good try. Personification gives a human quality to something that is not human. Is that happening here?"
+              }
+            ],
+            "hint": "First look for ‘like’ or ‘as’ comparing two things. If there is none, ask: does something that is not human do something only people do, or is one thing called another thing?",
+            "solution": [
+              "A metaphor also makes a comparison, but it does not use ‘like’ or ‘as’. It says one thing is the same as another.",
+              "It says Jonathan is a giant, with no ‘like’ or ‘as’.",
+              "So the sentence is a metaphor."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b27",
+          "b28"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentence with the ending that makes the most sense."
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "1. His eyes were as black as",
+                "a. lion"
+              ],
+              [
+                "2. The leaves",
+                "b. angel"
+              ],
+              [
+                "3. She was as proud as a",
+                "c. coal"
+              ],
+              [
+                "4. Ezra is a loud",
+                "d. whispered in the wind"
+              ],
+              [
+                "5. You are my guardian",
+                "e. firecracker"
+              ]
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Complete the sentence with the ending that makes the most sense: His eyes were as black as … (a. lion, b. angel, c. coal, d. whispered in the wind, e. firecracker)",
+            "mode": "choice",
+            "answerKey": "c",
+            "choices": [
+              {
+                "text": "c",
+                "correct": true,
+                "feedback": "Yes. ‘His eyes were as black as coal’. Coal is very black, so it makes a simile about black eyes."
+              },
+              {
+                "text": "a",
+                "correct": false,
+                "feedback": "Good try. ‘His eyes were as black as lion’ does not make sense. Try each ending in turn."
+              },
+              {
+                "text": "b",
+                "correct": false,
+                "feedback": "Good try. ‘His eyes were as black as angel’ does not make sense. Try each ending in turn."
+              }
+            ],
+            "hint": "Read the start of the sentence with each ending in turn. Choose the one that makes a clear picture and sounds right.",
+            "solution": [
+              "Try each ending after the start of the sentence, and choose the one that makes the most sense.",
+              "Coal is very black, so it makes a simile about black eyes.",
+              "So the ending is c. coal: ‘His eyes were as black as coal’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Complete the sentence with the ending that makes the most sense: The leaves … (a. lion, b. angel, c. coal, d. whispered in the wind, e. firecracker)",
+            "mode": "choice",
+            "answerKey": "d",
+            "choices": [
+              {
+                "text": "d",
+                "correct": true,
+                "feedback": "Yes. ‘The leaves whispered in the wind’. Only this ending has a verb to finish the sentence: the leaves (personification) whispered."
+              },
+              {
+                "text": "e",
+                "correct": false,
+                "feedback": "Good try. ‘The leaves firecracker’ does not make sense. Try each ending in turn."
+              },
+              {
+                "text": "b",
+                "correct": false,
+                "feedback": "Good try. ‘The leaves angel’ does not make sense. Try each ending in turn."
+              }
+            ],
+            "hint": "Read the start of the sentence with each ending in turn. Choose the one that makes a clear picture and sounds right.",
+            "solution": [
+              "Try each ending after the start of the sentence, and choose the one that makes the most sense.",
+              "Only this ending has a verb to finish the sentence: the leaves (personification) whispered.",
+              "So the ending is d. whispered in the wind: ‘The leaves whispered in the wind’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Complete the sentence with the ending that makes the most sense: She was as proud as a … (a. lion, b. angel, c. coal, d. whispered in the wind, e. firecracker)",
+            "mode": "choice",
+            "answerKey": "a",
+            "choices": [
+              {
+                "text": "a",
+                "correct": true,
+                "feedback": "Yes. ‘She was as proud as a lion’. A lion is known for being proud, so it makes a simile."
+              },
+              {
+                "text": "c",
+                "correct": false,
+                "feedback": "Good try. ‘She was as proud as a coal’ does not make sense. Try each ending in turn."
+              },
+              {
+                "text": "e",
+                "correct": false,
+                "feedback": "Good try. ‘She was as proud as a firecracker’ does not make sense. Try each ending in turn."
+              }
+            ],
+            "hint": "Read the start of the sentence with each ending in turn. Choose the one that makes a clear picture and sounds right.",
+            "solution": [
+              "Try each ending after the start of the sentence, and choose the one that makes the most sense.",
+              "A lion is known for being proud, so it makes a simile.",
+              "So the ending is a. lion: ‘She was as proud as a lion’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Complete the sentence with the ending that makes the most sense: Ezra is a loud … (a. lion, b. angel, c. coal, d. whispered in the wind, e. firecracker)",
+            "mode": "choice",
+            "answerKey": "e",
+            "choices": [
+              {
+                "text": "e",
+                "correct": true,
+                "feedback": "Yes. ‘Ezra is a loud firecracker’. A firecracker is very loud, so it makes a metaphor for Ezra."
+              },
+              {
+                "text": "c",
+                "correct": false,
+                "feedback": "Good try. ‘Ezra is a loud coal’ does not make sense. Try each ending in turn."
+              },
+              {
+                "text": "d",
+                "correct": false,
+                "feedback": "Good try. ‘Ezra is a loud whispered in the wind’ does not make sense. Try each ending in turn."
+              }
+            ],
+            "hint": "Read the start of the sentence with each ending in turn. Choose the one that makes a clear picture and sounds right.",
+            "solution": [
+              "Try each ending after the start of the sentence, and choose the one that makes the most sense.",
+              "A firecracker is very loud, so it makes a metaphor for Ezra.",
+              "So the ending is e. firecracker: ‘Ezra is a loud firecracker’."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Complete the sentence with the ending that makes the most sense: You are my guardian … (a. lion, b. angel, c. coal, d. whispered in the wind, e. firecracker)",
+            "mode": "choice",
+            "answerKey": "b",
+            "choices": [
+              {
+                "text": "b",
+                "correct": true,
+                "feedback": "Yes. ‘You are my guardian angel’. ‘Guardian angel’ is a known phrase for someone who protects you."
+              },
+              {
+                "text": "c",
+                "correct": false,
+                "feedback": "Good try. ‘You are my guardian coal’ does not make sense. Try each ending in turn."
+              },
+              {
+                "text": "e",
+                "correct": false,
+                "feedback": "Good try. ‘You are my guardian firecracker’ does not make sense. Try each ending in turn."
+              }
+            ],
+            "hint": "Read the start of the sentence with each ending in turn. Choose the one that makes a clear picture and sounds right.",
+            "solution": [
+              "Try each ending after the start of the sentence, and choose the one that makes the most sense.",
+              "‘Guardian angel’ is a known phrase for someone who protects you.",
+              "So the ending is b. angel: ‘You are my guardian angel’."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "Bold words are written **like this** (the handbook prints them in bold); the app must show them bold, not with the stars."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-034",
+    "title": "Literary Terms",
+    "theme": "Reading",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Explain the meaning of literary terms.",
+      "2. Identify similes, metaphors and personification in sentences."
+    ],
+    "teachingAids": "Matching activity at the end of the lesson plan.",
+    "preparation": "Write the Matching activity at the end of the lesson plan on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: The old man’s hair is as white as snow.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Who has white hair? (Answer: the old man) What colour is snow? (Answer: white) Is the colour of the man’s hair similar to snow? (Answer: Yes) Why? (Answer: It is the same colour.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to study some literary terms that can make our writing paint pictures in our minds. We are going to study how to make our words come alive.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1387",
+          "b1388",
+          "b1389",
+          "b1390"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Simile’ on the board. Under the heading write this sentence: My love is like a red rose.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is this person’s love similar to? (Answer: a red rose) Why do you think this person compares love to a red rose? (Example answer: Love and roses are both beautiful.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The two sentences on the board are examples of ‘similes’ because they say something is similar to something else. We say one thing is like another. When we do this, we have a very clear picture in our mind. For example, we can imagine the colour of the man’s white hair. Similes are often used in poetry, stories and other literature.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Metaphor’ on the board. Under the heading write this sentence: Love is a garden.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is love similar to in this sentence? (Answer: a garden) Ask: Can you see the words ‘like’ or ‘as’? (Answer: No) Say: This is a ‘metaphor’. It is similar to a ‘simile’ but it doesn’t have words ‘like’ or ‘as’. Why do you think love is a garden? (Example answer: you have to care for a garden and you also have to care for love)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Explain that a simile is a direct comparison. It says one thing is like another. You know exactly what is being compared. A metaphor is different. It is an indirect or hidden comparison. You have to find out what the connection is between what is being compared.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write the heading ‘Personification’ on the board. Under the heading write this sentence: My love for you dances and sings.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Can love dance and sing? (Answer: No) Ask: Who can sing and dance? (Answer: a person) Say: This is ‘personification’. It gives a human quality to something that is not human. In this sentence love is being personified. Love acts like a human. It dances and sings.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board. Ask pupils to copy the sentences in their exercise books. They can do this as you write.",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Similes are a direct comparison. They say something is similar to something else to paint a picture in our mind. They use the words ‘like’ and ‘as’. For example: My love is like a red rose. The old man’s hair is as white as snow.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Metaphors compare something to something else indirectly. They don’t use the words ‘like’ or ‘as’. For example: Love is a garden.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Personification gives human qualities to something that is not human. For example: My love for you dances and sings.",
+            "label": "c)",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1391",
+          "b1392",
+          "b1393",
+          "b1394",
+          "b1395",
+          "b1396",
+          "b1397",
+          "b1398",
+          "b1399",
+          "b1400",
+          "b1401",
+          "b1402",
+          "b1403"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the sentences on the board (sentences found at the end of the lesson plan).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: We are going to match the beginning of these sentences with the right ending.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do the first sentence as a class. Say: He sings like a… Ask: Do eyes sings? (Answer: No) Ask: Does ice sing? (Answer: No) Ask: What sings? (Answer: a bird) Say: Yes, He sings like a bird.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and match the beginning of the sentence (1-7) with the correct ending (a-g).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "After a few minutes, invite them to tell you the correct answers. (Answers: 1-a, 2-d, 3-e, 4-c, 5-b, 6-g, 7-f)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which ones are similes? (Answer: 1, 4, 7) Ask: How do we know they are similes? (Answer: The sentences have ‘like’ or ‘as’.)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which ones are metaphors? (Answer: 2, 6) Ask: How do we know they are metaphors? (Answer: They compare things without using ‘like’ or ‘as’.)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Which ones are personification? (Answer: 5) Ask: How do we know this is personification? (Answer: because time cannot fly)",
+            "label": "8.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1404",
+          "b1405",
+          "b1406",
+          "b1407",
+          "b1408",
+          "b1409",
+          "b1410",
+          "b1411",
+          "b1412"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "He is as big as an elephant.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "She swims like a fish.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Time will tell what will happen.",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The lake was a mirror.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and decide if each sentence is an example of a simile, metaphor or personification.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When pupils finish, check their answers as a class. (Answers: a. simile-because there is a direct comparison and has the word ‘as’ b. simile-because there is a direct comparison and has the word ‘like’ c. personification-time cannot talk, d. metaphor-it compares the lake to a mirror but not directly and there is no ‘as’ or ‘like’ in the sentence)",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1413",
+          "b1414",
+          "b1415",
+          "b1416",
+          "b1417",
+          "b1418",
+          "b1419",
+          "b1420"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Similes, metaphors and personification are all literary terms. They are used in poems, stories and drama. Sometimes we use them in everyday English conversation. They all say something is similar to something else but in different ways. They all paint pictures in our mind.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to practise looking for similes, metaphors and personification when they read.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[MATCHING ACTIVITY]"
+          },
+          {
+            "kind": "do",
+            "text": "1. He sings like a …      a. bird."
+          },
+          {
+            "kind": "do",
+            "text": "2. Love is a …      b. and waits for no one."
+          },
+          {
+            "kind": "do",
+            "text": "3. He was as brave as a …    c. ice."
+          },
+          {
+            "kind": "do",
+            "text": "4. It is as cold as ….      d. summer’s day."
+          },
+          {
+            "kind": "do",
+            "text": "5. Time flies …      e. lion."
+          },
+          {
+            "kind": "do",
+            "text": "6. He has eagle …      f. mango."
+          },
+          {
+            "kind": "do",
+            "text": "7. It is as sweet as a …    g. eyes."
+          }
+        ],
+        "source": [
+          "b1421",
+          "b1422",
+          "b1423",
+          "b1424",
+          "b1425",
+          "b1426",
+          "b1427",
+          "b1428",
+          "b1429",
+          "b1430",
+          "b1431"
+        ]
+      }
+    ]
+  }
+}

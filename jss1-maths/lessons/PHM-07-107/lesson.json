@@ -1,0 +1,724 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-107",
+  "code": "PHM-07-107",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 107,
+  "title": "Rules in Number Patterns",
+  "theme": "Algebra",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-107.png",
+    "alt": "Bars for the pattern 20, 18, 16, 14, with a rule card saying start at 20 and subtract 2 each time."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Identify the rule in a given arithmetic pattern.",
+      "2. Create basic arithmetic patterns given a rule."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Creating an arithmetic pattern",
+        "source": [
+          "b49"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will create your own arithmetic pattern."
+          },
+          {
+            "kind": "text",
+            "text": "To create an arithmetic pattern, all you need to do is decide what the first number will be and what the difference between two numbers will be."
+          },
+          {
+            "kind": "tip",
+            "text": "Remember that the difference between the numbers in an arithmetic pattern is called the common difference."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Positive and negative differences",
+        "source": [
+          "b50"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "If the numbers in the pattern increase, the common difference is positive."
+          },
+          {
+            "kind": "text",
+            "text": "If the numbers decrease, the common difference is negative."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Using ellipses",
+        "source": [
+          "b51"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write 3 periods after a list of numbers to show that it continues. This is called ellipses."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b53",
+          "b54",
+          "b55",
+          "b56",
+          "b57",
+          "b58"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Describe the rules that each pattern follows:"
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. 8, 11, 14, 17, …",
+              "b. 20, 18, 16, 14, …"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions",
+            "lines": [
+              "a. The arithmetic pattern starts with 8 and has a common difference of 3.",
+              "b. The arithmetic pattern starts with 20 and has a common difference of $-2$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b59",
+          "b60",
+          "b61",
+          "b62",
+          "b63",
+          "b64",
+          "b65",
+          "b66"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "An arithmetic pattern starts with 10, and has a common difference of 2. Write the first 5 terms of the pattern."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution. The first term of the pattern is 10. Find the next 4 terms using addition:",
+            "lines": [
+              "10 + 2 = 12",
+              "12 + 2 = 14",
+              "14 + 2 = 16",
+              "16 + 2 = 18",
+              "List the first 5 terms of the pattern: 10, 12, 14, 16, 18"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 3",
+        "source": [
+          "b67",
+          "b68",
+          "b69",
+          "b70"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write an arithmetic pattern starting with 0, with a common difference of 4. Write the first 6 terms of the pattern."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "It is not necessary to write out the addition each time you write an arithmetic sequence.",
+              "You can do the addition in your head and write out the list of numbers.",
+              "Start with 0 and add 4 to get each next term: 0, 4, 8, 12, 16, 20"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 4",
+        "source": [
+          "b71",
+          "b72",
+          "b73",
+          "b74"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Write an arithmetic pattern that starts at 7 and has a common difference of $-3$."
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solution",
+            "lines": [
+              "Start with 7 and subtract 3 to get each next term: $7, 4, 1, -2, -5, -8 …$"
+            ]
+          },
+          {
+            "kind": "tip",
+            "text": "The problem does not tell us how many terms to give. In this case, write several terms and use the ellipses (…) to show that the list continues."
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b76"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 1",
+            "prompt": "An arithmetic pattern starts with 3, and has a common difference of 5. Write the first 7 terms of the pattern.",
+            "mode": "self-check",
+            "answerKey": "3, 8, 13, 18, 23, 28, 33",
+            "hint": "Write the first number. Then keep adding the common difference to the last number you wrote until you have 7 numbers.",
+            "solution": [
+              "A term is one number in the pattern. The common difference is the number you add each time.",
+              "The first term is 3. Add 5 to get each next term.",
+              "$3+5=8$, $8+5=13$, $13+5=18$.",
+              "$18+5=23$, $23+5=28$, $28+5=33$.",
+              "Count them: 3, 8, 13, 18, 23, 28, 33 is 7 terms.",
+              "Answer: 3, 8, 13, 18, 23, 28, 33"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b77"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 2",
+            "prompt": "Write the first 5 terms of an arithmetic pattern starting with 10, with a common difference of 6.",
+            "mode": "self-check",
+            "answerKey": "10, 16, 22, 28, 34",
+            "hint": "Start with the first number and add the common difference again and again. Stop when you have 5 numbers.",
+            "solution": [
+              "A term is one number in the pattern. The common difference is the number you add each time.",
+              "The first term is 10. Add 6 to get each next term.",
+              "$10+6=16$, $16+6=22$.",
+              "$22+6=28$, $28+6=34$.",
+              "Count them: 10, 16, 22, 28, 34 is 5 terms.",
+              "Answer: 10, 16, 22, 28, 34"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b78"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 3",
+            "prompt": "Write the first 6 terms of an arithmetic pattern that starts with 10 and has a common difference of $-5$.",
+            "mode": "self-check",
+            "answerKey": "10, 5, 0, –5, –10, –15",
+            "hint": "Adding a negative number is the same as taking away. So take 5 away each time, and keep going below zero.",
+            "solution": [
+              "A term is one number in the pattern. The common difference is the number you add each time.",
+              "Adding $-5$ is the same as taking away 5.",
+              "The first term is 10. $10-5=5$, $5-5=0$.",
+              "Below zero the numbers become negative: $0-5=-5$, $-5-5=-10$, $-10-5=-15$.",
+              "Count them: 10, 5, 0, $-5$, $-10$, $-15$ is 6 terms.",
+              "Answer: 10, 5, 0, –5, –10, –15"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 4",
+        "source": [
+          "b79"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 4",
+            "prompt": "Write an arithmetic pattern that starts at 3 and has a common difference of 3.",
+            "mode": "self-check",
+            "answerKey": "3, 6, 9, 12, 15, …",
+            "hint": "Begin with the starting number and add the common difference each time. Write about 5 terms and end with \"…\" to show it goes on.",
+            "solution": [
+              "The common difference is the number you add each time to get the next term.",
+              "The first term is 3. Add 3 each time.",
+              "$3+3=6$, $6+3=9$, $9+3=12$, $12+3=15$.",
+              "Write \"…\" at the end to show the pattern goes on.",
+              "Answer: 3, 6, 9, 12, 15, …"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 5",
+        "source": [
+          "b80"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 5",
+            "prompt": "Write an arithmetic pattern that starts with 30 and has a common difference of $-4$.",
+            "mode": "self-check",
+            "answerKey": "30, 26, 22, 18, 14, …",
+            "hint": "A negative common difference means the numbers go down. Take away 4 each time from the starting number.",
+            "solution": [
+              "The common difference is the number you add each time to get the next term.",
+              "Adding $-4$ is the same as taking away 4.",
+              "The first term is 30. $30-4=26$, $26-4=22$.",
+              "$22-4=18$, $18-4=14$.",
+              "Write \"…\" at the end to show the pattern goes on.",
+              "Answer: 30, 26, 22, 18, 14, …"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 6",
+        "source": [
+          "b81"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 6",
+            "prompt": "Write an arithmetic pattern that starts with 0 and has a common difference of $-2$.",
+            "mode": "self-check",
+            "answerKey": "0, –2, –4, –6, –8, …",
+            "hint": "Starting at 0 and taking away 2 takes you below zero. Each new number is 2 further below zero than the one before.",
+            "solution": [
+              "The common difference is the number you add each time to get the next term.",
+              "Adding $-2$ is the same as taking away 2.",
+              "The first term is 0. $0-2=-2$, $-2-2=-4$.",
+              "$-4-2=-6$, $-6-2=-8$.",
+              "Write \"…\" at the end to show the pattern goes on.",
+              "Answer: 0, –2, –4, –6, –8, …"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 7",
+        "source": [
+          "b82"
+        ],
+        "blocks": [
+          {
+            "kind": "question",
+            "ref": "Practice 7",
+            "prompt": "Write an arithmetic pattern that starts at 50 and has a common difference of 4.",
+            "mode": "self-check",
+            "answerKey": "50, 54, 58, 62, 66, …",
+            "hint": "Write the starting number, then add the common difference to get each new term. Write about 5 terms.",
+            "solution": [
+              "The common difference is the number you add each time to get the next term.",
+              "The first term is 50. Add 4 each time.",
+              "$50+4=54$, $54+4=58$.",
+              "$58+4=62$, $62+4=66$.",
+              "Write \"…\" at the end to show the pattern goes on.",
+              "Answer: 50, 54, 58, 62, 66, …"
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-107",
+    "title": "Rules in Number Patterns",
+    "theme": "Algebra",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupils will be able to:",
+      "1. Identify the rule in a given arithmetic pattern.",
+      "2. Create basic arithmetic patterns given a rule."
+    ],
+    "teachingAids": "Number patterns",
+    "preparation": "Write the number patterns, in the Opening, Introduction to the New Material, Guided Practice, and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:$20, 25, 30, 35, 40$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the pattern.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss with a partner.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to say out the answer.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: Add 5 to each preceding term, an arithmetic sequence that adds 5 to each term)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we will learn about rules to make arithmetic patterns, and make some arithmetic patterns of our own.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b113",
+          "b114",
+          "b115",
+          "b116",
+          "b117",
+          "b118",
+          "b119"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 14,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:$2, 5, 8, 11, 14, 17, 20$",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the pattern in this number sequence?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: The pattern in the number sequence is to add 3 to the preceding number to get the next number)."
+          },
+          {
+            "kind": "say",
+            "text": "Say: This sequence has a rule that it follows. The rule is to add 3 to each term. We call this 3 the ‘common difference’ because it is the difference between each of the numbers in the sequence.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write another number pattern on the board: 13, 8, 3, -2, -7, -12",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: What is the common difference in this sequence? (Answer: -5)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: The common difference is a negative number, because it is subtracted from each term to get the next one.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want each of you to create a number pattern.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Write a number pattern from 1 to 13, with a common difference of 3",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work in their exercise books for 2 minutes. Ask one pupil to write his or her answer on the board. (Answer: 1, 4, 7, 10, 13)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to describe the rule this pattern follows in their own words.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: it counts by 3s, it has a common difference of 3)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: Now I want each of you to create a number pattern of your own. Write any number pattern with a common difference of 2.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to work in their exercise books for 2 minutes.",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 2-3 pupils to come to the board at once and write their number patterns. Ask all other pupils in the class to check their work. They may start at any number and count in 2s.",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: 1, 3, 5, 7, or -8, -6, -4, -2, or 10, 12, 14, 16)"
+          }
+        ],
+        "source": [
+          "b120",
+          "b121",
+          "b122",
+          "b123",
+          "b124",
+          "b125",
+          "b126",
+          "b127",
+          "b128",
+          "b129",
+          "b130",
+          "b131",
+          "b132",
+          "b133",
+          "b134",
+          "b135",
+          "b136"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 5,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Identify the rule in the pattern: 36, 29, 22, 15",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "write",
+            "text": "Write an arithmetic pattern with a common difference of 4.",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs. Allow pupils to discuss and share ideas.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around the class checking for understanding and clearing misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to say the answer to (a) above. (Example answers: The rule is a common difference of -7, 7 is subtracted from each term).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask another pupil to write the answer to (b) above.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: 2, 6, 10, 14 or 1, 5, 9, 13 the pattern can start at any number)"
+          }
+        ],
+        "source": [
+          "b137",
+          "b138",
+          "b139",
+          "b140",
+          "b141",
+          "b142",
+          "b143",
+          "b144",
+          "b145"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Look at the following on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(a) Identify the rule in the pattern: 3, 12, 21, 30, 39, 48"
+          },
+          {
+            "kind": "do",
+            "text": "(b) Create an arithmetic pattern with a common difference of 15"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around checking for understanding and clearing misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to stand and say his or her answer to (a).",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answers: The rule is to add 9 to each number; the common difference is 9)"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to write his or her answer to (b) on the board.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "(Example answer: 15, 30, 45, 60, 75)"
+          },
+          {
+            "kind": "say",
+            "text": "Say: The pattern depends on the choice of the first term. Therefore, you can create as many patterns as possible.",
+            "label": "6.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b146",
+          "b147",
+          "b148",
+          "b149",
+          "b150",
+          "b151",
+          "b152",
+          "b153",
+          "b154",
+          "b155",
+          "b156"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask pupils questions to review the topic. For example:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is an arithmetic pattern? (Example answer: it is a pattern where the same number is added or subtracted to each term to get the next number)",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the common difference in an arithmetic pattern? (It is the number by which each of the numbers in the sequence is different from the numbers before and after it)",
+            "label": "b.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "If an arithmetic pattern starts with 2 and has a common difference of 4, what is the second term? (Answer: 6, because 2+4=6) What is the third term?",
+            "label": "c.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "(Answer: 10, because 6+4=10)"
+          }
+        ],
+        "source": [
+          "b157",
+          "b158",
+          "b159",
+          "b160",
+          "b161",
+          "b162"
+        ]
+      }
+    ]
+  }
+}

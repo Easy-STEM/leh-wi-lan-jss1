@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://easystem.org/schema/open-lesson/1/lesson.schema.json",
+  "title": "EasySTEM open lesson (easystem-open-lesson/1)",
+  "type": "object",
+  "required": [
+    "format",
+    "id",
+    "code",
+    "subject",
+    "class",
+    "term",
+    "number",
+    "title",
+    "credit",
+    "license",
+    "pupil"
+  ],
+  "properties": {
+    "format": {
+      "const": "easystem-open-lesson/1"
+    },
+    "id": {
+      "type": "string"
+    },
+    "code": {
+      "type": "string",
+      "description": "the handbook's lesson code"
+    },
+    "subject": {
+      "type": "string"
+    },
+    "class": {
+      "type": "string"
+    },
+    "term": {
+      "type": "integer"
+    },
+    "number": {
+      "type": "integer",
+      "description": "lesson number in the year"
+    },
+    "title": {
+      "type": "string"
+    },
+    "theme": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "credit": {
+      "type": "string"
+    },
+    "license": {
+      "const": "CC-BY-4.0"
+    },
+    "cover": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "properties": {
+        "src": {
+          "type": "string"
+        },
+        "alt": {
+          "type": "string"
+        }
+      }
+    },
+    "pupil": {
+      "type": "object",
+      "required": [
+        "steps"
+      ],
+      "properties": {
+        "outcomes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "steps": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/step"
+          }
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "description": "where EasySTEM changed or questions the handbook"
+        }
+      }
+    },
+    "teacher": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "the teacher's lesson plan: sections of say/ask/write/do items"
+    }
+  },
+  "$defs": {
+    "text": {
+      "type": "string",
+      "description": "UTF-8; **bold**; maths in $...$ (LaTeX); [img:<media path>] for an inline picture"
+    },
+    "step": {
+      "type": "object",
+      "required": [
+        "kind",
+        "blocks"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "learn",
+            "example",
+            "practice"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "blocks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/block"
+          }
+        }
+      }
+    },
+    "block": {
+      "type": "object",
+      "required": [
+        "kind"
+      ],
+      "oneOf": [
+        {
+          "properties": {
+            "kind": {
+              "const": "text"
+            },
+            "text": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "text"
+          ]
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "tip"
+            },
+            "text": {
+              "$ref": "#/$defs/text"
+            }
+          },
+          "required": [
+            "text"
+          ]
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "list"
+            },
+            "ordered": {
+              "type": "boolean"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          },
+          "required": [
+            "items"
+          ]
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "table"
+            },
+            "rows": {
+              "type": "array",
+              "items": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/text"
+                }
+              }
+            }
+          },
+          "required": [
+            "rows"
+          ],
+          "description": "first row is the header"
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "picture"
+            },
+            "src": {
+              "type": "string",
+              "description": "path under media/"
+            },
+            "alt": {
+              "type": "string"
+            },
+            "caption": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "src",
+            "alt"
+          ]
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "reveal"
+            },
+            "intro": {
+              "$ref": "#/$defs/text"
+            },
+            "lines": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              }
+            }
+          },
+          "required": [
+            "lines"
+          ],
+          "description": "worked example: show one line at a time"
+        },
+        {
+          "properties": {
+            "kind": {
+              "const": "question"
+            },
+            "ref": {
+              "type": "string",
+              "description": "where it is in the handbook"
+            },
+            "prompt": {
+              "$ref": "#/$defs/text"
+            },
+            "mode": {
+              "enum": [
+                "choice",
+                "self-check"
+              ],
+              "description": "choice: tap one answer; self-check: the learner writes or draws, then compares with answerKey"
+            },
+            "choices": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "text",
+                  "correct"
+                ],
+                "properties": {
+                  "text": {
+                    "$ref": "#/$defs/text"
+                  },
+                  "correct": {
+                    "type": "boolean"
+                  },
+                  "feedback": {
+                    "$ref": "#/$defs/text"
+                  }
+                }
+              }
+            },
+            "answerKey": {
+              "$ref": "#/$defs/text"
+            },
+            "answerPictures": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "hint": {
+              "$ref": "#/$defs/text",
+              "description": "a way in that does not give the answer"
+            },
+            "solution": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/text"
+              },
+              "description": "worked steps from the basics to the answer"
+            }
+          },
+          "required": [
+            "prompt",
+            "mode"
+          ]
+        }
+      ]
+    }
+  }
+}

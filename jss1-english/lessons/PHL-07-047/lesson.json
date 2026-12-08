@@ -1,0 +1,967 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-english-phl-07-047",
+  "code": "PHL-07-047",
+  "subject": "English Language",
+  "class": "JSS 1",
+  "term": 1,
+  "number": 47,
+  "title": "Present Continuous Tense",
+  "theme": "Grammar",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHL-07-047.png",
+    "alt": "Three sentences: They are studying, They are not studying, and Are they studying, marked plus, minus and question."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to:",
+      "1. Develop knowledge of this type of tense.",
+      "2. Identify the present continuous tense in sentences."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "What the tense is",
+        "source": [
+          "b3"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The **present continuous tense** is used when talking about what is happening now."
+          },
+          {
+            "kind": "text",
+            "text": "It is used to talk about actions in progress."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "How it is made",
+        "source": [
+          "b4"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The first part of the present continuous is always the helping verb ‘to be’: I am, you are, he/she/it is, we are, they are."
+          },
+          {
+            "kind": "text",
+            "text": "The second part is the main verb + -ing."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Negatives and questions",
+        "source": [
+          "b5"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "To make a sentence negative, add ‘not’ between the helping verb (am, is or are) and the main verb."
+          },
+          {
+            "kind": "text",
+            "text": "To make a question, change the order of the verb ‘to be’ and the subject."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Three kinds of sentences",
+        "source": [
+          "b6",
+          "b7"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The table below gives examples of the different types of sentences in the present continuous tense:"
+          },
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "Positive sentence",
+                "They are studying science now.",
+                "subject + verb ‘be’ + ing form"
+              ],
+              [
+                "Negative sentence",
+                "They are not studying science now.",
+                "subject + verb ‘be’ + ‘not’ + -ing form"
+              ],
+              [
+                "Question",
+                "Are they studying science now?",
+                "verb ‘be’ + subject + -ing form"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 1",
+        "source": [
+          "b10",
+          "b11",
+          "b12",
+          "b13",
+          "b14",
+          "b15"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences using the present continuous tense of the verb in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q1",
+            "prompt": "Complete the sentences using the present continuous tense of the verb in brackets. Jedah (to sit) ________ in the garden.",
+            "mode": "choice",
+            "answerKey": "Jedah **is sitting** in the garden.",
+            "choices": [
+              {
+                "text": "Jedah **is sitting** in the garden.",
+                "correct": true,
+                "feedback": "Yes. Jedah is one person, so use ‘is’, and ‘sit’ doubles its ‘t’: sitting."
+              },
+              {
+                "text": "Jedah **is siting** in the garden.",
+                "correct": false,
+                "feedback": "Good try. ‘Sit’ ends in consonant - vowel - consonant (s-i-t), so double the ‘t’."
+              },
+              {
+                "text": "Jedah **are sitting** in the garden.",
+                "correct": false,
+                "feedback": "Good try. Jedah is one person, like ‘she’, so use ‘is’."
+              }
+            ],
+            "hint": "Jedah is one person, like ‘he’ or ‘she’. Then check the last three letters of ‘sit’ before you add ‘-ing’.",
+            "solution": [
+              "The present continuous has two parts: the helping verb ‘to be’ (I am, you are, he/she/it is, we are, they are) and the main verb + -ing.",
+              "Jedah is one person, like ‘he’ or ‘she’, so the helping verb is ‘is’.",
+              "‘Sit’ is s - i - t: consonant - vowel - consonant, so double the ‘t’: sitt + ing = sitting.",
+              "So the answer is: Jedah is sitting in the garden."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q2",
+            "prompt": "Complete the sentences using the present continuous tense of the verb in brackets. My friends and I (to go) ___________ to the library.",
+            "mode": "choice",
+            "answerKey": "My friends and I **are going** to the library.",
+            "choices": [
+              {
+                "text": "My friends and I **are going** to the library.",
+                "correct": true,
+                "feedback": "Yes. ‘My friends and I’ means ‘we’, so use ‘are’ + going."
+              },
+              {
+                "text": "My friends and I **am going** to the library.",
+                "correct": false,
+                "feedback": "Good try. ‘My friends and I’ is more than one person, like ‘we’, so use ‘are’."
+              },
+              {
+                "text": "My friends and I **is going** to the library.",
+                "correct": false,
+                "feedback": "Good try. ‘My friends and I’ means ‘we’, so use ‘are’."
+              }
+            ],
+            "hint": "‘My friends and I’ is more than one person. Which pronoun could you put in its place?",
+            "solution": [
+              "The present continuous has two parts: the helping verb ‘to be’ (I am, you are, he/she/it is, we are, they are) and the main verb + -ing.",
+              "‘My friends and I’ is more than one person: it means ‘we’. With ‘we’ the helping verb is ‘are’.",
+              "‘Go’ just takes ‘-ing’: going.",
+              "So the answer is: My friends and I are going to the library."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q3",
+            "prompt": "Complete the sentences using the present continuous tense of the verb in brackets. Father (to walk) _____________ to the store.",
+            "mode": "choice",
+            "answerKey": "Father **is walking** to the store.",
+            "choices": [
+              {
+                "text": "Father **is walking** to the store.",
+                "correct": true,
+                "feedback": "Yes. Father is one person, like ‘he’, so use ‘is’ + walking."
+              },
+              {
+                "text": "Father **are walking** to the store.",
+                "correct": false,
+                "feedback": "Good try. Father is one person, like ‘he’, so use ‘is’."
+              },
+              {
+                "text": "Father **is walk** to the store.",
+                "correct": false,
+                "feedback": "Good try. You have ‘is’, but the main verb needs ‘-ing’."
+              }
+            ],
+            "hint": "Father is one person, like ‘he’. Remember both parts: the helping verb and the main verb + -ing.",
+            "solution": [
+              "The present continuous has two parts: the helping verb ‘to be’ (I am, you are, he/she/it is, we are, they are) and the main verb + -ing.",
+              "Father is one person, like ‘he’, so the helping verb is ‘is’.",
+              "‘Walk’ + ing = walking.",
+              "So the answer is: Father is walking to the store."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q4",
+            "prompt": "Complete the sentences using the present continuous tense of the verb in brackets. We (to cook) _____________ lunch for the family.",
+            "mode": "choice",
+            "answerKey": "We **are cooking** lunch for the family.",
+            "choices": [
+              {
+                "text": "We **are cooking** lunch for the family.",
+                "correct": true,
+                "feedback": "Yes. With ‘we’ use ‘are’, then cook + ing = cooking."
+              },
+              {
+                "text": "We **is cooking** lunch for the family.",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ the helping verb is ‘are’."
+              },
+              {
+                "text": "We **are cook** lunch for the family.",
+                "correct": false,
+                "feedback": "Good try. You have ‘are’, but the main verb needs ‘-ing’."
+              }
+            ],
+            "hint": "Which part of ‘to be’ goes with ‘we’? Then add ‘-ing’ to the main verb.",
+            "solution": [
+              "The present continuous has two parts: the helping verb ‘to be’ (I am, you are, he/she/it is, we are, they are) and the main verb + -ing.",
+              "With ‘we’ the helping verb is ‘are’.",
+              "‘Cook’ + ing = cooking.",
+              "So the answer is: We are cooking lunch for the family."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 1 Q5",
+            "prompt": "Complete the sentences using the present continuous tense of the verb in brackets. They (to keep) ____________ score for the football match.",
+            "mode": "choice",
+            "answerKey": "They **are keeping** score for the football match.",
+            "choices": [
+              {
+                "text": "They **are keeping** score for the football match.",
+                "correct": true,
+                "feedback": "Yes. With ‘they’ use ‘are’, then keep + ing = keeping."
+              },
+              {
+                "text": "They **is keeping** score for the football match.",
+                "correct": false,
+                "feedback": "Good try. With ‘they’ the helping verb is ‘are’."
+              },
+              {
+                "text": "They **are keepping** score for the football match.",
+                "correct": false,
+                "feedback": "Good try. ‘Keep’ ends in two vowels and a consonant (e-e-p), not consonant - vowel - consonant, so do not double the ‘p’."
+              }
+            ],
+            "hint": "Which part of ‘to be’ goes with ‘they’? Look at the letters before the last ‘p’ in ‘keep’ before you decide to double it.",
+            "solution": [
+              "The present continuous has two parts: the helping verb ‘to be’ (I am, you are, he/she/it is, we are, they are) and the main verb + -ing.",
+              "With ‘they’ the helping verb is ‘are’.",
+              "‘Keep’ ends e - e - p, which is not consonant - vowel - consonant, so just add ‘-ing’: keeping.",
+              "So the answer is: They are keeping score for the football match."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 2",
+        "source": [
+          "b17",
+          "b18",
+          "b19",
+          "b20",
+          "b21",
+          "b22"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences using the question form of the verb in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q1",
+            "prompt": "Complete the sentences using the question form of the verb in brackets. _______ she (to go) _______ to mosque tomorrow?",
+            "mode": "choice",
+            "answerKey": "Is she going to mosque tomorrow?",
+            "choices": [
+              {
+                "text": "Is she going to mosque tomorrow?",
+                "correct": true,
+                "feedback": "Yes. With ‘she’ use ‘is’, put it first, then going."
+              },
+              {
+                "text": "Are she going to mosque tomorrow?",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ the verb ‘to be’ is ‘is’, not ‘are’."
+              },
+              {
+                "text": "Is she go to mosque tomorrow?",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ comes first, but the main verb still needs ‘-ing’."
+              }
+            ],
+            "hint": "Which part of ‘to be’ goes with ‘she’? In a question it comes before ‘she’.",
+            "solution": [
+              "To make a question, change the order of the verb ‘to be’ and the subject: verb ‘be’ + subject + -ing form.",
+              "With ‘she’ the verb ‘to be’ is ‘is’. It goes first, before ‘she’.",
+              "‘Go’ + ing = going.",
+              "‘Tomorrow’ is fine here: the present continuous can also talk about something already planned for later.",
+              "So the answer is: Is she going to mosque tomorrow?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q2",
+            "prompt": "Complete the sentences using the question form of the verb in brackets. _______ the doctor and her patient (to talk) __________?",
+            "mode": "choice",
+            "answerKey": "Are the doctor and her patient talking?",
+            "choices": [
+              {
+                "text": "Are the doctor and her patient talking?",
+                "correct": true,
+                "feedback": "Yes. Two people are like ‘they’, so ‘are’ goes first, then talking."
+              },
+              {
+                "text": "Is the doctor and her patient talking?",
+                "correct": false,
+                "feedback": "Good try. ‘The doctor and her patient’ is two people, like ‘they’, so use ‘are’."
+              },
+              {
+                "text": "Are the doctor and her patient talk?",
+                "correct": false,
+                "feedback": "Good try. ‘Are’ comes first, but the main verb still needs ‘-ing’."
+              }
+            ],
+            "hint": "‘The doctor and her patient’ is two people. Which pronoun could replace them, and which part of ‘to be’ goes with it?",
+            "solution": [
+              "To make a question, change the order of the verb ‘to be’ and the subject: verb ‘be’ + subject + -ing form.",
+              "‘The doctor and her patient’ is two people, like ‘they’. With ‘they’ the verb ‘to be’ is ‘are’, and it goes first.",
+              "‘Talk’ + ing = talking.",
+              "So the answer is: Are the doctor and her patient talking?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q3",
+            "prompt": "Complete the sentences using the question form of the verb in brackets. _______ we (to study) _________ after school at my house?",
+            "mode": "choice",
+            "answerKey": "Are we studying after school at my house?",
+            "choices": [
+              {
+                "text": "Are we studying after school at my house?",
+                "correct": true,
+                "feedback": "Yes. With ‘we’ use ‘are’, put it first, then studying."
+              },
+              {
+                "text": "Is we studying after school at my house?",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ the verb ‘to be’ is ‘are’."
+              },
+              {
+                "text": "Are we studing after school at my house?",
+                "correct": false,
+                "feedback": "Good try. Keep the ‘y’ in ‘study’ and add ‘-ing’."
+              }
+            ],
+            "hint": "Which part of ‘to be’ goes with ‘we’? Keep every letter of ‘study’ when you add ‘-ing’.",
+            "solution": [
+              "To make a question, change the order of the verb ‘to be’ and the subject: verb ‘be’ + subject + -ing form.",
+              "With ‘we’ the verb ‘to be’ is ‘are’. It goes first, before ‘we’.",
+              "‘Study’ keeps its ‘y’: study + ing = studying.",
+              "So the answer is: Are we studying after school at my house?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q4",
+            "prompt": "Complete the sentences using the question form of the verb in brackets. _______ my brother (to drink) _________ tea with his friends?",
+            "mode": "choice",
+            "answerKey": "Is my brother drinking tea with his friends?",
+            "choices": [
+              {
+                "text": "Is my brother drinking tea with his friends?",
+                "correct": true,
+                "feedback": "Yes. ‘My brother’ is like ‘he’, so ‘is’ goes first, then drinking."
+              },
+              {
+                "text": "Are my brother drinking tea with his friends?",
+                "correct": false,
+                "feedback": "Good try. ‘My brother’ is one person, like ‘he’, so use ‘is’."
+              },
+              {
+                "text": "Is my brother drink tea with his friends?",
+                "correct": false,
+                "feedback": "Good try. ‘Is’ comes first, but the main verb still needs ‘-ing’."
+              }
+            ],
+            "hint": "‘My brother’ is one person, like ‘he’. Which part of ‘to be’ goes with ‘he’?",
+            "solution": [
+              "To make a question, change the order of the verb ‘to be’ and the subject: verb ‘be’ + subject + -ing form.",
+              "‘My brother’ is one person, like ‘he’. With ‘he’ the verb ‘to be’ is ‘is’, and it goes first.",
+              "‘Drink’ + ing = drinking.",
+              "So the answer is: Is my brother drinking tea with his friends?"
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 2 Q5",
+            "prompt": "Complete the sentences using the question form of the verb in brackets. _______ the baby (to sleep) ________ already?",
+            "mode": "choice",
+            "answerKey": "Is the baby sleeping already?",
+            "choices": [
+              {
+                "text": "Is the baby sleeping already?",
+                "correct": true,
+                "feedback": "Yes. ‘The baby’ is one person, so ‘is’ goes first, then sleeping."
+              },
+              {
+                "text": "Are the baby sleeping already?",
+                "correct": false,
+                "feedback": "Good try. ‘The baby’ is one person, so use ‘is’."
+              },
+              {
+                "text": "Is the baby sleepping already?",
+                "correct": false,
+                "feedback": "Good try. ‘Sleep’ ends e - e - p, not consonant - vowel - consonant, so do not double the ‘p’."
+              }
+            ],
+            "hint": "‘The baby’ is one person, like ‘he’ or ‘she’. Look at the letters before the ‘p’ in ‘sleep’ before you add ‘-ing’.",
+            "solution": [
+              "To make a question, change the order of the verb ‘to be’ and the subject: verb ‘be’ + subject + -ing form.",
+              "‘The baby’ is one person, like ‘he’ or ‘she’, so the verb ‘to be’ is ‘is’, and it goes first.",
+              "‘Sleep’ ends e - e - p, so just add ‘-ing’: sleeping.",
+              "So the answer is: Is the baby sleeping already?"
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Activity 3",
+        "source": [
+          "b24",
+          "b25",
+          "b26",
+          "b27",
+          "b28",
+          "b29"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "Complete the sentences using the negative form of the verb in brackets."
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q1",
+            "prompt": "Complete the sentences using the negative form of the verb in brackets. It (rain) ___________ today.",
+            "mode": "choice",
+            "answerKey": "It **is not raining** today.",
+            "choices": [
+              {
+                "text": "It **is not raining** today.",
+                "correct": true,
+                "feedback": "Yes. ‘Is’, then ‘not’, then raining."
+              },
+              {
+                "text": "It **not is raining** today.",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes after the helping verb ‘is’, not before it."
+              },
+              {
+                "text": "It **is not rain** today.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs ‘-ing’: rain + ing."
+              }
+            ],
+            "hint": "With ‘it’ the helping verb is ‘is’. Where does ‘not’ go: before or after the helping verb?",
+            "solution": [
+              "To make a sentence negative, add ‘not’ between the helping verb and the main verb: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "With ‘it’ the helping verb is ‘is’. Then comes ‘not’.",
+              "‘Rain’ + ing = raining.",
+              "So the answer is: It is not raining today."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q2",
+            "prompt": "Complete the sentences using the negative form of the verb in brackets. She (enjoy) ______________ her homework very much.",
+            "mode": "choice",
+            "answerKey": "She **is not enjoying** her homework very much.",
+            "choices": [
+              {
+                "text": "She **is not enjoying** her homework very much.",
+                "correct": true,
+                "feedback": "Yes. With ‘she’: ‘is’, then ‘not’, then enjoying."
+              },
+              {
+                "text": "She **are not enjoying** her homework very much.",
+                "correct": false,
+                "feedback": "Good try. With ‘she’ the helping verb is ‘is’."
+              },
+              {
+                "text": "She **is not enjoy** her homework very much.",
+                "correct": false,
+                "feedback": "Good try. The main verb needs ‘-ing’: enjoy + ing."
+              }
+            ],
+            "hint": "Which helping verb goes with ‘she’? Put ‘not’ after it, then the main verb + -ing.",
+            "solution": [
+              "To make a sentence negative, add ‘not’ between the helping verb and the main verb: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "With ‘she’ the helping verb is ‘is’. Then comes ‘not’.",
+              "‘Enjoy’ + ing = enjoying.",
+              "So the answer is: She is not enjoying her homework very much."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q3",
+            "prompt": "Complete the sentences using the negative form of the verb in brackets. My friends (play) __________ netball right now.",
+            "mode": "choice",
+            "answerKey": "My friends **are not playing** netball right now.",
+            "choices": [
+              {
+                "text": "My friends **are not playing** netball right now.",
+                "correct": true,
+                "feedback": "Yes. ‘My friends’ is like ‘they’: ‘are’, then ‘not’, then playing."
+              },
+              {
+                "text": "My friends **is not playing** netball right now.",
+                "correct": false,
+                "feedback": "Good try. ‘My friends’ is more than one person, like ‘they’, so use ‘are’."
+              },
+              {
+                "text": "My friends **are playing not** netball right now.",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes between the helping verb and the main verb."
+              }
+            ],
+            "hint": "‘My friends’ is more than one person, like ‘they’. Put ‘not’ between the helping verb and the main verb.",
+            "solution": [
+              "To make a sentence negative, add ‘not’ between the helping verb and the main verb: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "‘My friends’ is more than one person, like ‘they’, so the helping verb is ‘are’. Then comes ‘not’.",
+              "‘Play’ + ing = playing.",
+              "So the answer is: My friends are not playing netball right now."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q4",
+            "prompt": "Complete the sentences using the negative form of the verb in brackets. My father says we (watch) _________ television tonight.",
+            "mode": "choice",
+            "answerKey": "My father says **we are not watching** television tonight.",
+            "choices": [
+              {
+                "text": "My father says **we are not watching** television tonight.",
+                "correct": true,
+                "feedback": "Yes. With ‘we’: ‘are’, then ‘not’, then watching."
+              },
+              {
+                "text": "My father says **we is not watching** television tonight.",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ the helping verb is ‘are’."
+              },
+              {
+                "text": "My father says **we not are watching** television tonight.",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes after the helping verb ‘are’."
+              }
+            ],
+            "hint": "The subject of the blank is ‘we’. Which helping verb goes with it, and where does ‘not’ go?",
+            "solution": [
+              "To make a sentence negative, add ‘not’ between the helping verb and the main verb: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "The subject is ‘we’, so the helping verb is ‘are’. Then comes ‘not’.",
+              "‘Watch’ + ing = watching.",
+              "So the answer is: My father says we are not watching television tonight."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Activity 3 Q5",
+            "prompt": "Complete the sentences using the negative form of the verb in brackets. We (text) ____________ on our phones.",
+            "mode": "choice",
+            "answerKey": "We **are not texting** on our phones.",
+            "choices": [
+              {
+                "text": "We **are not texting** on our phones.",
+                "correct": true,
+                "feedback": "Yes. With ‘we’: ‘are’, then ‘not’, then texting."
+              },
+              {
+                "text": "We **is not texting** on our phones.",
+                "correct": false,
+                "feedback": "Good try. With ‘we’ the helping verb is ‘are’."
+              },
+              {
+                "text": "We **are texting not** on our phones.",
+                "correct": false,
+                "feedback": "Good try. ‘Not’ goes between the helping verb and the main verb."
+              }
+            ],
+            "hint": "Which helping verb goes with ‘we’? Put ‘not’ straight after it.",
+            "solution": [
+              "To make a sentence negative, add ‘not’ between the helping verb and the main verb: subject + verb ‘be’ + ‘not’ + -ing form.",
+              "With ‘we’ the helping verb is ‘are’. Then comes ‘not’.",
+              "‘Text’ + ing = texting.",
+              "So the answer is: We are not texting on our phones."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": [
+      "PHL-07-047 learn step ‘Negatives and questions’: the handbook says ‘add ‘not’ between the helping verb ‘am’ and the main verb’; it should be ‘the helping verb (am, is or are)’, as the table and Activity 3 show. Corrected in Sensebod.",
+      "PHL-07-047 Activity 2 Q1: ‘Is she going to mosque tomorrow?’ uses the present continuous for a planned future action, which the lesson does not explain; the sentence is correct English, so it is kept as in the handbook, and the worked solution explains it."
+    ]
+  },
+  "teacher": {
+    "code": "L-07-047",
+    "title": "Present Continuous Tense",
+    "theme": "Grammar",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson, pupils will be able to:",
+      "1. Develop knowledge of this type of tense.",
+      "2. Identify the present continuous tense in sentences."
+    ],
+    "teachingAids": "1. Present Continuous Tense Table\n2. Text at the end of the lesson",
+    "preparation": "1. Write the Present Continuous Tense table, in the Introduction to the New Material, on the board.\n2.Write the text at the end of the lesson on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: Yesterday we talked about the present continuous tense. Ask: Who can give me an example using the present continuous tense? Listen to pupils’ examples.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: When do we use present continuous tense? (Answer: We use the present continuous to talk about things that are happening now, at or around the time of speaking. We also use the present continuous to talk about actions in progress.)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today we are going to learn more about the present continuous tense.",
+            "label": "3.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1972",
+          "b1973",
+          "b1974",
+          "b1975"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "table",
+            "rows": [
+              [
+                "What is happening now",
+                "I am teaching the pupils now.",
+                "subject + verb ‘be’ +- ing form"
+              ],
+              [
+                "What is not happening now",
+                "They are not studying science.",
+                "subject + verb ‘be’ + ‘not’ + -ing form"
+              ],
+              [
+                "Asking a question",
+                "Are they studying history now?",
+                "verb ‘be’ + subject + -ing form"
+              ]
+            ]
+          },
+          {
+            "kind": "do",
+            "text": "Read this table on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: She is drinking tea now.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the present continuous. Underline the present continuous. (Answer: She is drinking)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: They are playing football now.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the present continuous. Underline the present continuous. (Answer: They are playing)",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: I am not waiting any longer.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the present continuous. Underline the present continuous. (Answer: I am not waiting)",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To make the sentence negative we add ‘not’ between the verb ‘am’ and the ‘-ing’ form of the verb.",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write this sentence on the board: Is he studying hard?",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to identify the present continuous. Underline the present continuous. (Answer: Is he studying)",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: To make a question we changed the order of the verb ‘is’ and the subject ‘he’.",
+            "label": "11.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1976",
+          "b1977",
+          "b1978",
+          "b1979",
+          "b1980",
+          "b1981",
+          "b1982",
+          "b1983",
+          "b1984",
+          "b1985",
+          "b1986",
+          "b1987",
+          "b1988"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "write",
+            "text": "Write these sentences on the board.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "We _____ not _____ (do) our national exams this year.",
+            "label": "a)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "The pupils _____ _____ (learn) about the present continuous now.",
+            "label": "b)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What ______ you _____ (talk) about?",
+            "label": "c)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My parents _____ _____ (visit) relatives in the north of the country this week.",
+            "label": "d)",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "My sister _____ _____ (attend) her final year of university.",
+            "label": "e)",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Let’s do the first one together. Ask pupils to volunteer the answer. (Answer: We are not doing our national exams this year.) Write the answer on the board.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to work in pairs and complete the sentences using the verb in brackets ().",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "When they finish, invite different pupils to come to the board and complete the sentences. (Answer: a-are/doing, b-are learning, c-are/talking, d-are visiting, e-is attending)",
+            "label": "4.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1989",
+          "b1990",
+          "b1991",
+          "b1992",
+          "b1993",
+          "b1994",
+          "b1995",
+          "b1996",
+          "b1997",
+          "b1998"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Point to the text on the board (found at the end of the lesson plan).",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to read the text. Ask: What is Julius studying? (Answer: BSc in Veterinary Science)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to write the text in their exercise books.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to underline all the examples of the present continuous in the text. Move around the classroom to make sure that pupils understand and are doing the task.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to share and compare their answers in pairs.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Invite different pupils to come to the board and underline the present continuous. (See answers at the end of the lesson plan.)",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: Why do we use the present continuous in the text? (Answer: Because we are talking about actions in progress at the time of speaking)",
+            "label": "7.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b1999",
+          "b2000",
+          "b2001",
+          "b2002",
+          "b2003",
+          "b2004",
+          "b2005",
+          "b2006"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "say",
+            "text": "Say: I am going to say a sentence using simple present and I want you to change it to present continuous.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: I wash. Pupils Say: I am washing. Say: We study. Pupils Say: We are studying. Say: He cooks. Pupils Say: He is cooking.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Good job. Now we know how to use the present continuous tense.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT]"
+          },
+          {
+            "kind": "do",
+            "text": "Julius is a student at Njala University. He is studying for a Bachelor of Science (BSc) degree in Veterinary Science. Mathematics and chemistry are compulsory subjects. Now he is working on a project about rabies. He is not worried about catching the disease himself. Is he taking care to protect himself? ‘Of course,’ he says. ‘I am not foolish. I am being very careful and my skills are improving all the time.’"
+          },
+          {
+            "kind": "do",
+            "text": "[TEXT: ANSWERS]"
+          },
+          {
+            "kind": "do",
+            "text": "Julius is a student at Njala University. He is studying for a Bachelor of Science (BSc) degree in Veterinary Science. Mathematics and chemistry are compulsory subjects. Now he is working on a project about rabies. He is not worried about catching the disease himself. Is he taking care to protect himself? ‘Of course,’ he says. ‘I am not foolish. I am being very careful and my skills are improving all the time.’"
+          }
+        ],
+        "source": [
+          "b2007",
+          "b2008",
+          "b2009",
+          "b2010",
+          "b2011",
+          "b2012",
+          "b2013",
+          "b2014"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,956 @@
+{
+  "format": "easystem-open-lesson/1",
+  "id": "jss1-maths-phm-07-147",
+  "code": "PHM-07-147",
+  "subject": "Mathematics",
+  "class": "JSS 1",
+  "term": 3,
+  "number": 147,
+  "title": "Probability Fraction Problems",
+  "theme": "Probability",
+  "credit": "Adapted from the Leh Wi Lan Pupils' Handbook and Lesson Plans (Ministry of Basic and Senior Secondary Education, Sierra Leone; UK aid), CC BY 4.0.",
+  "license": "CC-BY-4.0",
+  "cover": {
+    "src": "covers/PHM-07-147.png",
+    "alt": "Eight papers numbered 1 to 8 with 7 and 8 highlighted, and the sum 1/8 + 1/8 = 2/8 for drawing a 7 or 8."
+  },
+  "pupil": {
+    "outcomes": [
+      "By the end of the lesson, you will be able to solve probability problems with fractions."
+    ],
+    "steps": [
+      {
+        "kind": "learn",
+        "title": "Probability problems with fractions",
+        "source": [
+          "b1559"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve probability problems with fractions."
+          },
+          {
+            "kind": "text",
+            "text": "In the previous lesson, you learned how to express the probability of an event happening as a fraction."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "Events with multiple outcomes",
+        "source": [
+          "b1560",
+          "b1561"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In this lesson, you will solve probability problems that involve events with multiple outcomes. For example, consider the question: What is the probability of drawing a 7 or 8?"
+          },
+          {
+            "kind": "text",
+            "text": "This event has 2 possible outcomes: drawing a 7, or drawing an 8."
+          },
+          {
+            "kind": "text",
+            "text": "To find the probability of drawing a 7 or 8, add the probability of drawing a 7 plus the probability of drawing an 8."
+          }
+        ]
+      },
+      {
+        "kind": "learn",
+        "title": "‘Or’ means add",
+        "source": [
+          "b1562"
+        ],
+        "blocks": [
+          {
+            "kind": "tip",
+            "text": "When you see ‘or’ in a probability question, it means there are multiple possible outcomes. ‘Or’ tells us to add the probability fractions together for each possible outcome."
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 1",
+        "source": [
+          "b1564",
+          "b1565",
+          "b1566",
+          "b1567",
+          "b1568",
+          "b1569",
+          "b1570",
+          "b1571",
+          "b1572"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The numbers 1 to 8 are written on pieces of paper and placed in a cup. A piece of paper is selected at random from the cup."
+          },
+          {
+            "kind": "list",
+            "ordered": false,
+            "items": [
+              "a. What is the probability of selecting 3?",
+              "b. What is the probability of selecting 3 or 4?",
+              "c. What is the probability of selecting an even number?"
+            ]
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. The numbers written on the paper are 1-8. This means that the total number of possibilities is 8. This will be the denominator of each fraction.",
+            "lines": [
+              "a. There is only one 3, so the probability is $\\frac{1}{8}$.",
+              "b. There is one 3 and one 4. Add the probability of choosing 3, plus the probability of choosing 4:",
+              "$\\frac{1}{8}+\\frac{1}{8}=\\frac{2}{8}=\\frac{1}{4}$.",
+              "c. Count the even numbers from 1-8. It helps to list them first: 2, 4, 6, 8.",
+              "There are 4 even numbers from 1-8. The probability of selecting an even number is $\\frac{4}{8}=\\frac{1}{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "example",
+        "title": "Example 2",
+        "source": [
+          "b1573",
+          "b1574",
+          "b1575",
+          "b1576",
+          "b1577",
+          "b1578",
+          "b1579",
+          "b1580",
+          "b1581",
+          "b1582",
+          "b1583"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A bag contains 10 red balls, 8 blue balls, and 6 yellow balls. If one ball is selected at random, what is the probability of choosing: a. A red ball, b. A yellow ball, c. A red or blue ball, d. A blue or yellow ball"
+          },
+          {
+            "kind": "reveal",
+            "intro": "Solutions. Find the total number of balls in the bag: 10 + 8 + 6 = 24. This will be the denominator of the fractions.",
+            "lines": [
+              "a. The probability of choosing a red ball is $\\frac{10}{24}=\\frac{5}{12}$.",
+              "b. The probability of choosing a yellow ball is $\\frac{6}{24}=\\frac{1}{4}$.",
+              "c. Add the probability of choosing a red ball and the probability of choosing a blue ball:",
+              "$\\frac{10}{24}+\\frac{8}{24}=\\frac{18}{24}=\\frac{3}{4}$.",
+              "d. Add the probability of choosing a blue ball and the probability of choosing a yellow ball:",
+              "$\\frac{8}{24}+\\frac{6}{24}=\\frac{14}{24}=\\frac{7}{12}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 1",
+        "source": [
+          "b1585",
+          "b1586",
+          "b1587",
+          "b1588"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "The numbers 1 to 10 are written on pieces of paper and placed in a cup. A piece of paper is selected at random from the cup."
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1a",
+            "prompt": "The numbers 1 to 10 are written on pieces of paper and placed in a cup. What is the probability of selecting 5?",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{10}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{10}$",
+                "correct": true,
+                "feedback": "Yes. There is only one 5, and the total number of possibilities is 10."
+              },
+              {
+                "text": "$\\frac{5}{10}$",
+                "correct": false,
+                "feedback": "Good try. 5 is the number on the paper, not how many papers show it. There is only one 5."
+              },
+              {
+                "text": "$\\frac{1}{5}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of papers, 10."
+              }
+            ],
+            "hint": "Count how many pieces of paper are in the cup. Then count how many of them show the number you want.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "The numbers 1 to 10 make 10 pieces of paper. That is the total.",
+              "Only one piece shows the number 5.",
+              "The answer is $\\frac{1}{10}$. Do not put 5 on top: 5 is the number written, not how many papers show it."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1b",
+            "prompt": "The numbers 1 to 10 are written on pieces of paper and placed in a cup. What is the probability of selecting a multiple of 5?",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{5}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{10}$",
+                "correct": false,
+                "feedback": "Good try. 5 is a multiple of 5, but so is 10. Count both."
+              },
+              {
+                "text": "$\\frac{1}{5}$",
+                "correct": true,
+                "feedback": "Yes. The multiples of 5 are 5 and 10. Add their probabilities: $\\frac{2}{10}$, which simplifies to $\\frac{1}{5}$."
+              },
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": false,
+                "feedback": "Good try. Only 5 and 10 are multiples of 5 from 1 to 10."
+              }
+            ],
+            "hint": "A multiple of 5 is a number in the 5 times table. List those from 1 to 10, count them, and put that count over the total.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "The numbers 1 to 10 make 10 pieces of paper.",
+              "A multiple of 5 is in the 5 times table. From 1 to 10 these are 5 and 10. That is 2 numbers.",
+              "So the probability is $\\frac{2}{10}$.",
+              "Both 2 and 10 can be divided by 2: $2\\div2=1$ and $10\\div2=5$.",
+              "The answer is $\\frac{1}{5}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 1c",
+            "prompt": "The numbers 1 to 10 are written on pieces of paper and placed in a cup. What is the probability of selecting a number greater than 5?",
+            "mode": "choice",
+            "answerKey": "$\\frac{1}{2}$",
+            "choices": [
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": true,
+                "feedback": "Yes. The numbers greater than 5 are 6, 7, 8, 9 and 10. That is $\\frac{5}{10}$, which simplifies to $\\frac{1}{2}$."
+              },
+              {
+                "text": "$\\frac{3}{5}$",
+                "correct": false,
+                "feedback": "Good try. 5 is not greater than 5, so do not count it. Count 6 to 10 only."
+              },
+              {
+                "text": "$\\frac{2}{5}$",
+                "correct": false,
+                "feedback": "Good try. Don’t forget 10. The numbers greater than 5 are 6, 7, 8, 9 and 10."
+              }
+            ],
+            "hint": "Write out the numbers from 1 to 10 and circle the ones bigger than 5. Remember that 5 itself is not greater than 5.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "The numbers 1 to 10 make 10 pieces of paper.",
+              "Greater than 5 means bigger than 5. These are 6, 7, 8, 9 and 10. That is 5 numbers. The 5 itself does not count.",
+              "So the probability is $\\frac{5}{10}$.",
+              "Both 5 and 10 can be divided by 5: $5\\div5=1$ and $10\\div5=2$.",
+              "The answer is $\\frac{1}{2}$."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 2",
+        "source": [
+          "b1589",
+          "b1590",
+          "b1591",
+          "b1592"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "In one group, there are 6 girls and 8 boys. If one child is selected at random, find the probability of selecting:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2a",
+            "prompt": "In one group, there are 6 girls and 8 boys. If one child is selected at random, find the probability of selecting a boy.",
+            "mode": "choice",
+            "answerKey": "$\\frac{4}{7}$",
+            "choices": [
+              {
+                "text": "$\\frac{4}{7}$",
+                "correct": true,
+                "feedback": "Yes. There are 8 boys out of 14 children. $\\frac{8}{14}$ simplifies to $\\frac{4}{7}$."
+              },
+              {
+                "text": "$\\frac{8}{6}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of children, girls and boys together."
+              },
+              {
+                "text": "$\\frac{3}{7}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of selecting a girl. Use the number of boys on top."
+              }
+            ],
+            "hint": "Add the girls and boys for the total. Put the boys on top, then divide top and bottom by 2.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Count all the children: $6+8=14$.",
+              "There are 8 boys. So the probability is $\\frac{8}{14}$.",
+              "Both 8 and 14 can be divided by 2: $8\\div2=4$ and $14\\div2=7$.",
+              "The answer is $\\frac{4}{7}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2b",
+            "prompt": "In one group, there are 6 girls and 8 boys. If one child is selected at random, find the probability of selecting a girl.",
+            "mode": "choice",
+            "answerKey": "$\\frac{3}{7}$",
+            "choices": [
+              {
+                "text": "$\\frac{4}{7}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of selecting a boy. Use the number of girls on top."
+              },
+              {
+                "text": "$\\frac{3}{7}$",
+                "correct": true,
+                "feedback": "Yes. There are 6 girls out of 14 children. $\\frac{6}{14}$ simplifies to $\\frac{3}{7}$."
+              },
+              {
+                "text": "$\\frac{3}{4}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of children, not the number of boys."
+              }
+            ],
+            "hint": "Find the total number of children. Put the girls on top and make the fraction as small as you can. Check: boys and girls together make 1.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Count all the children: $6+8=14$.",
+              "There are 6 girls. So the probability is $\\frac{6}{14}$.",
+              "Both 6 and 14 can be divided by 2: $6\\div2=3$ and $14\\div2=7$.",
+              "The answer is $\\frac{3}{7}$. The bottom must be all 14 children, not only the 8 boys."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 2c",
+            "prompt": "In one group, there are 6 girls and 8 boys. If one child is selected at random, find the probability of selecting a boy or a girl.",
+            "mode": "choice",
+            "answerKey": "1",
+            "choices": [
+              {
+                "text": "1",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a boy and the probability of a girl. Every child is a boy or a girl, so this is certain: 1."
+              },
+              {
+                "text": "$\\frac{1}{2}$",
+                "correct": false,
+                "feedback": "Good try. ‘Or’ tells us to add the probability fractions together. Add the probability of a boy and of a girl."
+              },
+              {
+                "text": "$\\frac{12}{49}$",
+                "correct": false,
+                "feedback": "Good try. This multiplies the fractions. ‘Or’ tells us to add them."
+              }
+            ],
+            "hint": "Every child in the group is either a boy or a girl. Think: how many of the children would give you what you want?",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Count all the children: $6+8=14$.",
+              "A boy or a girl means any child at all. So all 14 children count: $8+6=14$.",
+              "So the probability is $\\frac{14}{14}$.",
+              "Any number divided by itself is 1: $14\\div14=1$. The event is certain.",
+              "The answer is 1."
+            ]
+          }
+        ]
+      },
+      {
+        "kind": "practice",
+        "title": "Practice 3",
+        "source": [
+          "b1593",
+          "b1594",
+          "b1595",
+          "b1596",
+          "b1597",
+          "b1598"
+        ],
+        "blocks": [
+          {
+            "kind": "text",
+            "text": "A box contains 7 maths textbooks, 11 English textbooks, and 8 French textbooks. If one book is selected at random, find the probability of choosing:"
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3a",
+            "prompt": "A box contains 7 maths textbooks, 11 English textbooks, and 8 French textbooks. If one book is selected at random, find the probability of choosing a maths textbook.",
+            "mode": "choice",
+            "answerKey": "$\\frac{7}{26}$",
+            "choices": [
+              {
+                "text": "$\\frac{7}{26}$",
+                "correct": true,
+                "feedback": "Yes. There are 7 maths textbooks out of 26 books in total."
+              },
+              {
+                "text": "$\\frac{7}{19}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of books, including the maths books: 7 + 11 + 8 = 26."
+              },
+              {
+                "text": "$\\frac{1}{3}$",
+                "correct": false,
+                "feedback": "Good try. There are 3 kinds of book, but they are not equal in number. Use the number of maths books over the total."
+              }
+            ],
+            "hint": "Add all three kinds of textbooks for the total. Put the maths textbooks on top and the total underneath.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the books: $7+11+8=26$.",
+              "There are 7 maths textbooks. So the probability is $\\frac{7}{26}$.",
+              "Only 1 divides both 7 and 26, so the fraction is already as small as it can be.",
+              "The answer is $\\frac{7}{26}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3b",
+            "prompt": "A box contains 7 maths textbooks, 11 English textbooks, and 8 French textbooks. If one book is selected at random, find the probability of choosing an English textbook.",
+            "mode": "choice",
+            "answerKey": "$\\frac{11}{26}$",
+            "choices": [
+              {
+                "text": "$\\frac{11}{15}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of books, including the English books: 26."
+              },
+              {
+                "text": "$\\frac{11}{26}$",
+                "correct": true,
+                "feedback": "Yes. There are 11 English textbooks out of 26 books in total."
+              },
+              {
+                "text": "$\\frac{7}{26}$",
+                "correct": false,
+                "feedback": "Good try. That is the probability of a maths textbook. Use the number of English books on top."
+              }
+            ],
+            "hint": "Find the total of all the books in the box. Put the English textbooks on top.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the books: $7+11+8=26$.",
+              "There are 11 English textbooks. So the probability is $\\frac{11}{26}$.",
+              "Only 1 divides both 11 and 26, so the fraction cannot be made smaller.",
+              "The answer is $\\frac{11}{26}$. The bottom must be all 26 books, not only the other books."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3c",
+            "prompt": "A box contains 7 maths textbooks, 11 English textbooks, and 8 French textbooks. If one book is selected at random, find the probability of choosing a French textbook.",
+            "mode": "choice",
+            "answerKey": "$\\frac{4}{13}$",
+            "choices": [
+              {
+                "text": "$\\frac{4}{13}$",
+                "correct": true,
+                "feedback": "Yes. There are 8 French textbooks out of 26 books. $\\frac{8}{26}$ simplifies to $\\frac{4}{13}$."
+              },
+              {
+                "text": "$\\frac{8}{18}$",
+                "correct": false,
+                "feedback": "Good try. The denominator is the total number of books, including the French books: 26."
+              },
+              {
+                "text": "$\\frac{4}{9}$",
+                "correct": false,
+                "feedback": "Good try. Check the denominator: it should be the total number of books, 26, before simplifying."
+              }
+            ],
+            "hint": "Add all the books for the total. Put the French textbooks on top, then divide top and bottom by 2.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the books: $7+11+8=26$.",
+              "There are 8 French textbooks. So the probability is $\\frac{8}{26}$.",
+              "Both 8 and 26 can be divided by 2: $8\\div2=4$ and $26\\div2=13$.",
+              "The answer is $\\frac{4}{13}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3d",
+            "prompt": "A box contains 7 maths textbooks, 11 English textbooks, and 8 French textbooks. If one book is selected at random, find the probability of choosing a maths or English textbook.",
+            "mode": "choice",
+            "answerKey": "$\\frac{9}{13}$",
+            "choices": [
+              {
+                "text": "$\\frac{9}{13}$",
+                "correct": true,
+                "feedback": "Yes. Add the probability of a maths textbook and the probability of an English textbook: $\\frac{7}{26}+\\frac{11}{26}=\\frac{18}{26}=\\frac{9}{13}$."
+              },
+              {
+                "text": "$\\frac{7}{26}$",
+                "correct": false,
+                "feedback": "Good try. That is only the maths textbooks. ‘Or’ tells us to add the English textbooks too."
+              },
+              {
+                "text": "$\\frac{18}{52}$",
+                "correct": false,
+                "feedback": "Good try. When you add fractions with the same denominator, add the tops and keep the denominator 26."
+              }
+            ],
+            "hint": "\"Maths or English\" means either kind counts. Add those two numbers for the top, and use all the books for the bottom.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the books: $7+11+8=26$.",
+              "Maths or English means either kind is fine. Add them: $7+11=18$.",
+              "So the probability is $\\frac{18}{26}$.",
+              "Both 18 and 26 can be divided by 2: $18\\div2=9$ and $26\\div2=13$.",
+              "The answer is $\\frac{9}{13}$."
+            ]
+          },
+          {
+            "kind": "question",
+            "ref": "Practice 3e",
+            "prompt": "A box contains 7 maths textbooks, 11 English textbooks, and 8 French textbooks. If one book is selected at random, find the probability of choosing an English or French textbook.",
+            "mode": "choice",
+            "answerKey": "$\\frac{19}{26}$",
+            "choices": [
+              {
+                "text": "$\\frac{19}{26}$",
+                "correct": true,
+                "feedback": "Yes. Add the probability of an English textbook and the probability of a French textbook: $\\frac{11}{26}+\\frac{8}{26}=\\frac{19}{26}$."
+              },
+              {
+                "text": "$\\frac{11}{26}$",
+                "correct": false,
+                "feedback": "Good try. That is only the English textbooks. ‘Or’ tells us to add the French textbooks too."
+              },
+              {
+                "text": "$\\frac{9}{13}$",
+                "correct": false,
+                "feedback": "Good try. That is maths or English. This question asks for English or French."
+              }
+            ],
+            "hint": "Add the English and French textbooks together for the top. The bottom is still every book in the box.",
+            "solution": [
+              "Probability means how likely something is to happen. As a fraction it is: number of ways to get what you want, over the total number of things.",
+              "Add all the books: $7+11+8=26$.",
+              "English or French means either kind is fine. Add them: $11+8=19$.",
+              "So the probability is $\\frac{19}{26}$.",
+              "Only 1 divides both 19 and 26, so the fraction cannot be made smaller.",
+              "The answer is $\\frac{19}{26}$."
+            ]
+          }
+        ]
+      }
+    ],
+    "notes": []
+  },
+  "teacher": {
+    "code": "M-07-147",
+    "title": "Probability Fraction Problems",
+    "theme": "Probability",
+    "minutes": 35,
+    "outcomes": [
+      "By the end of the lesson pupil will be able to solve probability problems with fractions."
+    ],
+    "teachingAids": "1. 10 small pieces of paper\n2. Questions",
+    "preparation": "1. Write the number 1– 10 on the pieces of paper.\n2. Write the questions, in the\nIntroduction to the New Material, Guided Practice and Independent Practice, on the board.",
+    "sections": [
+      {
+        "name": "Opening",
+        "minutes": 3,
+        "items": [
+          {
+            "kind": "ask",
+            "text": "Ask a question for pupils to brainstorm: If we toss a coin, what is the chance it will land on heads?",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow them to think for a moment before giving the answer. Allow them to discuss the reason. (Answer: There is a $\\frac{1}{2}$ (‘one-in-two’) chance of the coin landing on heads. This is because there is one head but two possible outcomes (heads or tails).)",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If there is a $\\frac{1}{2}$ chance of something happening, is it likely or unlikely?",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to share their ideas and guide them to the answer. (Answer: It is neither likely nor unlikely. There is an even chance of it happening or not happening)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: Today, we are going to learn how to solve probability problems with fractions.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2184",
+          "b2185",
+          "b2186",
+          "b2187",
+          "b2188",
+          "b2189"
+        ]
+      },
+      {
+        "name": "Introduction to the New Material",
+        "minutes": 13,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Fold the pieces of paper and put them in a pile on a desk.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read these questions on the board:",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of drawing a 7?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of drawing a 7 or 8?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of drawing an odd number?",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answer to (a) in their exercise books. Allow them to work for a minute.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to share the answer to a. (Answer: $\\frac{1}{10}$; one-in-ten)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask them to look at question (b) and think about how they would find the answer. Allow them to discuss.",
+            "label": "5.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: For question (b) there are two possible outcomes to consider. We could draw a 7 or we could draw an 8. We know that there is a one-in-ten chance of drawing the 7, and it is the same one-in-ten for 8.",
+            "label": "6.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: When you see ‘or’ in a probability question, it means there are multiple ways to select something, or multiple chances. We add the different probability fractions together.",
+            "label": "7.",
+            "level": 0
+          },
+          {
+            "kind": "write",
+            "text": "Write on the board: Probability of drawing 7 or 8 $=\\frac{1}{10}+\\frac{1}{10}$",
+            "label": "8.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask a pupil to solve the addition problem on the board. Ask all other pupils to do the task in their exercise books. (Answer: $\\frac{1}{10}+\\frac{1}{10}=\\frac{2}{10}=\\frac{1}{5}$)",
+            "label": "9.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a one-in-five chance of drawing a 7 or 8.",
+            "label": "10.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to look at question (c) and think about how they would find the answer. Allow them to discuss.",
+            "label": "11.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Count the odd numbers between 1 and 10. (Answer: There are five: 1, 3, 5, 7, 9)",
+            "label": "12.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: If there are 5 odd numbers, what fraction can we use to describe the probability of drawing one of them? (Answer: $\\frac{5}{10}$)",
+            "label": "13.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to simplify this and give the answer to (c). (Answer: $\\frac{1}{2}$ there is a one-in-two chance of drawing an odd number)",
+            "label": "14.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Read another example on the board: In a bag there are 3 blue balls, 5 red balls, and 2 white balls.",
+            "label": "15.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of choosing a blue ball?",
+            "label": "a)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of choosing either a blue ball or a red ball?",
+            "label": "b)",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "What is the probability of choosing a green ball?",
+            "label": "c)",
+            "level": 1
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to give the answer to (a). (Answer: $\\frac{3}{10}$ or 3-in-10)",
+            "label": "16.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask: How will we solve (b)? (Answer: Add the probability of choosing a blue ball together with the probability of choosing a red ball)",
+            "label": "17.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to find the answer to b in their exercise books. Ask one of them to share the answer with the class. (Answer: $\\frac{3}{10}+\\frac{5}{10}=\\frac{8}{10}=\\frac{4}{5}$)",
+            "label": "18.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There is a four-in-five chance of choosing either a blue ball or a red ball.",
+            "label": "19.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to think about (c) for a minute. Ask them to share their ideas with the class and discuss. (Answer: The probability of choosing a green ball is zero. It’s impossible because there are no green balls.)",
+            "label": "20.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2190",
+          "b2191",
+          "b2192",
+          "b2193",
+          "b2194",
+          "b2195",
+          "b2196",
+          "b2197",
+          "b2198",
+          "b2199",
+          "b2200",
+          "b2201",
+          "b2202",
+          "b2203",
+          "b2204",
+          "b2205",
+          "b2206",
+          "b2207",
+          "b2208",
+          "b2209",
+          "b2210",
+          "b2211",
+          "b2212",
+          "b2213",
+          "b2214",
+          "b2215",
+          "b2216"
+        ]
+      },
+      {
+        "name": "Guided Practice",
+        "minutes": 7,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board: A coin is tossed once, what is the probability of obtaining:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "A head    b) Either a head or tail    c) Neither head nor tail",
+            "label": "a.",
+            "level": 1
+          },
+          {
+            "kind": "do",
+            "text": "Allow pupils to discuss and solve the problem.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move around the classroom and inspect their work, and clarify misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 3 different pairs to give their answers. (Answers: (a) $\\frac{1}{2}$, there’s a one-in-two chance of obtaining a head; (b)$\\frac{1}{2}+\\frac{1}{2}=\\frac{1+1}{2}=\\frac{2}{2}=1$, It is certain that either a head or tail will be obtained, (c) 0, it is impossible that neither a head nor tail will be obtained)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do correction where necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2217",
+          "b2218",
+          "b2219",
+          "b2220",
+          "b2221",
+          "b2222",
+          "b2223"
+        ]
+      },
+      {
+        "name": "Independent Practice",
+        "minutes": 10,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Read this question on the board:",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "There are six red balls and nine blue balls in a box. A ball is selected at random. Find the probability that the ball is:"
+          },
+          {
+            "kind": "do",
+            "text": "i. Red  ii. Blue    iii. Either red or blue  iv. Neither red nor blue    v. Yellow"
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem independently.",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Move round to see that pupils are working and clear any misconceptions.",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask 5 different pupils to each stand and give an answer.  (Answers: (i.) $\\frac{6}{15}=\\frac{2}{5}$, there is a 2-in-5 chance of selecting a red ball; (ii.) $\\frac{9}{15}=\\frac{3}{5}$, there is a 3-in-5 chance of selecting a blue ball; (iii.) $\\frac{6}{15}+\\frac{9}{15}=\\frac{6+9}{15}=\\frac{15}{15}=1$, it is certain that the ball will be either red or blue; (iv.) 0, It is impossible that the ball is neither red nor blue; (v) 0, it is impossible because there are no yellow balls in the box.)",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do correction where necessary.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2224",
+          "b2225",
+          "b2226",
+          "b2227",
+          "b2228",
+          "b2229",
+          "b2230",
+          "b2231"
+        ]
+      },
+      {
+        "name": "Closing",
+        "minutes": 2,
+        "items": [
+          {
+            "kind": "do",
+            "text": "Give an exit ticket problem.",
+            "label": "1.",
+            "level": 0
+          },
+          {
+            "kind": "say",
+            "text": "Say: There are 12 boiled eggs and 18 fresh eggs together in a tray. If you choose one at random, what is the probability of selecting a boiled egg?",
+            "label": "2.",
+            "level": 0
+          },
+          {
+            "kind": "ask",
+            "text": "Ask pupils to solve the problem before the class ends. (Answer:$\\frac{12}{30}=\\frac{2}{5}$; there is a 2-in-5 chance of selecting a boiled egg)",
+            "label": "3.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Walk around to check and make sure they understand the topic.",
+            "label": "4.",
+            "level": 0
+          },
+          {
+            "kind": "do",
+            "text": "Do correction where necessary if time permits.",
+            "label": "5.",
+            "level": 0
+          }
+        ],
+        "source": [
+          "b2232",
+          "b2233",
+          "b2234",
+          "b2235",
+          "b2236",
+          "b2237"
+        ]
+      }
+    ]
+  }
+}
